@@ -3,9 +3,17 @@
 @ en-modal-nuance
 name|en|Fine shades of the modals
 name|id|Nuansa halus kata kerja modal
+name|es|Matices de los modales
+name|fr|Les nuances des modaux
+name|de|Feine Unterschiede der Modalverben
+name|pt|Nuances dos modais
 story|As a boy the king [would] sit by the fire for hours. He [needn't have] worried about the crown, yet he did. Now he [is to] address the nation at noon.
 rule|en|Would for past habits (We would walk for hours). Needn't have done = did it, but it was unnecessary; didn't need to = it wasn't necessary (perhaps not done). Be to for official plans: The king is to visit Rome.
 rule|id|Would untuk kebiasaan lampau (We would walk for hours). Needn't have done = sudah dilakukan tapi tidak perlu; didn't need to = tidak perlu (mungkin tidak dilakukan). Be to untuk rencana resmi: The king is to visit Rome.
+rule|es|Would para hábitos pasados (We would walk for hours). Needn't have done = se hizo, pero sobraba; didn't need to = no era necesario (quizás no se hizo). Be to para planes oficiales: The king is to visit Rome.
+rule|fr|Would pour les habitudes passées (We would walk for hours). Needn’t have done = fait mais inutile ; didn’t need to = pas nécessaire (peut-être pas fait). Be to pour un projet officiel : The king is to visit Rome.
+rule|de|Would für frühere Gewohnheiten (We would walk for hours). Needn't have done = getan, aber unnötig; didn't need to = nicht nötig (vielleicht nicht getan). Be to für offizielle Pläne: The king is to visit Rome.
+rule|pt|Would para hábitos passados (We would walk for hours). Needn't have done = foi feito, mas sem necessidade; didn't need to = não era necessário (talvez não feito). Be to para planos oficiais: The king is to visit Rome.
 ex|fill|You [needn't have] brought food; there was plenty.|need not
 ex|fill|The ministers [are to] meet on Monday.|be to
 ex|choose|Every summer we [would] swim in the lake.|will,should
@@ -20,9 +28,17 @@ ex|write|needn't have|I needn't have taken an umbrella; it was sunny all day.
 @ en-impersonal-passive
 name|en|It is said that, he is thought to
 name|id|It is said that, he is thought to
+name|es|It is said that, he is thought to
+name|fr|It is said that, he is thought to
+name|de|It is said that, he is thought to
+name|pt|It is said that, he is thought to
 story|[It is said that] the old king hid his gold in the mountains. He [is believed to have] buried it under a pine.
 rule|en|Report what people say without naming them: It is said/believed/thought that + clause, or Subject + is said/believed + to + verb (to have + participle for the past). Common in news and essays.
 rule|id|Melaporkan kata orang tanpa menyebut siapa: It is said/believed/thought that + klausa, atau Subjek + is said/believed + to + verb (to have + participle untuk lampau). Lazim di berita dan esai.
+rule|es|Contar lo que dice la gente sin nombrarla: It is said/believed/thought that + oración, o sujeto + is said/believed + to + verbo (to have + participio para el pasado). Frecuente en noticias y ensayos.
+rule|fr|Rapporter ce que l’on dit sans nommer personne : It is said/believed/thought that + proposition, ou sujet + is said/believed + to + verbe (to have + participe pour le passé). Courant dans la presse.
+rule|de|Wiedergeben, was man sagt, ohne Namen: It is said/believed/thought that + Satz, oder Subjekt + is said/believed + to + Verb (to have + Partizip für Vergangenes). Häufig in Nachrichten und Essays.
+rule|pt|Relatar o que dizem sem nomear ninguém: It is said/believed/thought that + oração, ou sujeito + is said/believed + to + verbo (to have + particípio para o passado). Comum em notícias e redações.
 ex|fill|The castle [is said] to be haunted.|say
 ex|fill|He is thought [to have] left the country.|to/to have
 ex|choose|It [is believed] that the fire started in the kitchen.|believes,believed it
@@ -37,9 +53,17 @@ ex|write|is believed to|The tower is believed to be the oldest in the region.
 @ en-the-more
 name|en|The more…, the more…
 name|id|The more…, the more…
+name|es|The more…, the more…
+name|fr|The more…, the more…
+name|de|The more…, the more…
+name|pt|The more…, the more…
 story|[The longer] the war lasted, [the poorer] the people became. [The more] the king listened, [the wiser] his decisions.
 rule|en|Two comparatives linked: the + comparative…, the + comparative… shows that one change causes another: The sooner we leave, the better. Each half has its own subject and verb, which may be dropped when clear.
 rule|id|Dua bentuk perbandingan dihubungkan: the + perbandingan…, the + perbandingan… menunjukkan satu perubahan menyebabkan perubahan lain: The sooner we leave, the better.
+rule|es|Dos comparativos unidos: the + comparativo…, the + comparativo… muestra que un cambio causa otro: The sooner we leave, the better. Cada mitad tiene sujeto y verbo, que pueden omitirse si se entiende.
+rule|fr|Deux comparatifs liés : the + comparatif…, the + comparatif… montre qu’un changement en entraîne un autre : The sooner we leave, the better. Chaque moitié a sujet et verbe, omissibles si c’est clair.
+rule|de|Zwei Komparative verbunden: the + Komparativ…, the + Komparativ… zeigt, dass eine Änderung eine andere bewirkt: The sooner we leave, the better. Subjekt und Verb jeder Hälfte können wegfallen.
+rule|pt|Dois comparativos ligados: the + comparativo…, the + comparativo… mostra que uma mudança causa outra: The sooner we leave, the better. Cada metade tem sujeito e verbo, que podem cair se estiver claro.
 ex|fill|The [harder] you train, the stronger you get.|hard
 ex|fill|The more you read, the [more] you learn.|much
 ex|choose|The sooner, [the better].|better,the best
@@ -54,9 +78,17 @@ ex|write|the more|The more I travel, the more I understand other cultures.
 @ en-set-subjunctives
 name|en|Fixed old forms: come what may, be that as it may
 name|id|Bentuk lama yang tetap: come what may, be that as it may
+name|es|Fórmulas antiguas: come what may, be that as it may
+name|fr|Formules figées : come what may, be that as it may
+name|de|Feste alte Formen: come what may, be that as it may
+name|pt|Fórmulas antigas: come what may, be that as it may
 story|"[Come what may], we hold the bridge," said the king. "[Be that as it may], we have no food." "[Suffice it to say], we will not starve."
 rule|en|A few fixed expressions keep an old subjunctive: come what may, be that as it may, suffice it to say, so be it, far be it from me to… Use them whole; do not change the verb.
 rule|id|Beberapa ungkapan tetap masih memakai subjunctive lama: come what may, be that as it may, suffice it to say, so be it, far be it from me to… Pakai utuh; jangan ubah kata kerjanya.
+rule|es|Algunas expresiones fijas conservan un subjuntivo antiguo: come what may, be that as it may, suffice it to say, so be it, far be it from me to… Úsalas enteras; no cambies el verbo.
+rule|fr|Quelques expressions figées gardent un vieux subjonctif : come what may, be that as it may, suffice it to say, so be it, far be it from me to… Emploie-les telles quelles.
+rule|de|Einige feste Wendungen bewahren einen alten Konjunktiv: come what may, be that as it may, suffice it to say, so be it, far be it from me to… Ganz verwenden, Verb nicht ändern.
+rule|pt|Algumas expressões fixas guardam um subjuntivo antigo: come what may, be that as it may, suffice it to say, so be it, far be it from me to… Use inteiras; não mude o verbo.
 ex|fill|[Come] what may, I will finish this book.|come
 ex|fill|Far [be] it from me to criticise your cooking.|be
 ex|choose|Be that as it [may], we must leave.|might,can
@@ -71,9 +103,17 @@ ex|write|come what may|Come what may, I will pass this exam.
 @ en-discourse
 name|en|Linking ideas in formal writing
 name|id|Penghubung gagasan dalam tulisan resmi
+name|es|Conectar ideas en la escritura formal
+name|fr|Relier les idées à l’écrit soutenu
+name|de|Gedanken verknüpfen im formalen Text
+name|pt|Ligar ideias na escrita formal
 story|The harvest failed; [hence] the price of bread rose. [Nevertheless], the king refused to open his stores, [thereby] angering the people.
 rule|en|Formal links: nevertheless/nonetheless (contrast), hence/thus/consequently (result), thereby + -ing (by doing this), moreover/furthermore (addition), notwithstanding (despite). They usually start a sentence or clause.
 rule|id|Penghubung resmi: nevertheless/nonetheless (pertentangan), hence/thus/consequently (akibat), thereby + -ing (dengan begitu), moreover/furthermore (tambahan), notwithstanding (meskipun). Biasanya di awal kalimat atau klausa.
+rule|es|Conectores formales: nevertheless/nonetheless (contraste), hence/thus/consequently (resultado), thereby + -ing (con ello), moreover/furthermore (adición), notwithstanding (a pesar de). Suelen abrir frase u oración.
+rule|fr|Liens soutenus : nevertheless/nonetheless (opposition), hence/thus/consequently (conséquence), thereby + -ing (ce faisant), moreover/furthermore (ajout), notwithstanding (malgré). Ils ouvrent souvent la phrase.
+rule|de|Formale Verbindungen: nevertheless/nonetheless (Gegensatz), hence/thus/consequently (Folge), thereby + -ing (dadurch), moreover/furthermore (Zusatz), notwithstanding (trotz). Meist am Satzanfang.
+rule|pt|Conectores formais: nevertheless/nonetheless (contraste), hence/thus/consequently (resultado), thereby + -ing (com isso), moreover/furthermore (adição), notwithstanding (apesar de). Costumam abrir a frase.
 ex|fill|The data were limited; [nevertheless], the trend was clear.|however/nevertheless
 ex|fill|Costs fell, [thereby] making the product cheaper.|thereby/hence
 ex|choose|The road was closed; [consequently], we were late.|moreover,nevertheless
@@ -88,9 +128,17 @@ ex|write|nevertheless|The task was difficult; nevertheless, we finished it on ti
 @ en-quantifiers
 name|en|Few, a few, neither, none
 name|id|Few, a few, neither, none
+name|es|Few, a few, neither, none
+name|fr|Few, a few, neither, none
+name|de|Few, a few, neither, none
+name|pt|Few, a few, neither, none
 story|[Few] knights survived the winter, but [a few] reached the coast. [Neither] of the two princes wanted the throne, and [none] of the lords objected.
 rule|en|Few/little = not many/much (negative feeling); a few/a little = some (positive). Neither/either for two; none for three or more. Each looks at members one by one; every at the whole group.
 rule|id|Few/little = tidak banyak (bernada negatif); a few/a little = beberapa (positif). Neither/either untuk dua; none untuk tiga atau lebih. Each melihat satu per satu; every melihat keseluruhan.
+rule|es|Few/little = no muchos (sentido negativo); a few/a little = algunos (positivo). Neither/either para dos; none para tres o más. Each mira a cada miembro; every, al grupo entero.
+rule|fr|Few/little = peu (sens négatif) ; a few/a little = quelques-uns (positif). Neither/either pour deux ; none pour trois ou plus. Each regarde chaque membre ; every, le groupe entier.
+rule|de|Few/little = wenig (negativ); a few/a little = einige (positiv). Neither/either für zwei, none für drei oder mehr. Each sieht jedes Mitglied einzeln, every die ganze Gruppe.
+rule|pt|Few/little = poucos (sentido negativo); a few/a little = alguns (positivo). Neither/either para dois; none para três ou mais. Each olha cada membro; every, o grupo inteiro.
 ex|fill|Sadly, [few] people came to the meeting.|few/a few
 ex|fill|We still have [a little] time; let's hurry.|little/a little
 ex|choose|[Neither] of my parents speaks French.|None,Either
@@ -105,9 +153,17 @@ ex|write|neither|Neither of my brothers likes football.
 @ en-aspect-nuance
 name|en|Fine shades of tense and aspect
 name|id|Nuansa halus kala dan aspek
+name|es|Matices de tiempo y aspecto
+name|fr|Les nuances de temps et d’aspect
+name|de|Feine Unterschiede von Zeit und Aspekt
+name|pt|Nuances de tempo e aspecto
 story|"I [have been meaning] to write to you," wrote the queen. "I [was wondering] whether you [would] visit us. We [are having] a feast on Sunday."
 rule|en|Continuous forms can soften or show the speaker's attitude: I was wondering if… (polite), I've been meaning to… (intended for a while), You're always losing things (annoyance), We're having guests (an arrangement).
 rule|id|Bentuk continuous dapat melunakkan atau menunjukkan sikap: I was wondering if… (sopan), I've been meaning to… (sudah lama berniat), You're always losing things (kesal), We're having guests (rencana).
+rule|es|Las formas continuas suavizan o muestran actitud: I was wondering if… (cortés), I've been meaning to… (hace tiempo que quería), You're always losing things (fastidio), We're having guests (algo acordado).
+rule|fr|Les formes continues adoucissent ou montrent une attitude : I was wondering if… (poli), I’ve been meaning to… (je voulais depuis un moment), You’re always losing things (agacement), We’re having guests (c’est prévu).
+rule|de|Verlaufsformen mildern oder zeigen Haltung: I was wondering if… (höflich), I've been meaning to… (schon länger vorgehabt), You're always losing things (Ärger), We're having guests (verabredet).
+rule|pt|As formas contínuas suavizam ou mostram atitude: I was wondering if… (educado), I've been meaning to… (queria há tempo), You're always losing things (irritação), We're having guests (algo combinado).
 ex|fill|I [was wondering] if you could lend me a horse.|wonder
 ex|fill|I've [been meaning] to thank you for the gift.|mean
 ex|choose|He [is always leaving] the door open!|always leaves,has always left
@@ -122,9 +178,17 @@ ex|write|I was wondering|I was wondering if you could send me the report.
 @ en-register
 name|en|Register: formal and informal
 name|id|Register: resmi dan santai
+name|es|Registro: formal e informal
+name|fr|Le registre : soutenu et familier
+name|de|Register: formell und informell
+name|pt|Registro: formal e informal
 story|A soldier writes to his friend: "[Can't] wait to see you, we [got] back yesterday." To the king he writes: "I [am] pleased [to inform] Your Majesty that we [returned] yesterday."
 rule|en|Formal English avoids contractions and phrasal verbs, prefers single verbs (investigate, not look into), and uses the passive and longer linking words. Informal English is short and direct. Choose by reader, not by habit.
 rule|id|Bahasa Inggris resmi menghindari singkatan dan phrasal verb, memilih kata kerja tunggal (investigate, bukan look into), memakai pasif dan penghubung panjang. Yang santai pendek dan langsung. Pilih menurut pembacanya.
+rule|es|El inglés formal evita contracciones y phrasal verbs, prefiere verbos simples (investigate, no look into) y usa pasiva y conectores largos. El informal es breve y directo. Elige según el lector.
+rule|fr|L’anglais soutenu évite contractions et phrasal verbs, préfère un verbe simple (investigate, pas look into), le passif et des liens longs. Le familier est bref et direct. Choisis selon le lecteur.
+rule|de|Formelles Englisch meidet Kurzformen und phrasal verbs, nimmt einfache Verben (investigate statt look into), Passiv und längere Verbindungen. Informelles ist kurz und direkt. Nach dem Leser wählen.
+rule|pt|O inglês formal evita contrações e phrasal verbs, prefere verbos simples (investigate, não look into) e usa passiva e conectores longos. O informal é curto e direto. Escolha pelo leitor.
 ex|choose|The committee will [investigate] the matter.|look into it,check out
 ex|choose|We [regret to inform] you that the post is filled.|are sorry to tell,gotta say
 ex|choose|Experts will [determine] the cause of the fire.|figure out,find out about

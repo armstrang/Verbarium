@@ -3,9 +3,17 @@
 @ en-inversion
 name|en|Inversion after negative words
 name|id|Inversi setelah kata negatif
+name|es|Inversión tras palabras negativas
+name|fr|L’inversion après un mot négatif
+name|de|Inversion nach verneinenden Wörtern
+name|pt|Inversão depois de palavras negativas
 story|[Never had] the court [seen] such a storm. [Not only did] it [flood] the cellars, it also tore the banners from the walls.
 rule|en|For emphasis in formal writing, put a negative or limiting word first and invert subject and auxiliary: Never have I seen… Not only did she…, but… Hardly had we arrived when… Rarely does he…
 rule|id|Untuk penekanan dalam tulisan resmi, letakkan kata negatif atau pembatas di depan lalu balik subjek dan kata bantu: Never have I seen… Not only did she…, but… Hardly had we arrived when… Rarely does he…
+rule|es|Para enfatizar por escrito, pon delante una palabra negativa o restrictiva e invierte sujeto y auxiliar: Never have I seen… Not only did she…, but… Hardly had we arrived when… Rarely does he…
+rule|fr|Pour insister à l’écrit, place en tête un mot négatif ou restrictif et inverse sujet et auxiliaire : Never have I seen… Not only did she…, but… Hardly had we arrived when… Rarely does he…
+rule|de|Zur Betonung im formalen Text ein verneinendes oder einschränkendes Wort nach vorn, Subjekt und Hilfsverb tauschen: Never have I seen… Not only did she…, but… Hardly had we arrived when… Rarely does he…
+rule|pt|Para dar ênfase na escrita formal, ponha na frente uma palavra negativa ou restritiva e inverta sujeito e auxiliar: Never have I seen… Not only did she…, but… Hardly had we arrived when… Rarely does he…
 ex|fill|Never [have] I heard such nonsense.|have/I have
 ex|fill|Rarely [does] the abbot leave the cloister.|do
 ex|choose|Not only [did she win] the race, but she broke the record.|she won,she did win
@@ -20,9 +28,17 @@ ex|write|not only|Not only does the city have museums, but it also has beaches.
 @ en-cleft
 name|en|Cleft sentences
 name|id|Kalimat cleft (penekanan)
+name|es|Oraciones escindidas
+name|fr|Les phrases clivées
+name|de|Spaltsätze
+name|pt|Frases clivadas
 story|[It was] the miller [who] found the map. [What] he wanted [was] the treasure, but [what] he found [was] a debt.
 rule|en|To focus on one part: It is/was + the focus + who/that…: It was Anna who called. Or What + clause + is/was…: What I need is a rest. Useful in essays to stress a point.
 rule|id|Untuk menekankan satu bagian: It is/was + fokus + who/that…: It was Anna who called. Atau What + klausa + is/was…: What I need is a rest. Berguna di esai untuk menegaskan.
+rule|es|Para destacar una parte: It is/was + foco + who/that…: It was Anna who called. O What + oración + is/was…: What I need is a rest. Útil en ensayos para subrayar una idea.
+rule|fr|Pour mettre une partie en relief : It is/was + élément + who/that… : It was Anna who called. Ou What + proposition + is/was… : What I need is a rest. Utile pour appuyer une idée.
+rule|de|Um einen Teil hervorzuheben: It is/was + Fokus + who/that…: It was Anna who called. Oder What + Satz + is/was…: What I need is a rest. Nützlich in Essays.
+rule|pt|Para destacar uma parte: It is/was + foco + who/that…: It was Anna who called. Ou What + oração + is/was…: What I need is a rest. Útil em redações para reforçar uma ideia.
 ex|fill|[It] was the cold that killed the crops.|it/what
 ex|fill|[What] surprised me was the silence.|it/what
 ex|choose|It was in 1066 [that] the battle took place.|when,which
@@ -37,9 +53,17 @@ ex|write|what I|What I admire most is her patience.
 @ en-participle
 name|en|Participle clauses
 name|id|Klausa partisip
+name|es|Oraciones de participio
+name|fr|Les propositions participiales
+name|de|Partizipialsätze
+name|pt|Orações de particípio
 story|[Having crossed] the river, the army rested. [Built] on a rock, the fortress had never fallen. [Seeing] the flags, the people cheered.
 rule|en|A participle can replace a clause with the same subject: -ing for active (Walking home, I met him), past participle for passive (Written in 1800, the book…), having + past participle for an earlier action.
 rule|id|Partisip dapat menggantikan klausa dengan subjek yang sama: -ing untuk aktif (Walking home, I met him), past participle untuk pasif (Written in 1800, the book…), having + past participle untuk aksi yang lebih dulu.
+rule|es|Un participio puede sustituir una oración con el mismo sujeto: -ing para activa (Walking home, I met him), participio para pasiva (Written in 1800, the book…), having + participio para algo anterior.
+rule|fr|Un participe peut remplacer une proposition au même sujet : -ing à l’actif (Walking home, I met him), participe passé au passif (Written in 1800, the book…), having + participe pour l’antériorité.
+rule|de|Ein Partizip kann einen Satz mit gleichem Subjekt ersetzen: -ing aktiv (Walking home, I met him), Partizip II passiv (Written in 1800, the book…), having + Partizip für Früheres.
+rule|pt|Um particípio pode substituir uma oração com o mesmo sujeito: -ing na ativa (Walking home, I met him), particípio na passiva (Written in 1800, the book…), having + particípio para algo anterior.
 ex|fill|[Having finished] the report, she went home.|finish
 ex|fill|[Painted] in bright colours, the gate was easy to find.|paint
 ex|choose|[Feeling] tired, he went to bed early.|Felt,Having felt
@@ -54,9 +78,17 @@ ex|write|having|Having saved enough money, she bought a farm.
 @ en-nominalisation
 name|en|Nominalisation for academic style
 name|id|Nominalisasi untuk gaya akademik
+name|es|Nominalización para el estilo académico
+name|fr|La nominalisation dans l’écrit universitaire
+name|de|Nominalisierung im akademischen Stil
+name|pt|Nominalização no estilo acadêmico
 story|People [consumed] more water, so the river [fell]. In a report: The [increase] in water [consumption] led to a [fall] in the river level.
 rule|en|Academic writing turns actions into nouns: decide → decision, grow → growth, fail → failure. The noun phrase becomes the subject: The growth of cities has caused…
 rule|id|Tulisan akademik mengubah tindakan menjadi kata benda: decide → decision, grow → growth, fail → failure. Frasa benda menjadi subjek: The growth of cities has caused…
+rule|es|La escritura académica convierte acciones en sustantivos: decide → decision, grow → growth, fail → failure. El grupo nominal pasa a ser sujeto: The growth of cities has caused…
+rule|fr|L’écrit universitaire transforme les actions en noms : decide → decision, grow → growth, fail → failure. Le groupe nominal devient sujet : The growth of cities has caused…
+rule|de|Akademisches Schreiben macht aus Handlungen Nomen: decide → decision, grow → growth, fail → failure. Die Nominalgruppe wird Subjekt: The growth of cities has caused…
+rule|pt|A escrita acadêmica transforma ações em substantivos: decide → decision, grow → growth, fail → failure. O grupo nominal vira sujeito: The growth of cities has caused…
 ex|fill|The [introduction] of new taxes angered farmers.|introduce
 ex|fill|There has been a sharp [rise] in prices.|rise
 ex|choose|The [development] of the railway changed the town.|developing,develop
@@ -71,9 +103,17 @@ ex|write|increase in|There was a significant increase in tourism last year.
 @ en-hedging
 name|en|Hedging: careful claims
 name|id|Hedging: klaim yang hati-hati
+name|es|Atenuar: afirmaciones prudentes
+name|fr|Nuancer : des affirmations prudentes
+name|de|Abschwächen: vorsichtige Aussagen
+name|pt|Atenuar: afirmações cuidadosas
 story|The scholar did not write that the plague came from rats. He wrote that it [appears] that rats [may have] spread it, and that the evidence [tends to] support this.
 rule|en|Academic writers soften claims: may, might, could; seem/appear to; tend to; it is likely that; arguably; to some extent. This shows care, not weakness.
 rule|id|Penulis akademik melunakkan klaim: may, might, could; seem/appear to; tend to; it is likely that; arguably; to some extent. Ini menunjukkan kehati-hatian, bukan kelemahan.
+rule|es|Quien escribe textos académicos suaviza sus afirmaciones: may, might, could; seem/appear to; tend to; it is likely that; arguably; to some extent. Muestra rigor, no debilidad.
+rule|fr|À l’écrit universitaire, on nuance : may, might, could ; seem/appear to ; tend to ; it is likely that ; arguably ; to some extent. C’est de la rigueur, pas de la faiblesse.
+rule|de|Wissenschaftliche Texte schwächen Aussagen ab: may, might, could; seem/appear to; tend to; it is likely that; arguably; to some extent. Das zeigt Sorgfalt, nicht Schwäche.
+rule|pt|Quem escreve textos acadêmicos suaviza afirmações: may, might, could; seem/appear to; tend to; it is likely that; arguably; to some extent. Isso mostra cuidado, não fraqueza.
 ex|fill|The results [suggest] that sleep improves memory.|suggest/prove
 ex|fill|Young people [tend] to read less than before.|tend
 ex|choose|It [is likely that] costs will rise.|is sure that,is definitely
@@ -88,9 +128,17 @@ ex|write|it is likely|It is likely that online learning will continue to grow.
 @ en-subjunctive
 name|en|The subjunctive after suggest and essential
 name|id|Subjunctive setelah suggest dan essential
+name|es|El subjuntivo tras suggest y essential
+name|fr|Le subjonctif après suggest et essential
+name|de|Der Konjunktiv nach suggest und essential
+name|pt|O subjuntivo depois de suggest e essential
 story|The council [demanded] that the gate [be] repaired, and the herald [suggested] that every guard [stay] awake.
 rule|en|After suggest, recommend, insist, demand, and It is essential/important/vital that…, use the base verb for every person: I suggest he leave. It is vital that she be informed. British English also uses should + verb.
 rule|id|Setelah suggest, recommend, insist, demand, dan It is essential/important/vital that…, pakai kata dasar untuk semua orang: I suggest he leave. It is vital that she be informed. Inggris Britania juga memakai should + verb.
+rule|es|Tras suggest, recommend, insist, demand e It is essential/important/vital that…, verbo base para todas las personas: I suggest he leave. It is vital that she be informed. El inglés británico también usa should + verbo.
+rule|fr|Après suggest, recommend, insist, demand et It is essential/important/vital that…, la base verbale pour toutes les personnes : I suggest he leave. It is vital that she be informed. L’anglais britannique dit aussi should + verbe.
+rule|de|Nach suggest, recommend, insist, demand und It is essential/important/vital that… steht für alle Personen die Grundform: I suggest he leave. It is vital that she be informed. Britisch auch should + Verb.
+rule|pt|Depois de suggest, recommend, insist, demand e It is essential/important/vital that…, verbo base para todas as pessoas: I suggest he leave. It is vital that she be informed. O inglês britânico também usa should + verbo.
 ex|fill|The doctor recommended that he [rest] for a week.|rest
 ex|fill|It is essential that every student [be] on time.|be
 ex|choose|They insisted that she [pay] the fine.|pays,paid
@@ -105,9 +153,17 @@ ex|write|suggest that|I suggest that the city build more parks.
 @ en-contrast
 name|en|Although, despite, whereas, however
 name|id|Although, despite, whereas, however
+name|es|Although, despite, whereas, however
+name|fr|Although, despite, whereas, however
+name|de|Although, despite, whereas, however
+name|pt|Although, despite, whereas, however
 story|[Although] the road was long, the pilgrims did not complain. [Despite] the rain, they sang. The young walked fast, [whereas] the old rested often.
 rule|en|Although/even though + clause. Despite/in spite of + noun or -ing. Whereas compares two facts. However begins a new sentence or clause and takes a comma.
 rule|id|Although/even though + klausa. Despite/in spite of + kata benda atau -ing. Whereas membandingkan dua fakta. However memulai kalimat atau klausa baru dan diikuti koma.
+rule|es|Although/even though + oración. Despite/in spite of + sustantivo o -ing. Whereas compara dos hechos. However abre una nueva frase u oración y lleva coma.
+rule|fr|Although/even though + proposition. Despite/in spite of + nom ou -ing. Whereas compare deux faits. However ouvre une nouvelle phrase ou proposition et prend une virgule.
+rule|de|Although/even though + Satz. Despite/in spite of + Nomen oder -ing. Whereas vergleicht zwei Tatsachen. However beginnt einen neuen Satz und hat ein Komma.
+rule|pt|Although/even though + oração. Despite/in spite of + substantivo ou -ing. Whereas compara dois fatos. However abre nova frase ou oração e leva vírgula.
 ex|fill|[Despite] the cost, they bought the house.|although/despite
 ex|fill|[Although] it was late, the shops were open.|although/despite
 ex|choose|In spite of [being] tired, she finished the race.|she was,be
@@ -122,9 +178,17 @@ ex|write|whereas|Some people prefer cities, whereas others love the countryside.
 @ en-future-forms
 name|en|Will be doing, will have done
 name|id|Will be doing, will have done
+name|es|Will be doing, will have done
+name|fr|Will be doing, will have done
+name|de|Will be doing, will have done
+name|pt|Will be doing, will have done
 story|This time tomorrow the fleet [will be sailing] past the cape. By next spring the builders [will have finished] the new harbour.
 rule|en|Future continuous (will be + -ing) for an action in progress at a future moment. Future perfect (will have + past participle) for something completed before a future moment, often with by.
 rule|id|Future continuous (will be + -ing) untuk aksi yang sedang berlangsung pada saat tertentu di masa depan. Future perfect (will have + past participle) untuk sesuatu yang selesai sebelum saat itu, sering dengan by.
+rule|es|Futuro continuo (will be + -ing) para una acción en curso en un momento futuro. Futuro perfecto (will have + participio) para algo terminado antes de un momento futuro, a menudo con by.
+rule|fr|Futur continu (will be + -ing) pour une action en cours à un moment futur. Futur antérieur (will have + participe) pour ce qui sera fini avant un moment futur, souvent avec by.
+rule|de|Future continuous (will be + -ing) für etwas, das zu einem künftigen Zeitpunkt läuft. Future perfect (will have + Partizip) für etwas, das vorher fertig ist, oft mit by.
+rule|pt|Futuro contínuo (will be + -ing) para uma ação em andamento num momento futuro. Futuro perfeito (will have + particípio) para algo concluído antes de um momento futuro, muitas vezes com by.
 ex|fill|At nine tomorrow I [will be taking] my exam.|take
 ex|fill|By 2030 the city [will have doubled] in size.|double
 ex|choose|By the time you arrive, we [will have eaten].|will eat,are eating

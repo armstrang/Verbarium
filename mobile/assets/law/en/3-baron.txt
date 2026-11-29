@@ -3,9 +3,17 @@
 @ en-present-perfect-continuous
 name|en|Present perfect continuous
 name|id|Present perfect continuous
+name|es|Present perfect continuo
+name|fr|Le present perfect continu
+name|de|Present perfect continuous
+name|pt|Present perfect contínuo
 story|The scholars [have been copying] this book since autumn. Their hands are black because they [have been working] with ink all day.
 rule|en|Have/has been + verb-ing for an activity that started in the past and is still going on, or has just stopped with a visible result. Use for/since for the length: for three hours, since May.
 rule|id|Have/has been + kata kerja-ing untuk kegiatan yang dimulai di masa lalu dan masih berlangsung, atau baru berhenti dengan hasil yang terlihat. For/since untuk lamanya: for three hours, since May.
+rule|es|Have/has been + verbo-ing para una actividad que empezó en el pasado y sigue, o acaba de parar con un resultado visible. For/since para la duración: for three hours, since May.
+rule|fr|Have/has been + verbe-ing pour une activité commencée dans le passé qui continue, ou vient de s’arrêter avec un résultat visible. For/since pour la durée : for three hours, since May.
+rule|de|Have/has been + Verb-ing für eine Tätigkeit, die früher begann und noch läuft oder gerade mit sichtbarem Ergebnis endete. Dauer mit for/since: for three hours, since May.
+rule|pt|Have/has been + verbo-ing para uma atividade que começou no passado e continua, ou acabou de parar com resultado visível. For/since para a duração: for three hours, since May.
 ex|fill|We [have been waiting] for the ferry for an hour.|wait
 ex|fill|She looks tired; she [has been training] all morning.|train
 ex|choose|How long [have] you been learning Latin?|did,are
@@ -20,9 +28,17 @@ ex|write|have been|I have been learning English for two years.
 @ en-past-perfect
 name|en|Past perfect
 name|id|Past perfect
+name|es|Pasado perfecto
+name|fr|Le plus-que-parfait anglais
+name|de|Past perfect
+name|pt|Passado perfeito
 story|When the army arrived, the villagers [had already left]. They [had hidden] their grain in the caves the night before.
 rule|en|Had + past participle for something that happened before another past moment: When I got to the hall, the feast had begun. Often with already, just, by the time.
 rule|id|Had + past participle untuk sesuatu yang terjadi sebelum saat lain di masa lalu: When I got to the hall, the feast had begun. Sering dengan already, just, by the time.
+rule|es|Had + participio para algo que ocurrió antes de otro momento pasado: When I got to the hall, the feast had begun. Suele ir con already, just, by the time.
+rule|fr|Had + participe pour ce qui s’est passé avant un autre moment passé : When I got to the hall, the feast had begun. Souvent avec already, just, by the time.
+rule|de|Had + Partizip für etwas, das vor einem anderen Moment der Vergangenheit geschah: When I got to the hall, the feast had begun. Oft mit already, just, by the time.
+rule|pt|Had + particípio para algo que aconteceu antes de outro momento passado: When I got to the hall, the feast had begun. Muitas vezes com already, just, by the time.
 ex|fill|By the time we arrived, the ship [had sailed].|sail
 ex|fill|She was sad because she [had lost] her ring.|lose
 ex|choose|I didn't know him because we [had] never met.|have,were
@@ -37,9 +53,17 @@ ex|write|had already|When the doctor came, the fever had already gone.
 @ en-third-conditional
 name|en|Third and mixed conditionals
 name|id|Third conditional dan campuran
+name|es|Tercer condicional y mixto
+name|fr|Troisième conditionnel et mixte
+name|de|Dritter und gemischter Konditionalsatz
+name|pt|Terceiro condicional e misto
 story|[If] the scouts [had seen] the smoke, they [would have warned] us. [If] we [had built] the wall, we [would be] safe now.
 rule|en|For an unreal past: if + had + past participle, would have + past participle. Mixed: an unreal past with a present result: If I had studied, I would be a doctor now.
 rule|id|Untuk masa lalu yang tidak terjadi: if + had + past participle, would have + past participle. Campuran: masa lalu tak nyata dengan akibat sekarang: If I had studied, I would be a doctor now.
+rule|es|Para un pasado irreal: if + had + participio, would have + participio. Mixto: pasado irreal con resultado presente: If I had studied, I would be a doctor now.
+rule|fr|Pour un passé irréel : if + had + participe, would have + participe. Mixte : un passé irréel avec un résultat présent : If I had studied, I would be a doctor now.
+rule|de|Für eine unwirkliche Vergangenheit: if + had + Partizip, would have + Partizip. Gemischt: unwirkliche Vergangenheit mit Folge heute: If I had studied, I would be a doctor now.
+rule|pt|Para um passado irreal: if + had + particípio, would have + particípio. Misto: passado irreal com resultado presente: If I had studied, I would be a doctor now.
 ex|fill|If you had asked, I [would have helped].|help
 ex|fill|If she [had left] earlier, she wouldn't have missed the boat.|leave
 ex|choose|We [would have won] if the bridge hadn't broken.|would win,had won
@@ -54,9 +78,17 @@ ex|write|would have|If I had known about the storm, I would have stayed home.
 @ en-reported-speech
 name|en|Reported speech
 name|id|Kalimat tidak langsung
+name|es|Estilo indirecto
+name|fr|Le discours rapporté
+name|de|Indirekte Rede
+name|pt|Discurso indireto
 story|"I [am] tired," said the old knight. Later the squire told us that the knight [was] tired and [had fought] all night.
 rule|en|When the reporting verb is in the past, move tenses back: am → was, will → would, have done → had done, can → could. Change words of place and time: here → there, tomorrow → the next day.
 rule|id|Jika kata kerja pelapor lampau, mundurkan kalanya: am → was, will → would, have done → had done, can → could. Ubah kata tempat dan waktu: here → there, tomorrow → the next day.
+rule|es|Si el verbo que informa está en pasado, los tiempos retroceden: am → was, will → would, have done → had done, can → could. Cambian lugar y tiempo: here → there, tomorrow → the next day.
+rule|fr|Si le verbe introducteur est au passé, les temps reculent : am → was, will → would, have done → had done, can → could. Lieu et temps changent : here → there, tomorrow → the next day.
+rule|de|Steht das einleitende Verb in der Vergangenheit, rücken die Zeiten zurück: am → was, will → would, have done → had done, can → could. Ort und Zeit ändern sich: here → there, tomorrow → the next day.
+rule|pt|Se o verbo que relata está no passado, os tempos recuam: am → was, will → would, have done → had done, can → could. Lugar e tempo mudam: here → there, tomorrow → the next day.
 ex|fill|She said she [was] hungry.|be
 ex|fill|He told me he [would] come the next day.|will
 ex|choose|They said they [had finished] the work.|have finished,finish
@@ -72,9 +104,17 @@ ex|write|said that|My teacher said that the exam would be easy.
 @ en-passive-more
 name|en|More passives: modals, have something done
 name|id|Pasif lanjutan: modal dan have something done
+name|es|Más pasivas: modales, have something done
+name|fr|D’autres passifs : modaux, have something done
+name|de|Mehr Passiv: Modalverben, have something done
+name|pt|Mais passivas: modais, have something done
 story|The armour [must be polished] before the parade. The baron [is having] his portrait [painted] by a master from the south.
 rule|en|Modal + be + past participle: It must be done, it can't be seen. Have/get something done when someone else does it for you: I had my hair cut.
 rule|id|Modal + be + past participle: It must be done, it can't be seen. Have/get something done jika orang lain mengerjakannya untukmu: I had my hair cut.
+rule|es|Modal + be + participio: It must be done, it can't be seen. Have/get something done cuando otra persona lo hace por ti: I had my hair cut.
+rule|fr|Modal + be + participe : It must be done, it can’t be seen. Have/get something done quand quelqu’un le fait pour toi : I had my hair cut.
+rule|de|Modalverb + be + Partizip: It must be done, it can't be seen. Have/get something done, wenn jemand anderes es für dich macht: I had my hair cut.
+rule|pt|Modal + be + particípio: It must be done, it can't be seen. Have/get something done quando outra pessoa faz por você: I had my hair cut.
 ex|fill|The rules [must be followed] by everyone.|must follow
 ex|fill|This door [can't be opened] from outside.|can't open
 ex|choose|I'm going to have my boots [repaired].|repair,repairing
@@ -89,9 +129,17 @@ ex|write|had my|Yesterday I had my bike repaired.
 @ en-deduction
 name|en|Must have, might have, can't have
 name|id|Must have, might have, can't have
+name|es|Must have, might have, can't have
+name|fr|Must have, might have, can’t have
+name|de|Must have, might have, can't have
+name|pt|Must have, might have, can't have
 story|The door is broken. The thief [must have] used an axe. He [can't have] come through the window, it's too small. He [might have] had help.
 rule|en|Guesses about the past: must have + past participle (almost sure yes), might/may/could have (perhaps), can't/couldn't have (almost sure no). About now: must be, might be, can't be.
 rule|id|Dugaan tentang masa lalu: must have + past participle (hampir pasti ya), might/may/could have (mungkin), can't/couldn't have (hampir pasti tidak). Untuk sekarang: must be, might be, can't be.
+rule|es|Suposiciones sobre el pasado: must have + participio (casi seguro que sí), might/may/could have (quizás), can't/couldn't have (casi seguro que no). Sobre el ahora: must be, might be, can't be.
+rule|fr|Hypothèses sur le passé : must have + participe (presque sûr que oui), might/may/could have (peut-être), can’t/couldn’t have (presque sûr que non). Pour maintenant : must be, might be, can’t be.
+rule|de|Vermutungen über die Vergangenheit: must have + Partizip (fast sicher ja), might/may/could have (vielleicht), can't/couldn't have (fast sicher nein). Über jetzt: must be, might be, can't be.
+rule|pt|Suposições sobre o passado: must have + particípio (quase certo que sim), might/may/could have (talvez), can't/couldn't have (quase certo que não). Sobre agora: must be, might be, can't be.
 ex|fill|The road is wet; it [must have] rained.|must
 ex|fill|She [can't have] seen us; she was asleep.|can't
 ex|choose|He's late. He [might have] missed the boat.|must,can't
@@ -106,9 +154,17 @@ ex|write|might have|My friend might have lost my number.
 @ en-non-defining
 name|en|Relative clauses with commas
 name|id|Klausa relatif dengan koma
+name|es|Relativas entre comas
+name|fr|Relatives entre virgules
+name|de|Relativsätze mit Kommas
+name|pt|Orações relativas entre vírgulas
 story|The baron, [who] owns half the valley, rarely leaves his hall. His library, [which] has three thousand books, is open to anyone.
 rule|en|Extra information goes between commas: My brother, who lives in Paris, is a cook. Use who or which, never that; the sentence still works without it.
 rule|id|Informasi tambahan diletakkan di antara koma: My brother, who lives in Paris, is a cook. Pakai who atau which, jangan that; kalimat tetap lengkap tanpanya.
+rule|es|La información extra va entre comas: My brother, who lives in Paris, is a cook. Usa who o which, nunca that; la frase funciona sin ella.
+rule|fr|L’information en plus va entre virgules : My brother, who lives in Paris, is a cook. Who ou which, jamais that ; la phrase tient sans elle.
+rule|de|Zusatzinformation steht zwischen Kommas: My brother, who lives in Paris, is a cook. Who oder which, nie that; der Satz funktioniert auch ohne sie.
+rule|pt|A informação extra fica entre vírgulas: My brother, who lives in Paris, is a cook. Use who ou which, nunca that; a frase funciona sem ela.
 ex|fill|Our village, [which] is very old, has a famous bridge.|who/which
 ex|fill|My aunt, [who] is a doctor, lives in the capital.|who/which
 ex|choose|The river, [which] flows past the abbey, is very cold.|that,where
@@ -123,9 +179,17 @@ ex|write|which|My town, which is near the coast, is famous for fish.
 @ en-wish
 name|en|Wish and if only
 name|id|Wish dan if only
+name|es|Wish e if only
+name|fr|Wish et if only
+name|de|Wish und if only
+name|pt|Wish e if only
 story|The prisoner looked at the sky. "I [wish] I [were] free," he said. "[If only] I [hadn't trusted] that man!"
 rule|en|Wish + past simple for a present wish (I wish I had a horse). Wish + past perfect for a past regret (I wish I had listened). Wish + would for something annoying (I wish you would stop).
 rule|id|Wish + past simple untuk keinginan sekarang (I wish I had a horse). Wish + past perfect untuk penyesalan masa lalu (I wish I had listened). Wish + would untuk hal yang mengganggu (I wish you would stop).
+rule|es|Wish + pasado simple para un deseo presente (I wish I had a horse). Wish + pasado perfecto para lamentar el pasado (I wish I had listened). Wish + would para algo molesto (I wish you would stop).
+rule|fr|Wish + prétérit pour un souhait présent (I wish I had a horse). Wish + past perfect pour un regret passé (I wish I had listened). Wish + would pour ce qui agace (I wish you would stop).
+rule|de|Wish + past simple für einen Wunsch jetzt (I wish I had a horse). Wish + past perfect für Bedauern (I wish I had listened). Wish + would für etwas Lästiges (I wish you would stop).
+rule|pt|Wish + passado simples para um desejo presente (I wish I had a horse). Wish + passado perfeito para lamentar o passado (I wish I had listened). Wish + would para algo irritante (I wish you would stop).
 ex|fill|I wish I [knew] the answer.|know
 ex|fill|She wishes she [had studied] harder last year.|study
 ex|choose|If only I [could] fly!|can,will

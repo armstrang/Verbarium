@@ -3,9 +3,17 @@
 @ es-subjuntivo-relativo
 name|en|Subjunctive in relative clauses
 name|id|Subjuntivo dalam anak kalimat relatif
+name|es|Subjuntivo en oraciones de relativo
+name|fr|Le subjonctif dans les relatives
+name|de|Subjuntivo im Relativsatz
+name|pt|Subjuntivo nas orações relativas
 story|El duque busca un consejero que [sepa] griego. Tiene uno que lo [habla], pero quiere otro que [conozca] las leyes. No hay nadie que lo [sepa] todo.
 rule|en|If the person or thing is known to exist, use the indicative: tengo un amigo que vive en Roma. If it is wanted, unknown or denied: the subjunctive: busco un piso que tenga luz; no hay nadie que cante así.
 rule|id|Bila orang atau bendanya diketahui ada, pakai indikatif: tengo un amigo que vive en Roma. Bila dicari, belum diketahui, atau disangkal, pakai subjuntivo: busco un piso que tenga luz; no hay nadie que cante así.
+rule|es|Si se sabe que la persona o cosa existe, indicativo: tengo un amigo que vive en Roma. Si se busca, se desconoce o se niega, subjuntivo: busco un piso que tenga luz; no hay nadie que cante así.
+rule|fr|Personne ou chose connue : indicatif : tengo un amigo que vive en Roma. Cherchée, inconnue ou niée : subjonctif : busco un piso que tenga luz ; no hay nadie que cante así.
+rule|de|Weiß man, dass Person oder Sache existiert: Indikativ (tengo un amigo que vive en Roma). Wird sie gesucht, ist unbekannt oder verneint: Subjuntivo (busco un piso que tenga luz; no hay nadie que cante así).
+rule|pt|Se a pessoa ou coisa existe e é conhecida, indicativo: tengo un amigo que vive en Roma. Se é procurada, desconhecida ou negada, subjuntivo: busco un piso que tenga luz; no hay nadie que cante así.
 ex|fill|Busco un libro que [explique] bien la guerra.|explicar
 ex|fill|Tengo un vecino que [toca] el violín.|tocar
 ex|choose|No conozco a nadie que [hable] ruso.|habla,hablará
@@ -21,9 +29,17 @@ ex|listen|Haz lo que [quieras].
 @ es-subjuntivo-temporal
 name|en|Cuando + subjunctive for the future
 name|id|Cuando + subjuntivo untuk masa depan
+name|es|Cuando + subjuntivo para el futuro
+name|fr|Cuando + subjonctif pour le futur
+name|de|Cuando + Subjuntivo für die Zukunft
+name|pt|Cuando + subjuntivo para o futuro
 story|[Cuando] llegue el invierno, el duque cerrará las puertas. En cuanto [vuelvan] los cazadores, habrá fiesta. Antes de que [anochezca], todos estarán dentro.
 rule|en|Cuando, en cuanto, hasta que, mientras, después de que take the subjunctive when the event is still in the future: cuando llegues, llámame. For habits and the past, the indicative: cuando llego, ceno. Antes de que always takes the subjunctive.
 rule|id|Cuando, en cuanto, hasta que, mientras, después de que memakai subjuntivo bila peristiwanya masih akan datang: cuando llegues, llámame. Untuk kebiasaan dan lampau, indikatif: cuando llego, ceno. Antes de que selalu subjuntivo.
+rule|es|Cuando, en cuanto, hasta que, mientras, después de que llevan subjuntivo si el hecho aún es futuro: cuando llegues, llámame. Para hábitos y pasado, indicativo: cuando llego, ceno. Antes de que siempre lleva subjuntivo.
+rule|fr|Cuando, en cuanto, hasta que, mientras, después de que prennent le subjonctif si le fait est encore à venir : cuando llegues, llámame. Habitude ou passé : indicatif (cuando llego, ceno). Antes de que : toujours le subjonctif.
+rule|de|Cuando, en cuanto, hasta que, mientras, después de que nehmen den Subjuntivo, wenn das Ereignis noch kommt: cuando llegues, llámame. Gewohnheit und Vergangenheit: Indikativ (cuando llego, ceno). Antes de que immer Subjuntivo.
+rule|pt|Cuando, en cuanto, hasta que, mientras, después de que levam subjuntivo se o fato ainda é futuro: cuando llegues, llámame. Hábitos e passado: indicativo (cuando llego, ceno). Antes de que sempre leva subjuntivo.
 ex|fill|Cuando [seas] mayor, lo entenderás.|ser
 ex|fill|Esperaré hasta que [termines].|terminar
 ex|choose|Cuando [llego] a casa, siempre me ducho.|llegue,llegaré
@@ -39,9 +55,17 @@ ex|listen|Mientras [vivas] aquí, cumplirás mis normas.
 @ es-finales-causales
 name|en|Para que, ya que, como
 name|id|Para que, ya que, como
+name|es|Para que, ya que, como
+name|fr|Para que, ya que, como
+name|de|Para que, ya que, como
+name|pt|Para que, ya que, como
 story|El duque abrió los graneros [para que] nadie pasara hambre. [Como] la cosecha había sido mala, [ya que] llovió poco, el pueblo se lo agradeció.
 rule|en|Para que + subjunctive for someone else’s purpose (para que lo veas); one subject keeps para + infinitive. Cause: porque, ya que, puesto que + indicative; como goes at the start of the sentence: como llovía, nos quedamos.
 rule|id|Para que + subjuntivo bila tujuannya untuk orang lain (para que lo veas); subjek sama tetap para + infinitif. Sebab: porque, ya que, puesto que + indikatif; como di awal kalimat: como llovía, nos quedamos.
+rule|es|Para que + subjuntivo cuando el fin es de otra persona (para que lo veas); con un solo sujeto, para + infinitivo. Causa: porque, ya que, puesto que + indicativo; como va al principio: como llovía, nos quedamos.
+rule|fr|Para que + subjonctif pour le but d’un autre (para que lo veas) ; même sujet : para + infinitif. Cause : porque, ya que, puesto que + indicatif ; como se met en tête : como llovía, nos quedamos.
+rule|de|Para que + Subjuntivo für den Zweck eines anderen (para que lo veas); gleiches Subjekt: para + Infinitiv. Grund: porque, ya que, puesto que + Indikativ; como steht vorn: como llovía, nos quedamos.
+rule|pt|Para que + subjuntivo quando a finalidade é de outra pessoa (para que lo veas); mesmo sujeito: para + infinitivo. Causa: porque, ya que, puesto que + indicativo; como vem no início: como llovía, nos quedamos.
 ex|fill|Te lo explico para que lo [entiendas].|entender
 ex|fill|Ahorro para [comprar] un coche.|comprar
 ex|choose|[Como] no tenía llave, esperé fuera.|Porque,Para que
@@ -56,9 +80,17 @@ ex|listen|Lo hice [para que] estuvieras contento.
 @ es-conectores
 name|en|Linking ideas: sin embargo, por lo tanto
 name|id|Penghubung gagasan: sin embargo, por lo tanto
+name|es|Conectores: sin embargo, por lo tanto
+name|fr|Les connecteurs : sin embargo, por lo tanto
+name|de|Konnektoren: sin embargo, por lo tanto
+name|pt|Conectores: sin embargo, por lo tanto
 story|El duque era rico; [sin embargo], vivía con modestia. Nunca perdonaba una traición. [Por lo tanto], sus enemigos lo temían. [Además], tenía el mejor ejército del reino.
 rule|en|Contrast: sin embargo, no obstante, en cambio. Result: por lo tanto, así que, por consiguiente. Addition: además, asimismo, incluso. Reformulation: es decir, o sea. In writing they usually take a comma after them.
 rule|id|Pertentangan: sin embargo, no obstante, en cambio. Akibat: por lo tanto, así que, por consiguiente. Tambahan: además, asimismo, incluso. Penjelasan ulang: es decir, o sea. Dalam tulisan biasanya diikuti koma.
+rule|es|Contraste: sin embargo, no obstante, en cambio. Consecuencia: por lo tanto, así que, por consiguiente. Adición: además, asimismo, incluso. Reformulación: es decir, o sea. Por escrito suelen llevar coma detrás.
+rule|fr|Opposition : sin embargo, no obstante, en cambio. Conséquence : por lo tanto, así que, por consiguiente. Ajout : además, asimismo, incluso. Reformulation : es decir, o sea. À l’écrit, souvent suivis d’une virgule.
+rule|de|Gegensatz: sin embargo, no obstante, en cambio. Folge: por lo tanto, así que, por consiguiente. Zusatz: además, asimismo, incluso. Umformulierung: es decir, o sea. Schriftlich meist mit Komma danach.
+rule|pt|Contraste: sin embargo, no obstante, en cambio. Consequência: por lo tanto, así que, por consiguiente. Adição: además, asimismo, incluso. Reformulação: es decir, o sea. Na escrita costumam levar vírgula depois.
 ex|fill|Estudió mucho; [sin embargo], suspendió.|sin embargo/además
 ex|fill|Llovía mucho, [así que] nos quedamos en casa.|así que/aunque
 ex|choose|Es caro; [no obstante], lo compraré.|por lo tanto,es decir
@@ -73,9 +105,17 @@ ex|listen|Es simpático; [además], es muy listo.
 @ es-se-involuntario
 name|en|Accidents: se me cayó
 name|id|Kecelakaan: se me cayó
+name|es|Accidentes: se me cayó
+name|fr|Les accidents : se me cayó
+name|de|Missgeschicke: se me cayó
+name|pt|Acidentes: se me cayó
 story|Al duque [se le cayó] la copa en el banquete. A su criado [se le olvidaron] las llaves y a mí [se me rompieron] las gafas. ¡Qué noche!
 rule|en|For things that happen by accident: se + me/te/le/nos/os/les + verb, and the verb agrees with the thing: se me cayó el vaso, se me cayeron los platos. The person goes with a: a Juan se le olvidó.
 rule|id|Untuk hal yang terjadi tak sengaja: se + me/te/le/nos/os/les + kata kerja, dan kata kerjanya menyesuaikan bendanya: se me cayó el vaso, se me cayeron los platos. Orangnya memakai a: a Juan se le olvidó.
+rule|es|Para lo que pasa sin querer: se + me/te/le/nos/os/les + verbo, y el verbo concuerda con la cosa: se me cayó el vaso, se me cayeron los platos. La persona va con a: a Juan se le olvidó.
+rule|fr|Pour ce qui arrive sans le vouloir : se + me/te/le/nos/os/les + verbe, accordé à la chose : se me cayó el vaso, se me cayeron los platos. La personne vient avec a : a Juan se le olvidó.
+rule|de|Für Ungewolltes: se + me/te/le/nos/os/les + Verb, das sich nach der Sache richtet: se me cayó el vaso, se me cayeron los platos. Die Person steht mit a: a Juan se le olvidó.
+rule|pt|Para o que acontece sem querer: se + me/te/le/nos/os/les + verbo, que concorda com a coisa: se me cayó el vaso, se me cayeron los platos. A pessoa vem com a: a Juan se le olvidó.
 ex|fill|Se me [olvidó] tu cumpleaños.|olvidar
 ex|fill|A los niños se les [perdieron] los guantes.|perder
 ex|choose|Se nos [acabó] la leche.|acabamos,acabaron
@@ -90,9 +130,17 @@ ex|listen|Se me [olvidaron] los papeles.
 @ es-lo-adjetivo
 name|en|Lo + adjective, lo que
 name|id|Lo + kata sifat, lo que
+name|es|Lo + adjetivo, lo que
+name|fr|Lo + adjectif, lo que
+name|de|Lo + Adjektiv, lo que
+name|pt|Lo + adjetivo, lo que
 story|[Lo mejor] del castillo es el jardín. [Lo malo] es que hace frío. No sabes [lo difícil] que es mantenerlo, y [lo que] más le preocupa al duque es el tejado.
 rule|en|Lo + adjective turns a quality into an idea: lo bueno (the good thing), lo importante. Lo + adjective + que stresses how much: no sabes lo cansado que estoy. The adjective agrees with the noun after que.
 rule|id|Lo + kata sifat menjadikan sifat sebuah gagasan: lo bueno (hal baiknya), lo importante. Lo + kata sifat + que menekankan seberapa: no sabes lo cansado que estoy. Kata sifatnya menyesuaikan kata benda setelah que.
+rule|es|Lo + adjetivo convierte una cualidad en idea: lo bueno, lo importante. Lo + adjetivo + que subraya cuánto: no sabes lo cansado que estoy. El adjetivo concuerda con el sustantivo tras que.
+rule|fr|Lo + adjectif fait d’une qualité une idée : lo bueno (le bon côté), lo importante. Lo + adjectif + que insiste sur le degré : no sabes lo cansado que estoy. L’adjectif s’accorde avec le nom après que.
+rule|de|Lo + Adjektiv macht aus einer Eigenschaft eine Idee: lo bueno (das Gute), lo importante. Lo + Adjektiv + que betont, wie sehr: no sabes lo cansado que estoy. Das Adjektiv richtet sich nach dem Nomen.
+rule|pt|Lo + adjetivo transforma uma qualidade em ideia: lo bueno (o lado bom), lo importante. Lo + adjetivo + que reforça o quanto: no sabes lo cansado que estoy. O adjetivo concorda com o substantivo depois de que.
 ex|fill|[Lo] importante es participar.|lo/el
 ex|fill|No te imaginas lo [cansada] que está mi madre.|cansado
 ex|choose|[Lo peor] fue la espera.|El peor cosa,La peor

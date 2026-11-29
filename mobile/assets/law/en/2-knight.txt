@@ -3,9 +3,17 @@
 @ en-present-perfect
 name|en|Present perfect or past simple
 name|id|Present perfect atau past simple
+name|es|Present perfect o pasado simple
+name|fr|Present perfect ou prétérit
+name|de|Present perfect oder past simple
+name|pt|Present perfect ou passado simples
 story|The knight [has fought] in three wars, but he [has never lost] a duel. He [won] his first one when he was sixteen.
 rule|en|Present perfect (have/has + past participle) links the past to now: experience, or a result now, without a finished time. With a finished time (yesterday, in 2019, when I was young) use the past simple.
 rule|id|Present perfect (have/has + past participle) menghubungkan masa lalu dengan sekarang: pengalaman atau hasil yang terasa sekarang, tanpa waktu yang sudah selesai. Dengan waktu selesai (yesterday, in 2019) pakai past simple.
+rule|es|El present perfect (have/has + participio) une el pasado con el ahora: experiencia o resultado actual, sin tiempo terminado. Con un tiempo terminado (yesterday, in 2019, when I was young), pasado simple.
+rule|fr|Le present perfect (have/has + participe) relie le passé au présent : expérience ou résultat actuel, sans moment terminé. Avec un moment terminé (yesterday, in 2019, when I was young), le prétérit.
+rule|de|Das present perfect (have/has + Partizip) verbindet Vergangenheit und Jetzt: Erfahrung oder heutiges Ergebnis, ohne abgeschlossene Zeit. Mit abgeschlossener Zeit (yesterday, in 2019, when I was young): past simple.
+rule|pt|O present perfect (have/has + particípio) liga o passado ao agora: experiência ou resultado atual, sem tempo terminado. Com tempo terminado (yesterday, in 2019, when I was young), passado simples.
 ex|fill|I [have lost] my key, so I can't get in.|lose
 ex|fill|She [has never seen] the sea.|never see
 ex|fill|We [met] the captain last spring.|meet
@@ -21,9 +29,17 @@ ex|write|has never|My sister has never ridden a horse.
 @ en-past-continuous
 name|en|Past continuous
 name|id|Past continuous
+name|es|Pasado continuo
+name|fr|Le prétérit continu
+name|de|Past continuous
+name|pt|Passado contínuo
 story|The guards [were playing] dice when the alarm rang. One of them [was sleeping], so he missed everything.
 rule|en|Was/were + verb-ing for an action in progress at a past moment, often the background to a shorter action in the past simple: I was cooking when the door opened.
 rule|id|Was/were + kata kerja-ing untuk aksi yang sedang berlangsung pada suatu saat di masa lalu, sering sebagai latar aksi pendek (past simple): I was cooking when the door opened.
+rule|es|Was/were + verbo-ing para una acción en curso en un momento pasado, a menudo el fondo de una acción más corta en pasado simple: I was cooking when the door opened.
+rule|fr|Was/were + verbe-ing pour une action en cours à un moment passé, souvent le décor d’une action plus courte au prétérit : I was cooking when the door opened.
+rule|de|Was/were + Verb-ing für eine Handlung, die in einem Moment der Vergangenheit lief, oft der Hintergrund für eine kürzere im past simple: I was cooking when the door opened.
+rule|pt|Was/were + verbo-ing para uma ação em andamento num momento passado, muitas vezes o fundo de uma ação mais curta no passado simples: I was cooking when the door opened.
 ex|fill|At midnight we [were travelling] through the pass.|travel
 ex|fill|She [was reading] when the candle went out.|read
 ex|choose|What [were] you doing at eight o'clock?|was,did
@@ -38,9 +54,17 @@ ex|write|was walking|I was walking by the river when I heard a shout.
 @ en-first-conditional
 name|en|First conditional
 name|id|First conditional
+name|es|Primer condicional
+name|fr|Le premier conditionnel
+name|de|Erster Konditionalsatz
+name|pt|Primeiro condicional
 story|[If] the bridge [falls], the town [will be] cut off. [If] we [work] hard tonight, it [will hold].
 rule|en|For a real possibility in the future: if + present simple, will + base verb. If it rains, we will stay. Never will after if: not if it will rain.
 rule|id|Untuk kemungkinan nyata di masa depan: if + present simple, will + kata dasar. If it rains, we will stay. Jangan pakai will setelah if: bukan if it will rain.
+rule|es|Para una posibilidad real en el futuro: if + presente simple, will + verbo base. If it rains, we will stay. Nunca will después de if: no if it will rain.
+rule|fr|Pour une possibilité réelle dans le futur : if + présent simple, will + base verbale. If it rains, we will stay. Jamais will après if : pas if it will rain.
+rule|de|Für eine echte Möglichkeit in der Zukunft: if + present simple, will + Grundform. If it rains, we will stay. Nie will nach if: nicht if it will rain.
+rule|pt|Para uma possibilidade real no futuro: if + presente simples, will + verbo base. If it rains, we will stay. Nunca will depois de if: não if it will rain.
 ex|fill|If you hurry, you [will catch] the boat.|catch
 ex|fill|If it [snows], the roads will close.|snow
 ex|choose|We will win if we [stay] together.|will stay,stayed
@@ -55,9 +79,17 @@ ex|write|if it rains|If it rains tomorrow, we will stay inside.
 @ en-second-conditional
 name|en|Second conditional
 name|id|Second conditional
+name|es|Segundo condicional
+name|fr|Le deuxième conditionnel
+name|de|Zweiter Konditionalsatz
+name|pt|Segundo condicional
 story|[If] I [were] the king, I [would lower] the taxes. [If] I [had] wings, I [would fly] over the mountains.
 rule|en|For an unreal or unlikely present or future: if + past simple, would + base verb. If I had time, I would help. With be, were is used for all persons: If I were you.
 rule|id|Untuk keadaan tidak nyata atau tidak mungkin sekarang atau nanti: if + past simple, would + kata dasar. If I had time, I would help. Dengan be, were dipakai untuk semua orang: If I were you.
+rule|es|Para un presente o futuro irreal o poco probable: if + pasado simple, would + verbo base. If I had time, I would help. Con be, were para todas las personas: If I were you.
+rule|fr|Pour un présent ou futur irréel ou peu probable : if + prétérit, would + base verbale. If I had time, I would help. Avec be, were pour toutes les personnes : If I were you.
+rule|de|Für eine unwirkliche oder unwahrscheinliche Gegenwart oder Zukunft: if + past simple, would + Grundform. If I had time, I would help. Bei be steht were für alle: If I were you.
+rule|pt|Para um presente ou futuro irreal ou improvável: if + passado simples, would + verbo base. If I had time, I would help. Com be, were para todas as pessoas: If I were you.
 ex|fill|If I [had] more money, I would buy a farm.|have
 ex|fill|If she knew the answer, she [would tell] us.|tell
 ex|choose|If I [were] you, I'd say sorry.|am,will be
@@ -72,9 +104,17 @@ ex|write|would|If I lived in a castle, I would have a library.
 @ en-passive
 name|en|The passive
 name|id|Kalimat pasif
+name|es|La voz pasiva
+name|fr|Le passif
+name|de|Das Passiv
+name|pt|A voz passiva
 story|The castle [was built] in the twelfth century. Today it [is visited] by thousands, and the walls [are cleaned] every spring.
 rule|en|Be + past participle when the action matters more than who did it: Bread is made here. The bridge was finished in May. Add by + the doer only if it matters.
 rule|id|Be + past participle saat tindakannya lebih penting daripada pelakunya: Bread is made here. The bridge was finished in May. Tambahkan by + pelaku hanya jika penting.
+rule|es|Be + participio cuando importa más la acción que quién la hizo: Bread is made here. The bridge was finished in May. Añade by + quien la hizo solo si importa.
+rule|fr|Be + participe quand l’action compte plus que son auteur : Bread is made here. The bridge was finished in May. Ajoute by + l’auteur seulement s’il compte.
+rule|de|Be + Partizip, wenn die Handlung wichtiger ist als der Täter: Bread is made here. The bridge was finished in May. By + Täter nur, wenn er wichtig ist.
+rule|pt|Be + particípio quando a ação importa mais que quem a fez: Bread is made here. The bridge was finished in May. Acrescente by + quem fez só se importar.
 ex|fill|English [is spoken] in many countries.|speak
 ex|fill|The letter [was sent] yesterday.|send
 ex|fill|These swords [were made] by my grandfather.|make
@@ -90,9 +130,17 @@ ex|write|was built|This bridge was built by the Romans.
 @ en-relative
 name|en|Who, which, that
 name|id|Who, which, that
+name|es|Who, which, that
+name|fr|Who, which, that
+name|de|Who, which, that
+name|pt|Who, which, that
 story|The woman [who] lives in the tower is a healer. The herbs [which] she grows can cure a fever.
 rule|en|Who for people, which for things, that for both. They join two sentences: I know a man. He sells horses → I know a man who sells horses. Where for places.
 rule|id|Who untuk orang, which untuk benda, that untuk keduanya. Untuk menggabungkan dua kalimat: I know a man who sells horses. Where untuk tempat.
+rule|es|Who para personas, which para cosas, that para ambas. Unen dos frases: I know a man. He sells horses → I know a man who sells horses. Where para lugares.
+rule|fr|Who pour les personnes, which pour les choses, that pour les deux. Ils relient deux phrases : I know a man. He sells horses → I know a man who sells horses. Where pour les lieux.
+rule|de|Who für Menschen, which für Dinge, that für beides. Sie verbinden zwei Sätze: I know a man. He sells horses → I know a man who sells horses. Where für Orte.
+rule|pt|Who para pessoas, which para coisas, that para ambos. Ligam duas frases: I know a man. He sells horses → I know a man who sells horses. Where para lugares.
 ex|fill|The boy [who] found the coin was honest.|who/which
 ex|fill|This is the village [where] I was born.|where/which
 ex|choose|The horse [which] won the race is mine.|who,where
@@ -107,9 +155,17 @@ ex|write|who|I have a friend who can play the lute.
 @ en-used-to
 name|en|Used to
 name|id|Used to
+name|es|Used to
+name|fr|Used to
+name|de|Used to
+name|pt|Used to
 story|This square [used to] be a marsh. People [used to] cross it on planks, but they [didn't use to] live here.
 rule|en|Used to + base verb for past habits or states that are no longer true: I used to live in the hills. Negative: didn't use to. Question: Did you use to…?
 rule|id|Used to + kata dasar untuk kebiasaan atau keadaan masa lalu yang sekarang tidak lagi: I used to live in the hills. Ingkar: didn't use to. Tanya: Did you use to…?
+rule|es|Used to + verbo base para hábitos o estados pasados que ya no son ciertos: I used to live in the hills. Negación: didn't use to. Pregunta: Did you use to…?
+rule|fr|Used to + base verbale pour des habitudes ou états passés qui ne sont plus vrais : I used to live in the hills. Négation : didn’t use to. Question : Did you use to… ?
+rule|de|Used to + Grundform für frühere Gewohnheiten oder Zustände, die nicht mehr gelten: I used to live in the hills. Verneinung: didn't use to. Frage: Did you use to…?
+rule|pt|Used to + verbo base para hábitos ou estados passados que já não são verdade: I used to live in the hills. Negação: didn't use to. Pergunta: Did you use to…?
 ex|fill|My grandfather [used to] tell us stories.|use to
 ex|fill|We [didn't use to] have a well.|not use to
 ex|choose|Did you use [to] swim in the lake?|for,at
@@ -124,9 +180,17 @@ ex|write|used to|When I was a child, I used to climb trees.
 @ en-gerund-infinitive
 name|en|Doing or to do
 name|id|Doing atau to do
+name|es|Doing o to do
+name|fr|Doing ou to do
+name|de|Doing oder to do
+name|pt|Doing ou to do
 story|The squire [enjoys riding], but he [wants to become] a knight. He [hopes to win] the tournament and [avoids drinking] the night before.
 rule|en|Some verbs take -ing (enjoy, avoid, finish, mind, keep), others take to + verb (want, hope, decide, plan, agree). After a preposition always -ing: good at singing.
 rule|id|Sebagian kata kerja diikuti -ing (enjoy, avoid, finish, mind, keep), sebagian to + kata kerja (want, hope, decide, plan, agree). Setelah preposisi selalu -ing: good at singing.
+rule|es|Algunos verbos llevan -ing (enjoy, avoid, finish, mind, keep), otros to + verbo (want, hope, decide, plan, agree). Tras una preposición, siempre -ing: good at singing.
+rule|fr|Certains verbes prennent -ing (enjoy, avoid, finish, mind, keep), d’autres to + verbe (want, hope, decide, plan, agree). Après une préposition, toujours -ing : good at singing.
+rule|de|Manche Verben nehmen -ing (enjoy, avoid, finish, mind, keep), andere to + Verb (want, hope, decide, plan, agree). Nach einer Präposition immer -ing: good at singing.
+rule|pt|Alguns verbos levam -ing (enjoy, avoid, finish, mind, keep), outros to + verbo (want, hope, decide, plan, agree). Depois de preposição, sempre -ing: good at singing.
 ex|fill|She finished [writing] the letter.|write
 ex|fill|We decided [to leave] early.|leave
 ex|choose|I'm interested in [learning] Latin.|learn,to learn

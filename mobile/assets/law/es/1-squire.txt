@@ -3,9 +3,17 @@
 @ es-irregulares-raiz
 name|en|Stem-changing verbs
 name|id|Kata kerja berubah akar
+name|es|Verbos con cambio de raíz
+name|fr|Les verbes à radical changeant
+name|de|Verben mit Stammwechsel
+name|pt|Verbos que mudam a raiz
 story|El escudero [quiere] ser caballero. [Duerme] poco, [pide] consejo al viejo maestro y [vuelve] a practicar cada tarde.
 rule|en|Some verbs change their stem in the present, except for nosotros and vosotros: e→ie (querer: quiero), o→ue (dormir: duermo), e→i (pedir: pido). Some have an irregular yo: hago, salgo, pongo, conozco.
 rule|id|Sebagian kata kerja berubah akarnya di kala kini, kecuali nosotros dan vosotros: e→ie (querer: quiero), o→ue (dormir: duermo), e→i (pedir: pido). Ada yang yo-nya tak beraturan: hago, salgo, pongo, conozco.
+rule|es|Algunos verbos cambian la raíz en presente, salvo nosotros y vosotros: e→ie (quiero), o→ue (duermo), e→i (pido). Otros tienen un yo irregular: hago, salgo, pongo, conozco.
+rule|fr|Certains verbes changent de radical au présent, sauf nosotros et vosotros : e→ie (quiero), o→ue (duermo), e→i (pido). D’autres ont un yo irrégulier : hago, salgo, pongo, conozco.
+rule|de|Manche Verben ändern im Präsens den Stamm, außer bei nosotros und vosotros: e→ie (quiero), o→ue (duermo), e→i (pido). Andere haben ein unregelmäßiges yo: hago, salgo, pongo, conozco.
+rule|pt|Alguns verbos mudam a raiz no presente, menos em nosotros e vosotros: e→ie (quiero), o→ue (duermo), e→i (pido). Outros têm yo irregular: hago, salgo, pongo, conozco.
 ex|fill|Yo [quiero] un vaso de agua.|querer
 ex|fill|¿A qué hora [vuelves] a casa?|volver
 ex|fill|Yo [conozco] a tu hermano.|conocer
@@ -20,9 +28,17 @@ ex|listen|Los niños [juegan] en el patio.
 @ es-perfecto
 name|en|Present perfect: he hablado
 name|id|Pretérito perfecto: he hablado
+name|es|Pretérito perfecto: he hablado
+name|fr|Le passé composé espagnol : he hablado
+name|de|Perfekt: he hablado
+name|pt|Pretérito perfeito composto: he hablado
 story|Hoy [he visto] al rey en la plaza. Mis amigos todavía no lo [han visto] nunca, y ya [hemos hablado] de ello toda la tarde.
 rule|en|Haber (he, has, ha, hemos, habéis, han) + participle (-ado, -ido) for actions in a time not finished: hoy, esta semana, ya, todavía no, nunca. Irregular: hecho, visto, dicho, escrito, puesto.
 rule|id|Haber (he, has, ha, hemos, habéis, han) + participle (-ado, -ido) untuk tindakan dalam waktu yang belum selesai: hoy, esta semana, ya, todavía no, nunca. Tak beraturan: hecho, visto, dicho, escrito, puesto.
+rule|es|Haber (he, has, ha, hemos, habéis, han) + participio (-ado, -ido) para acciones en un tiempo no terminado: hoy, esta semana, ya, todavía no, nunca. Irregulares: hecho, visto, dicho, escrito, puesto.
+rule|fr|Haber (he, has, ha, hemos, habéis, han) + participe (-ado, -ido) pour une action dans un temps pas encore fini : hoy, esta semana, ya, todavía no, nunca. Irréguliers : hecho, visto, dicho, escrito, puesto.
+rule|de|Haber (he, has, ha, hemos, habéis, han) + Partizip (-ado, -ido) für Handlungen in einer noch offenen Zeit: hoy, esta semana, ya, todavía no, nunca. Unregelmäßig: hecho, visto, dicho, escrito, puesto.
+rule|pt|Haber (he, has, ha, hemos, habéis, han) + particípio (-ado, -ido) para ações num tempo não terminado: hoy, esta semana, ya, todavía no, nunca. Irregulares: hecho, visto, dicho, escrito, puesto.
 ex|fill|Esta mañana [he comido] mucho.|comer
 ex|fill|¿Ya [has terminado] el trabajo?|terminar
 ex|fill|Nunca [hemos estado] en el norte.|estar
@@ -37,9 +53,17 @@ ex|listen|Todavía no [han] llegado los invitados.
 @ es-posesivos
 name|en|Possessives: mi, tu, su
 name|id|Kata milik: mi, tu, su
+name|es|Posesivos: mi, tu, su
+name|fr|Les possessifs : mi, tu, su
+name|de|Possessiva: mi, tu, su
+name|pt|Possessivos: mi, tu, su
 story|[Mi] casa está junto al río. [Su] tejado es rojo y [nuestros] vecinos guardan [sus] barcas en [nuestro] patio.
 rule|en|Before a noun: mi, tu, su, nuestro/a, vuestro/a, su; plural adds -s (mis libros). Nuestro and vuestro agree in gender. Su can mean his, her, its, their or your (usted).
 rule|id|Sebelum kata benda: mi, tu, su, nuestro/a, vuestro/a, su; jamak + -s (mis libros). Nuestro dan vuestro menyesuaikan gender. Su bisa berarti miliknya, milik mereka, atau milik Anda (usted).
+rule|es|Antes del sustantivo: mi, tu, su, nuestro/a, vuestro/a, su; el plural añade -s (mis libros). Nuestro y vuestro concuerdan en género. Su puede ser de él, de ella, de ellos o de usted.
+rule|fr|Devant le nom : mi, tu, su, nuestro/a, vuestro/a, su ; pluriel avec -s (mis libros). Nuestro et vuestro s’accordent en genre. Su peut vouloir dire son, sa, leur ou votre (usted).
+rule|de|Vor dem Nomen: mi, tu, su, nuestro/a, vuestro/a, su; Plural mit -s (mis libros). Nuestro und vuestro passen sich im Genus an. Su kann sein, ihr oder Ihr (usted) heißen.
+rule|pt|Antes do substantivo: mi, tu, su, nuestro/a, vuestro/a, su; plural com -s (mis libros). Nuestro e vuestro concordam em gênero. Su pode ser dele, dela, deles ou seu (usted).
 ex|fill|[Mis] padres viven en el pueblo.|mi/mis
 ex|fill|Esta es [nuestra] casa.|nuestro
 ex|choose|Ana busca [sus] llaves.|su,suyas
@@ -54,9 +78,17 @@ ex|listen|[Tus] amigos te esperan fuera.
 @ es-comparativos
 name|en|Comparisons: más que, el más
 name|id|Perbandingan: más que, el más
+name|es|Comparaciones: más que, el más
+name|fr|Comparer : más que, el más
+name|de|Vergleiche: más que, el más
+name|pt|Comparações: más que, el más
 story|Este camino es [más corto que] el otro, pero el puente viejo es [el más seguro] del valle y [tan antiguo como] el castillo.
 rule|en|más/menos + adjective + que (más alto que), tan + adjective + como (tan alto como), el/la más + adjective (el más alto). Irregular: mejor, peor, mayor, menor.
 rule|id|más/menos + kata sifat + que (más alto que), tan + kata sifat + como (tan alto como), el/la más + kata sifat (el más alto). Tak beraturan: mejor, peor, mayor, menor.
+rule|es|Más/menos + adjetivo + que (más alto que), tan + adjetivo + como (tan alto como), el/la más + adjetivo (el más alto). Irregulares: mejor, peor, mayor, menor.
+rule|fr|Más/menos + adjectif + que (más alto que), tan + adjectif + como (tan alto como), el/la más + adjectif (el más alto). Irréguliers : mejor, peor, mayor, menor.
+rule|de|Más/menos + Adjektiv + que (más alto que), tan + Adjektiv + como (tan alto como), el/la más + Adjektiv (el más alto). Unregelmäßig: mejor, peor, mayor, menor.
+rule|pt|Más/menos + adjetivo + que (más alto que), tan + adjetivo + como (tan alto como), el/la más + adjetivo (el más alto). Irregulares: mejor, peor, mayor, menor.
 ex|fill|Mi caballo es [más] rápido que el tuyo.|más/menos
 ex|fill|Esta fruta es [mejor] que aquella.|bueno
 ex|choose|Juan es tan alto [como] su padre.|que,de
@@ -71,9 +103,17 @@ ex|listen|Es el día [más] largo del año.
 @ es-reflexivos
 name|en|Reflexive verbs
 name|id|Kata kerja refleksif
+name|es|Verbos reflexivos
+name|fr|Les verbes pronominaux
+name|de|Reflexive Verben
+name|pt|Verbos reflexivos
 story|El soldado [se levanta] al alba, [se lava] la cara en el arroyo y [se viste] deprisa. Luego [nos sentamos] todos a desayunar.
 rule|en|Reflexive verbs carry a pronoun that agrees with the subject: me, te, se, nos, os, se. It goes before the conjugated verb: Me levanto a las seis. With an infinitive it can join the end: Voy a levantarme.
 rule|id|Kata kerja refleksif membawa pronomina yang sesuai subjek: me, te, se, nos, os, se. Letaknya sebelum kata kerja: Me levanto a las seis. Dengan infinitif boleh di belakang: Voy a levantarme.
+rule|es|Los verbos reflexivos llevan un pronombre que concuerda con el sujeto: me, te, se, nos, os, se. Va antes del verbo conjugado: Me levanto a las seis. Con infinitivo puede ir al final: Voy a levantarme.
+rule|fr|Les verbes pronominaux ont un pronom accordé au sujet : me, te, se, nos, os, se. Il précède le verbe conjugué : Me levanto a las seis. Avec un infinitif, il peut s’y coller : Voy a levantarme.
+rule|de|Reflexive Verben haben ein Pronomen passend zum Subjekt: me, te, se, nos, os, se. Es steht vor dem konjugierten Verb: Me levanto a las seis. Am Infinitiv kann es hinten hängen: Voy a levantarme.
+rule|pt|Verbos reflexivos levam um pronome que concorda com o sujeito: me, te, se, nos, os, se. Vem antes do verbo conjugado: Me levanto a las seis. Com infinitivo pode ir no fim: Voy a levantarme.
 ex|fill|Yo [me ducho] por la mañana.|ducharse
 ex|fill|¿A qué hora [te acuestas]?|acostarse
 ex|choose|Nosotros [nos llamamos] Pablo y Luis.|se llamamos,llamamos
@@ -88,9 +128,17 @@ ex|listen|Los niños [se] lavan las manos.
 @ es-gerundio
 name|en|Estar + gerund
 name|id|Estar + gerundio
+name|es|Estar + gerundio
+name|fr|Estar + gérondif
+name|de|Estar + Gerundium
+name|pt|Estar + gerúndio
 story|¡Silencio! El juglar [está cantando] y los niños [están escuchando]. Su perro [está durmiendo] bajo la mesa.
 rule|en|For something happening right now: estar + gerund. -ar → -ando (hablando), -er/-ir → -iendo (comiendo, viviendo). Irregular: durmiendo, leyendo, pidiendo.
 rule|id|Untuk sesuatu yang sedang terjadi sekarang: estar + gerundio. -ar → -ando (hablando), -er/-ir → -iendo (comiendo, viviendo). Tak beraturan: durmiendo, leyendo, pidiendo.
+rule|es|Para algo que pasa ahora mismo: estar + gerundio. -ar → -ando (hablando), -er/-ir → -iendo (comiendo, viviendo). Irregulares: durmiendo, leyendo, pidiendo.
+rule|fr|Pour ce qui se passe en ce moment : estar + gérondif. -ar → -ando (hablando), -er/-ir → -iendo (comiendo, viviendo). Irréguliers : durmiendo, leyendo, pidiendo.
+rule|de|Für etwas, das gerade passiert: estar + Gerundium. -ar → -ando (hablando), -er/-ir → -iendo (comiendo, viviendo). Unregelmäßig: durmiendo, leyendo, pidiendo.
+rule|pt|Para algo que acontece agora: estar + gerúndio. -ar → -ando (hablando), -er/-ir → -iendo (comiendo, viviendo). Irregulares: durmiendo, leyendo, pidiendo.
 ex|fill|¿Qué [estás haciendo]?|hacer
 ex|fill|Mi madre [está cocinando] ahora.|cocinar
 ex|choose|Ellos están [leyendo] un mapa.|leiendo,leando

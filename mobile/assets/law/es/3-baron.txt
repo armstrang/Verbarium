@@ -3,9 +3,17 @@
 @ es-subjuntivo-deseo
 name|en|Subjunctive after wishes
 name|id|Subjuntivo setelah keinginan
+name|es|Subjuntivo tras un deseo
+name|fr|Le subjonctif après un souhait
+name|de|Subjuntivo nach Wünschen
+name|pt|Subjuntivo depois de um desejo
 story|El barón quiere que sus vasallos [trabajen] en paz. Espera que la cosecha [sea] buena y pide que nadie [salga] de noche.
 rule|en|When one person wants, asks, hopes or advises something of another, the second verb goes into the present subjunctive: quiero que vengas. Same subject keeps the infinitive: quiero venir. Endings swap: -ar → -e, -er/-ir → -a.
 rule|id|Bila seseorang ingin, meminta, berharap, atau menyarankan sesuatu kepada orang lain, kata kerja kedua memakai subjuntivo kini: quiero que vengas. Subjek sama tetap infinitif: quiero venir. Akhiran bertukar: -ar → -e, -er/-ir → -a.
+rule|es|Cuando alguien quiere, pide, espera o aconseja algo a otro, el segundo verbo va en presente de subjuntivo: quiero que vengas. Con el mismo sujeto, infinitivo: quiero venir. Las vocales se cruzan: -ar → -e, -er/-ir → -a.
+rule|fr|Quand quelqu’un veut, demande, espère ou conseille quelque chose à un autre, le second verbe passe au subjonctif présent : quiero que vengas. Même sujet : infinitif (quiero venir). Voyelles croisées : -ar → -e, -er/-ir → -a.
+rule|de|Will, bittet, hofft oder rät jemand einem anderen etwas, steht das zweite Verb im Subjuntivo Präsens: quiero que vengas. Gleiches Subjekt: Infinitiv (quiero venir). Vokale tauschen: -ar → -e, -er/-ir → -a.
+rule|pt|Quando alguém quer, pede, espera ou aconselha algo a outro, o segundo verbo vai para o presente do subjuntivo: quiero que vengas. Mesmo sujeito: infinitivo (quiero venir). Vogais trocam: -ar → -e, -er/-ir → -a.
 ex|fill|Mi madre quiere que yo [estudie] medicina.|estudiar
 ex|fill|Espero que [tengas] un buen viaje.|tener
 ex|fill|Os pido que [habléis] más bajo.|hablar
@@ -21,9 +29,17 @@ ex|listen|Necesito que me [ayudes] con esto.
 @ es-subjuntivo-emocion
 name|en|Subjunctive: feelings and doubt
 name|id|Subjuntivo: perasaan dan keraguan
+name|es|Subjuntivo: sentimientos y duda
+name|fr|Le subjonctif : sentiments et doute
+name|de|Subjuntivo: Gefühle und Zweifel
+name|pt|Subjuntivo: sentimentos e dúvida
 story|Me alegra que [estés] aquí. Es una pena que tu hermano no [pueda] venir, y dudo que el camino [esté] abierto mañana.
 rule|en|After feelings (me alegra que, me molesta que), value judgements (es importante que, es normal que) and doubt (dudo que, no creo que), use the subjunctive. Certainty keeps the indicative: creo que viene.
 rule|id|Setelah perasaan (me alegra que, me molesta que), penilaian (es importante que, es normal que), dan keraguan (dudo que, no creo que), pakai subjuntivo. Kepastian tetap indikatif: creo que viene.
+rule|es|Tras sentimientos (me alegra que, me molesta que), valoraciones (es importante que, es normal que) y duda (dudo que, no creo que), subjuntivo. La certeza mantiene el indicativo: creo que viene.
+rule|fr|Après un sentiment (me alegra que, me molesta que), un jugement (es importante que, es normal que) ou un doute (dudo que, no creo que), le subjonctif. La certitude garde l’indicatif : creo que viene.
+rule|de|Nach Gefühlen (me alegra que, me molesta que), Bewertungen (es importante que, es normal que) und Zweifel (dudo que, no creo que) folgt der Subjuntivo. Gewissheit bleibt im Indikativ: creo que viene.
+rule|pt|Depois de sentimentos (me alegra que, me molesta que), avaliações (es importante que, es normal que) e dúvida (dudo que, no creo que), subjuntivo. A certeza fica no indicativo: creo que viene.
 ex|fill|Me molesta que la gente [grite].|gritar
 ex|fill|Es importante que [bebas] agua.|beber
 ex|choose|No creo que [sea] verdad.|es,será
@@ -39,9 +55,17 @@ ex|listen|Es raro que no [llame].
 @ es-pluscuamperfecto
 name|en|Past perfect: había hablado
 name|id|Lampau sempurna: había hablado
+name|es|Pluscuamperfecto: había hablado
+name|fr|Le plus-que-parfait : había hablado
+name|de|Plusquamperfekt: había hablado
+name|pt|Mais-que-perfeito: había hablado
 story|Cuando el barón llegó al castillo, los ladrones ya [habían huido]. Nadie [había visto] nada, pero alguien [había dejado] la puerta abierta.
 rule|en|Había, habías, había, habíamos, habíais, habían + participle: an action finished before another past action. Often with ya, todavía no, nunca antes: cuando llegué, ya se había ido.
 rule|id|Había, habías, había, habíamos, habíais, habían + participle: tindakan yang selesai sebelum tindakan lampau lain. Sering dengan ya, todavía no, nunca antes: cuando llegué, ya se había ido.
+rule|es|Había, habías, había, habíamos, habíais, habían + participio: una acción terminada antes de otra pasada. Suele ir con ya, todavía no, nunca antes: cuando llegué, ya se había ido.
+rule|fr|Había, habías, había, habíamos, habíais, habían + participe : une action finie avant une autre action passée. Souvent avec ya, todavía no, nunca antes : cuando llegué, ya se había ido.
+rule|de|Había, habías, había, habíamos, habíais, habían + Partizip: eine Handlung, die vor einer anderen vergangenen endete. Oft mit ya, todavía no, nunca antes: cuando llegué, ya se había ido.
+rule|pt|Había, habías, había, habíamos, habíais, habían + particípio: uma ação terminada antes de outra passada. Muitas vezes com ya, todavía no, nunca antes: cuando llegué, ya se había ido.
 ex|fill|Cuando llegamos, la película ya [había empezado].|empezar
 ex|fill|Nunca antes [había visto] el mar.|ver
 ex|choose|Me dijo que [había perdido] las llaves.|ha perdido,perdía
@@ -56,9 +80,17 @@ ex|listen|Ella no [había] terminado todavía.
 @ es-condicional
 name|en|Conditional: hablaría
 name|id|Kondisional: hablaría
+name|es|Condicional: hablaría
+name|fr|Le conditionnel : hablaría
+name|de|Konditional: hablaría
+name|pt|Condicional: hablaría
 story|Yo en tu lugar [hablaría] con el barón. Él te [escucharía], y quizás [podrías] quedarte en el castillo. ¿Me [harías] un favor?
 rule|en|Conditional: infinitive + -ía, -ías, -ía, -íamos, -íais, -ían (hablaría). Same irregular stems as the future: tendría, haría, diría, podría. For advice, polite requests and imagined results.
 rule|id|Kondisional: infinitif + -ía, -ías, -ía, -íamos, -íais, -ían (hablaría). Akar tak beraturan sama dengan masa depan: tendría, haría, diría, podría. Untuk saran, permintaan sopan, dan hasil yang dibayangkan.
+rule|es|Condicional: infinitivo + -ía, -ías, -ía, -íamos, -íais, -ían (hablaría). Las mismas raíces irregulares que el futuro: tendría, haría, diría, podría. Para consejos, peticiones corteses y resultados imaginados.
+rule|fr|Conditionnel : infinitif + -ía, -ías, -ía, -íamos, -íais, -ían (hablaría). Mêmes radicaux irréguliers que le futur : tendría, haría, diría, podría. Pour conseiller, demander poliment, imaginer un résultat.
+rule|de|Konditional: Infinitiv + -ía, -ías, -ía, -íamos, -íais, -ían (hablaría). Dieselben unregelmäßigen Stämme wie im Futur: tendría, haría, diría, podría. Für Rat, höfliche Bitten und Vorgestelltes.
+rule|pt|Condicional: infinitivo + -ía, -ías, -ía, -íamos, -íais, -ían (hablaría). As mesmas raízes irregulares do futuro: tendría, haría, diría, podría. Para conselhos, pedidos educados e resultados imaginados.
 ex|fill|¿[Podrías] cerrar la ventana?|poder
 ex|fill|Yo en tu lugar no [diría] nada.|decir
 ex|choose|Me [gustaría] un café, por favor.|gustará,gustaba
@@ -73,9 +105,17 @@ ex|listen|¿Qué [harías] tú?
 @ es-imperativo-negativo
 name|en|Negative commands: no hables
 name|id|Larangan: no hables
+name|es|Imperativo negativo: no hables
+name|fr|L’impératif négatif : no hables
+name|de|Verneinter Imperativ: no hables
+name|pt|Imperativo negativo: no hables
 story|— No [toques] la espada, niño. No [corras] por la escalera y no [digas] nada al barón. ¡No te [preocupes]!
 rule|en|Negative commands always use the subjunctive: no hables, no comas, no vengáis. Pronouns go before the verb: no lo toques, no te vayas. Compare: tócalo, no lo toques.
 rule|id|Larangan selalu memakai subjuntivo: no hables, no comas, no vengáis. Pronomina sebelum kata kerja: no lo toques, no te vayas. Bandingkan: tócalo, no lo toques.
+rule|es|El imperativo negativo usa siempre el subjuntivo: no hables, no comas, no vengáis. Los pronombres van antes del verbo: no lo toques, no te vayas. Compara: tócalo, no lo toques.
+rule|fr|L’impératif négatif prend toujours le subjonctif : no hables, no comas, no vengáis. Les pronoms passent avant le verbe : no lo toques, no te vayas. Compare : tócalo, no lo toques.
+rule|de|Verneinte Befehle stehen immer im Subjuntivo: no hables, no comas, no vengáis. Pronomen kommen vor das Verb: no lo toques, no te vayas. Vergleiche: tócalo, no lo toques.
+rule|pt|O imperativo negativo usa sempre o subjuntivo: no hables, no comas, no vengáis. Os pronomes vêm antes do verbo: no lo toques, no te vayas. Compare: tócalo, no lo toques.
 ex|fill|No [fumes] aquí, por favor.|fumar
 ex|fill|No [vengas] tarde.|venir
 ex|choose|No [hagas] ruido.|haces,haz
@@ -90,9 +130,17 @@ ex|listen|No [olvides] las llaves.
 @ es-relativos
 name|en|Relative words: que, quien, donde, lo que
 name|id|Kata penghubung: que, quien, donde, lo que
+name|es|Relativos: que, quien, donde, lo que
+name|fr|Les relatifs : que, quien, donde, lo que
+name|de|Relativwörter: que, quien, donde, lo que
+name|pt|Relativos: que, quien, donde, lo que
 story|El barón [que] vive en la colina tiene un perro [cuyo] ladrido se oye de lejos. La aldea [donde] nací está al otro lado. [Lo que] quiero es volver.
 rule|en|Que for people and things (el libro que leí); quien after a preposition for people (la chica con quien hablé); donde for places; cuyo/cuya agrees with what is owned; lo que means what (the thing that).
 rule|id|Que untuk orang dan benda (el libro que leí); quien setelah preposisi untuk orang (la chica con quien hablé); donde untuk tempat; cuyo/cuya sesuai dengan yang dimiliki; lo que berarti apa yang.
+rule|es|Que para personas y cosas (el libro que leí); quien tras preposición, para personas (la chica con quien hablé); donde para lugares; cuyo/cuya concuerda con lo poseído; lo que significa la cosa que.
+rule|fr|Que pour personnes et choses (el libro que leí) ; quien après une préposition, pour les personnes (la chica con quien hablé) ; donde pour les lieux ; cuyo/cuya s’accorde avec le possédé ; lo que = ce que.
+rule|de|Que für Personen und Dinge (el libro que leí); quien nach Präposition für Personen (la chica con quien hablé); donde für Orte; cuyo/cuya richtet sich nach dem Besessenen; lo que heißt was.
+rule|pt|Que para pessoas e coisas (el libro que leí); quien depois de preposição, para pessoas (la chica con quien hablé); donde para lugares; cuyo/cuya concorda com o possuído; lo que quer dizer o que.
 ex|fill|El chico [que] canta es mi primo.|que/quien
 ex|fill|Es la ciudad [donde] nací.|donde/que
 ex|choose|No entiendo [lo que] dices.|que,cual

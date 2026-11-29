@@ -3,9 +3,17 @@
 @ en-substitution
 name|en|Saying less: so, not, do so, one
 name|id|Lebih ringkas: so, not, do so, one
+name|es|Decir menos: so, not, do so, one
+name|fr|Dire moins : so, not, do so, one
+name|de|Weniger sagen: so, not, do so, one
+name|pt|Dizer menos: so, not, do so, one
 story|"Will the duke return?" "I hope [so]." "Will he punish us?" "I hope [not]." He promised to forgive the town, and he [did so] in spring.
 rule|en|Avoid repeating: I think so / I hope not replace a clause; do so replaces a verb phrase; one/ones replace a noun (the red one). After auxiliaries the rest can be left out: She can swim and I can too.
 rule|id|Hindari pengulangan: I think so / I hope not menggantikan klausa; do so menggantikan frasa kerja; one/ones menggantikan kata benda (the red one). Setelah kata bantu, sisanya boleh dihilangkan: She can swim and I can too.
+rule|es|Evita repetir: I think so / I hope not sustituyen una oración; do so, un grupo verbal; one/ones, un sustantivo (the red one). Tras un auxiliar, el resto puede omitirse: She can swim and I can too.
+rule|fr|Pour ne pas répéter : I think so / I hope not remplacent une proposition ; do so, un groupe verbal ; one/ones, un nom (the red one). Après un auxiliaire : She can swim and I can too.
+rule|de|Wiederholung vermeiden: I think so / I hope not ersetzen einen Satz; do so eine Verbgruppe; one/ones ein Nomen (the red one). Nach Hilfsverben kann der Rest fehlen: She can swim and I can too.
+rule|pt|Evite repetir: I think so / I hope not substituem uma oração; do so, um grupo verbal; one/ones, um substantivo (the red one). Depois de auxiliar, o resto pode cair: She can swim and I can too.
 ex|fill|"Is it going to rain?" "I'm afraid [so]."|so/not
 ex|fill|I don't like the blue cloak; I prefer the green [one].|one/ones
 ex|choose|He was asked to leave, and he [did so] at once.|did it so,made so
@@ -20,9 +28,17 @@ ex|write|did so|The council asked us to leave, and we did so quietly.
 @ en-dependent-prepositions
 name|en|Words and their prepositions
 name|id|Kata dan preposisinya
+name|es|Palabras y sus preposiciones
+name|fr|Les mots et leurs prépositions
+name|de|Wörter und ihre Präpositionen
+name|pt|Palavras e suas preposições
 story|The town [depends on] trade. The report shows a sharp [rise in] prices and a [lack of] grain, and it [accuses] the guild [of] greed.
 rule|en|Many verbs, nouns and adjectives take a fixed preposition: depend on, insist on, a rise in, a cause of, responsible for, interested in, capable of. Learn them as one unit.
 rule|id|Banyak kata kerja, kata benda, dan kata sifat memakai preposisi tetap: depend on, insist on, a rise in, a cause of, responsible for, interested in, capable of. Hafalkan sebagai satu kesatuan.
+rule|es|Muchos verbos, sustantivos y adjetivos llevan una preposición fija: depend on, insist on, a rise in, a cause of, responsible for, interested in, capable of. Apréndelos como una unidad.
+rule|fr|Beaucoup de verbes, noms et adjectifs ont une préposition fixe : depend on, insist on, a rise in, a cause of, responsible for, interested in, capable of. Apprends-les en un bloc.
+rule|de|Viele Verben, Nomen und Adjektive haben eine feste Präposition: depend on, insist on, a rise in, a cause of, responsible for, interested in, capable of. Als Einheit lernen.
+rule|pt|Muitos verbos, substantivos e adjetivos têm preposição fixa: depend on, insist on, a rise in, a cause of, responsible for, interested in, capable of. Aprenda como uma unidade.
 ex|fill|There has been a fall [in] the number of visitors.|in/of
 ex|fill|She is responsible [for] the library.|for/of
 ex|choose|The success of the plan depends [on] the weather.|of,from
@@ -37,9 +53,17 @@ ex|write|depends on|The quality of education depends on good teachers.
 @ en-parallelism
 name|en|Parallel structure
 name|id|Struktur paralel
+name|es|Estructura paralela
+name|fr|La structure parallèle
+name|de|Parallele Struktur
+name|pt|Estrutura paralela
 story|The duke liked [hunting], [reading] and [riding] at dawn. He wanted [to build] roads, [to open] schools and [to lower] taxes.
 rule|en|Items joined by and, or, but or both…and must share the same form: walking, talking and singing (not to sing); not only fast but also cheap. It makes writing clear and strong.
 rule|id|Unsur yang digabung dengan and, or, but atau both…and harus berbentuk sama: walking, talking and singing (bukan to sing); not only fast but also cheap. Tulisan jadi jelas dan kuat.
+rule|es|Lo unido por and, or, but o both…and comparte la misma forma: walking, talking and singing (no to sing); not only fast but also cheap. Así la escritura es clara y firme.
+rule|fr|Ce qui est relié par and, or, but ou both…and a la même forme : walking, talking and singing (pas to sing) ; not only fast but also cheap. L’écrit gagne en clarté.
+rule|de|Was and, or, but oder both…and verbinden, hat dieselbe Form: walking, talking and singing (nicht to sing); not only fast but also cheap. Das macht Texte klar und stark.
+rule|pt|O que and, or, but ou both…and ligam tem a mesma forma: walking, talking and singing (não to sing); not only fast but also cheap. A escrita fica clara e firme.
 ex|fill|She enjoys swimming, cycling and [running].|run
 ex|fill|The plan is cheap, simple and [effective].|effect
 ex|choose|He wants to travel, to learn and [to work] abroad.|working,work for
@@ -54,9 +78,17 @@ ex|write|not only|The project is not only expensive but also slow.
 @ en-articles-academic
 name|en|Articles in academic writing
 name|id|Artikel dalam tulisan akademik
+name|es|Artículos en la escritura académica
+name|fr|Les articles dans l’écrit universitaire
+name|de|Artikel im akademischen Schreiben
+name|pt|Artigos na escrita acadêmica
 story|[Water] is essential to life. [The water] in this well, however, is unsafe, and [the] people of the valley drink rain instead.
 rule|en|No article for general uncountable or plural ideas (Education is important; Cities grow). The for something specific or already defined (the education of girls in 1900). A/an for one example of a class.
 rule|id|Tanpa artikel untuk gagasan umum yang tak terhitung atau jamak (Education is important; Cities grow). The untuk yang spesifik atau sudah dijelaskan (the education of girls in 1900). A/an untuk satu contoh dari suatu kelompok.
+rule|es|Sin artículo para ideas generales incontables o plurales (Education is important; Cities grow). The para algo concreto o ya definido (the education of girls in 1900). A/an para un ejemplo de una clase.
+rule|fr|Pas d’article pour une idée générale indénombrable ou plurielle (Education is important ; Cities grow). The pour une chose précise ou définie (the education of girls in 1900). A/an pour un exemple d’une catégorie.
+rule|de|Kein Artikel für allgemeine unzählbare oder Plural-Begriffe (Education is important; Cities grow). The für Bestimmtes (the education of girls in 1900). A/an für ein Beispiel einer Klasse.
+rule|pt|Sem artigo para ideias gerais incontáveis ou no plural (Education is important; Cities grow). The para algo específico ou definido (the education of girls in 1900). A/an para um exemplo de uma classe.
 ex|fill|[The] population of the city doubled in ten years.|a/the/–
 ex|choose|[Technology] has changed how we work.|The technology,A technology
 ex|choose|[The] report published last week was useful.|A,–
@@ -71,9 +103,17 @@ ex|write|the|The economy of my country depends on farming.
 @ en-fronting
 name|en|Fronting for emphasis
 name|id|Fronting untuk penekanan
+name|es|Anteposición para dar énfasis
+name|fr|L’antéposition pour insister
+name|de|Voranstellung zur Betonung
+name|pt|Anteposição para dar ênfase
 story|[So great was] the flood that the bridge vanished. [Such was] the duke's anger that nobody spoke for days.
 rule|en|Formal emphasis by moving a word to the front and inverting: So + adjective + be + subject + that… (So strong was the wind that…). Such + be + noun + that… (Such was the noise that…).
 rule|id|Penekanan resmi dengan memindahkan kata ke depan dan membalik: So + kata sifat + be + subjek + that… (So strong was the wind that…). Such + be + kata benda + that… (Such was the noise that…).
+rule|es|Énfasis formal moviendo una palabra al inicio e invirtiendo: So + adjetivo + be + sujeto + that… (So strong was the wind that…). Such + be + sustantivo + that… (Such was the noise that…).
+rule|fr|Insistance soutenue : un mot en tête puis inversion. So + adjectif + be + sujet + that… (So strong was the wind that…). Such + be + nom + that… (Such was the noise that…).
+rule|de|Formale Betonung: ein Wort nach vorn, dann Inversion. So + Adjektiv + be + Subjekt + that… (So strong was the wind that…). Such + be + Nomen + that… (Such was the noise that…).
+rule|pt|Ênfase formal: uma palavra vai para o início e há inversão. So + adjetivo + be + sujeito + that… (So strong was the wind that…). Such + be + substantivo + that… (Such was the noise that…).
 ex|fill|[So] cold was the night that the lake froze.|so/such
 ex|fill|[Such] was her talent that the king hired her.|so/such
 ex|choose|So loud [was the music] that we left.|the music was,was music
@@ -88,9 +128,17 @@ ex|write|so great was|So great was the noise that nobody could sleep.
 @ en-noun-phrases
 name|en|Long noun phrases
 name|id|Frasa benda panjang
+name|es|Grupos nominales largos
+name|fr|Les groupes nominaux longs
+name|de|Lange Nominalgruppen
+name|pt|Grupos nominais longos
 story|[A recently published report on rural education] shows [a steady decline in the number of village schools].
 rule|en|Academic English packs ideas into nouns: words before the noun (a recent government report) and phrases after it (on rural education, published last year). The main noun carries the verb: The number of schools has fallen.
 rule|id|Bahasa Inggris akademik memadatkan gagasan dalam kata benda: kata di depan (a recent government report) dan frasa di belakang (on rural education, published last year). Kata benda utama menentukan kata kerja: The number of schools has fallen.
+rule|es|El inglés académico mete ideas en sustantivos: palabras antes (a recent government report) y frases después (on rural education, published last year). El sustantivo principal concuerda con el verbo: The number of schools has fallen.
+rule|fr|L’anglais universitaire concentre les idées dans le nom : mots avant (a recent government report), groupes après (on rural education, published last year). Le nom principal commande le verbe : The number of schools has fallen.
+rule|de|Akademisches Englisch packt Ideen in Nomen: Wörter davor (a recent government report), Gruppen danach (on rural education, published last year). Das Hauptnomen bestimmt das Verb: The number of schools has fallen.
+rule|pt|O inglês acadêmico concentra ideias em substantivos: palavras antes (a recent government report) e frases depois (on rural education, published last year). O substantivo principal rege o verbo: The number of schools has fallen.
 ex|fill|The number of students [has] risen.|have/has
 ex|fill|A list of the rules [is] on the door.|is/are
 ex|choose|The effects of the new law [are] not yet clear.|is,has
@@ -105,9 +153,17 @@ ex|write|the number of|The number of cars in my city has doubled.
 @ en-conditionals-no-if
 name|en|Conditionals without if
 name|id|Pengandaian tanpa if
+name|es|Condicionales sin if
+name|fr|Conditionnels sans if
+name|de|Bedingungssätze ohne if
+name|pt|Condicionais sem if
 story|[Had] the duke [known] of the plot, he would have stopped it. [Should] you [need] help, ring the bell. [Were] it not for the walls, the town would fall.
 rule|en|Formal style drops if and inverts: Had I known… (= If I had known), Should you need… (= If you need), Were I/he to… (= If I/he were to), Were it not for… (= If it weren't for).
 rule|id|Gaya resmi menghapus if dan membalik urutan: Had I known… (= If I had known), Should you need… (= If you need), Were I/he to… (= If I/he were to), Were it not for… (= If it weren't for).
+rule|es|El estilo formal quita if e invierte: Had I known… (= If I had known), Should you need… (= If you need), Were I/he to… (= If I/he were to), Were it not for… (= If it weren't for).
+rule|fr|Le style soutenu supprime if et inverse : Had I known… (= If I had known), Should you need… (= If you need), Were I/he to… (= If I/he were to), Were it not for… (= If it weren’t for).
+rule|de|Gehobener Stil lässt if weg und invertiert: Had I known… (= If I had known), Should you need… (= If you need), Were I/he to… (= If I/he were to), Were it not for… (= If it weren't for).
+rule|pt|O estilo formal tira o if e inverte: Had I known… (= If I had known), Should you need… (= If you need), Were I/he to… (= If I/he were to), Were it not for… (= If it weren't for).
 ex|fill|[Had] we left earlier, we would have caught the boat.|had/if
 ex|fill|[Should] you have any questions, please ask.|should/if
 ex|choose|[Were] it not for her help, we would have failed.|Was,Had
@@ -122,9 +178,17 @@ ex|write|should you|Should you change your mind, let me know.
 @ en-reporting-verbs
 name|en|Reporting verbs and their patterns
 name|id|Kata kerja pelapor dan polanya
+name|es|Verbos de habla y sus estructuras
+name|fr|Les verbes introducteurs et leurs constructions
+name|de|Redeverben und ihre Muster
+name|pt|Verbos de relato e suas estruturas
 story|The minister [claimed] that taxes had fallen. Critics [accused] him [of] hiding the truth, and he finally [admitted] [making] a mistake.
 rule|en|Reporting verbs have patterns: claim/argue/state that…; advise/warn/urge someone to…; admit/deny/suggest -ing; accuse someone of -ing; apologise for -ing.
 rule|id|Kata kerja pelapor punya pola: claim/argue/state that…; advise/warn/urge someone to…; admit/deny/suggest -ing; accuse someone of -ing; apologise for -ing.
+rule|es|Los verbos de habla tienen estructuras: claim/argue/state that…; advise/warn/urge someone to…; admit/deny/suggest -ing; accuse someone of -ing; apologise for -ing.
+rule|fr|Les verbes introducteurs ont leurs constructions : claim/argue/state that… ; advise/warn/urge someone to… ; admit/deny/suggest -ing ; accuse someone of -ing ; apologise for -ing.
+rule|de|Redeverben haben feste Muster: claim/argue/state that…; advise/warn/urge someone to…; admit/deny/suggest -ing; accuse someone of -ing; apologise for -ing.
+rule|pt|Verbos de relato têm estruturas: claim/argue/state that…; advise/warn/urge someone to…; admit/deny/suggest -ing; accuse someone of -ing; apologise for -ing.
 ex|fill|He denied [stealing] the money.|steal
 ex|fill|She advised me [to] see a doctor.|to/for
 ex|choose|The author argues [that] cities need more parks.|to,for

@@ -3,10 +3,18 @@
 @ en-past-regular
 name|en|Past simple: regular verbs
 name|id|Past simple: kata kerja beraturan
+name|es|Pasado simple: verbos regulares
+name|fr|Le prétérit : verbes réguliers
+name|de|Past simple: regelmäßige Verben
+name|pt|Passado simples: verbos regulares
 story|Last winter the farmers [stayed] at home. They [mended] their tools and [watched] the snow fall on the fields.
 link|past
 rule|en|For a finished time in the past, add -ed: walk–walked, live–lived, stop–stopped, carry–carried. Questions and negatives: did + base verb (Did you walk? I didn't walk).
 rule|id|Untuk waktu lampau yang sudah selesai, tambahkan -ed: walk–walked, live–lived, stop–stopped, carry–carried. Tanya dan ingkar: did + kata dasar (Did you walk? I didn't walk).
+rule|es|Para un tiempo pasado terminado, añade -ed: walk–walked, live–lived, stop–stopped, carry–carried. Preguntas y negaciones: did + verbo base (Did you walk? I didn't walk).
+rule|fr|Pour un moment passé et fini, ajoute -ed : walk–walked, live–lived, stop–stopped, carry–carried. Questions et négations : did + base verbale (Did you walk? I didn’t walk).
+rule|de|Für eine abgeschlossene Vergangenheit -ed anhängen: walk–walked, live–lived, stop–stopped, carry–carried. Fragen und Verneinung: did + Grundform (Did you walk? I didn't walk).
+rule|pt|Para um tempo passado terminado, acrescente -ed: walk–walked, live–lived, stop–stopped, carry–carried. Perguntas e negações: did + verbo base (Did you walk? I didn't walk).
 ex|fill|Yesterday we [cleaned] the stable.|clean
 ex|fill|The guard [stopped] the cart at the gate.|stop
 ex|fill|She [studied] the old map all night.|study
@@ -22,10 +30,18 @@ ex|pair|We visited our aunt on Sunday.|We visit our aunt last Sunday.
 @ en-past-irregular
 name|en|Past simple: irregular verbs
 name|id|Past simple: kata kerja tak beraturan
+name|es|Pasado simple: verbos irregulares
+name|fr|Le prétérit : verbes irréguliers
+name|de|Past simple: unregelmäßige Verben
+name|pt|Passado simples: verbos irregulares
 story|The messenger [rode] all night, [came] to the castle at dawn and [gave] the letter to the queen.
 link|past
 rule|en|Many common verbs have their own past form: go–went, see–saw, take–took, buy–bought, eat–ate. Learn them as pairs. After did, use the base form again: Did she go?
 rule|id|Banyak kata kerja umum punya bentuk lampau sendiri: go–went, see–saw, take–took, buy–bought, eat–ate. Hafalkan berpasangan. Setelah did, pakai bentuk dasar lagi: Did she go?
+rule|es|Muchos verbos comunes tienen su propio pasado: go–went, see–saw, take–took, buy–bought, eat–ate. Apréndelos en parejas. Tras did vuelve la forma base: Did she go?
+rule|fr|Beaucoup de verbes courants ont leur propre passé : go–went, see–saw, take–took, buy–bought, eat–ate. Apprends-les par paires. Après did, la base revient : Did she go?
+rule|de|Viele häufige Verben haben eine eigene Vergangenheit: go–went, see–saw, take–took, buy–bought, eat–ate. Lerne sie als Paare. Nach did wieder die Grundform: Did she go?
+rule|pt|Muitos verbos comuns têm passado próprio: go–went, see–saw, take–took, buy–bought, eat–ate. Aprenda em pares. Depois de did, volta a forma base: Did she go?
 ex|fill|I [saw] a wolf near the bridge.|see
 ex|fill|The children [ate] all the plums.|eat
 ex|fill|My father [bought] a new plough.|buy
@@ -41,10 +57,18 @@ ex|listen|He [lost] his ring in the snow.
 @ en-present-continuous
 name|en|Present continuous
 name|id|Present continuous
+name|es|Presente continuo
+name|fr|Le présent continu
+name|de|Present continuous
+name|pt|Presente contínuo
 story|Look! The smith [is shaping] a sword, and his apprentices [are watching] every blow.
 link|ing
 rule|en|For something happening now or around now: am/is/are + verb-ing. She is reading. They aren't working today. Spelling: make–making, run–running, lie–lying.
 rule|id|Untuk sesuatu yang sedang terjadi sekarang: am/is/are + kata kerja-ing. She is reading. They aren't working today. Ejaan: make–making, run–running, lie–lying.
+rule|es|Para algo que pasa ahora o en estos días: am/is/are + verbo-ing. She is reading. They aren't working today. Ortografía: make–making, run–running, lie–lying.
+rule|fr|Pour ce qui se passe maintenant ou en ce moment : am/is/are + verbe-ing. She is reading. They aren’t working today. Orthographe : make–making, run–running, lie–lying.
+rule|de|Für etwas, das gerade geschieht: am/is/are + Verb-ing. She is reading. They aren't working today. Schreibung: make–making, run–running, lie–lying.
+rule|pt|Para algo que acontece agora ou nestes dias: am/is/are + verbo-ing. She is reading. They aren't working today. Grafia: make–making, run–running, lie–lying.
 ex|fill|Quiet, the baby [is sleeping].|sleep
 ex|fill|We [are waiting] for the ferry.|wait
 ex|choose|Why [are] you laughing?|is,do
@@ -60,9 +84,17 @@ ex|pair|He is writing a letter now.|He writing a letter now.
 @ en-going-to
 name|en|Going to: plans and signs
 name|id|Going to: rencana dan tanda
+name|es|Going to: planes y señales
+name|fr|Going to : projets et signes
+name|de|Going to: Pläne und Anzeichen
+name|pt|Going to: planos e sinais
 story|The sky is black, so it [is going to] rain. Tomorrow we [are going to] mend the roof.
 rule|en|Be going to + base verb for a plan already made (I'm going to visit Mara) or something we can see coming (Look at those clouds, it's going to rain).
 rule|id|Be going to + kata dasar untuk rencana yang sudah dibuat (I'm going to visit Mara) atau sesuatu yang tanda-tandanya terlihat (Look at those clouds, it's going to rain).
+rule|es|Be going to + verbo base para un plan ya hecho (I'm going to visit Mara) o algo que se ve venir (Look at those clouds, it's going to rain).
+rule|fr|Be going to + base verbale pour un projet déjà décidé (I’m going to visit Mara) ou ce qu’on voit venir (Look at those clouds, it’s going to rain).
+rule|de|Be going to + Grundform für einen festen Plan (I'm going to visit Mara) oder etwas, das man kommen sieht (Look at those clouds, it's going to rain).
+rule|pt|Be going to + verbo base para um plano já feito (I'm going to visit Mara) ou algo que se vê chegando (Look at those clouds, it's going to rain).
 ex|fill|We [are going to] sell the calf in spring.|be going to
 ex|fill|Watch out, that ladder [is going to] fall!|be going to
 ex|choose|I [am going to] learn to ride this summer.|going to,am go to
@@ -77,11 +109,19 @@ ex|listen|It's [going] to be a long winter.
 @ en-comparatives
 name|en|Comparatives and superlatives
 name|id|Perbandingan: -er dan -est
+name|es|Comparativos y superlativos
+name|fr|Comparatifs et superlatifs
+name|de|Komparativ und Superlativ
+name|pt|Comparativos e superlativos
 story|The east tower is [taller] than the west one, but the keep is [the tallest] of all and [the most beautiful].
 link|comparative
 link|superlative
 rule|en|Short adjectives: -er than, the -est (cold, colder, the coldest; big, bigger). Long ones: more/the most (more useful). Irregular: good–better–best, bad–worse–worst, far–further.
 rule|id|Kata sifat pendek: -er than, the -est (cold, colder, the coldest; big, bigger). Yang panjang: more/the most (more useful). Tak beraturan: good–better–best, bad–worse–worst, far–further.
+rule|es|Adjetivos cortos: -er than, the -est (cold, colder, the coldest; big, bigger). Largos: more/the most (more useful). Irregulares: good–better–best, bad–worse–worst, far–further.
+rule|fr|Adjectifs courts : -er than, the -est (cold, colder, the coldest ; big, bigger). Longs : more/the most (more useful). Irréguliers : good–better–best, bad–worse–worst, far–further.
+rule|de|Kurze Adjektive: -er than, the -est (cold, colder, the coldest; big, bigger). Lange: more/the most (more useful). Unregelmäßig: good–better–best, bad–worse–worst, far–further.
+rule|pt|Adjetivos curtos: -er than, the -est (cold, colder, the coldest; big, bigger). Longos: more/the most (more useful). Irregulares: good–better–best, bad–worse–worst, far–further.
 ex|fill|This road is [shorter] than that one.|short
 ex|fill|Winter is [the coldest] season.|cold
 ex|fill|Her bread is [better] than mine.|good
@@ -96,9 +136,17 @@ ex|pair|She is taller than her brother.|She is more tall than her brother.
 @ en-countable
 name|en|Some, any, much, many
 name|id|Some, any, much, many
+name|es|Some, any, much, many
+name|fr|Some, any, much, many
+name|de|Some, any, much, many
+name|pt|Some, any, much, many
 story|We have [some] flour but not [much] sugar, and there aren't [any] eggs left. How [many] guests are coming?
 rule|en|Countable nouns (eggs) take many and a few; uncountable (milk, bread) take much and a little. Some in positive sentences, any in questions and negatives.
 rule|id|Kata benda yang bisa dihitung (eggs) memakai many dan a few; yang tidak (milk, bread) memakai much dan a little. Some di kalimat positif, any di tanya dan ingkar.
+rule|es|Los contables (eggs) llevan many y a few; los incontables (milk, bread), much y a little. Some en frases afirmativas, any en preguntas y negaciones.
+rule|fr|Les dénombrables (eggs) prennent many et a few ; les indénombrables (milk, bread), much et a little. Some à l’affirmatif, any dans les questions et négations.
+rule|de|Zählbare Nomen (eggs) nehmen many und a few, unzählbare (milk, bread) much und a little. Some in Aussagen, any in Fragen und Verneinungen.
+rule|pt|Contáveis (eggs) levam many e a few; incontáveis (milk, bread), much e a little. Some em frases afirmativas, any em perguntas e negações.
 ex|fill|Is there [any] salt in the jar?|some/any
 ex|fill|I'd like [some] water, please.|some/any
 ex|choose|How [much] money do you have?|many,any
@@ -113,9 +161,17 @@ ex|listen|Did you buy [any] candles?
 @ en-frequency
 name|en|Always, often, never
 name|id|Always, often, never
+name|es|Always, often, never
+name|fr|Always, often, never
+name|de|Always, often, never
+name|pt|Always, often, never
 story|The old monk [always] rises before dawn. He [usually] reads, he [sometimes] walks, and he [never] eats meat.
 rule|en|Adverbs of frequency go before the main verb (She often sings) but after be (He is never late). Order: always, usually, often, sometimes, rarely, never.
 rule|id|Kata keterangan frekuensi diletakkan sebelum kata kerja utama (She often sings) tetapi setelah be (He is never late). Urutan: always, usually, often, sometimes, rarely, never.
+rule|es|Los adverbios de frecuencia van antes del verbo principal (She often sings) pero después de be (He is never late). Orden: always, usually, often, sometimes, rarely, never.
+rule|fr|Les adverbes de fréquence se placent avant le verbe principal (She often sings) mais après be (He is never late). Ordre : always, usually, often, sometimes, rarely, never.
+rule|de|Häufigkeitsadverbien stehen vor dem Hauptverb (She often sings), aber nach be (He is never late). Reihe: always, usually, often, sometimes, rarely, never.
+rule|pt|Advérbios de frequência vêm antes do verbo principal (She often sings), mas depois de be (He is never late). Ordem: always, usually, often, sometimes, rarely, never.
 ex|build|My brother never drinks wine.
 ex|build|The market is always busy on Saturdays.
 ex|build|We sometimes go fishing in the morning.
@@ -130,9 +186,17 @@ ex|match|100%=always;0%=never;about half=sometimes;nearly always=usually
 @ en-must-have-to
 name|en|Must, have to, mustn't
 name|id|Must, have to, mustn't
+name|es|Must, have to, mustn't
+name|fr|Must, have to, mustn’t
+name|de|Must, have to, mustn't
+name|pt|Must, have to, mustn't
 story|Every soldier [has to] guard the wall at night. You [mustn't] sleep on duty, and you [must] report anything strange.
 rule|en|Must and have to + base verb for what is necessary. Mustn't = it is forbidden. Don't have to = it is not necessary. Past: had to.
 rule|id|Must dan have to + kata dasar untuk keharusan. Mustn't = dilarang. Don't have to = tidak perlu. Lampau: had to.
+rule|es|Must y have to + verbo base para lo necesario. Mustn't = está prohibido. Don't have to = no es necesario. Pasado: had to.
+rule|fr|Must et have to + base verbale pour ce qui est nécessaire. Mustn’t = c’est interdit. Don’t have to = ce n’est pas nécessaire. Passé : had to.
+rule|de|Must und have to + Grundform für Notwendiges. Mustn't = verboten. Don't have to = nicht nötig. Vergangenheit: had to.
+rule|pt|Must e have to + verbo base para o que é necessário. Mustn't = é proibido. Don't have to = não é necessário. Passado: had to.
 ex|fill|You [mustn't] touch the king's sword.|must (not)
 ex|fill|Yesterday we [had to] walk home in the rain.|have to
 ex|choose|She [has to] feed the hens every day.|have to,must to

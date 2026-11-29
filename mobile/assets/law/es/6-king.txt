@@ -3,9 +3,17 @@
 @ es-ser-estar-matices
 name|en|Ser and estar change the meaning
 name|id|Ser dan estar mengubah makna
+name|es|Ser y estar cambian el sentido
+name|fr|Ser et estar changent le sens
+name|de|Ser und estar ändern die Bedeutung
+name|pt|Ser e estar mudam o sentido
 story|El rey [es] listo, pero hoy no [está] listo para la audiencia. El vino [es] bueno; la sopa, en cambio, [está] buenísima. Su bufón [es] aburrido y el rey [está] aburrido.
 rule|en|Some adjectives mean one thing with ser and another with estar: ser listo (clever) / estar listo (ready), ser aburrido (boring) / estar aburrido (bored), ser rico (wealthy) / estar rico (tasty), ser malo (bad) / estar malo (ill).
 rule|id|Sebagian kata sifat bermakna lain dengan ser dan dengan estar: ser listo (cerdas) / estar listo (siap), ser aburrido (membosankan) / estar aburrido (bosan), ser rico (kaya) / estar rico (lezat), ser malo (jahat) / estar malo (sakit).
+rule|es|Algunos adjetivos significan una cosa con ser y otra con estar: ser listo (inteligente) / estar listo (preparado), ser aburrido / estar aburrido, ser rico (con dinero) / estar rico (sabroso), ser malo (cruel) / estar malo (enfermo).
+rule|fr|Certains adjectifs changent de sens avec ser ou estar : ser listo (intelligent) / estar listo (prêt), ser aburrido (ennuyeux) / estar aburrido (s’ennuyer), ser rico (riche) / estar rico (délicieux), ser malo (méchant) / estar malo (malade).
+rule|de|Manche Adjektive bedeuten mit ser etwas anderes als mit estar: ser listo (klug) / estar listo (fertig), ser aburrido (langweilig) / estar aburrido (gelangweilt), ser rico (reich) / estar rico (lecker), ser malo (böse) / estar malo (krank).
+rule|pt|Alguns adjetivos mudam com ser ou estar: ser listo (inteligente) / estar listo (pronto), ser aburrido (chato) / estar aburrido (entediado), ser rico (rico) / estar rico (gostoso), ser malo (mau) / estar malo (doente).
 ex|fill|¡Qué rica [está] esta paella!|ser/estar
 ex|fill|Mi tío [es] muy rico: tiene tres casas.|ser/estar
 ex|choose|No voy al trabajo porque [estoy] malo.|soy,estaré
@@ -21,9 +29,17 @@ ex|listen|El café ya [está] frío.
 @ es-futuro-probabilidad
 name|en|Future and conditional for guesses
 name|id|Futuro dan kondisional untuk dugaan
+name|es|Futuro y condicional para suponer
+name|fr|Futur et conditionnel pour supposer
+name|de|Futur und Konditional für Vermutungen
+name|pt|Futuro e condicional para supor
 story|— ¿Dónde [estará] el rey? — [Estará] en la capilla. — ¿Y anoche? — [Serían] las doce cuando salió; [habrá ido] a ver a la reina.
 rule|en|The future can guess about the present: estará en casa (he is probably at home). The future perfect guesses about a recent past: habrá salido. The conditional guesses about the past: serían las diez (it was probably ten).
 rule|id|Futuro bisa menduga hal kini: estará en casa (mungkin dia di rumah). Futuro perfecto menduga hal yang baru lewat: habrá salido. Kondisional menduga hal lampau: serían las diez (mungkin pukul sepuluh).
+rule|es|El futuro supone sobre el presente: estará en casa (seguramente está en casa). El futuro perfecto, sobre un pasado reciente: habrá salido. El condicional, sobre el pasado: serían las diez (seguramente eran las diez).
+rule|fr|Le futur suppose au présent : estará en casa (il doit être chez lui). Le futur antérieur, sur un passé récent : habrá salido. Le conditionnel, sur le passé : serían las diez (il devait être dix heures).
+rule|de|Das Futur vermutet über die Gegenwart: estará en casa (er ist wohl zu Hause). Futur II über die nahe Vergangenheit: habrá salido. Das Konditional über die Vergangenheit: serían las diez (es war wohl zehn).
+rule|pt|O futuro supõe sobre o presente: estará en casa (deve estar em casa). O futuro perfeito, sobre um passado recente: habrá salido. O condicional, sobre o passado: serían las diez (deviam ser dez horas).
 ex|fill|No contesta. [Estará] durmiendo.|estar
 ex|fill|Cuando llegó, [serían] las nueve.|ser
 ex|choose|Tiene mala cara; [habrá dormido] poco.|dormirá,duerme
@@ -39,9 +55,17 @@ ex|listen|Ya [habrán] llegado a Roma.
 @ es-preposiciones-regidas
 name|en|Verbs that carry their preposition
 name|id|Kata kerja yang membawa preposisinya
+name|es|Verbos con preposición propia
+name|fr|Les verbes et leur préposition
+name|de|Verben mit fester Präposition
+name|pt|Verbos com preposição própria
 story|El rey [piensa en] su hija, [sueña con] la paz y [depende de] sus consejeros. Se [enamoró de] una pastora y nunca se [atrevió a] decirlo.
 rule|en|Many verbs bring a fixed preposition that must stay: pensar en, soñar con, depender de, enamorarse de, atreverse a, acordarse de, contar con, consistir en, insistir en. Before que it stays too: me acuerdo de que.
 rule|id|Banyak kata kerja membawa preposisi tetap yang harus ada: pensar en, soñar con, depender de, enamorarse de, atreverse a, acordarse de, contar con, consistir en, insistir en. Sebelum que juga tetap: me acuerdo de que.
+rule|es|Muchos verbos traen una preposición fija que debe quedarse: pensar en, soñar con, depender de, enamorarse de, atreverse a, acordarse de, contar con, consistir en, insistir en. Ante que también: me acuerdo de que.
+rule|fr|Beaucoup de verbes ont une préposition fixe qui doit rester : pensar en, soñar con, depender de, enamorarse de, atreverse a, acordarse de, contar con, consistir en, insistir en. Devant que aussi : me acuerdo de que.
+rule|de|Viele Verben haben eine feste Präposition, die bleiben muss: pensar en, soñar con, depender de, enamorarse de, atreverse a, acordarse de, contar con, consistir en, insistir en. Auch vor que: me acuerdo de que.
+rule|pt|Muitos verbos trazem uma preposição fixa que precisa ficar: pensar en, soñar con, depender de, enamorarse de, atreverse a, acordarse de, contar con, consistir en, insistir en. Antes de que também: me acuerdo de que.
 ex|fill|Siempre sueño [con] volar.|con/de
 ex|fill|¿Te acuerdas [de] aquel verano?|de/en
 ex|choose|Puedes contar [con] nosotros.|en,de
@@ -57,9 +81,17 @@ ex|listen|Pienso [en] ti cada día.
 @ es-concordancia
 name|en|Agreement in tricky cases
 name|id|Kesesuaian dalam kasus sulit
+name|es|Concordancia en casos difíciles
+name|fr|L’accord dans les cas délicats
+name|de|Übereinstimmung in schwierigen Fällen
+name|pt|Concordância em casos difíceis
 story|La mayoría de los nobles [apoya] al rey. [Fuimos] nosotros quienes lo [coronamos]. Ni el duque ni el conde [vinieron], y [hubo] muchos murmullos.
 rule|en|Haber of existence stays singular: hubo fiestas, había dos hombres. La mayoría de + plural: singular in careful writing. Ni... ni and two subjects take a plural. Fui yo quien lo dijo: the verb after quien may agree with yo.
 rule|id|Haber yang berarti ada tetap tunggal: hubo fiestas, había dos hombres. La mayoría de + jamak: tunggal dalam tulisan cermat. Ni... ni dan dua subjek memakai jamak. Fui yo quien lo dijo: kata kerja setelah quien boleh ikut yo.
+rule|es|Haber de existencia va en singular: hubo fiestas, había dos hombres. La mayoría de + plural: singular en escritura cuidada. Ni... ni y dos sujetos llevan plural. Fui yo quien lo dijo: tras quien el verbo puede concordar con yo.
+rule|fr|Haber d’existence reste au singulier : hubo fiestas, había dos hombres. La mayoría de + pluriel : singulier à l’écrit soigné. Ni... ni, deux sujets : pluriel. Fui yo quien lo dijo : après quien, le verbe peut suivre yo.
+rule|de|Haber im Sinn von es gibt bleibt Singular: hubo fiestas, había dos hombres. La mayoría de + Plural: sorgfältig geschrieben Singular. Ni... ni und zwei Subjekte: Plural. Fui yo quien lo dijo: nach quien darf das Verb zu yo passen.
+rule|pt|Haber de existência fica no singular: hubo fiestas, había dos hombres. La mayoría de + plural: singular na escrita cuidada. Ni... ni e dois sujeitos: plural. Fui yo quien lo dijo: depois de quien o verbo pode concordar com yo.
 ex|fill|Ayer [hubo] tres accidentes en la autopista.|haber
 ex|fill|Ni mi padre ni mi madre [saben] nadar.|saber
 ex|choose|En la sala [había] muchas personas.|habían,hubieron
@@ -75,9 +107,17 @@ ex|listen|[Habrá] fuegos artificiales esta noche.
 @ es-cuanto-mas
 name|en|Cuanto más..., más...
 name|id|Cuanto más..., más...
+name|es|Cuanto más..., más...
+name|fr|Cuanto más..., más...
+name|de|Cuanto más..., más...
+name|pt|Cuanto más..., más...
 story|[Cuanto más] oro tiene el rey, [más] miedo tiene de perderlo. [Cuanto menos] duerme, peor gobierna. [Cuantas más] preguntas hace, menos respuestas recibe.
 rule|en|Cuanto más/menos..., más/menos... shows two things growing together. Cuanto agrees with a noun: cuanta más agua, cuantos más días, cuantas más horas. With a verb or adjective it stays cuanto. With bueno/malo: mejor, peor.
 rule|id|Cuanto más/menos..., más/menos... menunjukkan dua hal tumbuh bersama. Cuanto menyesuaikan kata benda: cuanta más agua, cuantos más días, cuantas más horas. Dengan kata kerja atau sifat tetap cuanto. Dengan bueno/malo: mejor, peor.
+rule|es|Cuanto más/menos..., más/menos... muestra dos cosas que crecen juntas. Cuanto concuerda con el sustantivo: cuanta más agua, cuantos más días, cuantas más horas. Con verbo o adjetivo queda cuanto. Con bueno/malo: mejor, peor.
+rule|fr|Cuanto más/menos..., más/menos... montre deux choses qui varient ensemble. Cuanto s’accorde avec le nom : cuanta más agua, cuantos más días, cuantas más horas. Avec un verbe ou un adjectif : cuanto. Bueno/malo : mejor, peor.
+rule|de|Cuanto más/menos..., más/menos... zeigt zwei Dinge, die zusammen wachsen. Cuanto richtet sich nach dem Nomen: cuanta más agua, cuantos más días, cuantas más horas. Mit Verb oder Adjektiv bleibt cuanto. Bueno/malo: mejor, peor.
+rule|pt|Cuanto más/menos..., más/menos... mostra duas coisas que crescem juntas. Cuanto concorda com o substantivo: cuanta más agua, cuantos más días, cuantas más horas. Com verbo ou adjetivo fica cuanto. Com bueno/malo: mejor, peor.
 ex|fill|Cuanto más estudias, [más] aprendes.|más/menos
 ex|fill|[Cuantas] más horas trabajo, más cansada estoy.|cuanto
 ex|choose|Cuanto antes salgamos, [mejor].|más mejor,más bien
@@ -92,9 +132,17 @@ ex|listen|[Cuanto] más lo miro, más me gusta.
 @ es-registro
 name|en|Register: tú, usted, vosotros, ustedes
 name|id|Ragam: tú, usted, vosotros, ustedes
+name|es|Registro: tú, usted, vosotros, ustedes
+name|fr|Le registre : tú, usted, vosotros, ustedes
+name|de|Register: tú, usted, vosotros, ustedes
+name|pt|Registro: tú, usted, vosotros, ustedes
 story|— Majestad, ¿[desea] usted algo? — dijo el paje. El rey contestó a sus hijos: «[Venid] aquí, niños». En América el paje habría dicho a los niños: «[Vengan] ustedes».
 rule|en|Usted and ustedes take the él and ellos verb forms (usted tiene, ustedes tienen) and the pronouns su, le, se. Spain uses vosotros for a group of friends; Latin America uses ustedes for every group. Strangers get usted.
 rule|id|Usted dan ustedes memakai bentuk kata kerja él dan ellos (usted tiene, ustedes tienen) serta pronomina su, le, se. Spanyol memakai vosotros untuk kelompok teman; Amerika Latin memakai ustedes untuk semua kelompok. Kepada orang asing dalam tulisan, tetap usted.
+rule|es|Usted y ustedes llevan las formas de él y ellos (usted tiene, ustedes tienen) y los pronombres su, le, se. España usa vosotros para un grupo de amigos; América usa ustedes para todo grupo. Con desconocidos, usted.
+rule|fr|Usted et ustedes prennent les formes de él et ellos (usted tiene, ustedes tienen) et les pronoms su, le, se. L’Espagne dit vosotros entre amis ; l’Amérique latine dit ustedes pour tout groupe. Aux inconnus : usted.
+rule|de|Usted und ustedes nehmen die Formen von él und ellos (usted tiene, ustedes tienen) und su, le, se. Spanien sagt vosotros zu Freunden; Lateinamerika ustedes zu jeder Gruppe. Fremde: usted.
+rule|pt|Usted e ustedes usam as formas de él e ellos (usted tiene, ustedes tienen) e os pronomes su, le, se. A Espanha usa vosotros entre amigos; a América Latina usa ustedes para todo grupo. Com estranhos, usted.
 ex|fill|Señor, ¿[quiere] usted un café?|querer
 ex|fill|Chicos, ¿qué [queréis] cenar?|querer
 ex|choose|Señora, ¿es esta [su] maleta?|tu,vuestra

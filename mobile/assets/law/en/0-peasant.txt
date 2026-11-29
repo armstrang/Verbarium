@@ -3,9 +3,17 @@
 @ en-be
 name|en|To be: am, is, are
 name|id|To be: am, is, are
+name|es|To be: am, is, are
+name|fr|To be : am, is, are
+name|de|To be: am, is, are
+name|pt|To be: am, is, are
 story|The village [is] small. I [am] the miller's helper, and my sisters [are] at the well.
 rule|en|I am, you are, he/she/it is, we/they are. Short forms: I'm, you're, she's, they're. Not: am not / isn't / aren't.
 rule|id|I am, you are, he/she/it is, we/they are. Bentuk pendek: I'm, you're, she's, they're. Bentuk tidak: am not / isn't / aren't.
+rule|es|I am, you are, he/she/it is, we/they are. Formas cortas: I'm, you're, she's, they're. Negación: am not / isn't / aren't.
+rule|fr|I am, you are, he/she/it is, we/they are. Formes courtes : I’m, you’re, she’s, they’re. Négation : am not / isn’t / aren’t.
+rule|de|I am, you are, he/she/it is, we/they are. Kurzformen: I'm, you're, she's, they're. Verneinung: am not / isn't / aren't.
+rule|pt|I am, you are, he/she/it is, we/they are. Formas curtas: I'm, you're, she's, they're. Negação: am not / isn't / aren't.
 ex|fill|The bread [is] warm.|be
 ex|fill|We [are] at the market today.|be
 ex|choose|I [am] tired after the harvest.|is,are
@@ -21,10 +29,18 @@ ex|listen|It [is] a cold night.
 @ en-present-simple
 name|en|Present simple
 name|id|Present simple
+name|es|Presente simple
+name|fr|Le présent simple
+name|de|Present simple
+name|pt|Presente simples
 story|Every morning the baker [opens] her shop. Her sons [carry] the flour, and the whole street [smells] of bread.
 rule|en|For habits and facts: I/you/we/they work, he/she/it works (+s). Questions and negatives use do/does: Does she work? He doesn't work.
 link|third
 rule|id|Untuk kebiasaan dan fakta: I/you/we/they work, he/she/it works (+s). Tanya dan ingkar memakai do/does: Does she work? He doesn't work.
+rule|es|Para hábitos y hechos: I/you/we/they work, he/she/it works (+s). Preguntas y negaciones con do/does: Does she work? He doesn't work.
+rule|fr|Pour les habitudes et les faits : I/you/we/they work, he/she/it works (+s). Questions et négations avec do/does : Does she work? He doesn’t work.
+rule|de|Für Gewohnheiten und Tatsachen: I/you/we/they work, he/she/it works (+s). Fragen und Verneinung mit do/does: Does she work? He doesn't work.
+rule|pt|Para hábitos e fatos: I/you/we/they work, he/she/it works (+s). Perguntas e negações com do/does: Does she work? He doesn't work.
 ex|fill|My father [works] in the mill.|work
 ex|fill|The children [play] by the river after lunch.|play
 ex|choose|She [goes] to the market on Fridays.|go,going
@@ -40,9 +56,17 @@ ex|listen|The river [runs] past the old tower.
 @ en-there-is
 name|en|There is, there are
 name|id|There is, there are
+name|es|There is, there are
+name|fr|There is, there are
+name|de|There is, there are
+name|pt|There is, there are
 story|In the square [there is] a fountain, and around it [there are] four benches.
 rule|en|Say that something exists: there is + one thing, there are + more than one. Questions: Is there…? Are there…?
 rule|id|Untuk menyatakan sesuatu ada: there is + satu benda, there are + lebih dari satu. Tanya: Is there…? Are there…?
+rule|es|Para decir que algo existe: there is + una cosa, there are + más de una. Preguntas: Is there…? Are there…?
+rule|fr|Pour dire qu’une chose existe : there is + une chose, there are + plusieurs. Questions : Is there… ? Are there… ?
+rule|de|Sagt, dass etwas da ist: there is + eine Sache, there are + mehrere. Fragen: Is there…? Are there…?
+rule|pt|Para dizer que algo existe: there is + uma coisa, there are + mais de uma. Perguntas: Is there…? Are there…?
 ex|fill|There [is] a cat on the roof.|be
 ex|fill|There [are] two bridges over the river.|be
 ex|choose|There [are] many stars tonight.|is,am
@@ -57,9 +81,17 @@ ex|pair|There is a tree near the house.|There are a tree near the house.
 @ en-articles
 name|en|A, an, the
 name|id|A, an, the
+name|es|A, an, the
+name|fr|A, an, the
+name|de|A, an, the
+name|pt|A, an, the
 story|I saw [a] fox and [an] owl in the forest. [The] fox ran away, but [the] owl stayed.
 rule|en|A or an for one thing not named before (an before a vowel sound: an apple, an hour). The for a thing already known or the only one.
 rule|id|A atau an untuk satu benda yang belum disebut (an sebelum bunyi vokal: an apple, an hour). The untuk benda yang sudah diketahui atau satu-satunya.
+rule|es|A o an para una cosa no nombrada antes (an ante sonido vocálico: an apple, an hour). The para algo ya conocido o único.
+rule|fr|A ou an pour une chose pas encore nommée (an devant un son voyelle : an apple, an hour). The pour une chose déjà connue ou unique.
+rule|de|A oder an für etwas noch nicht Genanntes (an vor einem Vokallaut: an apple, an hour). The für Bekanntes oder Einziges.
+rule|pt|A ou an para uma coisa não mencionada antes (an antes de som de vogal: an apple, an hour). The para algo já conhecido ou único.
 ex|fill|She has [an] orange in her bag.|a/an
 ex|fill|Please close [the] door behind you.|a/an/the
 ex|choose|He is [an] honest man.|a,the
@@ -74,10 +106,18 @@ ex|listen|There is [an] old castle on the hill.
 @ en-plurals
 name|en|Plurals
 name|id|Bentuk jamak
+name|es|Plurales
+name|fr|Les pluriels
+name|de|Plural
+name|pt|Plurais
 story|The farmer has three [sheep], two [geese] and many [chickens].
 rule|en|Most nouns add -s (cats). After s, x, ch, sh add -es (boxes). Consonant + y becomes -ies (cities). Some change: man–men, child–children, foot–feet.
 link|plural
 rule|id|Kebanyakan kata benda + -s (cats). Setelah s, x, ch, sh + -es (boxes). Konsonan + y menjadi -ies (cities). Ada yang berubah: man–men, child–children, foot–feet.
+rule|es|La mayoría añade -s (cats). Tras s, x, ch, sh se añade -es (boxes). Consonante + y pasa a -ies (cities). Algunos cambian: man–men, child–children, foot–feet.
+rule|fr|La plupart ajoutent -s (cats). Après s, x, ch, sh : -es (boxes). Consonne + y devient -ies (cities). Certains changent : man–men, child–children, foot–feet.
+rule|de|Meist kommt -s dazu (cats). Nach s, x, ch, sh: -es (boxes). Konsonant + y wird -ies (cities). Manche ändern sich: man–men, child–children, foot–feet.
+rule|pt|A maioria ganha -s (cats). Depois de s, x, ch, sh: -es (boxes). Consoante + y vira -ies (cities). Alguns mudam: man–men, child–children, foot–feet.
 ex|fill|The [boxes] are in the cellar.|box
 ex|fill|Two [women] are singing at the well.|woman
 ex|fill|My [feet] are cold.|foot
@@ -93,9 +133,17 @@ ex|listen|The [men] are building a wall.
 @ en-this-that
 name|en|This, that, these, those
 name|id|This, that, these, those
+name|es|This, that, these, those
+name|fr|This, that, these, those
+name|de|This, that, these, those
+name|pt|This, that, these, those
 story|[This] cup is mine, [that] cup over there is yours, and [these] spoons are new.
 rule|en|This (one) and these (more) for things near you. That (one) and those (more) for things far from you.
 rule|id|This (satu) dan these (banyak) untuk benda yang dekat. That (satu) dan those (banyak) untuk benda yang jauh.
+rule|es|This (uno) y these (varios) para lo que está cerca. That (uno) y those (varios) para lo que está lejos.
+rule|fr|This (un) et these (plusieurs) pour ce qui est proche. That (un) et those (plusieurs) pour ce qui est loin.
+rule|de|This (eins) und these (mehrere) für Nahes. That (eins) und those (mehrere) für Fernes.
+rule|pt|This (um) e these (vários) para o que está perto. That (um) e those (vários) para o que está longe.
 ex|fill|[These] apples here are sweet.|this/these
 ex|fill|Look at [those] birds on the far tower.|that/those
 ex|choose|Is [this] your hat, in my hand?|these,those
@@ -110,9 +158,17 @@ ex|listen|Who lives in [that] cottage?
 @ en-can
 name|en|Can, can't
 name|id|Can, can't
+name|es|Can, can't
+name|fr|Can, can’t
+name|de|Can, can't
+name|pt|Can, can't
 story|My grandmother [can] read old maps, but she [can't] see the small letters any more.
 rule|en|Can + base verb for ability and asking: I can swim. Can you help me? Never add -s or to: she can ride, not she cans to ride.
 rule|id|Can + kata kerja dasar untuk kemampuan dan meminta: I can swim. Can you help me? Tanpa -s atau to: she can ride, bukan she cans to ride.
+rule|es|Can + verbo base para capacidad y peticiones: I can swim. Can you help me? Nunca -s ni to: she can ride, no she cans to ride.
+rule|fr|Can + verbe de base pour la capacité et les demandes : I can swim. Can you help me? Jamais de -s ni de to : she can ride.
+rule|de|Can + Grundform für Können und Bitten: I can swim. Can you help me? Nie -s oder to: she can ride, nicht she cans to ride.
+rule|pt|Can + verbo base para capacidade e pedidos: I can swim. Can you help me? Nunca -s nem to: she can ride, não she cans to ride.
 ex|fill|Birds [can] fly.|can
 ex|fill|I [can't] find my knife.|can (not)
 ex|choose|She can [ride] a horse.|rides,to ride
@@ -128,9 +184,17 @@ ex|listen|They [can] come tomorrow.
 @ en-possessives
 name|en|My, your, his, her…
 name|id|My, your, his, her…
+name|es|My, your, his, her…
+name|fr|My, your, his, her…
+name|de|My, your, his, her…
+name|pt|My, your, his, her…
 story|This is [my] dog, and that is [her] cat. [Their] names are Bran and Willow.
 rule|en|Before a noun: my, your, his, her, its, our, their. 's shows the owner: the king's crown. Its (no apostrophe) belongs to a thing.
 rule|id|Sebelum kata benda: my, your, his, her, its, our, their. 's menunjukkan pemilik: the king's crown. Its (tanpa apostrof) milik benda.
+rule|es|Antes de un sustantivo: my, your, his, her, its, our, their. 's indica el dueño: the king's crown. Its (sin apóstrofo) es de una cosa.
+rule|fr|Devant un nom : my, your, his, her, its, our, their. ’s indique le possesseur : the king’s crown. Its (sans apostrophe) pour une chose.
+rule|de|Vor einem Nomen: my, your, his, her, its, our, their. 's zeigt den Besitzer: the king's crown. Its (ohne Apostroph) gehört einer Sache.
+rule|pt|Antes de um substantivo: my, your, his, her, its, our, their. 's indica o dono: the king's crown. Its (sem apóstrofo) é de uma coisa.
 ex|fill|Tom lost [his] key.|he
 ex|fill|We love [our] village.|we
 ex|choose|The bird hurt [its] wing.|it's,her

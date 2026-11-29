@@ -3,9 +3,17 @@
 @ es-ser-estar
 name|en|Ser and estar
 name|id|Ser dan estar
+name|es|Ser y estar
+name|fr|Ser et estar
+name|de|Ser und estar
+name|pt|Ser e estar
 story|Marta [es] panadera y [es] de Valdoro. Hoy [está] cansada porque [está] en el mercado desde el amanecer.
 rule|en|Ser for what something is: identity, origin, job, character (Soy de Lima, Es alto). Estar for place and passing states (Estoy en casa, Está cansado).
 rule|id|Ser untuk apa sesuatu itu: identitas, asal, pekerjaan, sifat (Soy de Lima, Es alto). Estar untuk tempat dan keadaan sementara (Estoy en casa, Está cansado).
+rule|es|Ser para lo que algo es: identidad, origen, oficio, carácter (Soy de Lima, Es alto). Estar para el lugar y los estados pasajeros (Estoy en casa, Está cansado).
+rule|fr|Ser pour ce qu’est une chose : identité, origine, métier, caractère (Soy de Lima, Es alto). Estar pour le lieu et les états passagers (Estoy en casa, Está cansado).
+rule|de|Ser für das, was etwas ist: Identität, Herkunft, Beruf, Charakter (Soy de Lima, Es alto). Estar für Ort und vorübergehende Zustände (Estoy en casa, Está cansado).
+rule|pt|Ser para o que algo é: identidade, origem, profissão, caráter (Soy de Lima, Es alto). Estar para lugar e estados passageiros (Estoy en casa, Está cansado). Parecido com o português, mas o lugar de pessoas é sempre estar.
 ex|fill|Mi hermano [es] médico.|ser
 ex|fill|Las llaves [están] en la mesa.|estar
 ex|choose|Nosotros [somos] de un pueblo pequeño.|estamos,son
@@ -20,9 +28,17 @@ ex|listen|Ellos [están] en la plaza.
 @ es-genero-numero
 name|en|Gender, number and articles
 name|id|Gender, jumlah, dan artikel
+name|es|Género, número y artículos
+name|fr|Genre, nombre et articles
+name|de|Genus, Zahl und Artikel
+name|pt|Gênero, número e artigos
 story|En [la] plaza hay [un] pozo viejo y [unas] casas blancas. [Los] niños juegan con [el] perro del herrero.
 rule|en|Nouns are masculine or feminine: el libro, la casa (most -o masculine, -a feminine). Plural adds -s or -es: los libros, las ciudades. Articles and adjectives agree: las casas blancas.
 rule|id|Kata benda maskulin atau feminin: el libro, la casa (umumnya -o maskulin, -a feminin). Jamak + -s atau -es: los libros, las ciudades. Artikel dan kata sifat menyesuaikan: las casas blancas.
+rule|es|Los sustantivos son masculinos o femeninos: el libro, la casa (casi todos los -o masculinos, los -a femeninos). El plural añade -s o -es: los libros, las ciudades. Artículos y adjetivos concuerdan: las casas blancas.
+rule|fr|Les noms sont masculins ou féminins : el libro, la casa (presque tous les -o masculins, les -a féminins). Le pluriel ajoute -s ou -es : los libros, las ciudades. Articles et adjectifs s’accordent : las casas blancas.
+rule|de|Nomen sind männlich oder weiblich: el libro, la casa (meist -o männlich, -a weiblich). Plural mit -s oder -es: los libros, las ciudades. Artikel und Adjektive passen sich an: las casas blancas.
+rule|pt|Substantivos são masculinos ou femininos: el libro, la casa (quase todo -o masculino, -a feminino). O plural ganha -s ou -es: los libros, las ciudades. Artigos e adjetivos concordam: las casas blancas.
 ex|fill|[La] ventana está abierta.|el/la
 ex|fill|Compré dos [panes].|pan
 ex|choose|Tengo [unos] amigos en la ciudad.|unas,un
@@ -37,9 +53,17 @@ ex|listen|[Las] puertas del castillo son altas.
 @ es-presente
 name|en|Present tense: regular verbs
 name|id|Kala kini: kata kerja beraturan
+name|es|Presente: verbos regulares
+name|fr|Le présent : verbes réguliers
+name|de|Präsens: regelmäßige Verben
+name|pt|Presente: verbos regulares
 story|Cada mañana el pastor [camina] al monte, [come] pan con queso y [escribe] cartas a su hija.
 rule|en|Remove -ar, -er, -ir and add the endings. -ar: o, as, a, amos, áis, an (hablo). -er: o, es, e, emos, éis, en (como). -ir: o, es, e, imos, ís, en (vivo).
 rule|id|Hilangkan -ar, -er, -ir lalu tambahkan akhiran. -ar: o, as, a, amos, áis, an (hablo). -er: o, es, e, emos, éis, en (como). -ir: o, es, e, imos, ís, en (vivo).
+rule|es|Quita -ar, -er, -ir y añade las terminaciones. -ar: o, as, a, amos, áis, an (hablo). -er: o, es, e, emos, éis, en (como). -ir: o, es, e, imos, ís, en (vivo).
+rule|fr|Enlève -ar, -er, -ir et ajoute les terminaisons. -ar : o, as, a, amos, áis, an (hablo). -er : o, es, e, emos, éis, en (como). -ir : o, es, e, imos, ís, en (vivo).
+rule|de|-ar, -er, -ir weg und Endungen anhängen. -ar: o, as, a, amos, áis, an (hablo). -er: o, es, e, emos, éis, en (como). -ir: o, es, e, imos, ís, en (vivo).
+rule|pt|Tire -ar, -er, -ir e acrescente as terminações. -ar: o, as, a, amos, áis, an (hablo). -er: o, es, e, emos, éis, en (como). -ir: o, es, e, imos, ís, en (vivo).
 ex|fill|Yo [hablo] un poco de inglés.|hablar
 ex|fill|Nosotros [vivimos] cerca del puerto.|vivir
 ex|fill|¿Tú [comes] carne?|comer
@@ -54,9 +78,17 @@ ex|listen|Los soldados [abren] la puerta.
 @ es-hay
 name|en|Hay
 name|id|Hay
+name|es|Hay
+name|fr|Hay
+name|de|Hay
+name|pt|Hay
 story|En el valle [hay] un río y [hay] tres molinos. ¿[Hay] un médico en el pueblo? No, no [hay].
 rule|en|Hay means there is or there are, one form for both: Hay un perro, hay dos perros. Use it with un/una, numbers or no article, not with el/la: Hay agua.
 rule|id|Hay berarti ada, satu bentuk untuk tunggal maupun jamak: Hay un perro, hay dos perros. Dipakai dengan un/una, angka, atau tanpa artikel, bukan dengan el/la: Hay agua.
+rule|es|Hay significa que algo existe, una sola forma para uno o varios: Hay un perro, hay dos perros. Va con un/una, números o sin artículo, no con el/la: Hay agua.
+rule|fr|Hay veut dire il y a, une seule forme pour un ou plusieurs : Hay un perro, hay dos perros. Avec un/una, un nombre ou sans article, jamais el/la : Hay agua.
+rule|de|Hay heißt es gibt, eine Form für eins oder mehrere: Hay un perro, hay dos perros. Mit un/una, Zahlen oder ohne Artikel, nicht mit el/la: Hay agua.
+rule|pt|Hay quer dizer há ou tem, uma forma para um ou vários: Hay un perro, hay dos perros. Vai com un/una, números ou sem artigo, nunca el/la: Hay agua.
 ex|fill|[Hay] muchas estrellas esta noche.|haber
 ex|choose|En la mesa [hay] una vela.|está,es
 ex|choose|¿Dónde [está] la iglesia?|hay,es
@@ -71,9 +103,17 @@ ex|listen|No [hay] leche en la cocina.
 @ es-gustar
 name|en|Gustar: I like
 name|id|Gustar: suka
+name|es|Gustar: me gusta
+name|fr|Gustar : j’aime
+name|de|Gustar: mir gefällt
+name|pt|Gustar: eu gosto
 story|A mí [me gusta] el mar, pero a mi hermano [le gustan] las montañas. ¿Y a ti, qué [te gusta]?
 rule|en|Gustar works backwards: the thing liked is the subject. Me/te/le/nos/les + gusta + one thing or a verb, gustan + more things: Me gusta el pan. Nos gustan las flores.
 rule|id|Gustar terbalik: yang disukai menjadi subjek. Me/te/le/nos/les + gusta + satu benda atau kata kerja, gustan + banyak benda: Me gusta el pan. Nos gustan las flores.
+rule|es|Gustar funciona al revés: lo que gusta es el sujeto. Me/te/le/nos/les + gusta + una cosa o un verbo, gustan + varias cosas: Me gusta el pan. Nos gustan las flores.
+rule|fr|Gustar fonctionne à l’envers : ce qui plaît est le sujet. Me/te/le/nos/les + gusta + une chose ou un verbe, gustan + plusieurs : Me gusta el pan. Nos gustan las flores.
+rule|de|Gustar funktioniert wie gefallen: was gefällt, ist das Subjekt. Me/te/le/nos/les + gusta + eine Sache oder ein Verb, gustan + mehrere: Me gusta el pan. Nos gustan las flores.
+rule|pt|Gustar funciona ao contrário: o que agrada é o sujeito. Me/te/le/nos/les + gusta + uma coisa ou um verbo, gustan + várias: Me gusta el pan. Nos gustan las flores.
 ex|fill|Me [gustan] las manzanas.|gustar
 ex|fill|A Pedro [le] gusta cantar.|me/te/le
 ex|choose|¿Te [gusta] bailar?|gustas,gustan
@@ -88,9 +128,17 @@ ex|listen|A mi madre [le] gusta el silencio.
 @ es-tener-ir
 name|en|Tener and ir
 name|id|Tener dan ir
+name|es|Tener e ir
+name|fr|Tener et ir
+name|de|Tener und ir
+name|pt|Tener e ir
 story|[Tengo] un caballo gris. Mañana [voy] a la feria con él, porque mi primo [va] también y [tiene] una carreta.
 rule|en|Two key irregular verbs. Tener (to have): tengo, tienes, tiene, tenemos, tienen. Ir (to go): voy, vas, va, vamos, van; ir a + place, ir a + verb for plans.
 rule|id|Dua kata kerja tak beraturan penting. Tener (punya): tengo, tienes, tiene, tenemos, tienen. Ir (pergi): voy, vas, va, vamos, van; ir a + tempat, ir a + kata kerja untuk rencana.
+rule|es|Dos verbos irregulares clave. Tener: tengo, tienes, tiene, tenemos, tienen. Ir: voy, vas, va, vamos, van; ir a + lugar, ir a + verbo para planes.
+rule|fr|Deux verbes irréguliers essentiels. Tener (avoir) : tengo, tienes, tiene, tenemos, tienen. Ir (aller) : voy, vas, va, vamos, van ; ir a + lieu, ir a + verbe pour un projet.
+rule|de|Zwei wichtige unregelmäßige Verben. Tener (haben): tengo, tienes, tiene, tenemos, tienen. Ir (gehen): voy, vas, va, vamos, van; ir a + Ort, ir a + Verb für Pläne.
+rule|pt|Dois verbos irregulares essenciais. Tener (ter): tengo, tienes, tiene, tenemos, tienen. Ir: voy, vas, va, vamos, van; ir a + lugar, ir a + verbo para planos.
 ex|fill|Yo [tengo] dos hermanas.|tener
 ex|fill|Nosotros [vamos] al río.|ir
 ex|choose|¿Cuántos años [tienes]?|tenes,tiene
@@ -105,9 +153,17 @@ ex|listen|Mi padre [tiene] una barca.
 @ es-preguntas
 name|en|Question words
 name|id|Kata tanya
+name|es|Palabras interrogativas
+name|fr|Les mots interrogatifs
+name|de|Fragewörter
+name|pt|Palavras interrogativas
 story|El forastero preguntó: «¿[Dónde] está la posada? ¿[Cuánto] cuesta una cama? ¿[Cuándo] sale el barco?»
 rule|en|Question words carry an accent: qué, quién, dónde, cuándo, cómo, cuánto, por qué. Spanish questions open with ¿ and close with ?. The verb usually comes before the subject: ¿Dónde vive Ana?
 rule|id|Kata tanya memakai aksen: qué, quién, dónde, cuándo, cómo, cuánto, por qué. Kalimat tanya dibuka dengan ¿ dan ditutup ?. Kata kerja biasanya sebelum subjek: ¿Dónde vive Ana?
+rule|es|Las palabras interrogativas llevan tilde: qué, quién, dónde, cuándo, cómo, cuánto, por qué. La pregunta abre con ¿ y cierra con ?. El verbo suele ir antes del sujeto: ¿Dónde vive Ana?
+rule|fr|Les mots interrogatifs portent un accent : qué, quién, dónde, cuándo, cómo, cuánto, por qué. La question s’ouvre par ¿ et se ferme par ?. Le verbe passe souvent avant le sujet : ¿Dónde vive Ana?
+rule|de|Fragewörter tragen einen Akzent: qué, quién, dónde, cuándo, cómo, cuánto, por qué. Fragen beginnen mit ¿ und enden mit ?. Das Verb steht meist vor dem Subjekt: ¿Dónde vive Ana?
+rule|pt|As palavras interrogativas levam acento: qué, quién, dónde, cuándo, cómo, cuánto, por qué. A pergunta abre com ¿ e fecha com ?. O verbo costuma vir antes do sujeito: ¿Dónde vive Ana?
 ex|fill|¿[Cómo] te llamas?|cómo/qué
 ex|fill|¿[Quién] es ese hombre?|quién/qué
 ex|choose|¿[Por qué] lloras?|Porque,Cuándo

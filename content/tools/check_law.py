@@ -112,7 +112,7 @@ for kingdom_dir in sorted(glob.glob(os.path.join(root, "*"))):
             if not line or line.startswith("#"):
                 continue
             where = f"{kingdom}/{name}:{ln}"
-            if kingdom == "fr" and "'" in line:
+            if (kingdom == "fr" or line.startswith(("name|fr|", "rule|fr|"))) and "'" in line:
                 bad.append(f"{where}: French wants ’ not '")
             if line.startswith("@"):
                 close(dec)

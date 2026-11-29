@@ -3,9 +3,17 @@
 @ es-indefinido
 name|en|Simple past: hablé, comí
 name|id|Lampau sederhana: hablé, comí
+name|es|Pretérito indefinido: hablé, comí
+name|fr|Le passé simple espagnol : hablé, comí
+name|de|Einfache Vergangenheit: hablé, comí
+name|pt|Pretérito perfeito: hablé, comí
 story|Ayer el caballero [llegó] al puente, [habló] con el guardia y [cruzó] el río antes del anochecer. Yo lo [vi] desde la torre.
 rule|en|The pretérito indefinido tells finished actions at a closed time: ayer, el lunes, en 2020. -ar: -é, -aste, -ó, -amos, -aron. -er/-ir: -í, -iste, -ió, -imos, -ieron. Irregular: fui, tuve, hice, estuve, dije.
 rule|id|Pretérito indefinido menceritakan tindakan selesai pada waktu tertutup: ayer, el lunes, en 2020. -ar: -é, -aste, -ó, -amos, -aron. -er/-ir: -í, -iste, -ió, -imos, -ieron. Tak beraturan: fui, tuve, hice, estuve, dije.
+rule|es|El indefinido cuenta acciones terminadas en un tiempo cerrado: ayer, el lunes, en 2020. -ar: -é, -aste, -ó, -amos, -aron. -er/-ir: -í, -iste, -ió, -imos, -ieron. Irregulares: fui, tuve, hice, estuve, dije.
+rule|fr|L’indefinido raconte des actions finies dans un temps clos : ayer, el lunes, en 2020. -ar : -é, -aste, -ó, -amos, -aron. -er/-ir : -í, -iste, -ió, -imos, -ieron. Irréguliers : fui, tuve, hice, estuve, dije.
+rule|de|Das indefinido erzählt abgeschlossene Handlungen in einer abgeschlossenen Zeit: ayer, el lunes, en 2020. -ar: -é, -aste, -ó, -amos, -aron. -er/-ir: -í, -iste, -ió, -imos, -ieron. Unregelmäßig: fui, tuve, hice, estuve, dije.
+rule|pt|O indefinido conta ações terminadas num tempo fechado: ayer, el lunes, en 2020. -ar: -é, -aste, -ó, -amos, -aron. -er/-ir: -í, -iste, -ió, -imos, -ieron. Irregulares: fui, tuve, hice, estuve, dije.
 ex|fill|Ayer [comí] en casa de mi tía.|comer
 ex|fill|El año pasado nosotros [viajamos] a Sevilla.|viajar
 ex|fill|¿Qué [hiciste] el sábado?|hacer
@@ -21,9 +29,17 @@ ex|listen|El rey [dijo] la verdad.
 @ es-imperfecto
 name|en|Indefinido or imperfecto
 name|id|Indefinido atau imperfecto
+name|es|Indefinido o imperfecto
+name|fr|Indefinido ou imperfecto
+name|de|Indefinido oder imperfecto
+name|pt|Indefinido ou imperfecto
 story|Cuando [era] niño, [vivía] en un molino. Cada tarde mi abuelo me [contaba] historias. Un día [llegó] una carta del rey.
 rule|en|The imperfecto paints the scene, habits and what was going on (-aba, -ía): era, vivía, llovía. The indefinido moves the story with single finished events: llegó, abrió. Irregular imperfecto: era, iba, veía.
 rule|id|Imperfecto melukis latar, kebiasaan, dan yang sedang berlangsung (-aba, -ía): era, vivía, llovía. Indefinido menggerakkan cerita dengan kejadian tunggal yang selesai: llegó, abrió. Imperfecto tak beraturan: era, iba, veía.
+rule|es|El imperfecto pinta la escena, los hábitos y lo que estaba pasando (-aba, -ía): era, vivía, llovía. El indefinido mueve la historia con hechos únicos y terminados: llegó, abrió. Imperfectos irregulares: era, iba, veía.
+rule|fr|L’imperfecto peint le décor, les habitudes et ce qui se passait (-aba, -ía) : era, vivía, llovía. L’indefinido fait avancer l’histoire par des faits uniques et finis : llegó, abrió. Irréguliers : era, iba, veía.
+rule|de|Das imperfecto malt die Szene, Gewohnheiten und Laufendes (-aba, -ía): era, vivía, llovía. Das indefinido treibt die Geschichte mit einzelnen, abgeschlossenen Ereignissen: llegó, abrió. Unregelmäßig: era, iba, veía.
+rule|pt|O imperfecto pinta o cenário, os hábitos e o que estava acontecendo (-aba, -ía): era, vivía, llovía. O indefinido move a história com fatos únicos e terminados: llegó, abrió. Irregulares: era, iba, veía.
 ex|fill|De pequeña, yo [jugaba] en la calle.|jugar
 ex|fill|Mientras cenábamos, [sonó] el teléfono.|sonar
 ex|choose|Cuando [era] joven, corría mucho.|fui,soy
@@ -39,9 +55,17 @@ ex|listen|Mi abuela siempre [cantaba] en la cocina.
 @ es-pronombres-objeto
 name|en|Object pronouns: lo, le, se lo
 name|id|Pronomina objek: lo, le, se lo
+name|es|Pronombres de objeto: lo, le, se lo
+name|fr|Les pronoms compléments : lo, le, se lo
+name|de|Objektpronomen: lo, le, se lo
+name|pt|Pronomes objeto: lo, le, se lo
 story|El escudero tiene la espada del caballero. [Se la] da por la mañana y él [la] limpia. Luego el caballero [le] da las gracias.
 rule|en|Direct: lo, la, los, las (the thing). Indirect: le, les (to whom). Both go before a conjugated verb, indirect first: me lo, te la. Le/les becomes se before lo/la: se lo doy.
 rule|id|Langsung: lo, la, los, las (bendanya). Tak langsung: le, les (kepada siapa). Keduanya sebelum kata kerja, tak langsung dulu: me lo, te la. Le/les menjadi se sebelum lo/la: se lo doy.
+rule|es|Directo: lo, la, los, las (la cosa). Indirecto: le, les (a quién). Los dos van antes del verbo conjugado, el indirecto primero: me lo, te la. Le/les se vuelve se ante lo/la: se lo doy.
+rule|fr|Direct : lo, la, los, las (la chose). Indirect : le, les (à qui). Tous deux avant le verbe conjugué, l’indirect d’abord : me lo, te la. Le/les devient se devant lo/la : se lo doy.
+rule|de|Direkt: lo, la, los, las (die Sache). Indirekt: le, les (wem). Beide vor dem konjugierten Verb, indirekt zuerst: me lo, te la. Le/les wird vor lo/la zu se: se lo doy.
+rule|pt|Direto: lo, la, los, las (a coisa). Indireto: le, les (a quem). Os dois antes do verbo conjugado, o indireto primeiro: me lo, te la. Le/les vira se antes de lo/la: se lo doy.
 ex|fill|¿El libro? Ya [lo] he leído.|lo/la
 ex|fill|A mi madre [le] escribo cada semana.|le/la
 ex|choose|¿Las llaves? [Se las] di a Pedro.|Le las,Las le
@@ -56,9 +80,17 @@ ex|listen|¿El vino? No [lo] bebo nunca.
 @ es-por-para
 name|en|Por or para
 name|id|Por atau para
+name|es|Por o para
+name|fr|Por ou para
+name|de|Por oder para
+name|pt|Por ou para
 story|El mensajero salió [para] Toledo. Pasó [por] el bosque, viajó [por] la noche y llevaba una carta [para] la reina.
 rule|en|Para: goal, destination, receiver, deadline (para ti, para el lunes, para aprender). Por: cause, route, means, exchange, time span (por la lluvia, por el parque, por teléfono, por diez euros).
 rule|id|Para: tujuan, tempat tujuan, penerima, tenggat (para ti, para el lunes, para aprender). Por: sebab, jalur, sarana, tukar, rentang waktu (por la lluvia, por el parque, por teléfono, por diez euros).
+rule|es|Para: meta, destino, destinatario, plazo (para ti, para el lunes, para aprender). Por: causa, camino, medio, intercambio, duración (por la lluvia, por el parque, por teléfono, por diez euros).
+rule|fr|Para : but, destination, destinataire, échéance (para ti, para el lunes, para aprender). Por : cause, passage, moyen, échange, durée (por la lluvia, por el parque, por teléfono, por diez euros).
+rule|de|Para: Ziel, Zielort, Empfänger, Frist (para ti, para el lunes, para aprender). Por: Grund, Weg, Mittel, Tausch, Dauer (por la lluvia, por el parque, por teléfono, por diez euros).
+rule|pt|Para: meta, destino, destinatário, prazo (para ti, para el lunes, para aprender). Por: causa, caminho, meio, troca, duração (por la lluvia, por el parque, por teléfono, por diez euros).
 ex|fill|Este regalo es [para] ti.|por/para
 ex|fill|Gracias [por] tu ayuda.|por/para
 ex|choose|Estudio mucho [para] aprobar.|por,a
@@ -73,9 +105,17 @@ ex|listen|Salimos [para] Lima mañana.
 @ es-imperativo
 name|en|Commands: habla, hable
 name|id|Perintah: habla, hable
+name|es|Imperativo: habla, hable
+name|fr|L’impératif : habla, hable
+name|de|Imperativ: habla, hable
+name|pt|Imperativo: habla, hable
 story|— [Abre] la puerta, escudero. [Trae] mi escudo y [dime] la verdad. Y usted, señor, [siéntese] junto al fuego.
 rule|en|Tú: the él form of the present (habla, come); irregular: ven, haz, di, pon, sal, ten, ve, sé. Usted: the subjunctive (hable, coma). Pronouns join the end: dímelo, siéntese.
 rule|id|Tú: bentuk él kala kini (habla, come); tak beraturan: ven, haz, di, pon, sal, ten, ve, sé. Usted: subjuntivo (hable, coma). Pronomina menempel di akhir: dímelo, siéntese.
+rule|es|Tú: la forma él del presente (habla, come); irregulares: ven, haz, di, pon, sal, ten, ve, sé. Usted: el subjuntivo (hable, coma). Los pronombres se pegan al final: dímelo, siéntese.
+rule|fr|Tú : la forme él du présent (habla, come) ; irréguliers : ven, haz, di, pon, sal, ten, ve, sé. Usted : le subjonctif (hable, coma). Les pronoms se collent à la fin : dímelo, siéntese.
+rule|de|Tú: die él-Form des Präsens (habla, come); unregelmäßig: ven, haz, di, pon, sal, ten, ve, sé. Usted: der Subjuntivo (hable, coma). Pronomen hängen hinten an: dímelo, siéntese.
+rule|pt|Tú: a forma él do presente (habla, come); irregulares: ven, haz, di, pon, sal, ten, ve, sé. Usted: o subjuntivo (hable, coma). Os pronomes grudam no fim: dímelo, siéntese.
 ex|fill|[Ven] aquí ahora mismo.|venir
 ex|fill|Señora, [pase] por favor.|pasar
 ex|choose|[Haz] los deberes, Lucía.|Hace,Hacer
@@ -90,9 +130,17 @@ ex|listen|[Cierra] la ventana, que hace frío.
 @ es-futuro
 name|en|Future: hablaré
 name|id|Masa depan: hablaré
+name|es|Futuro: hablaré
+name|fr|Le futur : hablaré
+name|de|Futur: hablaré
+name|pt|Futuro: hablaré
 story|Mañana [partiremos] al alba. [Cruzaremos] la sierra y, si todo va bien, el domingo [estaremos] en la capital. Allí [sabrás] la noticia.
 rule|en|Future: the whole infinitive + -é, -ás, -á, -emos, -éis, -án (hablaré, viviré). Irregular stems: tendr-, saldr-, podr-, sabr-, har-, dir-, querr-, vendr-, pondr-. Spoken Spanish often uses ir a + infinitive.
 rule|id|Masa depan: infinitif utuh + -é, -ás, -á, -emos, -éis, -án (hablaré, viviré). Akar tak beraturan: tendr-, saldr-, podr-, sabr-, har-, dir-, querr-, vendr-, pondr-. Lisan sering memakai ir a + infinitif.
+rule|es|Futuro: el infinitivo entero + -é, -ás, -á, -emos, -éis, -án (hablaré, viviré). Raíces irregulares: tendr-, saldr-, podr-, sabr-, har-, dir-, querr-, vendr-, pondr-. Al hablar se usa mucho ir a + infinitivo.
+rule|fr|Futur : l’infinitif entier + -é, -ás, -á, -emos, -éis, -án (hablaré, viviré). Radicaux irréguliers : tendr-, saldr-, podr-, sabr-, har-, dir-, querr-, vendr-, pondr-. À l’oral, souvent ir a + infinitif.
+rule|de|Futur: ganzer Infinitiv + -é, -ás, -á, -emos, -éis, -án (hablaré, viviré). Unregelmäßige Stämme: tendr-, saldr-, podr-, sabr-, har-, dir-, querr-, vendr-, pondr-. Mündlich oft ir a + Infinitiv.
+rule|pt|Futuro: o infinitivo inteiro + -é, -ás, -á, -emos, -éis, -án (hablaré, viviré). Raízes irregulares: tendr-, saldr-, podr-, sabr-, har-, dir-, querr-, vendr-, pondr-. Na fala, muito ir a + infinitivo.
 ex|fill|El año que viene [viviré] en Madrid.|vivir
 ex|fill|Mañana [tendremos] tiempo.|tener
 ex|choose|¿Qué [harás] el verano próximo?|hacerás,hiciste
