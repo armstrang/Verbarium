@@ -1,0 +1,104 @@
+# Grauwacht · Duke (C1+). Self-written. Deutsch.
+
+@ de-nominalstil
+name|en|Nominal style: die Lösung des Problems
+name|id|Gaya nominal: die Lösung des Problems
+story|[Nach der Ankunft] des Herzogs begann [die Beratung]. [Wegen der Erhöhung] der Steuern kam es [zur Verärgerung] des Volkes.
+rule|en|Formal writing turns verbs into nouns: lösen → die Lösung, ankommen → die Ankunft. The object becomes a genitive: das Problem lösen → die Lösung des Problems. Clauses become prepositions: als er ankam → nach seiner Ankunft.
+rule|id|Tulisan resmi mengubah kata kerja menjadi kata benda: lösen → die Lösung, ankommen → die Ankunft. Objek menjadi genitif: das Problem lösen → die Lösung des Problems. Anak kalimat menjadi preposisi: als er ankam → nach seiner Ankunft.
+ex|fill|Nach der [Ankunft] des Zuges stiegen alle aus.|ankommen
+ex|fill|Die [Entscheidung] fiel gestern.|entscheiden
+ex|choose|Wegen [der Verspätung] verpassten wir den Anschluss.|dem Verspäten,des Verspätung
+ex|choose|Die Erhöhung [der] Preise ärgert alle.|die,den
+ex|fix|Vor der {Abfahren} kaufte ich eine Zeitung.|Abfahrt
+ex|fix|Die Lösung {dem} Problems ist einfach.|des
+ex|match|ankommen=die Ankunft;beginnen=der Beginn;sprechen=das Gespräch;wählen=die Wahl
+ex|change|Als der Krieg endete, kehrten die Soldaten zurück.|formal|Nach dem Ende des Krieges kehrten die Soldaten zurück.
+ex|change|Weil es stark regnete, fiel das Spiel aus.|formal|Wegen des starken Regens fiel das Spiel aus.
+ex|listen|Bei [Gefahr] Scheibe einschlagen.
+
+@ de-funktionsverb
+name|en|Fixed noun-verb phrases
+name|id|Frasa kata benda-kata kerja tetap
+story|Der Herzog [stellt] dem Dorf Holz [zur Verfügung]. Der Plan [kommt] [in Frage], wenn der Rat [eine Entscheidung trifft]. Der Bau [nimmt] viel Zeit [in Anspruch].
+rule|en|Formal German pairs a noun with a light verb: eine Entscheidung treffen (entscheiden), zur Verfügung stellen (bereitstellen), in Frage kommen (möglich sein), in Anspruch nehmen (brauchen), Kritik üben (kritisieren). Learn the verb and preposition with the noun.
+rule|id|Bahasa Jerman resmi memasangkan kata benda dengan kata kerja ringan: eine Entscheidung treffen (entscheiden), zur Verfügung stellen (menyediakan), in Frage kommen (mungkin), in Anspruch nehmen (memerlukan), Kritik üben (mengkritik). Hafalkan kata kerja dan preposisinya bersama kata bendanya.
+ex|fill|Wir müssen bald eine Entscheidung [treffen].|treffen/machen
+ex|fill|Die Firma stellt uns Laptops zur [Verfügung].|Verfügung
+ex|choose|Diese Lösung kommt nicht in [Frage].|Rede,Sinn
+ex|choose|Die Reparatur nimmt viel Zeit in [Anspruch].|Kauf,Frage
+ex|fix|Der Minister {machte} scharfe Kritik an dem Plan.|übte
+ex|fix|Der Vertrag tritt morgen in {Wirkung}.|Kraft
+ex|match|eine Frage=stellen;eine Rolle=spielen;Abschied=nehmen;in Kraft=treten
+ex|change|Wir entscheiden morgen.|formal|Wir treffen morgen eine Entscheidung.
+ex|write|zur Verfügung|Der Verein stellt allen Mitgliedern einen Raum zur Verfügung.
+ex|listen|Das spielt keine [Rolle].
+
+@ de-doppelkonnektoren
+name|en|Zwar… aber, weder… noch
+name|id|Zwar… aber, weder… noch
+story|Der Herzog ist [zwar] streng, [aber] gerecht. Er liebt [sowohl] die Jagd [als auch] die Musik, doch er trinkt [weder] Wein [noch] Bier.
+rule|en|Zwar… aber (it is true… but), sowohl… als auch (both… and), weder… noch (neither… nor), entweder… oder (either… or), nicht nur… sondern auch (not only… but also). After weder… noch, no extra nicht or kein.
+rule|id|Zwar… aber (memang… tetapi), sowohl… als auch (baik… maupun), weder… noch (bukan… dan bukan pula), entweder… oder (entah… atau), nicht nur… sondern auch (bukan hanya… tetapi juga). Setelah weder… noch, tanpa nicht atau kein lagi.
+ex|fill|Ich spreche [sowohl] Deutsch als auch Englisch.|sowohl/weder
+ex|fill|Er hat weder Zeit [noch] Geld.|noch/oder
+ex|choose|Wir fahren [entweder] mit dem Zug oder mit dem Bus.|weder,sowohl
+ex|choose|Das Hotel ist zwar teuer, [aber] sehr schön.|sondern,oder
+ex|fix|Sie ist nicht nur klug, {aber} auch fleißig.|sondern
+ex|fix|Ich trinke weder Kaffee {oder} Tee.|noch
+ex|sort|beides,keins|sowohl… als auch,nicht nur… sondern auch;weder… noch,nicht… und auch nicht
+ex|pair|Er kann weder lesen noch schreiben.|Er kann weder nicht lesen noch schreiben.
+ex|write|zwar|Die Prüfung war zwar schwer, aber ich habe bestanden.
+ex|listen|[Entweder] du kommst jetzt, oder ich gehe.
+
+@ de-praepositionaladverb
+name|en|Darauf, worauf: verbs with prepositions
+name|id|Darauf, worauf: kata kerja berpreposisi
+story|Der Herzog wartet [auf] den Frühling. [Darauf] freut er sich schon lange. [Worüber] spricht er? [Über] die Ernte, und [daran] denkt er jeden Tag.
+rule|en|Many verbs carry a fixed preposition: warten auf, denken an, sich freuen über, sprechen über, sich kümmern um. For things, replace it by da(r)- + preposition (darauf, daran) and ask with wo(r)- (worauf?). For people keep the preposition: auf wen?
+rule|id|Banyak kata kerja membawa preposisi tetap: warten auf, denken an, sich freuen über, sprechen über, sich kümmern um. Untuk benda, ganti dengan da(r)- + preposisi (darauf, daran) dan tanya dengan wo(r)- (worauf?). Untuk orang tetap preposisi: auf wen?
+ex|fill|Ich warte [auf] den Bus.|auf/an
+ex|fill|[Woran] denkst du gerade?|woran/wo
+ex|choose|Er interessiert sich [für] Geschichte.|an,über
+ex|choose|Erinnerst du dich an den Urlaub? Ja, ich erinnere mich gern [daran].|an ihn,darauf
+ex|fix|{Was} wartest du? Auf den Zug.|Worauf
+ex|fix|Ich freue mich {daran}, dass du kommst.|darüber
+ex|match|warten=auf;denken=an;Angst haben=vor;sich kümmern=um
+ex|change|Ich denke an die Prüfung.|pronoun|Ich denke daran.
+ex|pair|Auf wen wartest du?|Worauf wartest du auf Anna?
+ex|listen|Ich bin stolz [darauf].
+
+@ de-modal-subjektiv
+name|en|Modals that guess: muss, soll, dürfte
+name|id|Modal yang menduga: muss, soll, dürfte
+story|Der Herzog [muss] sehr reich sein, sein Schloss ist riesig. Er [soll] drei Sprachen sprechen, sagt man. Seine Tochter [dürfte] zwanzig sein, und sie [will] den Kaiser getroffen haben.
+rule|en|Modals can say how sure the speaker is: muss (almost certainly), dürfte (probably), kann/könnte (possibly), soll (people say), will (he claims). For the past: modal + participle + haben/sein: Er muss krank gewesen sein.
+rule|id|Modal bisa menyatakan seberapa yakin penutur: muss (hampir pasti), dürfte (mungkin sekali), kann/könnte (mungkin), soll (katanya), will (ia mengaku). Untuk lampau: modal + participle + haben/sein: Er muss krank gewesen sein.
+ex|fill|Er ist nicht da. Er [muss] krank sein.|müssen
+ex|fill|Die Sängerin [soll] sehr nett sein.|sollen
+ex|choose|Es [dürfte] morgen regnen.|darf,durfte
+ex|choose|Er behauptet es selbst: Er [will] den Täter gesehen haben.|soll,muss
+ex|fix|Sie muss den Zug verpasst {sein}.|haben
+ex|fix|Er soll gestern angekommen {haben}.|sein
+ex|match|muss=fast sicher;dürfte=wahrscheinlich;könnte=vielleicht;soll=man sagt
+ex|change|Wahrscheinlich ist sie zu Hause.|formal|Sie dürfte zu Hause sein.
+ex|why|Das Licht ist an. Jemand muss im Haus sein.
+ex|write|soll|Das neue Restaurant soll sehr gut sein.
+ex|listen|Er [könnte] recht haben.
+
+@ de-erweitertes-attribut
+name|en|Long attributes in written German
+name|id|Atribut panjang dalam tulisan Jerman
+story|Der [vor zwei Jahren gegründete] Verein hilft den [vom Hochwasser betroffenen] Familien. Die [im Archiv des Herzogs aufbewahrten] Briefe sind über dreihundert Jahre alt.
+rule|en|Written German packs a relative clause before the noun: article + extra words + participle with ending + noun. Die Frau, die in Berlin lebt → die in Berlin lebende Frau. Read article and noun first, then the middle.
+rule|id|Tulisan Jerman memadatkan anak kalimat relatif sebelum kata benda: artikel + kata tambahan + partisip berakhiran + kata benda. Die Frau, die in Berlin lebt → die in Berlin lebende Frau. Baca artikel dan kata benda dulu, lalu bagian tengah.
+ex|fill|Die gestern [gekauften] Äpfel sind schon weg.|kaufen
+ex|fill|Der seit Jahren [leer] stehende Laden wird abgerissen.|leer
+ex|choose|Das [von vielen Touristen besuchte] Museum schließt.|besuchte von vielen Touristen,von vielen Touristen besuchend
+ex|choose|Die [im Wald spielenden] Kinder lachen.|spielenden im Wald,im Wald gespielten
+ex|fix|Der von allen {geliebt} Lehrer geht in Rente.|geliebte
+ex|fix|Die in Wien {lebend} Familie besucht uns.|lebende
+ex|change|Das Buch, das 1900 geschrieben wurde, ist berühmt.|formal|Das 1900 geschriebene Buch ist berühmt.
+ex|build|Die vom Sturm zerstörte Brücke wird repariert.
+ex|why|Die in der Zeitung erwähnten Zahlen stimmen nicht.
+ex|listen|Der [lange erwartete] Brief kam endlich.

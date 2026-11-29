@@ -1,0 +1,107 @@
+# Grauwacht · Baron (B2). Self-written. Deutsch.
+
+@ de-konjunktiv2
+name|en|Konjunktiv II: würde, hätte, wäre
+name|id|Konjunktiv II: würde, hätte, wäre
+story|[Wenn] der Baron mehr Gold [hätte], [würde] er eine Brücke [bauen]. [Wäre] ich an seiner Stelle, [würde] ich zuerst die Straßen reparieren. [Könnten] Sie mir helfen?
+rule|en|For wishes, unreal conditions and polite requests: würde + infinitive (ich würde reisen). Sein, haben and modals have their own forms: wäre, hätte, könnte, müsste, dürfte, sollte. Wenn ich Zeit hätte, würde ich kommen.
+rule|id|Untuk keinginan, kondisi tak nyata, dan permintaan sopan: würde + infinitif (ich würde reisen). Sein, haben, dan modal punya bentuk sendiri: wäre, hätte, könnte, müsste, dürfte, sollte. Wenn ich Zeit hätte, würde ich kommen.
+ex|fill|Wenn ich reich [wäre], würde ich reisen.|sein
+ex|fill|[Könnten] Sie das Fenster öffnen?|können
+ex|fill|Ich [hätte] gern ein Glas Wasser.|haben
+ex|choose|An deiner Stelle [würde] ich mehr schlafen.|werde,wurde
+ex|choose|Wenn er Zeit [hätte], käme er.|hat,hatte
+ex|fix|Wenn ich du {bin}, würde ich das nicht tun.|wäre
+ex|fix|Wenn ich Flügel {habe}, würde ich fliegen.|hätte
+ex|table|Konjunktiv II|sein=ich wäre;haben=ich hätte;können=ich könnte;müssen=ich müsste;werden=ich würde
+ex|change|Ich habe keine Zeit, also komme ich nicht.|conditional|Wenn ich Zeit hätte, würde ich kommen.
+ex|change|Kannst du mir helfen?|polite|Könntest du mir helfen?
+ex|write|wenn ich|Wenn ich fliegen könnte, würde ich über die Alpen fliegen.
+ex|listen|Das [wäre] schön.
+
+@ de-passiv
+name|en|Passive: wird gebaut, wurde gebaut
+name|id|Pasif: wird gebaut, wurde gebaut
+story|Die Burg [wurde] im Jahr 1200 [gebaut]. Heute [wird] sie von vielen Touristen [besucht], und jedes Jahr [wird] ein Fest [gefeiert].
+rule|en|Werden in second place + participle at the end. Present: Das Haus wird gebaut. Past: Das Haus wurde gebaut. Perfect: ist gebaut worden. The doer comes with von (+ dative). Focus on the action, not the person.
+rule|id|Werden di posisi kedua + participle di akhir. Kini: Das Haus wird gebaut. Lampau: Das Haus wurde gebaut. Perfekt: ist gebaut worden. Pelaku memakai von (+ datif). Fokus pada tindakan, bukan orangnya.
+ex|fill|Hier [wird] Deutsch gesprochen.|werden
+ex|fill|Das Auto wurde gestern [repariert].|reparieren
+ex|choose|Die Briefe [werden] morgen geschickt.|wird,würden
+ex|choose|Das Buch wurde [von] einer Frau geschrieben.|durch den,vom
+ex|fix|Das Fenster {wird} gestern geöffnet.|wurde
+ex|fix|Die Kinder werden vom Lehrer {lobt}.|gelobt
+ex|table|Passiv|Präsens=wird gemacht;Präteritum=wurde gemacht;Perfekt=ist gemacht worden;Futur=wird gemacht werden
+ex|change|Der Koch kocht die Suppe.|passive|Die Suppe wird vom Koch gekocht.
+ex|change|Man baute die Kirche 1500.|passive|Die Kirche wurde 1500 gebaut.
+ex|write|wurde|Das Bild wurde von einem jungen Maler gemalt.
+ex|listen|Der Dieb [wurde] gefangen.
+
+@ de-relativsatz
+name|en|Relative clauses: der, die, das
+name|id|Anak kalimat relatif: der, die, das
+story|Das ist der Baron, [der] die Brücke gebaut hat. Die Frau, [die] neben ihm steht, ist seine Schwester. Das Pferd, [dem] er Hafer gibt, heißt Blitz.
+rule|en|The relative pronoun takes the noun’s gender but the case of its own role: der Mann, den ich sehe; der Mann, dem ich helfe. Dative plural: denen; genitive: dessen, deren. The verb goes to the end.
+rule|id|Pronomina relatif seperti der/die/das, mengikuti gender kata benda tetapi kasus menurut perannya dalam anak kalimat: der Mann, den ich sehe; der Mann, dem ich helfe. Datif jamak: denen; genitif: dessen, deren. Kata kerja ke akhir.
+ex|fill|Der Mann, [der] dort steht, ist mein Onkel.|der/den
+ex|fill|Die Stadt, in [der] ich wohne, ist klein.|die/der
+ex|fill|Das ist der Freund, [dem] ich das Buch gebe.|der/dem
+ex|choose|Die Kinder, mit [denen] ich spiele, sind nett.|den,die
+ex|choose|Der Film, [den] ich gesehen habe, war gut.|der,dem
+ex|fix|Die Frau, {der} ich gestern getroffen habe, ist Ärztin.|die
+ex|fix|Der Schüler, {der} Mutter Lehrerin ist, lernt viel.|dessen
+ex|pair|Das ist das Haus, das ich gekauft habe.|Das ist das Haus, das ich habe gekauft.
+ex|build|Die Lehrerin, die uns hilft, kommt aus Graz.
+ex|write|der|Ich habe einen Hund, der jeden Morgen bellt.
+ex|listen|Das Buch, [das] du liest, ist alt.
+
+@ de-genitiv
+name|en|Genitive: des Mannes, wegen
+name|id|Genitif: des Mannes, wegen
+story|Das Schloss [des Barons] steht am Ende [des] Tals. [Wegen des] Sturms blieb die Tür [der] Kapelle geschlossen, und [während des] Winters schlief das Dorf.
+rule|en|Genitive (whose): der → des (+ -s/-es), die → der, das → des (+ -s), plural der. Names add -s: Annas Buch. Wegen, während, trotz, statt take it in writing; speech often uses von + dative.
+rule|id|Genitif (milik siapa): der → des (+ -s/-es), die → der, das → des (+ -s), jamak der. Nama + -s: Annas Buch. Wegen, während, trotz, statt memakainya dalam tulisan; lisan sering von + datif.
+ex|fill|Das ist das Auto [des] Lehrers.|der
+ex|fill|Die Farbe [der] Blume ist rot.|die
+ex|fill|[Wegen] des Regens bleiben wir hier.|wegen/trotz
+ex|choose|Trotz [des] schlechten Wetters gehen wir spazieren.|dem,den
+ex|choose|Das ist [Peters] Fahrrad.|Peter's,des Peters
+ex|fix|Das Ende des {Film} war traurig.|Films
+ex|fix|Während {dem} Unterricht schläft er.|des
+ex|table|Genitiv|der Vater=des Vaters;die Mutter=der Mutter;das Kind=des Kindes;die Eltern=der Eltern
+ex|change|Das ist das Haus von meinem Bruder.|formal|Das ist das Haus meines Bruders.
+ex|listen|Das Dach [des] Hauses ist neu.
+
+@ de-zu-infinitiv
+name|en|Zu + infinitive, um… zu
+name|id|Zu + infinitif, um… zu
+story|Der Baron hat keine Zeit, Briefe [zu] lesen. Er versucht, das Dorf [zu] schützen. Er reitet jeden Tag aus, [um] die Felder [zu] sehen.
+rule|en|After many verbs and phrases (versuchen, vergessen, anfangen, Lust haben, es ist schwer) use zu + infinitive at the end: Ich versuche zu schlafen. Separable verbs put zu inside: anzurufen. Purpose: um… zu (in order to). Modals never take zu.
+rule|id|Setelah banyak kata kerja dan frasa (versuchen, vergessen, anfangen, Lust haben, es ist schwer) pakai zu + infinitif di akhir: Ich versuche zu schlafen. Kata kerja terpisah menaruh zu di tengah: anzurufen. Tujuan: um… zu. Modal tak pernah memakai zu.
+ex|fill|Ich habe vergessen, dich [anzurufen].|anrufen
+ex|fill|Es ist schwer, Chinesisch [zu] lernen.|zu/um
+ex|choose|Er spart Geld, [um] ein Auto zu kaufen.|für,damit zu
+ex|choose|Ich kann gut [schwimmen].|zu schwimmen,schwimme
+ex|pair|Ich muss heute arbeiten.|Ich muss heute zu arbeiten.
+ex|fix|Hast du Lust, ins Kino {gehen}?|zu gehen
+ex|sort|mit zu,ohne zu|versuchen,anfangen,vergessen;können,müssen,wollen
+ex|change|Ich lerne Deutsch. Ich will in Berlin studieren.|infinitive|Ich lerne Deutsch, um in Berlin zu studieren.
+ex|write|zu sehen|Ich stehe früh auf, um den Sonnenaufgang zu sehen.
+ex|listen|Er hört auf [zu] rauchen.
+
+@ de-futur
+name|en|Future: ich werde gehen
+name|id|Masa depan: ich werde gehen
+story|Morgen [wird] der Baron nach Wien [reiten]. Er [wird] dort den Kaiser [treffen]. Er [wird] wohl müde [sein], wenn er ankommt.
+rule|en|Werden in second place + infinitive at the end: Ich werde morgen arbeiten. Often the present with a time word is enough: Morgen arbeite ich. With wohl or sicher, the future also guesses: Er wird wohl krank sein.
+rule|id|Werden di posisi kedua + infinitif di akhir: Ich werde morgen arbeiten. Sering cukup kala kini dengan kata waktu: Morgen arbeite ich. Dengan wohl atau sicher, futur juga menduga: Er wird wohl krank sein.
+ex|fill|Nächstes Jahr [werde] ich in Wien wohnen.|werden
+ex|fill|Es wird morgen [regnen].|regnen
+ex|choose|Ihr [werdet] das schaffen.|wird,würdet
+ex|choose|Er ist nicht da. Er wird wohl noch [schlafen].|schläft,geschlafen
+ex|fix|Wir {wird} bald heiraten.|werden
+ex|fix|Ich werde dich morgen {anrufe}.|anrufen
+ex|table|werden|ich=werde;du=wirst;er=wird;wir=werden;ihr=werdet
+ex|change|Ich lerne für die Prüfung.|future|Ich werde für die Prüfung lernen.
+ex|write|werde|In den Ferien werde ich meine Großeltern besuchen.
+ex|listen|Du [wirst] es sehen.

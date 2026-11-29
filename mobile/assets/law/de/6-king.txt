@@ -1,0 +1,104 @@
+# Grauwacht · King (C2). Self-written. Deutsch.
+
+@ de-modalpartikeln
+name|en|Small words with a tone: doch, mal, ja
+name|id|Kata kecil bernada: doch, mal, ja
+story|— Komm [doch] herein, Wanderer! Setz dich [mal] ans Feuer. Du bist [ja] ganz nass! — Das ist [eben] so im Gebirge. — Na, dann trink [halt] einen Tee.
+rule|en|Particles add the speaker’s attitude, not facts. Mal softens a request (Komm mal her). Doch urges or contradicts (Komm doch!). Ja: shared knowledge or surprise (Das ist ja toll). Eben/halt: that is how it is. Denn makes questions friendly.
+rule|id|Partikel menambah sikap penutur, bukan fakta. Mal melunakkan permintaan (Komm mal her). Doch mendesak atau membantah (Komm doch!). Ja menandai hal yang sama-sama tahu atau kejutan (Das ist ja toll). Eben/halt: memang begitu. Denn membuat pertanyaan ramah.
+ex|fill|Kannst du mir [mal] helfen?|mal/ja
+ex|fill|Was machst du [denn] hier?|denn/doch
+ex|choose|Du kennst ihn [ja], er ist immer zu spät.|denn,mal
+ex|choose|— Ich habe keine Zeit. — Dann komm [doch] morgen!|ja,denn
+ex|fix|Sei {denn} still!|doch
+ex|fix|Wie heißt du {ja}?|denn
+ex|match|mal=weicher;doch=dringender;ja=das wissen wir;halt=so ist es eben
+ex|sort|Bitte,Frage,Feststellung|komm mal,setz dich doch;was ist denn los,wo bist du denn;das ist ja schön,so ist es halt
+ex|why|Das weißt du doch!
+ex|listen|Hör [mal] zu.
+
+@ de-satzklammer
+name|en|The sentence bracket
+name|id|Kurung kalimat
+story|Der König [hat] gestern Abend nach dem langen Gespräch mit seinen Beratern endlich eine Entscheidung [getroffen]. Er [wird] die Steuern im nächsten Jahr nicht [erhöhen].
+rule|en|German frames the sentence: the conjugated verb second, the rest of the verb (participle, infinitive, prefix) at the very end, and everything else, however long, in between. Only a comparison or a clause may follow the bracket.
+rule|id|Bahasa Jerman membingkai bagian tengah kalimat: kata kerja berkonjugasi di posisi kedua dan sisa kata kerjanya (participle, infinitif, awalan) di paling akhir. Semua yang lain, sepanjang apa pun, di antaranya. Hanya perbandingan atau anak kalimat boleh di luar.
+ex|fill|Wir haben den ganzen Tag im Garten [gearbeitet].|arbeiten
+ex|fill|Ich rufe dich morgen nach der Arbeit [an].|anrufen
+ex|choose|Sie [hat] das Buch gestern in der Bibliothek ausgeliehen.|ausgeliehen hat,hat ausgeliehen
+ex|choose|Er will im Sommer mit seiner Familie nach Italien [fahren].|fährt,gefahren
+ex|pair|Ich habe gestern einen Film gesehen.|Ich habe gesehen gestern einen Film.
+ex|pair|Er ist größer geworden als sein Vater.|Er ist geworden größer als sein Vater.
+ex|pair|Wir müssen morgen früh um sechs Uhr aufstehen.|Wir müssen aufstehen morgen früh um sechs Uhr.
+ex|build|Der Zug ist wegen des Schnees mit großer Verspätung angekommen.
+ex|write|haben|Wir haben am Wochenende mit unseren Nachbarn ein Fest gefeiert.
+ex|listen|Ich habe dich lange nicht [gesehen].
+
+@ de-mittelfeld
+name|en|Order in the middle: time, cause, manner, place
+name|id|Urutan di tengah: waktu, sebab, cara, tempat
+story|Der König reiste [gestern] [wegen des Sturms] [langsam] [nach Norden]. Er gab [seiner Tochter] [den Ring]. Er gab [ihn] [ihr] am Abend.
+rule|en|In the middle field the usual order is time, cause, manner, place (te-ka-mo-lo): Ich fahre morgen wegen der Arbeit mit dem Zug nach Bonn. Two nouns as objects: dative before accusative. Two pronouns: accusative before dative.
+rule|id|Di bagian tengah urutan lazimnya waktu, sebab, cara, tempat (te-ka-mo-lo): Ich fahre morgen wegen der Arbeit mit dem Zug nach Bonn. Dua objek kata benda: datif sebelum akusatif. Dua pronomina: akusatif sebelum datif.
+ex|fill|Ich gebe [ihm] das Buch.|er
+ex|fill|Ich gebe es [ihm] morgen.|er
+ex|choose|Wir fahren [heute mit dem Bus] in die Stadt.|mit dem Bus heute,in die Stadt heute mit dem Bus
+ex|choose|Sie schenkt [es ihm].|ihm es,ihn es
+ex|why|Er schickt seiner Mutter einen Brief.
+ex|pair|Er kommt heute wegen des Regens später nach Hause.|Er kommt nach Hause später wegen des Regens heute.
+ex|pair|Ich habe es ihr gesagt.|Ich habe ihr es gesagt.
+ex|sort|Zeit,Ort|morgen,am Abend,seit Jahren;nach Bonn,im Garten,zu Hause
+ex|build|Sie ist gestern wegen einer Erkältung zu Hause geblieben.
+ex|listen|Ich erkläre [es] dir gleich.
+
+@ de-register
+name|en|Register: Sie, du, and written style
+name|id|Ragam: Sie, du, dan gaya tulisan
+story|— [Würden] Sie bitte Platz nehmen, Majestät? — fragte der Diener. Der König sagte zu seinem Sohn: „[Setz] dich, Junge.“ Im Brief stand: „[Sehr geehrte] Damen und Herren …“
+rule|en|Sie (capital S) with ihr/Ihr forms for strangers, work and elders; du for family, friends, children and colleagues who offer it. Formal letters: Sehr geehrte…, Mit freundlichen Grüßen. Speech shortens (hab, is, nich); writing does not.
+rule|id|Sie (S besar) dengan bentuk Ihr untuk orang asing, pekerjaan, dan yang lebih tua; du untuk keluarga, teman, anak, dan banyak tempat kerja setelah ditawarkan. Surat resmi: Sehr geehrte…, Mit freundlichen Grüßen. Lisan memendekkan (hab, is, nich); tulisan tidak.
+ex|fill|Herr Weber, [haben] Sie einen Moment Zeit?|haben
+ex|fill|Anna, [hast] du Hunger?|haben
+ex|choose|Sehr geehrte Frau Klein, ich danke [Ihnen] für Ihre Antwort.|dir,ihnen
+ex|choose|[Mit freundlichen Grüßen]|Tschüss und so,Liebe Grüße an dich
+ex|fix|Frau Doktor, wie geht es {dir}?|Ihnen
+ex|pair|Ich danke Ihnen für Ihre schnelle Antwort.|Ich danke ihnen für Ihre schnelle Antwort.
+ex|change|Kannst du mir das erklären?|polite|Könnten Sie mir das erklären?
+ex|sort|locker,formell|hab keine Zeit,wie geht’s,tschüss;ich habe keine Zeit,wie geht es Ihnen,auf Wiedersehen
+ex|match|du=Sie;dein=Ihr;dir=Ihnen;dich=Sie
+ex|write|Sie|Ich möchte Sie herzlich zu unserer Feier einladen.
+ex|listen|Wie [geht] es Ihnen?
+
+@ de-es-platzhalter
+name|en|Es as a placeholder
+name|id|Es sebagai pengisi tempat
+story|[Es] war einmal ein König. [Es] regnete seit Tagen. [Es] kamen viele Gäste zur Hochzeit, und [es] wurde bis zum Morgen getanzt.
+rule|en|Es fills first place when the real subject comes later (Es kamen viele Gäste: the verb agrees with Gäste) and in an impersonal passive (Es wird getanzt). If anything else comes first, this es goes: Gestern kamen viele Gäste.
+rule|id|Es mengisi tempat pertama bila subjek sebenarnya di belakang (Es kamen viele Gäste: kata kerja ikut Gäste) dan pada pasif tanpa subjek (Es wird getanzt). Bila hal lain di depan, es ini hilang: Gestern kamen viele Gäste.
+ex|fill|[Es] gibt hier keinen Bahnhof.|es/das
+ex|fill|Es [kamen] drei Briefe für dich.|kommen
+ex|choose|Heute [wird] im Saal getanzt.|wird es,es wird
+ex|choose|Es [schneit] seit gestern.|schneien,schneit es
+ex|fix|Es {kam} viele Leute zum Konzert.|kamen
+ex|pair|Gestern regnete es den ganzen Tag.|Gestern es regnete den ganzen Tag.
+ex|pair|Am Abend wurde gesungen.|Am Abend wurde es gesungen.
+ex|change|Viele Kinder spielen im Park.|formal|Es spielen viele Kinder im Park.
+ex|why|Es ist schon dunkel draußen.
+ex|listen|[Es] klingelt an der Tür.
+
+@ de-konj2-hoeflich
+name|en|Konjunktiv II for tact
+name|id|Konjunktiv II untuk sopan santun
+story|„[Wären] Sie so freundlich, die Tür zu schließen?“ fragte der König. „Ich [hätte] da noch eine Bitte. Es [wäre] schön, wenn Sie morgen [kämen]. Sie [sollten] aber pünktlich sein.“
+rule|en|Konjunktiv II makes requests, advice and criticism softer: Würden Sie…? Wären Sie so nett…? Ich hätte gern… Sie sollten… Es wäre besser, wenn… Careful writing also keeps old forms like käme, ginge, wüsste instead of würde + infinitive.
+rule|id|Konjunktiv II melunakkan permintaan, saran, dan kritik: Würden Sie…? Wären Sie so nett…? Ich hätte gern… Sie sollten… Es wäre besser, wenn… Tulisan cermat juga mempertahankan bentuk lama seperti käme, ginge, wüsste alih-alih würde + infinitif.
+ex|fill|[Wären] Sie so nett, mir zu helfen?|sein
+ex|fill|Ich [wüsste] gern, wie spät es ist.|wissen
+ex|choose|Sie [sollten] mehr Wasser trinken.|sollt,solltet
+ex|choose|Es wäre besser, wenn du früher [kämest].|kommst,kamst
+ex|fix|{Haben} Sie vielleicht einen Stift für mich?|Hätten
+ex|fix|Ich {würde} gern ein Zimmer für zwei Nächte.|hätte
+ex|change|Geben Sie mir das Salz.|polite|Würden Sie mir bitte das Salz geben?
+ex|table|alte Form|kommen=käme;gehen=ginge;wissen=wüsste;bleiben=bliebe;geben=gäbe
+ex|write|wäre es|Wäre es möglich, den Termin zu verschieben?
+ex|listen|Das [wäre] alles, danke.

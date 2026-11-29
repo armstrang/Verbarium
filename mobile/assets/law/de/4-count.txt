@@ -1,0 +1,104 @@
+# Grauwacht · Count (C1). Self-written. Deutsch.
+
+@ de-plusquamperfekt
+name|en|Past perfect: hatte gemacht
+name|id|Lampau sempurna: hatte gemacht
+story|Als der Graf ankam, [waren] die Gäste schon [gegangen]. Sie [hatten] den ganzen Wein [getrunken], und der Koch [hatte] das Feuer [gelöscht].
+rule|en|Hatte or war + participle at the end: an action finished before another past action. Same choice of haben/sein as the Perfekt. Often with nachdem (after) and schon: Nachdem er gegessen hatte, ging er.
+rule|id|Hatte atau war + participle di akhir: tindakan selesai sebelum tindakan lampau lain. Pilihan haben/sein sama dengan Perfekt. Sering dengan nachdem (setelah) dan schon: Nachdem er gegessen hatte, ging er.
+ex|fill|Als ich ankam, [war] der Zug schon abgefahren.|sein/haben
+ex|fill|Nachdem wir [gegessen] hatten, gingen wir spazieren.|essen
+ex|choose|Sie [hatte] den Schlüssel vergessen.|war,hat gehabt
+ex|choose|Er war müde, weil er schlecht geschlafen [hatte].|war,hat
+ex|fix|Nachdem er angekommen {hatte}, rief er an.|war
+ex|fix|Ich hatte das Buch schon {lese}.|gelesen
+ex|change|Er hat die Tür geschlossen.|perfect|Er hatte die Tür geschlossen.
+ex|why|Bevor das Konzert begann, hatten alle ihre Plätze gefunden.
+ex|write|nachdem|Nachdem es aufgehört hatte zu regnen, gingen wir hinaus.
+ex|listen|Wir [hatten] alles vorbereitet.
+
+@ de-konjunktiv2-vergangenheit
+name|en|Hätte gemacht, wäre gegangen
+name|id|Hätte gemacht, wäre gegangen
+story|Wenn der Graf auf seinen Bruder gehört [hätte], [hätte] er die Schlacht nicht [verloren]. Er [wäre] zu Hause [geblieben]. Er [hätte] früher gehen [sollen].
+rule|en|A past that did not happen: hätte or wäre + participle (wenn ich das gewusst hätte, wäre ich gekommen). With a modal: hätte + two infinitives at the end (ich hätte anrufen sollen). For regret and blame.
+rule|id|Lampau yang tak terjadi: hätte atau wäre + participle (wenn ich das gewusst hätte, wäre ich gekommen). Dengan modal: hätte + dua infinitif di akhir (ich hätte anrufen sollen). Untuk penyesalan dan teguran.
+ex|fill|Wenn du gefragt hättest, [hätte] ich geholfen.|haben
+ex|fill|Ich [wäre] gern mitgekommen.|sein
+ex|fill|Du hättest mich anrufen [sollen].|sollen
+ex|choose|Wenn wir früher losgefahren [wären], hätten wir den Zug erreicht.|hätten,sind
+ex|choose|Ohne deine Hilfe [hätte] ich es nicht geschafft.|wäre,habe
+ex|fix|Wenn ich Zeit gehabt {habe}, wäre ich gekommen.|hätte
+ex|fix|Er {hätte} gestern fast gestorben.|wäre
+ex|change|Ich wusste es nicht, deshalb kam ich nicht.|conditional|Wenn ich es gewusst hätte, wäre ich gekommen.
+ex|write|hätte ich|An deiner Stelle hätte ich sofort angerufen.
+ex|listen|Das [hätte] ich nie gedacht.
+
+@ de-konjunktiv1
+name|en|Konjunktiv I: reported speech
+name|id|Konjunktiv I: kalimat tak langsung
+story|Der Bote sagte, der König [sei] krank. Er [habe] seit Tagen nichts gegessen, und er [wolle] niemanden sehen. Der Graf [solle] sofort kommen.
+rule|en|Formal reports put what others said in Konjunktiv I: stem + -e (er komme, er habe, er wolle); sein: er sei. When it looks like the present, use Konjunktiv II: sie hätten. Past: er habe gesagt, er sei gekommen.
+rule|id|Berita dan laporan resmi menaruh ucapan orang lain dalam Konjunktiv I: akar + -e (er komme, er habe, er wolle); sein: er sei. Bila sama dengan kala kini, pakai Konjunktiv II: sie hätten. Lampau: er habe gesagt, er sei gekommen.
+ex|fill|Er sagt, er [sei] müde.|sein
+ex|fill|Sie behauptet, sie [habe] nichts gesehen.|haben
+ex|choose|Der Minister erklärte, die Lage [sei] ernst.|ist,war
+ex|choose|Die Zeugen sagten, sie [hätten] nichts gehört.|haben,hatten
+ex|fix|Er meinte, er {kommt} morgen nicht.|komme
+ex|fix|Sie sagte, sie {sei} das Buch gelesen.|habe
+ex|table|Konjunktiv I|sein=er sei;haben=er habe;können=er könne;wollen=er wolle;werden=er werde
+ex|change|„Ich bin krank“, sagt Paul.|reported|Paul sagt, er sei krank.
+ex|change|„Wir haben keine Zeit“, sagten sie.|reported|Sie sagten, sie hätten keine Zeit.
+ex|write|sei|Die Polizei teilte mit, der Täter sei gefasst worden.
+ex|listen|Er sagte, er [wisse] nichts davon.
+
+@ de-passiv-modal
+name|en|Passive with modals: muss gemacht werden
+name|id|Pasif dengan modal: muss gemacht werden
+story|Die Brücke [muss] [repariert werden]. Das Dach [kann] nicht vor dem Winter [erneuert werden], und die Steuern [sollen] bis Montag [bezahlt werden].
+rule|en|Modal second, participle + werden at the end: Das muss gemacht werden (past: musste). In a subordinate clause the modal is last: weil es repariert werden muss. Sein + zu + infinitive says the same: Das ist zu tun.
+rule|id|Modal di posisi kedua, participle + werden di akhir: Das muss gemacht werden (lampau: musste). Dalam anak kalimat, modal paling akhir: weil es repariert werden muss. Sein + zu + infinitif bermakna sama: Das ist zu tun.
+ex|fill|Der Müll muss heute [rausgebracht] werden.|rausbringen
+ex|fill|Das Formular kann online ausgefüllt [werden].|werden
+ex|choose|Die Rechnung [sollte] sofort bezahlt werden.|sollte werden,wird sollen
+ex|choose|Ich weiß, dass das Problem gelöst werden [muss].|muss werden,werden
+ex|fix|Das Fenster muss geschlossen {wird}.|werden
+ex|fix|Hier darf nicht {rauchen} werden.|geraucht
+ex|change|Man muss die Wohnung putzen.|passive|Die Wohnung muss geputzt werden.
+ex|pair|Die Aufgabe ist bis morgen zu erledigen.|Die Aufgabe ist bis morgen erledigen zu.
+ex|why|Dieses Medikament darf nicht von Kindern genommen werden.
+ex|listen|Das kann nicht [geändert] werden.
+
+@ de-partizipialattribut
+name|en|Participles before nouns
+name|id|Partisip sebelum kata benda
+story|Der [schlafende] Wächter hörte nichts. Die [gestohlenen] Juwelen lagen im Wald, neben einem [zerbrochenen] Wagen. Ein [bellender] Hund weckte den Grafen.
+rule|en|Participles work as adjectives with endings. Present participle (infinitive + -d) for something happening: das weinende Kind. Past participle for something done or finished: das gestohlene Auto. They can carry extra words before them: der im Wald gefundene Schatz.
+rule|id|Partisip berfungsi sebagai kata sifat berakhiran. Partisip I (infinitif + -d) untuk yang sedang terjadi: das weinende Kind. Partisip II untuk yang sudah dilakukan: das gestohlene Auto. Bisa membawa kata tambahan di depannya: der im Wald gefundene Schatz.
+ex|fill|Das [lachende] Mädchen ist meine Nichte.|lachen
+ex|fill|Er trinkt nur [gekochtes] Wasser.|kochen
+ex|choose|Wir sahen einen [fliegenden] Vogel.|geflogenen,fliegend
+ex|choose|Die [gebauten] Häuser sind modern.|bauenden,gebaut
+ex|fix|Das {weinte} Kind sucht seine Mutter.|weinende
+ex|fix|Ich kaufe das {reparierend} Fahrrad.|reparierte
+ex|change|Das Kind, das schläft, ist ruhig.|formal|Das schlafende Kind ist ruhig.
+ex|change|Der Brief, den man gestern geschrieben hat, liegt hier.|formal|Der gestern geschriebene Brief liegt hier.
+ex|sort|Partizip I,Partizip II|singend,wartend,steigend;gesungen,gewartet,gestiegen
+ex|listen|Die [steigenden] Preise ärgern alle.
+
+@ de-je-desto
+name|en|Je… desto
+name|id|Je… desto
+story|[Je] länger der Graf wartete, [desto] ungeduldiger wurde er. [Je] mehr er trank, [umso] lauter sang er.
+rule|en|Je + comparative starts a subordinate clause (verb at the end); desto or umso + comparative starts the main clause (verb right after): Je mehr ich lerne, desto mehr weiß ich.
+rule|id|Je + komparatif memulai anak kalimat (kata kerja di akhir); desto atau umso + komparatif memulai kalimat utama (kata kerja langsung menyusul): Je mehr ich lerne, desto mehr weiß ich.
+ex|fill|Je früher wir gehen, [desto] besser.|desto/als
+ex|fill|Je [älter] er wird, desto ruhiger ist er.|alt
+ex|choose|Je mehr du übst, desto [besser spielst du].|besser du spielst,gut spielst du
+ex|choose|Je länger ich warte, [umso] nervöser werde ich.|als,so
+ex|fix|Je mehr ich esse, desto {dick} werde ich.|dicker
+ex|fix|{Desto} schneller du läufst, desto früher kommst du an.|Je
+ex|pair|Je teurer das Hotel ist, desto kleiner sind die Zimmer.|Je teurer ist das Hotel, desto kleiner die Zimmer sind.
+ex|build|Je mehr Menschen kommen, desto lustiger wird das Fest.
+ex|write|je mehr|Je mehr ich lese, desto mehr verstehe ich.
+ex|listen|[Je] schneller, desto besser.
