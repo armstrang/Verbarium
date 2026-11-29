@@ -1,0 +1,107 @@
+# Alvamar · Count (C1). Self-written. Português do Brasil.
+
+@ pt-subjuntivo-imperfeito
+name|en|Past subjunctive: se eu tivesse
+name|id|Subjuntivo lampau: se eu tivesse
+story|Se o conde [tivesse] um navio, [navegaria] até as ilhas. Ele queria que a filha [aprendesse] latim e pediu que o mestre [viesse] toda manhã.
+rule|en|Take the eles perfeito, drop -ram, add -sse, -sse, -ssemos, -ssem (tiveram → tivesse, falaram → falasse). Use it after a past main verb (queria que viesse) and in unreal conditions: se tivesse, faria.
+rule|id|Ambil perfeito eles, buang -ram, tambah -sse, -sse, -ssemos, -ssem (tiveram → tivesse, falaram → falasse). Dipakai setelah kata kerja utama lampau (queria que viesse) dan kondisi tak nyata: se tivesse, faria.
+ex|fill|Se eu [tivesse] dinheiro, compraria uma casa.|ter
+ex|fill|Meu pai queria que eu [fosse] advogado.|ser
+ex|fill|Ela pediu que nós [trouxéssemos] vinho.|trazer
+ex|choose|Se eu [fosse] você, não faria isso.|seria,sou
+ex|choose|Era preciso que todos [estivessem] presentes.|estejam,estavam
+ex|fix|Se ele {tinha} tempo, viajaria mais.|tivesse
+ex|fix|Pedi que ela me {diz} a verdade.|dissesse
+ex|table|imperfeito do subjuntivo|ter=tivesse;poder=pudesse;fazer=fizesse;dizer=dissesse;saber=soubesse
+ex|change|Não tenho carro, então não vou.|conditional|Se eu tivesse carro, iria.
+ex|write|se eu|Se eu pudesse voar, iria até a Lua.
+ex|listen|Quem me [dera] ter mais tempo!
+
+@ pt-futuro-subjuntivo
+name|en|Future subjunctive: quando você chegar
+name|id|Subjuntivo masa depan: quando você chegar
+story|[Quando] o inverno [chegar], o conde fechará as portas. [Se] os caçadores [voltarem] cedo, haverá festa. [Assim que] você [puder], venha.
+rule|en|For future events after quando, se, assim que, enquanto, quem, o que, Portuguese uses a future subjunctive: quando você chegar, me liga. Form: eles perfeito minus -am (fizeram → fizer, tiveram → tiver). Regular verbs look like the infinitive: chegar.
+rule|id|Untuk peristiwa akan datang setelah quando, se, assim que, enquanto, quem, o que, dipakai subjuntivo masa depan: quando você chegar, me liga. Bentuk: perfeito eles tanpa -am (fizeram → fizer, tiveram → tiver). Kata kerja beraturan mirip infinitif: chegar.
+ex|fill|Quando você [chegar], me avise.|chegar
+ex|fill|Se [fizer] sol amanhã, vamos à praia.|fazer
+ex|fill|Assim que eu [souber], te conto.|saber
+ex|choose|Quem [quiser] pode entrar.|quer,queira
+ex|choose|Enquanto eu [estiver] aqui, ninguém entra.|estou,esteja
+ex|fix|Quando eu {tenho} tempo amanhã, vou te visitar.|tiver
+ex|fix|Se você {pode} vir depois, traga o bolo.|puder
+ex|table|futuro do subjuntivo|ter=tiver;fazer=fizer;ir=for;ver=vir;estar=estiver
+ex|sort|hábito,futuro|quando chego,quando ele chega;quando eu chegar,quando ele chegar
+ex|write|quando eu|Quando eu terminar a faculdade, vou morar no exterior.
+ex|listen|Se você [quiser], eu vou junto.
+
+@ pt-infinitivo-pessoal
+name|en|The personal infinitive: para eles saberem
+name|id|Infinitif pribadi: para eles saberem
+story|O conde abriu as portas [para] os camponeses [entrarem]. É importante [sermos] justos, disse ele, e [antes de] vocês [partirem], todos comerão.
+rule|en|Portuguese can give the infinitive its own person: -es, -mos, -em (falarmos, falarem). Use it when the infinitive has a different subject or to make the subject clear: Trouxe o livro para vocês lerem. É melhor sairmos agora.
+rule|id|Bahasa Portugis bisa memberi infinitif personanya sendiri: -es, -mos, -em (falarmos, falarem). Dipakai bila infinitif punya subjek lain atau untuk memperjelas subjek: Trouxe o livro para vocês lerem. É melhor sairmos agora.
+ex|fill|Trouxe o mapa para vocês não se [perderem].|perder
+ex|fill|É melhor nós [sairmos] cedo.|sair
+ex|choose|Depois de [terminarmos], vamos jantar.|terminar nós,terminamos
+ex|choose|O professor pediu para os alunos [ficarem] quietos.|ficar eles,ficam
+ex|fix|Antes de eles {chegar}, limpe a casa.|chegarem
+ex|fix|Comprei pipoca para a gente {comermos}.|comer
+ex|table|infinitivo pessoal|eu=falar;você=falar;nós=falarmos;vocês=falarem;eles=falarem
+ex|change|Saímos cedo. É importante.|infinitive|É importante sairmos cedo.
+ex|why|Fechei a janela para as crianças não sentirem frio.
+ex|write|para vocês|Deixei a comida pronta para vocês jantarem.
+ex|listen|Ao [chegarem], eles ligaram.
+
+@ pt-discurso-indireto
+name|en|Reported speech
+name|id|Kalimat tak langsung
+story|O mensageiro disse: “O rei [chega] amanhã.” Depois, todos contavam que o rei [chegaria] no dia seguinte e que [tinha vencido] a batalha.
+rule|en|After a past verb (disse que), tenses move back: presente → imperfeito, perfeito → mais-que-perfeito (tinha feito), futuro → futuro do pretérito, imperativo → imperfeito do subjuntivo. Time words change: amanhã → no dia seguinte, aqui → lá.
+rule|id|Setelah kata kerja lampau (disse que), kala mundur: presente → imperfeito, perfeito → mais-que-perfeito (tinha feito), futuro → futuro do pretérito, perintah → imperfeito do subjuntivo. Kata waktu berubah: amanhã → no dia seguinte, aqui → lá.
+ex|fill|Ana disse que [estava] cansada.|estar
+ex|fill|Ele me contou que [tinha perdido] o ônibus.|perder
+ex|choose|Ela disse que [viria] no dia seguinte.|virá,vem
+ex|choose|Ele pediu que nós [fechássemos] a porta.|fechamos,fechemos
+ex|fix|João disse que {é} médico desde criança.|era
+ex|fix|Disseram que {farão} tudo no dia seguinte.|fariam
+ex|change|“Estou com fome”, disse Luís.|reported|Luís disse que estava com fome.
+ex|change|“Você vem?”, ela perguntou.|indirect|Ela perguntou se eu vinha.
+ex|match|hoje=naquele dia;amanhã=no dia seguinte;aqui=lá;este=aquele
+ex|write|disse que|Minha irmã disse que viria jantar.
+ex|listen|Ele perguntou se eu [queria] café.
+
+@ pt-concessivas
+name|en|Embora, para que, mesmo que
+name|id|Embora, para que, mesmo que
+story|[Embora] [chova], o conde sai para caçar. Leva um manto [para que] a filha não se [preocupe], e diz que irá amanhã [mesmo que] o rio [suba].
+rule|en|Some linking words always take the subjunctive: embora, mesmo que (although, even if), para que (so that), caso (in case), sem que, a não ser que. Apesar de takes an infinitive or noun; mas and porém the indicative.
+rule|id|Sebagian kata penghubung selalu subjuntivo: embora, ainda que, mesmo que (walaupun, sekalipun), para que, a fim de que (supaya), caso (seandainya), sem que, a não ser que. Apesar de memakai infinitif atau kata benda; mas dan porém memakai indikatif.
+ex|fill|Embora [esteja] cansado, ele continua.|estar
+ex|fill|Explico de novo para que você [entenda].|entender
+ex|choose|Caso [chova], ficamos em casa.|chove,choverá
+ex|choose|Apesar de [estar] doente, foi trabalhar.|esteja,está
+ex|fix|Embora ele {tem} dinheiro, vive com simplicidade.|tenha
+ex|fix|Vou à festa mesmo que você não {vai}.|vá
+ex|sort|+ subjuntivo,+ indicativo|embora,para que,caso;mas,porque,porém
+ex|change|Ele é rico, mas é humilde.|formal|Embora seja rico, ele é humilde.
+ex|write|mesmo que|Vou terminar o trabalho mesmo que demore a noite toda.
+ex|listen|Saí sem que ninguém [visse].
+
+@ pt-mais-que-perfeito
+name|en|Past perfect: tinha feito
+name|id|Lampau sempurna: tinha feito
+story|Quando o conde chegou ao castelo, os ladrões já [tinham fugido]. Ninguém [tinha visto] nada, mas alguém [tinha deixado] a porta aberta.
+rule|en|Ter (or haver in writing) in the imperfeito + participle: tinha falado, tinham saído. An action finished before another past action. Literature also has a one-word form: falara, fizera. Irregular participles: feito, visto, dito, escrito, posto, aberto.
+rule|id|Ter (atau haver dalam tulisan) dalam imperfeito + participle: tinha falado, tinham saído. Tindakan selesai sebelum tindakan lampau lain. Sastra juga punya bentuk satu kata: falara, fizera. Participle tak beraturan: feito, visto, dito, escrito, posto, aberto.
+ex|fill|Quando chegamos, o filme já [tinha começado].|começar
+ex|fill|Eu nunca [tinha visto] o mar antes.|ver
+ex|choose|Ela disse que [tinha perdido] as chaves.|tem perdido,perdia
+ex|choose|Eles já [tinham comido] quando liguei.|têm comido,tinham comida
+ex|fix|Quando voltei, meu irmão já {tem} saído.|tinha
+ex|fix|Ninguém tinha {abrido} a caixa.|aberto
+ex|change|Eu já jantei.|perfect|Eu já tinha jantado quando você chegou.
+ex|why|Quando o médico chegou, o paciente já tinha dormido.
+ex|write|já tinha|Quando entrei na sala, a aula já tinha terminado.
+ex|listen|Ela ainda não [tinha] terminado.

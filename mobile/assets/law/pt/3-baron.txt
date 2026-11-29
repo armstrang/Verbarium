@@ -1,0 +1,106 @@
+# Alvamar · Baron (B2). Self-written. Português do Brasil.
+
+@ pt-subjuntivo-presente
+name|en|Present subjunctive after wishes
+name|id|Subjuntivo kini setelah keinginan
+story|O barão quer que os pescadores [voltem] cedo. Espera que o mar [esteja] calmo e pede que ninguém [saia] à noite.
+rule|en|When someone wants, asks, hopes or advises something of another: que + present subjunctive (quero que você venha). Take the eu form, drop -o, swap the vowel: falo → fale, como → coma. Irregular: seja, esteja, vá, tenha, faça, saiba.
+rule|id|Bila seseorang ingin, meminta, berharap, atau menyarankan sesuatu kepada orang lain: que + subjuntivo kini (quero que você venha). Ambil bentuk eu, buang -o, tukar vokal: falo → fale, como → coma. Tak beraturan: seja, esteja, vá, tenha, faça, saiba.
+ex|fill|Minha mãe quer que eu [estude] medicina.|estudar
+ex|fill|Espero que você [tenha] uma boa viagem.|ter
+ex|fill|Peço que vocês [falem] mais baixo.|falar
+ex|choose|O médico recomenda que ela [durma] mais.|dorme,dormir
+ex|choose|Eu quero [ir] ao show.|que eu vá,que vou
+ex|fix|Peço que você {vem} logo.|venha
+ex|fix|Tomara que {faz} sol amanhã.|faça
+ex|table|subjuntivo|ser=seja;estar=esteja;ir=vá;saber=saiba;querer=queira
+ex|sort|infinitivo,que + subjuntivo|quero sair,espero ganhar;quero que você saia,espero que você ganhe
+ex|write|tomara que|Tomara que a chuva pare antes da festa.
+ex|listen|Preciso que você me [ajude].
+
+@ pt-subjuntivo-duvida
+name|en|Subjunctive: feelings and doubt
+name|id|Subjuntivo: perasaan dan keraguan
+story|Fico feliz que você [esteja] aqui. É uma pena que seu irmão não [possa] vir, e duvido que a estrada [esteja] aberta amanhã. Talvez ele [chegue] depois.
+rule|en|After feelings (fico feliz que, tenho medo que), judgements (é importante que, é bom que), doubt (duvido que, não acho que) and talvez before the verb, use the subjunctive. Certainty keeps the indicative: acho que ele vem.
+rule|id|Setelah perasaan (fico feliz que, tenho medo que), penilaian (é importante que, é bom que), keraguan (duvido que, não acho que), dan talvez sebelum kata kerja, pakai subjuntivo. Kepastian tetap indikatif: acho que ele vem.
+ex|fill|É importante que você [beba] água.|beber
+ex|fill|Talvez eles [cheguem] amanhã.|chegar
+ex|choose|Não acho que [seja] verdade.|é,será
+ex|choose|Acho que você [tem] razão.|tenha,ter
+ex|fix|Duvido que ele {sabe} a resposta.|saiba
+ex|fix|Tenho certeza de que ela {venha} hoje.|vem
+ex|sort|indicativo,subjuntivo|acho que,é verdade que,tenho certeza de que;não acho que,duvido que,é possível que
+ex|why|É uma pena que você não possa ficar.
+ex|change|Acho que ele está doente.|negative|Não acho que ele esteja doente.
+ex|write|é bom que|É bom que vocês tenham chegado cedo.
+ex|listen|Tenho medo que [chova].
+
+@ pt-futuro-preterito
+name|en|Conditional: falaria
+name|id|Kondisional: falaria
+story|No seu lugar, eu [falaria] com o barão. Ele te [ouviria] e [deixaria] você ficar no castelo. Você [faria] isso por mim?
+rule|en|Futuro do pretérito (conditional): infinitive + -ia, -ia, -íamos, -iam (falaria). Irregular: faria, diria, traria. For advice, polite requests and imagined results. Speech in Brazil often replaces it with the imperfeito: eu ia gostar.
+rule|id|Futuro do pretérito (kondisional): infinitif + -ia, -ia, -íamos, -iam (falaria). Tak beraturan: faria, diria, traria. Untuk saran, permintaan sopan, dan hasil yang dibayangkan. Lisan Brasil sering menggantinya dengan imperfeito: eu ia gostar.
+ex|fill|Você [poderia] fechar a janela?|poder
+ex|fill|No seu lugar, eu não [diria] nada.|dizer
+ex|choose|Eu [gostaria] de um café, por favor.|gostarei,gosto
+ex|choose|Com mais tempo, nós [faríamos] a viagem.|fazeríamos,fizemos
+ex|fix|Eu no seu lugar {sairei} mais cedo.|sairia
+ex|fix|Você me {passará} o sal, por favor? Seria gentil.|passaria
+ex|table|futuro do pretérito|fazer=faria;dizer=diria;trazer=traria;ser=seria;ter=teria
+ex|change|Você pode me ajudar?|polite|Você poderia me ajudar?
+ex|write|no seu lugar|No seu lugar, eu procuraria outro emprego.
+ex|listen|O que você [faria]?
+
+@ pt-voz-passiva
+name|en|Passive: foi construído, vende-se
+name|id|Pasif: foi construído, vende-se
+story|O castelo [foi construído] pelos mouros. Hoje ele [é visitado] por muitos turistas, e na entrada [vendem-se] mapas antigos.
+rule|en|Ser + participle, which agrees with the subject: a casa foi vendida, os livros foram escritos. The doer comes with por (pelo, pela). Signs and writing also use se: vende-se casa, alugam-se quartos. Speech prefers the active.
+rule|id|Ser + participle yang menyesuaikan subjek: a casa foi vendida, os livros foram escritos. Pelaku memakai por (pelo, pela). Papan dan tulisan juga memakai se: vende-se casa, alugam-se quartos. Lisan lebih suka bentuk aktif.
+ex|fill|A ponte [foi construída] em 1950.|construir
+ex|fill|Os resultados [serão divulgados] amanhã.|divulgar
+ex|choose|O livro foi escrito [por] uma mulher.|de,pela
+ex|choose|As cartas [foram enviadas] ontem.|foram enviado,foi enviada
+ex|fix|A casa foi {vendido} no mês passado.|vendida
+ex|fix|{Vende-se} apartamentos no centro.|Vendem-se
+ex|change|O gato comeu o peixe.|passive|O peixe foi comido pelo gato.
+ex|change|Machado de Assis escreveu este romance.|passive|Este romance foi escrito por Machado de Assis.
+ex|why|A decisão foi tomada pela diretoria.
+ex|write|foi|O quadro foi pintado por um artista jovem.
+ex|listen|As portas [são] abertas às nove.
+
+@ pt-relativos
+name|en|Relative words: que, quem, onde, cujo
+name|id|Kata penghubung: que, quem, onde, cujo
+story|O barão [que] mora na colina tem um cavalo [cujo] pelo brilha ao sol. A vila [onde] nasci fica do outro lado, e a moça com [quem] falei é a filha dele.
+rule|en|Que for people and things (o livro que li). Quem after a preposition, for people (a moça com quem falei). Onde for places. Cujo/cuja agrees with what is owned (o autor cujos livros). O que means what, the thing that.
+rule|id|Que untuk orang dan benda (o livro que li). Quem setelah preposisi, untuk orang (a moça com quem falei). Onde untuk tempat. Cujo/cuja menyesuaikan yang dimiliki (o autor cujos livros). O que berarti apa yang.
+ex|fill|O menino [que] canta é meu primo.|que/quem
+ex|fill|É a cidade [onde] eu nasci.|onde/que
+ex|choose|Não entendo [o que] você diz.|que coisa,quem
+ex|choose|A professora com [quem] estudo é chilena.|que,qual
+ex|fix|É um escritor {cuja} livros eu adoro.|cujos
+ex|fix|O filme {quem} vimos foi ótimo.|que
+ex|match|pessoa após preposição=quem;lugar=onde;posse=cujo;a coisa que=o que
+ex|build|A casa onde eu moro tem um jardim pequeno.
+ex|write|o que|O que eu mais gosto é ler à noite.
+ex|listen|O homem [que] veio ontem é médico.
+
+@ pt-futuro-presente
+name|en|Simple future: falarei
+name|id|Masa depan sederhana: falarei
+story|Amanhã [partiremos] ao amanhecer. [Atravessaremos] a serra e, se tudo correr bem, domingo [estaremos] na capital. Lá você [saberá] a notícia.
+rule|en|Infinitive + -ei, -á, -emos, -ão (falarei, falará). Irregular: farei, direi, trarei. In Brazil it sounds formal or written; speech uses ir + infinitive. It can also guess about the present: Onde estará ele?
+rule|id|Infinitif + -ei, -á, -emos, -ão (falarei, falará). Tak beraturan: farei, direi, trarei. Di Brasil terdengar resmi atau tulisan; lisan memakai ir + infinitif. Bisa juga menduga hal kini: Onde estará ele?
+ex|fill|No ano que vem, [morarei] em Recife.|morar
+ex|fill|A reunião [será] às dez.|ser
+ex|choose|O que você [fará] nas férias?|fazerá,faz
+ex|choose|Eu te [direi] amanhã.|dizerei,disse
+ex|fix|Amanhã eu {fazerei} o bolo.|farei
+ex|fix|Eles {dizerão} a verdade.|dirão
+ex|table|futuro|fazer=farei;dizer=direi;trazer=trarei;ser=serei;ir=irei
+ex|change|Vou ligar para minha mãe.|formal|Ligarei para minha mãe.
+ex|sort|fala,escrita|vou viajar,vai chover;viajarei,choverá
+ex|listen|Em breve [saberemos] a resposta.

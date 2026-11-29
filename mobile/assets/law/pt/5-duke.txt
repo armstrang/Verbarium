@@ -1,0 +1,104 @@
+# Alvamar · Duke (C1+). Self-written. Português do Brasil.
+
+@ pt-concordancia
+name|en|Agreement in tricky cases
+name|id|Kesesuaian dalam kasus sulit
+story|[Faz] dois anos que o duque partiu. [Houve] muitas festas no castelo, e a maioria dos nobres [apoia] o rei. [Fomos] nós que o [coroamos].
+rule|en|Haver meaning there is and fazer for time stay singular: houve problemas, faz três anos. A maioria de + plural: singular in careful writing. Two subjects take a plural. Fomos nós que fizemos: after que the verb follows the pronoun.
+rule|id|Haver yang berarti ada dan fazer untuk waktu tetap tunggal: houve problemas, faz três anos. A maioria de + jamak: tunggal dalam tulisan cermat. Dua subjek memakai jamak. Fomos nós que fizemos: setelah que kata kerja ikut pronomina.
+ex|fill|Ontem [houve] três acidentes na estrada.|haver
+ex|fill|[Faz] cinco anos que moro aqui.|fazer
+ex|choose|Na sala [havia] muitas pessoas.|haviam,houveram
+ex|choose|O rei e a rainha [saíram] na varanda.|saiu,saía
+ex|fix|{Fazem} dois meses que não chove.|Faz
+ex|fix|{Houveram} muitos problemas na reunião.|Houve
+ex|why|Havia muitos convidados no casamento.
+ex|pair|Fui eu que encontrei a chave.|Foi eu que encontrou a chave.
+ex|sort|singular,plural|havia dois carros,faz anos,houve queixas;Ana e Luís cantam,eles chegaram
+ex|write|houve|Na praça houve música até de madrugada.
+ex|listen|[Haverá] fogos esta noite.
+
+@ pt-conectores
+name|en|Linking ideas: contudo, portanto, além disso
+name|id|Penghubung gagasan: contudo, portanto, além disso
+story|O duque era rico; [contudo], vivia com modéstia. Nunca perdoava uma traição; [portanto], seus inimigos o temiam. [Além disso], tinha o melhor exército do reino.
+rule|en|Contrast: contudo, entretanto, no entanto, porém. Result: portanto, por isso, logo, por conseguinte. Addition: além disso, ademais, inclusive. Reformulation: ou seja, isto é. In writing they usually take commas around them.
+rule|id|Pertentangan: contudo, entretanto, no entanto, porém. Akibat: portanto, por isso, logo, por conseguinte. Tambahan: além disso, ademais, inclusive. Penjelasan ulang: ou seja, isto é. Dalam tulisan biasanya diapit koma.
+ex|fill|Estudou muito; [contudo], não passou.|contudo/além disso
+ex|fill|Choveu muito, [por isso] ficamos em casa.|por isso/porém
+ex|choose|É caro; [no entanto], vou comprar.|portanto,ou seja
+ex|choose|Mora na capital, [ou seja], em Brasília.|contudo,além disso
+ex|fix|Não estava com fome; {portanto}, comi por educação.|porém
+ex|fix|Perdi o ônibus; {contudo}, cheguei atrasado.|portanto
+ex|sort|contraste,consequência,adição|contudo,no entanto,porém;portanto,por isso,logo;além disso,ademais,inclusive
+ex|build|O caminho era longo; portanto, saímos cedo.
+ex|write|no entanto|A prova era difícil; no entanto, tirei uma boa nota.
+ex|listen|Ele é simpático; [além disso], é muito esperto.
+
+@ pt-regencia
+name|en|Verbs that carry their preposition
+name|id|Kata kerja yang membawa preposisinya
+story|O duque [gosta de] música, [pensa em] sua filha e [precisa de] conselheiros. Ele [assistiu ao] torneio e [chegou a] Lisboa no domingo.
+rule|en|Many verbs need a fixed preposition: gostar de, precisar de, pensar em, lembrar-se de, sonhar com, chegar a, ir a. Writing keeps assistir a (watch) and obedecer a. Speech in Brazil says chegar em; writing prefers chegar a.
+rule|id|Banyak kata kerja butuh preposisi tetap: gostar de, precisar de, pensar em, lembrar-se de, sonhar com, chegar a, ir a. Tulisan cermat juga mempertahankan assistir a (menonton) dan obedecer a. Lisan Brasil berkata chegar em; tulisan memilih chegar a.
+ex|fill|Eu gosto [de] chocolate.|de/em
+ex|fill|Sempre sonho [com] o mar.|com/de
+ex|choose|Você precisa [de] ajuda?|em,com
+ex|choose|Penso [em] você todos os dias.|de,a
+ex|fix|Ontem assisti {o} jogo inteiro, ao vivo.|ao
+ex|fix|Ela se lembrou {em} tudo.|de
+ex|match|gostar=de;pensar=em;sonhar=com;obedecer=a
+ex|sort|de,em,com|gostar,precisar,lembrar-se;pensar,acreditar,confiar;sonhar,casar,contar
+ex|pair|Eu me esqueci de que era tarde.|Eu me esqueci que de era tarde.
+ex|listen|Ela chegou [a] Salvador ontem.
+
+@ pt-crase
+name|en|Crase: à
+name|id|Crase: à
+story|O duque foi [à] feira e depois [à] igreja. Voltou [às] seis horas e deu um presente [à] duquesa, mas não [a] ela.
+rule|en|À = a + a: a word asks for a and the next noun takes a: vou à praia, às duas horas. No crase before masculine words, verbs, most pronouns or cities: a pé, a Paris, a ela.
+rule|id|À = a + a: sebuah kata meminta a dan kata benda berikutnya berartikel a: vou à praia, às duas horas. Tanpa crase sebelum kata maskulin, kata kerja, kebanyakan pronomina, atau kota: a pé, a Paris, a ela.
+ex|fill|Vamos [à] praia amanhã?|a/à
+ex|fill|A reunião começa [às] dez horas.|as/às
+ex|choose|Entreguei a carta [à] diretora.|a,há
+ex|choose|Ele começou [a] estudar cedo.|à,há
+ex|fix|Fui {à} pé até o mercado.|a
+ex|fix|Chegamos {a} escola atrasados.|à
+ex|sort|com crase,sem crase|à praia,à noite,às três;a pé,a Paris,a ela
+ex|why|Fui à farmácia comprar remédio.
+ex|write|à|Amanhã vou à casa da minha avó.
+ex|listen|Ela voltou [à] cidade natal.
+
+@ pt-colocacao-pronominal
+name|en|Where the pronoun goes in writing
+name|id|Letak pronomina dalam tulisan
+story|O duque [escreveu-me] uma carta. Nela dizia: “[Não me] esqueça. [Dir-lhe-ei] tudo quando voltar. Quem [me] ama, [me] espera.”
+rule|en|Brazilian speech puts the pronoun first (me escreveu). Careful writing never starts a sentence with it (Escreveu-me) but pulls it before the verb after não, que, quem, já, nunca: Não me esqueça. Very formal style splits the future: dir-lhe-ei.
+rule|id|Lisan Brasil menaruh pronomina sebelum kata kerja (me escreveu). Tulisan cermat menghindari pronomina di awal kalimat (Escreveu-me) dan menariknya ke depan setelah não, que, quem, já, nunca: Não me esqueça. Futur dan kondisional dipecah dalam gaya sangat resmi: dir-lhe-ei.
+ex|fill|Nunca [me] disseram isso.|me/-me
+ex|fill|Entregaram-[me] o prêmio ontem.|me
+ex|choose|Em uma carta formal: [Informo-lhe] que o prazo terminou.|Lhe informo,Informo lhe
+ex|choose|Espero que você [me] responda logo.|responda-me,-me
+ex|pair|Não me deixe sozinho.|Não deixe-me sozinho.
+ex|pair|Quem te ama não te esquece.|Quem ama-te não te esquece.
+ex|sort|antes do verbo,depois do verbo|não me ligou,que se diga,nunca te vi;deu-me,chama-se,ajude-nos
+ex|change|Me dá um copo d’água?|formal|Dê-me um copo d’água, por favor.
+ex|why|Já me contaram a novidade.
+ex|listen|Ninguém [me] avisou.
+
+@ pt-subjuntivo-relativo
+name|en|Subjunctive in relative clauses
+name|id|Subjuntivo dalam anak kalimat relatif
+story|O duque procura um conselheiro que [fale] grego. Tem um que [fala] latim, mas quer outro que [conheça] as leis. Não há ninguém que [saiba] tudo.
+rule|en|If the person or thing is known to exist, use the indicative: tenho um amigo que mora em Roma. If it is wanted, unknown or denied: the subjunctive. Procuro uma casa que tenha jardim. Não há quem cante assim.
+rule|id|Bila orang atau bendanya diketahui ada, pakai indikatif: tenho um amigo que mora em Roma. Bila dicari, belum diketahui, atau disangkal: subjuntivo. Procuro uma casa que tenha jardim. Não há quem cante assim.
+ex|fill|Procuro um livro que [explique] bem a guerra.|explicar
+ex|fill|Tenho um vizinho que [toca] violino.|tocar
+ex|choose|Não conheço ninguém que [fale] russo.|fala,falará
+ex|choose|Quero um apartamento que [tenha] varanda.|tem,teria
+ex|fix|Tem alguém aqui que {pode} me ajudar?|possa
+ex|fix|Moro numa rua que {tenha} muitas árvores.|tem
+ex|sort|indicativo,subjuntivo|tenho um carro que,conheço alguém que;procuro um carro que,não há ninguém que
+ex|change|Conheço alguém que sabe isso.|negative|Não conheço ninguém que saiba isso.
+ex|write|não há ninguém que|Não há ninguém que cozinhe como minha avó.
+ex|listen|Faça o que você [quiser].

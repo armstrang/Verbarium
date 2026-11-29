@@ -1,0 +1,104 @@
+# Alvamar · King (C2). Self-written. Português do Brasil.
+
+@ pt-mesoclise
+name|en|Pronoun inside the verb: far-se-á
+name|id|Pronomina di dalam kata kerja: far-se-á
+story|O decreto dizia: “[Far-se-á] justiça. O rei [dar-lhe-á] terras e [conceder-vos-ia] perdão, se o pedísseis.” O povo, na praça, disse apenas: “Ele vai nos dar terras.”
+rule|en|In very formal writing, an object pronoun cannot follow a future or conditional verb, so it goes inside: dar-lhe-ei, far-se-ia, dir-te-ia. Brazil keeps it for laws, ceremonies and old texts; speech says vou te dar. Recognise it.
+rule|id|Dalam tulisan sangat resmi, pronomina objek tak boleh di belakang kata kerja futur atau kondisional, jadi diselipkan: dar-lhe-ei, far-se-ia, dir-te-ia. Brasil memakainya hanya di undang-undang, upacara, dan teks lama; lisan berkata vou te dar. Kenali saja; jarang perlu ditulis.
+ex|fill|[Dir-lhe-ei] a verdade amanhã.|dizer + lhe
+ex|fill|Far-[se]-á o possível.|se
+ex|choose|Em uma lei: [Considerar-se-á] válido o documento assinado.|Considerará-se,Se considerar-á
+ex|choose|Na fala: “Eu [vou te] contar tudo.”|contar-te-ei,te-ei contar
+ex|pair|Entregar-lhe-ei o prêmio.|Entregarei-lhe o prêmio.
+ex|match|dar-lhe-ei=vou lhe dar;far-se-á=vai se fazer;dir-te-ia=eu te diria;vê-lo-emos=vamos vê-lo
+ex|sort|formal,fala|dar-lhe-ei,far-se-á;vou lhe dar,vai se fazer
+ex|change|Vou lhe enviar a carta.|formal|Enviar-lhe-ei a carta.
+ex|why|Realizar-se-á a cerimônia no salão nobre.
+ex|listen|[Ver-nos-emos] em breve.
+
+@ pt-tratamento
+name|en|Register: você, o senhor, a gente
+name|id|Ragam: você, o senhor, a gente
+story|— [O senhor] deseja algo, Majestade? — perguntou o pajem. O rei respondeu aos filhos: “[Vocês] podem entrar.” Na cozinha, o cozinheiro disse: “[A gente] já comeu.”
+rule|en|Você for most people; o senhor/a senhora for elders, customers and formal moments, with the ele verb and seu/sua (o senhor quer?). In speech a gente means nós with a singular verb: a gente vai. Tu is regional.
+rule|id|Você untuk kebanyakan orang; o senhor/a senhora untuk orang tua, pelanggan, dan saat resmi, dengan kata kerja ele dan seu/sua (o senhor quer?). Lisan: a gente berarti nós dengan kata kerja tunggal: a gente vai. Tu hanya regional.
+ex|fill|A senhora [quer] um café?|querer
+ex|fill|A gente [vai] ao cinema hoje.|ir
+ex|choose|Senhor, esta é a [sua] mala?|tua,vossa
+ex|choose|Na fala: a gente [chegou] tarde.|chegamos a gente,chegaram
+ex|fix|Senhora, a {tua} bolsa caiu.|sua
+ex|fix|A gente {vamos} sair agora.|vai
+ex|change|Você pode assinar aqui?|polite|O senhor poderia assinar aqui?
+ex|sort|informal,formal|você tem,a gente vai,tua casa;o senhor tem,nós vamos,sua casa
+ex|match|você=o senhor;a gente=nós;tu=você;teu=seu
+ex|write|o senhor|O senhor poderia me informar o horário do trem?
+ex|listen|Como [vai] a senhora?
+
+@ pt-ficar
+name|en|Ficar: be, become, stay
+name|id|Ficar: berada, menjadi, tinggal
+story|O castelo [fica] no alto da colina. Quando o rei ouviu a notícia, [ficou] pálido. [Fique] tranquilo, disse a rainha, eu [fico] com você.
+rule|en|Ficar has several jobs: location of fixed places (fica no centro), becoming (ficou nervoso, ficou rico), staying (fiquei em casa), keeping (fico com este) and agreeing (fica combinado). Ficar + gerund: keep doing (ficou falando).
+rule|id|Ficar punya banyak tugas: letak tempat tetap (fica no centro), menjadi (ficou nervoso, ficou rico), tinggal (fiquei em casa), mengambil (fico com este), dan sepakat (fica combinado). Ficar + gerúndio: terus melakukan (ficou falando).
+ex|fill|O banco [fica] na esquina.|ficar
+ex|fill|Ela [ficou] feliz com o presente.|ficar
+ex|choose|Ontem eu [fiquei] em casa o dia todo.|estive ficando,fui
+ex|choose|Gostei desta camisa. Vou [ficar] com ela.|estar,ser
+ex|fix|Quando soube da notícia, ele {foi} muito triste de repente.|ficou
+ex|fix|Ele {esteve} falando sem parar a noite toda.|ficou
+ex|match|fica no centro=está situado;ficou rico=tornou-se rico;fiquei em casa=permaneci;fico com este=levo este
+ex|sort|lugar,mudança|fica perto,fica longe;ficou nervoso,ficou velho
+ex|why|Fica combinado: amanhã às oito.
+ex|listen|Não [fique] triste.
+
+@ pt-porques
+name|en|Por que, porque, por quê, porquê
+name|id|Por que, porque, por quê, porquê
+story|— [Por que] o rei chora? — [Porque] perdeu a coroa. — Mas chora [por quê]? — Ninguém sabe o [porquê].
+rule|en|Por que asks (Por que você saiu?) and also means pelo qual. Porque answers (because). Por quê at the end of a sentence, stressed. O porquê is a noun: the reason. Brazil is strict about these in writing.
+rule|id|Por que untuk bertanya (Por que você saiu?) dan juga berarti pelo qual. Porque untuk menjawab (karena). Por quê di akhir kalimat, bertekanan. O porquê adalah kata benda: alasannya. Brasil ketat soal ini dalam tulisan.
+ex|fill|[Por que] você não veio?|por que/porque
+ex|fill|Não vim [porque] estava doente.|por que/porque
+ex|choose|Você saiu cedo [por quê]?|porque,porquê
+ex|choose|Explique o [porquê] da decisão.|por que,porque
+ex|fix|Não sei {porque} ele mentiu.|por que
+ex|pair|Ela ficou em casa porque chovia.|Ela ficou em casa por que chovia.
+ex|sort|pergunta,resposta|por que,por quê;porque,pois
+ex|match|por que=pergunta;porque=resposta;por quê=fim da pergunta;o porquê=o motivo
+ex|pair|Você está rindo por quê?|Você está rindo porque?
+ex|listen|Ninguém entendeu o [porquê].
+
+@ pt-brasil-portugal
+name|en|Brazil and Portugal
+name|id|Brasil dan Portugal
+story|No Rio dizem: “[Estou fazendo] o almoço, [você] quer?” Em Lisboa dizem: “[Estou a fazer] o almoço, [queres]?” No Brasil se pega o [ônibus]; em Portugal, o [autocarro].
+rule|en|Alvamar speaks Brazilian Portuguese. Portugal says estar a + infinitive for estar + gerund, uses tu with its own verb forms, puts pronouns after the verb (diz-me), and has other words and spellings: autocarro (ônibus), comboio (trem), facto (fato).
+rule|id|Alvamar berbahasa Portugis Brasil. Portugal memakai estar a + infinitif untuk estar + gerúndio, memakai tu dengan bentuk kata kerjanya sendiri, menaruh pronomina setelah kata kerja (diz-me), dan punya kata serta ejaan lain: autocarro (ônibus), comboio (trem), facto (fato).
+ex|fill|No Brasil: Estou [lendo] um livro.|ler
+ex|fill|No Brasil: Você me [diz] a hora?|dizer
+ex|choose|No Brasil se diz: [Pegamos o trem].|Apanhámos o comboio,Pegámos o comboio
+ex|choose|No Brasil: Ela [me disse] a verdade.|disse-me-lo,disse me
+ex|pair|No Brasil: Estou trabalhando agora.|No Brasil: Estou a trabalhar agora.
+ex|fix|No Brasil: Vou de {autocarro} para o centro.|ônibus
+ex|match|autocarro=ônibus;comboio=trem;pequeno-almoço=café da manhã;telemóvel=celular
+ex|sort|Brasil,Portugal|estou fazendo,você quer,me diz;estou a fazer,queres,diz-me
+ex|why|No Brasil, a gente diz celular.
+ex|listen|Estou [esperando] você.
+
+@ pt-concordancia-nominal
+name|en|Meio, bastante, anexo, é proibido
+name|id|Meio, bastante, anexo, é proibido
+story|A rainha estava [meio] cansada e comeu [meia] maçã. Havia [bastantes] convidados, e as cartas seguiam [anexas]. Na porta: “É [proibida] a entrada.”
+rule|en|Describing a noun, they agree: meia hora, bastantes pessoas, as fotos anexas, obrigada (said by a woman). Modifying an adjective or verb, they stay: meio cansada, bastante caros. With an article, é proibida a entrada.
+rule|id|Kata yang menerangkan kata benda menyesuaikannya: meia hora, bastantes pessoas, as fotos anexas, obrigada (diucapkan perempuan). Bila menerangkan kata sifat atau kata kerja, tidak berubah: meio cansada, bastante caros. É proibido entrada, tetapi é proibida a entrada (dengan artikel).
+ex|fill|Esperei [meia] hora.|meio
+ex|fill|Ela ficou [meio] nervosa.|meio
+ex|choose|Seguem [anexos] os documentos.|anexo,anexas
+ex|choose|Os sapatos eram [bastante] caros.|bastantes,bastanta
+ex|fix|Havia {bastante} pessoas na festa.|bastantes
+ex|fix|A porta estava {meia} aberta.|meio
+ex|pair|É proibida a entrada de animais.|É proibido a entrada de animais.
+ex|sort|muda,não muda|meia hora,bastantes livros,fotos anexas;meio cansada,bastante caro,muito alta
+ex|why|Obrigada, disse a menina.
+ex|listen|Comprei [meio] quilo de queijo.
