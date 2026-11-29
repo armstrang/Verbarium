@@ -1,0 +1,105 @@
+# Valdoro · Knight (B1). Self-written. Español.
+
+@ es-indefinido
+name|en|Simple past: hablé, comí
+name|id|Lampau sederhana: hablé, comí
+story|Ayer el caballero [llegó] al puente, [habló] con el guardia y [cruzó] el río antes del anochecer. Yo lo [vi] desde la torre.
+rule|en|The pretérito indefinido tells finished actions at a closed time: ayer, el lunes, en 2020. -ar: -é, -aste, -ó, -amos, -aron. -er/-ir: -í, -iste, -ió, -imos, -ieron. Irregular: fui, tuve, hice, estuve, dije.
+rule|id|Pretérito indefinido menceritakan tindakan selesai pada waktu tertutup: ayer, el lunes, en 2020. -ar: -é, -aste, -ó, -amos, -aron. -er/-ir: -í, -iste, -ió, -imos, -ieron. Tak beraturan: fui, tuve, hice, estuve, dije.
+ex|fill|Ayer [comí] en casa de mi tía.|comer
+ex|fill|El año pasado nosotros [viajamos] a Sevilla.|viajar
+ex|fill|¿Qué [hiciste] el sábado?|hacer
+ex|choose|Anoche ellos [tuvieron] mucho miedo.|tenieron,tuvo
+ex|choose|En 2019 mi padre [fue] a México.|iba,ha ido
+ex|fix|El lunes yo {hací} la compra.|hice
+ex|fix|Ayer los niños {estaron} en la playa.|estuvieron
+ex|table|tener|yo=tuve;tú=tuviste;él=tuvo;nosotros=tuvimos;ellos=tuvieron
+ex|change|Hoy he visto a Marta.|past|Ayer vi a Marta.
+ex|write|ayer|Ayer escribí una carta a mi abuela.
+ex|listen|El rey [dijo] la verdad.
+
+@ es-imperfecto
+name|en|Indefinido or imperfecto
+name|id|Indefinido atau imperfecto
+story|Cuando [era] niño, [vivía] en un molino. Cada tarde mi abuelo me [contaba] historias. Un día [llegó] una carta del rey.
+rule|en|The imperfecto paints the scene, habits and what was going on (-aba, -ía): era, vivía, llovía. The indefinido moves the story with single finished events: llegó, abrió. Irregular imperfecto: era, iba, veía.
+rule|id|Imperfecto melukis latar, kebiasaan, dan yang sedang berlangsung (-aba, -ía): era, vivía, llovía. Indefinido menggerakkan cerita dengan kejadian tunggal yang selesai: llegó, abrió. Imperfecto tak beraturan: era, iba, veía.
+ex|fill|De pequeña, yo [jugaba] en la calle.|jugar
+ex|fill|Mientras cenábamos, [sonó] el teléfono.|sonar
+ex|choose|Cuando [era] joven, corría mucho.|fui,soy
+ex|choose|Cuando salí de casa, [llovía] mucho.|llueve,lloverá
+ex|fix|Todos los veranos {fuimos} al pueblo de mis abuelos.|íbamos
+ex|fix|De repente se {abría} la puerta.|abrió
+ex|sort|imperfecto,indefinido|siempre,cada día,mientras;ayer,de repente,en 2010
+ex|why|Leía un libro cuando llegó mi hermano.
+ex|pair|De niño, iba al río cada tarde.|De niño, fui al río cada tarde.
+ex|write|mientras|Mientras yo dormía, el gato se comió el pescado.
+ex|listen|Mi abuela siempre [cantaba] en la cocina.
+
+@ es-pronombres-objeto
+name|en|Object pronouns: lo, le, se lo
+name|id|Pronomina objek: lo, le, se lo
+story|El escudero tiene la espada del caballero. [Se la] da por la mañana y él [la] limpia. Luego el caballero [le] da las gracias.
+rule|en|Direct: lo, la, los, las (the thing). Indirect: le, les (to whom). Both go before a conjugated verb, indirect first: me lo, te la. Le/les becomes se before lo/la: se lo doy.
+rule|id|Langsung: lo, la, los, las (bendanya). Tak langsung: le, les (kepada siapa). Keduanya sebelum kata kerja, tak langsung dulu: me lo, te la. Le/les menjadi se sebelum lo/la: se lo doy.
+ex|fill|¿El libro? Ya [lo] he leído.|lo/la
+ex|fill|A mi madre [le] escribo cada semana.|le/la
+ex|choose|¿Las llaves? [Se las] di a Pedro.|Le las,Las le
+ex|choose|¿Me dejas tu boli? Sí, te [lo] dejo.|le,la
+ex|fix|Las flores son para Ana. {Le} las compré ayer.|Se
+ex|fix|¿La carta? Juan {lo} escribió anoche.|la
+ex|match|el pan=lo;la sopa=la;los zapatos=los;a ellos=les
+ex|change|Doy el regalo a mi hermano.|pronoun|Se lo doy.
+ex|pair|Quiero comprártelo.|Quiero te lo comprar.
+ex|listen|¿El vino? No [lo] bebo nunca.
+
+@ es-por-para
+name|en|Por or para
+name|id|Por atau para
+story|El mensajero salió [para] Toledo. Pasó [por] el bosque, viajó [por] la noche y llevaba una carta [para] la reina.
+rule|en|Para: goal, destination, receiver, deadline (para ti, para el lunes, para aprender). Por: cause, route, means, exchange, time span (por la lluvia, por el parque, por teléfono, por diez euros).
+rule|id|Para: tujuan, tempat tujuan, penerima, tenggat (para ti, para el lunes, para aprender). Por: sebab, jalur, sarana, tukar, rentang waktu (por la lluvia, por el parque, por teléfono, por diez euros).
+ex|fill|Este regalo es [para] ti.|por/para
+ex|fill|Gracias [por] tu ayuda.|por/para
+ex|choose|Estudio mucho [para] aprobar.|por,a
+ex|choose|Paseamos [por] la playa.|para,a
+ex|fix|Te llamo {para} teléfono esta tarde.|por
+ex|fix|Necesito el informe {por} el viernes.|para
+ex|sort|por,para|por la lluvia,por la ventana,por la mañana;para mi madre,para Madrid,para mañana
+ex|why|Compré el caballo por cien monedas.
+ex|write|para|Ahorro dinero para comprar una casa.
+ex|listen|Salimos [para] Lima mañana.
+
+@ es-imperativo
+name|en|Commands: habla, hable
+name|id|Perintah: habla, hable
+story|— [Abre] la puerta, escudero. [Trae] mi escudo y [dime] la verdad. Y usted, señor, [siéntese] junto al fuego.
+rule|en|Tú: the él form of the present (habla, come); irregular: ven, haz, di, pon, sal, ten, ve, sé. Usted: the subjunctive (hable, coma). Pronouns join the end: dímelo, siéntese.
+rule|id|Tú: bentuk él kala kini (habla, come); tak beraturan: ven, haz, di, pon, sal, ten, ve, sé. Usted: subjuntivo (hable, coma). Pronomina menempel di akhir: dímelo, siéntese.
+ex|fill|[Ven] aquí ahora mismo.|venir
+ex|fill|Señora, [pase] por favor.|pasar
+ex|choose|[Haz] los deberes, Lucía.|Hace,Hacer
+ex|choose|Señor, [tome] asiento.|toma,tomas
+ex|fix|{Pone} la mesa, hijo.|Pon
+ex|fix|{Dice} me la verdad.|Di
+ex|table|tú|hablar=habla;comer=come;tener=ten;salir=sal;hacer=haz
+ex|change|Tienes que escribir la carta.|polite|Escriba la carta.
+ex|pair|Cuéntamelo todo.|Me lo cuenta todo tú.
+ex|listen|[Cierra] la ventana, que hace frío.
+
+@ es-futuro
+name|en|Future: hablaré
+name|id|Masa depan: hablaré
+story|Mañana [partiremos] al alba. [Cruzaremos] la sierra y, si todo va bien, el domingo [estaremos] en la capital. Allí [sabrás] la noticia.
+rule|en|Future: the whole infinitive + -é, -ás, -á, -emos, -éis, -án (hablaré, viviré). Irregular stems: tendr-, saldr-, podr-, sabr-, har-, dir-, querr-, vendr-, pondr-. Spoken Spanish often uses ir a + infinitive.
+rule|id|Masa depan: infinitif utuh + -é, -ás, -á, -emos, -éis, -án (hablaré, viviré). Akar tak beraturan: tendr-, saldr-, podr-, sabr-, har-, dir-, querr-, vendr-, pondr-. Lisan sering memakai ir a + infinitif.
+ex|fill|El año que viene [viviré] en Madrid.|vivir
+ex|fill|Mañana [tendremos] tiempo.|tener
+ex|choose|¿Qué [harás] el verano próximo?|hacerás,hiciste
+ex|choose|Te lo [diré] mañana.|deciré,dijo
+ex|fix|Nosotros {saliremos} a las ocho.|saldremos
+ex|fix|Ellos no {poderán} venir.|podrán
+ex|table|venir|yo=vendré;tú=vendrás;él=vendrá;nosotros=vendremos;ellos=vendrán
+ex|change|Voy a llamar a mi madre.|future|Llamaré a mi madre.
+ex|write|mañana|Mañana iré al mercado con mi hermano.
+ex|listen|Pronto [sabremos] la respuesta.

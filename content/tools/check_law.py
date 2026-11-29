@@ -11,7 +11,7 @@ import glob, os, re, sys
 
 root = os.path.join(os.path.dirname(__file__), "..", "..", "mobile", "assets", "law")
 KINDS = {"fill", "choose", "build", "fix", "change", "match", "sort", "table", "listen", "pair", "why", "write"}
-CHANGES = {"past", "negative", "question", "passive", "plural", "reported", "formal", "polite", "future", "singular", "present", "perfect", "conditional", "wish", "indirect", "infinitive"}
+CHANGES = {"past", "negative", "question", "passive", "plural", "reported", "formal", "polite", "future", "singular", "present", "perfect", "conditional", "wish", "indirect", "infinitive", "pronoun"}
 LANGS = {"id", "en", "es", "fr", "de", "pt"}
 bad = []
 counts = {}

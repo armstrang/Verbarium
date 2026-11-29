@@ -1,0 +1,120 @@
+# Valdoro · Peasant (A1). Self-written. Español.
+
+@ es-ser-estar
+name|en|Ser and estar
+name|id|Ser dan estar
+story|Marta [es] panadera y [es] de Valdoro. Hoy [está] cansada porque [está] en el mercado desde el amanecer.
+rule|en|Ser for what something is: identity, origin, job, character (Soy de Lima, Es alto). Estar for place and passing states (Estoy en casa, Está cansado).
+rule|id|Ser untuk apa sesuatu itu: identitas, asal, pekerjaan, sifat (Soy de Lima, Es alto). Estar untuk tempat dan keadaan sementara (Estoy en casa, Está cansado).
+ex|fill|Mi hermano [es] médico.|ser
+ex|fill|Las llaves [están] en la mesa.|estar
+ex|choose|Nosotros [somos] de un pueblo pequeño.|estamos,son
+ex|choose|¿Dónde [está] el castillo?|es,son
+ex|fix|Hoy mi madre {es} enferma.|está
+ex|fix|La sopa {es} fría, caliéntala.|está
+ex|sort|ser,estar|de Sevilla,profesor,alto;en el río,contento,cansado
+ex|table|ser|yo=soy;tú=eres;él=es;nosotros=somos;ellos=son
+ex|pair|El pan está caliente.|El pan es caliente ahora.
+ex|listen|Ellos [están] en la plaza.
+
+@ es-genero-numero
+name|en|Gender, number and articles
+name|id|Gender, jumlah, dan artikel
+story|En [la] plaza hay [un] pozo viejo y [unas] casas blancas. [Los] niños juegan con [el] perro del herrero.
+rule|en|Nouns are masculine or feminine: el libro, la casa (most -o masculine, -a feminine). Plural adds -s or -es: los libros, las ciudades. Articles and adjectives agree: las casas blancas.
+rule|id|Kata benda maskulin atau feminin: el libro, la casa (umumnya -o maskulin, -a feminin). Jamak + -s atau -es: los libros, las ciudades. Artikel dan kata sifat menyesuaikan: las casas blancas.
+ex|fill|[La] ventana está abierta.|el/la
+ex|fill|Compré dos [panes].|pan
+ex|choose|Tengo [unos] amigos en la ciudad.|unas,un
+ex|choose|Las flores son [rojas].|rojos,roja
+ex|fix|{El} mano del rey es fuerte.|La
+ex|fix|Los caballos son muy {rápida}.|rápidos
+ex|sort|el,la|libro,día,problema;casa,mano,ciudad
+ex|table|plural|el árbol=los árboles;la luz=las luces;el lunes=los lunes;la flor=las flores
+ex|pair|Las casas son blancas.|Las casas son blancos.
+ex|listen|[Las] puertas del castillo son altas.
+
+@ es-presente
+name|en|Present tense: regular verbs
+name|id|Kala kini: kata kerja beraturan
+story|Cada mañana el pastor [camina] al monte, [come] pan con queso y [escribe] cartas a su hija.
+rule|en|Remove -ar, -er, -ir and add the endings. -ar: o, as, a, amos, áis, an (hablo). -er: o, es, e, emos, éis, en (como). -ir: o, es, e, imos, ís, en (vivo).
+rule|id|Hilangkan -ar, -er, -ir lalu tambahkan akhiran. -ar: o, as, a, amos, áis, an (hablo). -er: o, es, e, emos, éis, en (como). -ir: o, es, e, imos, ís, en (vivo).
+ex|fill|Yo [hablo] un poco de inglés.|hablar
+ex|fill|Nosotros [vivimos] cerca del puerto.|vivir
+ex|fill|¿Tú [comes] carne?|comer
+ex|choose|Ella [trabaja] en la posada.|trabajo,trabajan
+ex|choose|Ellos [beben] agua del pozo.|bebemos,bebe
+ex|fix|Nosotros {escribe} una carta.|escribimos
+ex|fix|Mis padres {vive} en el campo.|viven
+ex|table|cantar|yo=canto;tú=cantas;ella=canta;nosotros=cantamos;ellos=cantan
+ex|build|Mi hermana aprende a leer con el monje.
+ex|listen|Los soldados [abren] la puerta.
+
+@ es-hay
+name|en|Hay
+name|id|Hay
+story|En el valle [hay] un río y [hay] tres molinos. ¿[Hay] un médico en el pueblo? No, no [hay].
+rule|en|Hay means there is or there are, one form for both: Hay un perro, hay dos perros. Use it with un/una, numbers or no article, not with el/la: Hay agua.
+rule|id|Hay berarti ada, satu bentuk untuk tunggal maupun jamak: Hay un perro, hay dos perros. Dipakai dengan un/una, angka, atau tanpa artikel, bukan dengan el/la: Hay agua.
+ex|fill|[Hay] muchas estrellas esta noche.|haber
+ex|choose|En la mesa [hay] una vela.|está,es
+ex|choose|¿Dónde [está] la iglesia?|hay,es
+ex|fix|{Están} dos caballos en el establo.|Hay
+ex|fix|Hay {la} fuente en la plaza.|una
+ex|sort|hay,está|un mercado,dos puentes,agua;el castillo,la llave,mi madre
+ex|change|Hay un gato en el tejado.|plural|Hay gatos en el tejado.
+ex|change|Hay pan.|negative|No hay pan.
+ex|pair|Hay un libro en la silla.|Está un libro en la silla.
+ex|listen|No [hay] leche en la cocina.
+
+@ es-gustar
+name|en|Gustar: I like
+name|id|Gustar: suka
+story|A mí [me gusta] el mar, pero a mi hermano [le gustan] las montañas. ¿Y a ti, qué [te gusta]?
+rule|en|Gustar works backwards: the thing liked is the subject. Me/te/le/nos/les + gusta + one thing or a verb, gustan + more things: Me gusta el pan. Nos gustan las flores.
+rule|id|Gustar terbalik: yang disukai menjadi subjek. Me/te/le/nos/les + gusta + satu benda atau kata kerja, gustan + banyak benda: Me gusta el pan. Nos gustan las flores.
+ex|fill|Me [gustan] las manzanas.|gustar
+ex|fill|A Pedro [le] gusta cantar.|me/te/le
+ex|choose|¿Te [gusta] bailar?|gustas,gustan
+ex|choose|A nosotros [nos] gustan los perros.|les,me
+ex|pair|Me gusta el chocolate.|Yo gusto el chocolate.
+ex|fix|A ellos les {gusta} los caballos.|gustan
+ex|match|a mí=me;a ti=te;a él=le;a nosotros=nos;a ellos=les
+ex|sort|gusta,gustan|el queso,leer,la música;los gatos,las fiestas,los libros
+ex|pair|Me gustan los días de lluvia.|Me gusta los días de lluvia.
+ex|listen|A mi madre [le] gusta el silencio.
+
+@ es-tener-ir
+name|en|Tener and ir
+name|id|Tener dan ir
+story|[Tengo] un caballo gris. Mañana [voy] a la feria con él, porque mi primo [va] también y [tiene] una carreta.
+rule|en|Two key irregular verbs. Tener (to have): tengo, tienes, tiene, tenemos, tienen. Ir (to go): voy, vas, va, vamos, van; ir a + place, ir a + verb for plans.
+rule|id|Dua kata kerja tak beraturan penting. Tener (punya): tengo, tienes, tiene, tenemos, tienen. Ir (pergi): voy, vas, va, vamos, van; ir a + tempat, ir a + kata kerja untuk rencana.
+ex|fill|Yo [tengo] dos hermanas.|tener
+ex|fill|Nosotros [vamos] al río.|ir
+ex|choose|¿Cuántos años [tienes]?|tenes,tiene
+ex|choose|Ellos [van] a comprar pan.|vamos,ven
+ex|fix|Yo {teno} hambre.|tengo
+ex|fix|Mañana yo {va} a la ciudad.|voy
+ex|table|ir|yo=voy;tú=vas;ella=va;nosotros=vamos;ellos=van
+ex|table|tener|yo=tengo;tú=tienes;él=tiene;nosotros=tenemos;ellas=tienen
+ex|build|Vamos a visitar a la abuela el domingo.
+ex|listen|Mi padre [tiene] una barca.
+
+@ es-preguntas
+name|en|Question words
+name|id|Kata tanya
+story|El forastero preguntó: «¿[Dónde] está la posada? ¿[Cuánto] cuesta una cama? ¿[Cuándo] sale el barco?»
+rule|en|Question words carry an accent: qué, quién, dónde, cuándo, cómo, cuánto, por qué. Spanish questions open with ¿ and close with ?. The verb usually comes before the subject: ¿Dónde vive Ana?
+rule|id|Kata tanya memakai aksen: qué, quién, dónde, cuándo, cómo, cuánto, por qué. Kalimat tanya dibuka dengan ¿ dan ditutup ?. Kata kerja biasanya sebelum subjek: ¿Dónde vive Ana?
+ex|fill|¿[Cómo] te llamas?|cómo/qué
+ex|fill|¿[Quién] es ese hombre?|quién/qué
+ex|choose|¿[Por qué] lloras?|Porque,Cuándo
+ex|choose|¿[Cuántos] hijos tienes?|Cuánto,Qué
+ex|fix|¿{Donde} está mi sombrero?|Dónde
+ex|fix|¿{Que} quieres comer?|Qué
+ex|match|where=dónde;when=cuándo;who=quién;how=cómo;why=por qué
+ex|build|¿Cuándo empieza la fiesta del pueblo?
+ex|pair|¿Dónde vives?|¿Donde tú vives?
+ex|listen|¿[Qué] hora es?

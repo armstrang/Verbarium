@@ -991,6 +991,14 @@ String changeName(String c) => switch (c) {
     'em pergunta indireta',
   ),
   'infinitive' => tr('memakai bentuk infinitif', 'using an infinitive', 'con infinitivo', 'avec un infinitif', 'mit Infinitiv', 'com infinitivo'),
+  'pronoun' => tr(
+    'dengan kata ganti objek',
+    'with object pronouns',
+    'con pronombres de objeto',
+    'avec des pronoms compléments',
+    'mit Objektpronomen',
+    'com pronomes oblíquos',
+  ),
   _ => c,
 };
 
