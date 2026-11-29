@@ -594,10 +594,17 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     _blowT?.cancel();
     _blowT = Timer(Dur.slow, () {
       if (!mounted) return;
+      // three right in a row: the hero raises the weapon for a moment before standing easy again
+      final run = _marks.length >= 3 && _marks.sublist(_marks.length - 3).every((m) => m);
       setState(() {
-        _pose = HeroPose.idle;
+        _pose = pose == HeroPose.attack && run ? HeroPose.cheer : HeroPose.idle;
         _struck = false;
       });
+      if (_pose == HeroPose.cheer) {
+        _blowT = Timer(Dur.slow, () {
+          if (mounted) setState(() => _pose = HeroPose.idle);
+        });
+      }
     });
   }
 
@@ -1017,7 +1024,22 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
               curve: Curves.easeOut,
               left: _pose == HeroPose.attack ? 64 : (_pose == HeroPose.hurt ? 4 : 18),
               bottom: 6,
-              child: HeroSprite(
+              // a blow is a leap: the hero rises on the way in and lands on the foe; a hit throws the hero back, leaning
+              child: TweenAnimationBuilder<double>(
+                key: ValueKey('blow$_floatN'),
+                tween: Tween(begin: 0, end: 1),
+                duration: Dur.of(Dur.write, look.calm),
+                curve: Ease.enter,
+                builder: (context, t, child) {
+                  final arc = sin(pi * t);
+                  final lift = _pose == HeroPose.attack ? -10 * arc : 0.0;
+                  final lean = _pose == HeroPose.hurt ? -0.06 * arc : (_pose == HeroPose.attack ? 0.04 * arc : 0.0);
+                  return Transform.translate(
+                    offset: Offset(0, lift),
+                    child: Transform.rotate(angle: lean, alignment: Alignment.bottomCenter, child: child),
+                  );
+                },
+                child: HeroSprite(
                 garb: g.job.garb,
                 tier: g.job.tier,
                 weapon: g.tone('weapon'),
@@ -1027,12 +1049,19 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                 pose: _pose,
                 size: min(h - 10, 86.0),
               ),
+              ),
             ),
             AnimatedPositioned(
               duration: Dur.of(Dur.out, look.calm),
-              right: _pose == HeroPose.hurt ? 40 : (big ? 0 : 14),
+              // struck, the foe is knocked back a step and reels; striking, it lunges at the hero
+              right: _pose == HeroPose.hurt ? 40 : (big ? 0 : 14) - (_struck ? 8 : 0),
               bottom: 4,
-              child: EnemySprite(sprite: en.sprite, tone: en.tone, size: foe, struck: _struck, beaten: _enemyHp <= 0),
+              child: AnimatedRotation(
+                turns: _struck ? 0.012 : 0,
+                duration: Dur.of(Dur.out, look.calm),
+                alignment: Alignment.bottomCenter,
+                child: EnemySprite(sprite: en.sprite, tone: en.tone, size: foe, struck: _struck, beaten: _enemyHp <= 0),
+              ),
             ),
             if (_float.isNotEmpty)
               Positioned.fill(
@@ -2455,7 +2484,8 @@ class _Pips extends StatelessWidget {
               children: [
                 for (var i = 0; i < max; i++)
                   AnimatedContainer(
-                    duration: Dur.enter,
+                    duration: Dur.of(Dur.enter, Look.of(context).calm),
+                    curve: Ease.out,
                     width: 16,
                     height: 9,
                     margin: const EdgeInsets.only(right: 3),
