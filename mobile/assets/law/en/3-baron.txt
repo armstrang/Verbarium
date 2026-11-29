@@ -1,0 +1,138 @@
+# Aldmere · Baron (B2). Self-written.
+
+@ en-present-perfect-continuous
+name|en|Present perfect continuous
+name|id|Present perfect continuous
+story|The scholars [have been copying] this book since autumn. Their hands are black because they [have been working] with ink all day.
+rule|en|Have/has been + verb-ing for an activity that started in the past and is still going on, or has just stopped with a visible result. Use for/since for the length: for three hours, since May.
+rule|id|Have/has been + kata kerja-ing untuk kegiatan yang dimulai di masa lalu dan masih berlangsung, atau baru berhenti dengan hasil yang terlihat. For/since untuk lamanya: for three hours, since May.
+ex|fill|We [have been waiting] for the ferry for an hour.|wait
+ex|fill|She looks tired; she [has been training] all morning.|train
+ex|choose|How long [have] you been learning Latin?|did,are
+ex|choose|It has been raining [since] dawn.|for,from
+ex|fix|They have been {build} that wall for years.|building
+ex|fix|I {am} living here since 2015.|have been
+ex|sort|for,since|two weeks,ages,a long time;Monday,last winter,I was a child
+ex|change|He studies law.|perfect|He has been studying law.
+ex|pair|I've been reading this book for a week.|I'm reading this book for a week.
+ex|write|have been|I have been learning English for two years.
+
+@ en-past-perfect
+name|en|Past perfect
+name|id|Past perfect
+story|When the army arrived, the villagers [had already left]. They [had hidden] their grain in the caves the night before.
+rule|en|Had + past participle for something that happened before another past moment: When I got to the hall, the feast had begun. Often with already, just, by the time.
+rule|id|Had + past participle untuk sesuatu yang terjadi sebelum saat lain di masa lalu: When I got to the hall, the feast had begun. Sering dengan already, just, by the time.
+ex|fill|By the time we arrived, the ship [had sailed].|sail
+ex|fill|She was sad because she [had lost] her ring.|lose
+ex|choose|I didn't know him because we [had] never met.|have,were
+ex|choose|After they [had eaten], they went to bed.|ate,were eating
+ex|fix|When I opened the box, someone {has} taken the gold.|had
+ex|fix|He had {forget} the password, so he waited outside.|forgotten
+ex|sort|first,later|had closed the gate,had sent a letter;arrived,read it
+ex|build|The fire had gone out before anyone woke up.
+ex|why|By noon the messenger had delivered every letter.
+ex|write|had already|When the doctor came, the fever had already gone.
+
+@ en-third-conditional
+name|en|Third and mixed conditionals
+name|id|Third conditional dan campuran
+story|[If] the scouts [had seen] the smoke, they [would have warned] us. [If] we [had built] the wall, we [would be] safe now.
+rule|en|For an unreal past: if + had + past participle, would have + past participle. Mixed: an unreal past with a present result: If I had studied, I would be a doctor now.
+rule|id|Untuk masa lalu yang tidak terjadi: if + had + past participle, would have + past participle. Campuran: masa lalu tak nyata dengan akibat sekarang: If I had studied, I would be a doctor now.
+ex|fill|If you had asked, I [would have helped].|help
+ex|fill|If she [had left] earlier, she wouldn't have missed the boat.|leave
+ex|choose|We [would have won] if the bridge hadn't broken.|would win,had won
+ex|choose|If he had taken the medicine, he [would be] well now.|would have,will be
+ex|fix|If I {knew} you were ill yesterday, I would have visited.|had known
+ex|fix|If they had listened, they wouldn't have {make} that mistake.|made
+ex|match|If I had seen you=I would have waved;If it had rained=the crops would have grown;If you had called=I would have come
+ex|change|I didn't see the sign, so I got lost.|conditional|If I had seen the sign, I wouldn't have got lost.
+ex|pair|If he had trained, he would have won.|If he would have trained, he would have won.
+ex|write|would have|If I had known about the storm, I would have stayed home.
+
+@ en-reported-speech
+name|en|Reported speech
+name|id|Kalimat tidak langsung
+story|"I [am] tired," said the old knight. Later the squire told us that the knight [was] tired and [had fought] all night.
+rule|en|When the reporting verb is in the past, move tenses back: am → was, will → would, have done → had done, can → could. Change words of place and time: here → there, tomorrow → the next day.
+rule|id|Jika kata kerja pelapor lampau, mundurkan kalanya: am → was, will → would, have done → had done, can → could. Ubah kata tempat dan waktu: here → there, tomorrow → the next day.
+ex|fill|She said she [was] hungry.|be
+ex|fill|He told me he [would] come the next day.|will
+ex|choose|They said they [had finished] the work.|have finished,finish
+ex|choose|She asked me where I [lived].|do I live,live
+ex|fix|He said that he {can} swim very well.|could
+ex|fix|She asked if I {am} ready.|was
+ex|change|"I like this song," Tom said.|reported|Tom said he liked that song.
+ex|change|"We will leave tomorrow," they said.|reported|They said they would leave the next day.
+ex|match|here=there;today=that day;tomorrow=the next day;now=then
+ex|pair|He asked me what time it was.|He asked me what time was it.
+ex|write|said that|My teacher said that the exam would be easy.
+
+@ en-passive-more
+name|en|More passives: modals, have something done
+name|id|Pasif lanjutan: modal dan have something done
+story|The armour [must be polished] before the parade. The baron [is having] his portrait [painted] by a master from the south.
+rule|en|Modal + be + past participle: It must be done, it can't be seen. Have/get something done when someone else does it for you: I had my hair cut.
+rule|id|Modal + be + past participle: It must be done, it can't be seen. Have/get something done jika orang lain mengerjakannya untukmu: I had my hair cut.
+ex|fill|The rules [must be followed] by everyone.|must follow
+ex|fill|This door [can't be opened] from outside.|can't open
+ex|choose|I'm going to have my boots [repaired].|repair,repairing
+ex|choose|The bridge [should be] checked every year.|should,should been
+ex|fix|We had our roof {repair} last month.|repaired
+ex|fix|The letters will {sent} tomorrow.|be sent
+ex|change|Someone should clean these windows.|passive|These windows should be cleaned.
+ex|change|A tailor made my coat.|passive|I had my coat made by a tailor.
+ex|pair|She is having her house painted.|She is having painted her house.
+ex|write|had my|Yesterday I had my bike repaired.
+
+@ en-deduction
+name|en|Must have, might have, can't have
+name|id|Must have, might have, can't have
+story|The door is broken. The thief [must have] used an axe. He [can't have] come through the window, it's too small. He [might have] had help.
+rule|en|Guesses about the past: must have + past participle (almost sure yes), might/may/could have (perhaps), can't/couldn't have (almost sure no). About now: must be, might be, can't be.
+rule|id|Dugaan tentang masa lalu: must have + past participle (hampir pasti ya), might/may/could have (mungkin), can't/couldn't have (hampir pasti tidak). Untuk sekarang: must be, might be, can't be.
+ex|fill|The road is wet; it [must have] rained.|must
+ex|fill|She [can't have] seen us; she was asleep.|can't
+ex|choose|He's late. He [might have] missed the boat.|must,can't
+ex|choose|You [must be] tired after that ride.|must have,can't be
+ex|fix|They must have {forget} the meeting.|forgotten
+ex|fix|He can't {has} stolen it; he was with me.|have
+ex|sort|almost sure,perhaps|must have,can't have;might have,may have
+ex|match|90% yes=must have;50%=might have;90% no=can't have
+ex|pair|She must have left early.|She must left early.
+ex|write|might have|My friend might have lost my number.
+
+@ en-non-defining
+name|en|Relative clauses with commas
+name|id|Klausa relatif dengan koma
+story|The baron, [who] owns half the valley, rarely leaves his hall. His library, [which] has three thousand books, is open to anyone.
+rule|en|Extra information goes between commas: My brother, who lives in Paris, is a cook. Use who or which, never that; the sentence still works without it.
+rule|id|Informasi tambahan diletakkan di antara koma: My brother, who lives in Paris, is a cook. Pakai who atau which, jangan that; kalimat tetap lengkap tanpanya.
+ex|fill|Our village, [which] is very old, has a famous bridge.|who/which
+ex|fill|My aunt, [who] is a doctor, lives in the capital.|who/which
+ex|choose|The river, [which] flows past the abbey, is very cold.|that,where
+ex|choose|Mara, [whose] father is a sailor, loves the sea.|who,which
+ex|fix|The king, {that} ruled for forty years, died in winter.|who
+ex|fix|This sword, {who} belonged to my grandfather, is very sharp.|which
+ex|pair|London, which is the capital, is very big.|London, that is the capital, is very big.
+ex|build|The old mill, which stands by the river, still works.
+ex|why|My teacher, who speaks five languages, is from Spain.
+ex|write|which|My town, which is near the coast, is famous for fish.
+
+@ en-wish
+name|en|Wish and if only
+name|id|Wish dan if only
+story|The prisoner looked at the sky. "I [wish] I [were] free," he said. "[If only] I [hadn't trusted] that man!"
+rule|en|Wish + past simple for a present wish (I wish I had a horse). Wish + past perfect for a past regret (I wish I had listened). Wish + would for something annoying (I wish you would stop).
+rule|id|Wish + past simple untuk keinginan sekarang (I wish I had a horse). Wish + past perfect untuk penyesalan masa lalu (I wish I had listened). Wish + would untuk hal yang mengganggu (I wish you would stop).
+ex|fill|I wish I [knew] the answer.|know
+ex|fill|She wishes she [had studied] harder last year.|study
+ex|choose|If only I [could] fly!|can,will
+ex|choose|I wish you [would] stop shouting.|will,are
+ex|fix|I wish I {have} more time to read.|had
+ex|fix|He wishes he hadn't {say} that yesterday.|said
+ex|sort|now,in the past|I wish I were taller,If only I had a map;I wish I had gone,If only she hadn't lied
+ex|change|I'm not rich.|wish|I wish I were rich.
+ex|pair|I wish I had told her.|I wish I told her yesterday.
+ex|write|I wish|I wish I lived closer to the sea.

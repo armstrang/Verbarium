@@ -1,0 +1,139 @@
+# Aldmere · Knight (B1). Self-written.
+
+@ en-present-perfect
+name|en|Present perfect or past simple
+name|id|Present perfect atau past simple
+story|The knight [has fought] in three wars, but he [has never lost] a duel. He [won] his first one when he was sixteen.
+rule|en|Present perfect (have/has + past participle) links the past to now: experience, or a result now, without a finished time. With a finished time (yesterday, in 2019, when I was young) use the past simple.
+rule|id|Present perfect (have/has + past participle) menghubungkan masa lalu dengan sekarang: pengalaman atau hasil yang terasa sekarang, tanpa waktu yang sudah selesai. Dengan waktu selesai (yesterday, in 2019) pakai past simple.
+ex|fill|I [have lost] my key, so I can't get in.|lose
+ex|fill|She [has never seen] the sea.|never see
+ex|fill|We [met] the captain last spring.|meet
+ex|choose|[Have] you ever ridden a camel?|Did,Are
+ex|choose|They [moved] here in 2019.|have moved,has moved
+ex|fix|I have {saw} that play twice.|seen
+ex|fix|He has {went} to the market already.|gone
+ex|sort|present perfect,past simple|ever,already,yet;yesterday,last year,in 1998
+ex|change|She writes three letters.|perfect|She has written three letters.
+ex|why|Have you finished your soup yet?
+ex|write|has never|My sister has never ridden a horse.
+
+@ en-past-continuous
+name|en|Past continuous
+name|id|Past continuous
+story|The guards [were playing] dice when the alarm rang. One of them [was sleeping], so he missed everything.
+rule|en|Was/were + verb-ing for an action in progress at a past moment, often the background to a shorter action in the past simple: I was cooking when the door opened.
+rule|id|Was/were + kata kerja-ing untuk aksi yang sedang berlangsung pada suatu saat di masa lalu, sering sebagai latar aksi pendek (past simple): I was cooking when the door opened.
+ex|fill|At midnight we [were travelling] through the pass.|travel
+ex|fill|She [was reading] when the candle went out.|read
+ex|choose|What [were] you doing at eight o'clock?|was,did
+ex|choose|While he was riding, it [started] to rain.|was starting,starts
+ex|fix|They {was} sleeping when the thief came.|were
+ex|fix|I was {walk} home when I saw the fire.|walking
+ex|sort|background,short action|was raining,were talking;knocked,arrived
+ex|build|The children were singing when the bell rang.
+ex|pair|When I arrived, they were eating.|When I was arriving, they ate.
+ex|write|was walking|I was walking by the river when I heard a shout.
+
+@ en-first-conditional
+name|en|First conditional
+name|id|First conditional
+story|[If] the bridge [falls], the town [will be] cut off. [If] we [work] hard tonight, it [will hold].
+rule|en|For a real possibility in the future: if + present simple, will + base verb. If it rains, we will stay. Never will after if: not if it will rain.
+rule|id|Untuk kemungkinan nyata di masa depan: if + present simple, will + kata dasar. If it rains, we will stay. Jangan pakai will setelah if: bukan if it will rain.
+ex|fill|If you hurry, you [will catch] the boat.|catch
+ex|fill|If it [snows], the roads will close.|snow
+ex|choose|We will win if we [stay] together.|will stay,stayed
+ex|choose|If she [calls], tell her I'm out.|will call,called
+ex|fix|If you {will} touch the fire, you'll burn yourself.|touch
+ex|fix|If he comes late, the gate {is} closed.|will be
+ex|match|If I find your ring=I'll bring it back;If it's sunny tomorrow=we'll go fishing;If you don't eat=you'll be hungry
+ex|build|If the king agrees, we will leave at dawn.
+ex|pair|If I see him, I'll tell him.|If I will see him, I tell him.
+ex|write|if it rains|If it rains tomorrow, we will stay inside.
+
+@ en-second-conditional
+name|en|Second conditional
+name|id|Second conditional
+story|[If] I [were] the king, I [would lower] the taxes. [If] I [had] wings, I [would fly] over the mountains.
+rule|en|For an unreal or unlikely present or future: if + past simple, would + base verb. If I had time, I would help. With be, were is used for all persons: If I were you.
+rule|id|Untuk keadaan tidak nyata atau tidak mungkin sekarang atau nanti: if + past simple, would + kata dasar. If I had time, I would help. Dengan be, were dipakai untuk semua orang: If I were you.
+ex|fill|If I [had] more money, I would buy a farm.|have
+ex|fill|If she knew the answer, she [would tell] us.|tell
+ex|choose|If I [were] you, I'd say sorry.|am,will be
+ex|choose|What [would] you do if you found a dragon?|will,did
+ex|fix|If he {has} a sword, he would fight.|had
+ex|fix|If we lived by the sea, we {will} fish every day.|would
+ex|sort|real,unreal|If it rains we'll stay,If you call I'll come;If I were rich I'd travel,If I knew I'd say
+ex|change|If I have time, I will visit you.|past|If I had time, I would visit you.
+ex|why|If I were taller, I would join the guard.
+ex|write|would|If I lived in a castle, I would have a library.
+
+@ en-passive
+name|en|The passive
+name|id|Kalimat pasif
+story|The castle [was built] in the twelfth century. Today it [is visited] by thousands, and the walls [are cleaned] every spring.
+rule|en|Be + past participle when the action matters more than who did it: Bread is made here. The bridge was finished in May. Add by + the doer only if it matters.
+rule|id|Be + past participle saat tindakannya lebih penting daripada pelakunya: Bread is made here. The bridge was finished in May. Tambahkan by + pelaku hanya jika penting.
+ex|fill|English [is spoken] in many countries.|speak
+ex|fill|The letter [was sent] yesterday.|send
+ex|fill|These swords [were made] by my grandfather.|make
+ex|choose|The gates [are closed] every night at ten.|close,are closing
+ex|fix|The thief was {catch} near the river.|caught
+ex|fix|Wine {is} drunk at every feast last year.|was
+ex|change|They grow wheat in the valley.|passive|Wheat is grown in the valley.
+ex|change|Someone stole the crown.|passive|The crown was stolen.
+ex|pair|The window was broken by the storm.|The window was broke by the storm.
+ex|listen|The tower [was] destroyed by fire.
+ex|write|was built|This bridge was built by the Romans.
+
+@ en-relative
+name|en|Who, which, that
+name|id|Who, which, that
+story|The woman [who] lives in the tower is a healer. The herbs [which] she grows can cure a fever.
+rule|en|Who for people, which for things, that for both. They join two sentences: I know a man. He sells horses → I know a man who sells horses. Where for places.
+rule|id|Who untuk orang, which untuk benda, that untuk keduanya. Untuk menggabungkan dua kalimat: I know a man who sells horses. Where untuk tempat.
+ex|fill|The boy [who] found the coin was honest.|who/which
+ex|fill|This is the village [where] I was born.|where/which
+ex|choose|The horse [which] won the race is mine.|who,where
+ex|choose|I need a tool [that] can cut iron.|who,what
+ex|fix|The girl {which} sings in the choir is my cousin.|who
+ex|fix|Is this the book {who} you wanted?|that
+ex|sort|who,which|a doctor,the baker,my aunt;the key,a river,the map
+ex|match|the man=who;the house=which;the town=where;the day=when
+ex|pair|The soldier who saved me was brave.|The soldier which saved me was brave.
+ex|write|who|I have a friend who can play the lute.
+
+@ en-used-to
+name|en|Used to
+name|id|Used to
+story|This square [used to] be a marsh. People [used to] cross it on planks, but they [didn't use to] live here.
+rule|en|Used to + base verb for past habits or states that are no longer true: I used to live in the hills. Negative: didn't use to. Question: Did you use to…?
+rule|id|Used to + kata dasar untuk kebiasaan atau keadaan masa lalu yang sekarang tidak lagi: I used to live in the hills. Ingkar: didn't use to. Tanya: Did you use to…?
+ex|fill|My grandfather [used to] tell us stories.|use to
+ex|fill|We [didn't use to] have a well.|not use to
+ex|choose|Did you use [to] swim in the lake?|for,at
+ex|choose|There [used] to be a mill here.|use,using
+ex|fix|She used to {lived} in the capital.|live
+ex|fix|They didn't {used} to eat fish.|use
+ex|change|I drink milk every morning.|past|I used to drink milk every morning.
+ex|build|My father used to work in the mines.
+ex|pair|He used to be shy.|He use to be shy.
+ex|write|used to|When I was a child, I used to climb trees.
+
+@ en-gerund-infinitive
+name|en|Doing or to do
+name|id|Doing atau to do
+story|The squire [enjoys riding], but he [wants to become] a knight. He [hopes to win] the tournament and [avoids drinking] the night before.
+rule|en|Some verbs take -ing (enjoy, avoid, finish, mind, keep), others take to + verb (want, hope, decide, plan, agree). After a preposition always -ing: good at singing.
+rule|id|Sebagian kata kerja diikuti -ing (enjoy, avoid, finish, mind, keep), sebagian to + kata kerja (want, hope, decide, plan, agree). Setelah preposisi selalu -ing: good at singing.
+ex|fill|She finished [writing] the letter.|write
+ex|fill|We decided [to leave] early.|leave
+ex|choose|I'm interested in [learning] Latin.|learn,to learn
+ex|choose|He promised [to come] back.|coming,come
+ex|fix|They enjoy {dance} at weddings.|dancing
+ex|fix|Do you mind {close} the door?|closing
+ex|sort|+ -ing,+ to|enjoy,avoid,finish;want,hope,decide
+ex|pair|I'm thinking of buying a horse.|I'm thinking to buy a horse.
+ex|listen|We plan [to] visit the coast.
+ex|write|enjoy|I enjoy walking in the forest at dawn.

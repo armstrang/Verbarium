@@ -973,6 +973,24 @@ String changeName(String c) => switch (c) {
     'ins Perfekt',
     'para o perfeito',
   ),
+  'conditional' => tr(
+    'menjadi kalimat pengandaian',
+    'into a conditional',
+    'en una condicional',
+    'en phrase conditionnelle',
+    'in einen Bedingungssatz',
+    'em uma condicional',
+  ),
+  'wish' => tr('menjadi keinginan (wish)', 'into a wish', 'en un deseo', 'en un souhait', 'in einen Wunsch', 'em um desejo'),
+  'indirect' => tr(
+    'menjadi pertanyaan tidak langsung',
+    'into an indirect question',
+    'en pregunta indirecta',
+    'en question indirecte',
+    'in eine indirekte Frage',
+    'em pergunta indireta',
+  ),
+  'infinitive' => tr('memakai bentuk infinitif', 'using an infinitive', 'con infinitivo', 'avec un infinitif', 'mit Infinitiv', 'com infinitivo'),
   _ => c,
 };
 

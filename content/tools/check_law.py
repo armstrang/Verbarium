@@ -11,7 +11,7 @@ import glob, os, re, sys
 
 root = os.path.join(os.path.dirname(__file__), "..", "..", "mobile", "assets", "law")
 KINDS = {"fill", "choose", "build", "fix", "change", "match", "sort", "table", "listen", "pair", "why", "write"}
-CHANGES = {"past", "negative", "question", "passive", "plural", "reported", "formal", "polite", "future", "singular", "present", "perfect"}
+CHANGES = {"past", "negative", "question", "passive", "plural", "reported", "formal", "polite", "future", "singular", "present", "perfect", "conditional", "wish", "indirect", "infinitive"}
 LANGS = {"id", "en", "es", "fr", "de", "pt"}
 bad = []
 counts = {}
@@ -43,6 +43,8 @@ def check_ex(where, kind, f, tier):
             return "fix wants: Sentence with one {wrong} word.|right"
         if re.search(r"\{(.+?)\}", f[0]).group(1).lower() == f[1].strip().lower():
             return "fix: the right word equals the wrong one"
+        if " " in re.search(r"\{(.+?)\}", f[0]).group(1):
+            return "fix: the wrong part is one word (it is tapped)"
     elif kind == "change":
         if n != 3 or f[1] not in CHANGES or f[0].strip() == f[2].strip():
             return f"change wants: sentence|one of {sorted(CHANGES)}|changed sentence"

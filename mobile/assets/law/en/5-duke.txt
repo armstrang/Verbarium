@@ -1,0 +1,137 @@
+# Aldmere · Duke (C1+). Self-written.
+
+@ en-substitution
+name|en|Saying less: so, not, do so, one
+name|id|Lebih ringkas: so, not, do so, one
+story|"Will the duke return?" "I hope [so]." "Will he punish us?" "I hope [not]." He promised to forgive the town, and he [did so] in spring.
+rule|en|Avoid repeating: I think so / I hope not replace a clause; do so replaces a verb phrase; one/ones replace a noun (the red one). After auxiliaries the rest can be left out: She can swim and I can too.
+rule|id|Hindari pengulangan: I think so / I hope not menggantikan klausa; do so menggantikan frasa kerja; one/ones menggantikan kata benda (the red one). Setelah kata bantu, sisanya boleh dihilangkan: She can swim and I can too.
+ex|fill|"Is it going to rain?" "I'm afraid [so]."|so/not
+ex|fill|I don't like the blue cloak; I prefer the green [one].|one/ones
+ex|choose|He was asked to leave, and he [did so] at once.|did it so,made so
+ex|choose|"Will we be late?" "I hope [not]."|no,don't
+ex|fix|These boots are old; I need new {one}.|ones
+ex|fix|"Is she coming?" "I don't think {it}."|so
+ex|match|I think=so;I hope=not;the small=one;the old=ones
+ex|pair|She said she would call, and she did.|She said she would call, and she did call it.
+ex|why|"Can you help?" "I believe so."
+ex|write|did so|The council asked us to leave, and we did so quietly.
+
+@ en-dependent-prepositions
+name|en|Words and their prepositions
+name|id|Kata dan preposisinya
+story|The town [depends on] trade. The report shows a sharp [rise in] prices and a [lack of] grain, and it [accuses] the guild [of] greed.
+rule|en|Many verbs, nouns and adjectives take a fixed preposition: depend on, insist on, a rise in, a cause of, responsible for, interested in, capable of. Learn them as one unit.
+rule|id|Banyak kata kerja, kata benda, dan kata sifat memakai preposisi tetap: depend on, insist on, a rise in, a cause of, responsible for, interested in, capable of. Hafalkan sebagai satu kesatuan.
+ex|fill|There has been a fall [in] the number of visitors.|in/of
+ex|fill|She is responsible [for] the library.|for/of
+ex|choose|The success of the plan depends [on] the weather.|of,from
+ex|choose|He was accused [of] stealing.|for,with
+ex|fix|They insisted {for} paying the bill.|on
+ex|fix|The main reason {of} the delay was the snow.|for
+ex|match|capable=of;interested=in;aware=of;keen=on
+ex|sort|in,of|a rise,an increase,a decline;a lack,a cause,a shortage
+ex|pair|Prices showed a steady increase in May.|Prices showed a steady increase of May.
+ex|write|depends on|The quality of education depends on good teachers.
+
+@ en-parallelism
+name|en|Parallel structure
+name|id|Struktur paralel
+story|The duke liked [hunting], [reading] and [riding] at dawn. He wanted [to build] roads, [to open] schools and [to lower] taxes.
+rule|en|Items joined by and, or, but or both…and must share the same form: walking, talking and singing (not to sing); not only fast but also cheap. It makes writing clear and strong.
+rule|id|Unsur yang digabung dengan and, or, but atau both…and harus berbentuk sama: walking, talking and singing (bukan to sing); not only fast but also cheap. Tulisan jadi jelas dan kuat.
+ex|fill|She enjoys swimming, cycling and [running].|run
+ex|fill|The plan is cheap, simple and [effective].|effect
+ex|choose|He wants to travel, to learn and [to work] abroad.|working,work for
+ex|choose|The course is both useful and [interesting].|it interests,interest
+ex|fix|We spent the day cooking, cleaning and {wash} the dishes.|washing
+ex|fix|The job requires patience, skill and {careful}.|care
+ex|pair|The speech was short, clear and moving.|The speech was short, clear and it moved people.
+ex|build|The new law protects workers, supports families and reduces poverty.
+ex|why|She likes reading novels, writing poems and painting landscapes.
+ex|write|not only|The project is not only expensive but also slow.
+
+@ en-articles-academic
+name|en|Articles in academic writing
+name|id|Artikel dalam tulisan akademik
+story|[Water] is essential to life. [The water] in this well, however, is unsafe, and [the] people of the valley drink rain instead.
+rule|en|No article for general uncountable or plural ideas (Education is important; Cities grow). The for something specific or already defined (the education of girls in 1900). A/an for one example of a class.
+rule|id|Tanpa artikel untuk gagasan umum yang tak terhitung atau jamak (Education is important; Cities grow). The untuk yang spesifik atau sudah dijelaskan (the education of girls in 1900). A/an untuk satu contoh dari suatu kelompok.
+ex|fill|[The] population of the city doubled in ten years.|a/the/–
+ex|choose|[Technology] has changed how we work.|The technology,A technology
+ex|choose|[The] report published last week was useful.|A,–
+ex|choose|She is [an] expert in economics.|the,–
+ex|fix|{The} unemployment is a serious problem worldwide.|–
+ex|fix|We studied {an} history of the region.|the
+ex|sort|no article,the|health,poverty,science;the health of children,the poverty in that area
+ex|pair|Life in the city is expensive.|The life in city is expensive.
+ex|why|Tourism brings money to the region.
+ex|write|the|The economy of my country depends on farming.
+
+@ en-fronting
+name|en|Fronting for emphasis
+name|id|Fronting untuk penekanan
+story|[So great was] the flood that the bridge vanished. [Such was] the duke's anger that nobody spoke for days.
+rule|en|Formal emphasis by moving a word to the front and inverting: So + adjective + be + subject + that… (So strong was the wind that…). Such + be + noun + that… (Such was the noise that…).
+rule|id|Penekanan resmi dengan memindahkan kata ke depan dan membalik: So + kata sifat + be + subjek + that… (So strong was the wind that…). Such + be + kata benda + that… (Such was the noise that…).
+ex|fill|[So] cold was the night that the lake froze.|so/such
+ex|fill|[Such] was her talent that the king hired her.|so/such
+ex|choose|So loud [was the music] that we left.|the music was,was music
+ex|choose|Such [was] the demand that tickets ran out.|were the,it was
+ex|pair|So tired were they that they slept on the floor.|So tired they were that they slept on the floor.
+ex|change|The heat was so strong that the crops died.|formal|So strong was the heat that the crops died.
+ex|change|The crowd was so large that the gates broke.|formal|So large was the crowd that the gates broke.
+ex|pair|Such was the danger that nobody went out.|Such the danger was that nobody went out.
+ex|why|So rare was the coin that it sold for a fortune.
+ex|write|so great was|So great was the noise that nobody could sleep.
+
+@ en-noun-phrases
+name|en|Long noun phrases
+name|id|Frasa benda panjang
+story|[A recently published report on rural education] shows [a steady decline in the number of village schools].
+rule|en|Academic English packs ideas into nouns: words before the noun (a recent government report) and phrases after it (on rural education, published last year). The main noun carries the verb: The number of schools has fallen.
+rule|id|Bahasa Inggris akademik memadatkan gagasan dalam kata benda: kata di depan (a recent government report) dan frasa di belakang (on rural education, published last year). Kata benda utama menentukan kata kerja: The number of schools has fallen.
+ex|fill|The number of students [has] risen.|have/has
+ex|fill|A list of the rules [is] on the door.|is/are
+ex|choose|The effects of the new law [are] not yet clear.|is,has
+ex|choose|The cost of the repairs [was] higher than expected.|were,have been
+ex|fix|The opinions of the minister {is} controversial.|are
+ex|fix|The quality of the roads {have} improved.|has
+ex|build|The rapid growth of online shopping has changed city centres.
+ex|change|People who live in cities use less fuel.|formal|City dwellers use less fuel.
+ex|pair|The main cause of the delays was the weather.|The main cause of the delays were the weather.
+ex|write|the number of|The number of cars in my city has doubled.
+
+@ en-conditionals-no-if
+name|en|Conditionals without if
+name|id|Pengandaian tanpa if
+story|[Had] the duke [known] of the plot, he would have stopped it. [Should] you [need] help, ring the bell. [Were] it not for the walls, the town would fall.
+rule|en|Formal style drops if and inverts: Had I known… (= If I had known), Should you need… (= If you need), Were I/he to… (= If I/he were to), Were it not for… (= If it weren't for).
+rule|id|Gaya resmi menghapus if dan membalik urutan: Had I known… (= If I had known), Should you need… (= If you need), Were I/he to… (= If I/he were to), Were it not for… (= If it weren't for).
+ex|fill|[Had] we left earlier, we would have caught the boat.|had/if
+ex|fill|[Should] you have any questions, please ask.|should/if
+ex|choose|[Were] it not for her help, we would have failed.|Was,Had
+ex|choose|Had I [known], I would have come.|knew,know
+ex|fix|{Have} I known the truth, I would have acted.|Had
+ex|fix|Should you {needed} anything, call me.|need
+ex|change|If I had seen him, I would have spoken.|formal|Had I seen him, I would have spoken.
+ex|change|If you require assistance, contact the desk.|formal|Should you require assistance, contact the desk.
+ex|pair|Were I in your place, I would refuse.|Was I in your place, I would refuse.
+ex|write|should you|Should you change your mind, let me know.
+
+@ en-reporting-verbs
+name|en|Reporting verbs and their patterns
+name|id|Kata kerja pelapor dan polanya
+story|The minister [claimed] that taxes had fallen. Critics [accused] him [of] hiding the truth, and he finally [admitted] [making] a mistake.
+rule|en|Reporting verbs have patterns: claim/argue/state that…; advise/warn/urge someone to…; admit/deny/suggest -ing; accuse someone of -ing; apologise for -ing.
+rule|id|Kata kerja pelapor punya pola: claim/argue/state that…; advise/warn/urge someone to…; admit/deny/suggest -ing; accuse someone of -ing; apologise for -ing.
+ex|fill|He denied [stealing] the money.|steal
+ex|fill|She advised me [to] see a doctor.|to/for
+ex|choose|The author argues [that] cities need more parks.|to,for
+ex|choose|They apologised for [being] late.|be,to be
+ex|fix|He suggested {take} a break.|taking
+ex|fix|She warned us not {going} near the cliff.|to go
+ex|sort|+ that,+ -ing|claim,argue,state;deny,admit,suggest
+ex|change|"I broke the vase," he said.|reported|He admitted breaking the vase.
+ex|pair|The guard accused him of lying.|The guard accused him to lie.
+ex|write|argue that|Some experts argue that homework is not useful.
