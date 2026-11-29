@@ -443,8 +443,50 @@ class _DecreeRow extends StatelessWidget {
             Expanded(
               child: Text(d.name, style: T.body(16.5, s == LawState.locked ? pal.muted : pal.ink, w: FontWeight.w500)),
             ),
+            if (s == LawState.learned) FacetMarks(law: law, d: d),
           ],
         ),
+      ),
+    );
+  }
+}
+
+/// how many sides of a learned Decree are already solid: a filled mark for each, a hollow one for the rest
+class FacetMarks extends StatelessWidget {
+  final LawEngine law;
+  final Decree d;
+  const FacetMarks({super.key, required this.law, required this.d});
+
+  @override
+  Widget build(BuildContext context) {
+    final look = Look.of(context);
+    final fs = LawEngine.facets(d);
+    final solid = fs.where((f) => law.facetSolid(d, f)).length;
+    return Semantics(
+      label: tr(
+        '$solid dari ${fs.length} sisi kukuh',
+        '$solid of ${fs.length} sides solid',
+        '$solid de ${fs.length} facetas firmes',
+        '$solid facettes solides sur ${fs.length}',
+        '$solid von ${fs.length} Seiten fest',
+        '$solid de ${fs.length} facetas firmes',
+      ),
+      excludeSemantics: true,
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          for (final f in fs)
+            Container(
+              width: 9,
+              height: 9,
+              margin: const EdgeInsets.only(left: 4),
+              decoration: BoxDecoration(
+                color: law.facetSolid(d, f) ? look.accent : null,
+                border: Border.all(color: law.facetSolid(d, f) ? look.accent : look.pal.muted, width: 1.4),
+                borderRadius: BorderRadius.circular(2),
+              ),
+            ),
+        ],
       ),
     );
   }
@@ -497,11 +539,17 @@ class _DecreeRunState extends State<DecreeRun> {
   late int _page = widget.learning ? 0 : 2;
   int _i = 0, _xp = 0;
   final Map<String, (int, int)> _score = {};
+  final Map<String, Map<Facet, (int, int)>> _facets = {};
 
   void _answered(bool right, {bool firstTry = true}) {
-    final d = _items[_i].$1;
+    final (d, e) = _items[_i];
+    final ok = right && firstTry ? 1 : 0;
     final (r, n) = _score[d.id] ?? (0, 0);
-    _score[d.id] = (r + (right && firstTry ? 1 : 0), n + 1);
+    _score[d.id] = (r + ok, n + 1);
+    final f = LawEngine.facetOf(e.kind);
+    final fs = _facets[d.id] ??= {};
+    final (fr, fn) = fs[f] ?? (0, 0);
+    fs[f] = (fr + ok, fn + 1);
     if (right) _xp += firstTry ? 10 : 5;
     setState(() {
       if (_i + 1 < _items.length) {
@@ -516,7 +564,7 @@ class _DecreeRunState extends State<DecreeRun> {
     var moved = false;
     for (final d in widget.decrees) {
       final (r, n) = _score[d.id] ?? (0, 0);
-      moved = _law.record(d, r, n) || moved;
+      moved = _law.record(d, r, n, byFacet: _facets[d.id]) || moved;
     }
     // a round already counted today is practice: half the experience
     final xp = moved ? _xp : max(1, _xp ~/ 2);

@@ -13,9 +13,10 @@
   twelve: fill the gap, choose, build the sentence, find the mistake, change the sentence, match, sort, fill the
   table, listen and write, pick the right one of two, say which law it shows, and (from the Knight) write your own
   sentence with the form, compared with a model.
-- **Laws are remembered like words:** FSRS schedules each Decree; only the first round of a study day counts; a
-  Decree remembered well is sealed in gold. A chapter ends with a hearing of twelve questions; ten right seal it.
-  A chapter opens with the title before it.
+- **Laws are remembered like words:** FSRS schedules each Decree and, apart, each side of it you train (forming,
+  recognising, building, noticing a mistake); only the first round of a study day counts; reviews ask about the
+  weakest side first; a Decree is sealed in gold when every side is solid (small marks show how many).
+  A chapter ends with a hearing of twelve questions; ten right seal it. A chapter opens with the title before it.
 - **The letters each language needs** (á ñ ç ß ã…) sit under every field of a law exercise, as in the vocabulary.
 - **A wrong form in a gap points to its law** (Aldmere): "walked" for "walk" shows the past-tense Decree.
 
@@ -35,10 +36,10 @@
 - **Blows that weigh.** The hero draws the weapon back, leaps, and swings it through; a breath of stillness
   before the blow lands, then the sound, sparks and the foe knocked back. Dust where the leap lands. Three right
   in a row and the hero raises the weapon. A coronation boss draws back before it strikes and shakes the arena.
-- **Ink that writes.** A found word is written letter by letter with its line inked under it; a wrong word stays
+- **Ink that writes.** A found word is written letter by letter (40 ms a letter) with its line inked under it; a wrong word stays
   a moment, struck through, then fades.
 - **Pages that turn.** Pages are laid on the desk; the Hikayat and the book of words turn like a book. The
-  kingdom's arms travel from Today to the desk.
+  kingdom's arms travel to the desk from Today and from the kingdom's page.
 - **The phone buzzes by weight**, and Pengaturan → Getar turns it off. XP in a fight and the words you hold count
   up. Candlelight wavers over Today at night.
 

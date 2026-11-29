@@ -1135,6 +1135,9 @@ class KingdomScreen extends StatelessWidget {
               children: [
                 Row(
                   children: [
+                    // the arms go with the learner from the kingdom's page to the desk, as they do from Today
+                    Hero(tag: 'arms-here', child: KingdomArms(k.code, height: 34)),
+                    const SizedBox(width: 10),
                     Expanded(child: Text(k.name, style: T.display(30, pal.ink))),
                     if (k.code == 'en') Text(k.language, style: T.body(15, pal.muted)) else BannerPill(k),
                   ],

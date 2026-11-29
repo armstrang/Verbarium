@@ -75,6 +75,29 @@ void main() {
     expect(law.state(d, 0), LawState.sealed);
   });
 
+  test('facets: a Decree is sealed only when every side it trains is solid; old saves keep their seal', () {
+    final law = LawEngine(store, book, clock: () => now);
+    final d = book.tier(0)[1];
+    final fs = LawEngine.facets(d);
+    expect(fs.length, greaterThanOrEqualTo(2));
+    Map<Facet, (int, int)> all(bool weakLast) => {for (final f in fs) f: (weakLast && f == fs.last ? 0 : 2, 2)};
+    law.record(d, 9, 10, byFacet: all(false));
+    for (var i = 0; i < 10; i++) {
+      now = law.mem(d)!.due + Engine.day ~/ 2;
+      law.record(d, 3, 3, byFacet: all(true));
+    }
+    expect(law.facetSolid(d, fs.first), isTrue);
+    expect(law.facetSolid(d, fs.last), isFalse);
+    expect(law.state(d, 0), LawState.learned, reason: 'one weak side keeps the seal away');
+    // the review asks about the weak side first
+    final review = law.round(d, seed: 4);
+    expect(review.map((e) => LawEngine.facetOf(e.kind)), contains(fs.last));
+    // a save from before facets: only the Decree's memory, solid → sealed
+    final old = book.tier(0)[2];
+    store.map('law')[old.id] = [40.0, now + 30 * Engine.day, 6, 0, now, 1, 4.0];
+    expect(law.state(old, 0), LawState.sealed);
+  });
+
   test('a hearing asks twelve questions from every Decree of the tier, and passing seals the tier', () {
     final law = LawEngine(store, book, clock: () => now);
     expect(law.canHear(0), isFalse);

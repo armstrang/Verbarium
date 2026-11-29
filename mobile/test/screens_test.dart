@@ -15,6 +15,7 @@ import 'package:verbarium/engine/jobs.dart';
 import 'package:verbarium/ui/coronation.dart';
 import 'package:verbarium/ui/hikayat.dart';
 import 'package:verbarium/data/law.dart';
+import 'package:verbarium/engine/law_engine.dart';
 import 'package:verbarium/ui/law.dart';
 import 'package:verbarium/ui/crest.dart';
 import 'package:verbarium/ui/lore.dart';
@@ -584,6 +585,13 @@ void main() {
   testWidgets('the laws speak the learner’s language: Aldmere’s Hall in Spanish', (tester) async {
     phone(tester);
     await learner(tester, rank: 1, lang: 'es');
+    // one Decree learned, two of its sides already solid
+    final b = (await tester.runAsync(() => LawBook.load('en')))!;
+    final d = b.decrees.first, fs = LawEngine.facets(d);
+    App.I.store.map('law')[d.id] = [3.0, now + 2 * Engine.day, 1, 0, now, 1, 5.0];
+    for (final f in fs.take(2)) {
+      App.I.store.map('law')['${d.id}#${f.name}'] = [30.0, now + 20 * Engine.day, 4, 0, now, 1, 4.0];
+    }
     await tester.pumpWidget(
       MaterialApp(
         debugShowCheckedModeBanner: false,
@@ -936,6 +944,30 @@ void main() {
     await beat(tester);
     await expectLater(find.byType(MaterialApp), matchesGoldenFile('goldens/83-tempat.png'));
     await tester.pump(const Duration(seconds: 2));
+  });
+
+  testWidgets('the kingdom’s arms travel from its page to the desk', (tester) async {
+    phone(tester);
+    await learner(tester, rank: 2);
+    await tester.pumpWidget(const VerbariumApp());
+    await beat(tester, 900);
+    await tester.tap(find.text('Negeri'));
+    await beat(tester, 700);
+    await tester.tap(find.text('Aldmere').last);
+    await beat(tester, 2500);
+    expect(find.byType(KingdomScreen), findsOneWidget);
+    await tester.ensureVisible(find.text('Lanjut belajar'));
+    await beat(tester);
+    await tester.tap(find.text('Lanjut belajar'));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 120));
+    // mid-flight: the arms are carried above both pages
+    expect(find.byType(KingdomArms), findsWidgets);
+    expect(tester.takeException(), isNull);
+    await beat(tester, 900);
+    expect(find.byType(RunScreen), findsOneWidget);
+    await tester.pump(const Duration(seconds: 3));
+    await beat(tester);
   });
 
   testWidgets('another kingdom: Grauwacht has its own road, the sentence in Indonesian and the letters to type', (

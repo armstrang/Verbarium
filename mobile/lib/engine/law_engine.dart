@@ -1,6 +1,8 @@
-/// The memory of the kingdom's laws: one FSRS memory per Decree, kept in the store under `law` (in each kingdom's
-/// own part of the store), with the same rules as the words: only the first review of a study day moves it, a
-/// Decree is sealed when it is solid. Grammar never changes the words' schedule, the gate on new words, a title or
+/// The memory of the kingdom's laws, kept in the store under `law` (in each kingdom's own part of the store), with
+/// the same rules as the words: only the first review of a study day moves it. A Decree has one FSRS memory for its
+/// schedule and one per facet (forming it, recognising it, building with it, noticing it), stored as `id#facet`; a
+/// Decree is sealed when every facet it trains is solid. Saves from before facets existed fall back to the
+/// Decree's own memory, so no seal is lost. Grammar never changes the words' schedule, the gate on new words, a title or
 /// a coronation trial.
 library;
 
@@ -12,6 +14,9 @@ import 'engine.dart';
 import 'fsrs.dart';
 
 enum LawState { locked, open, learned, sealed }
+
+/// what an exercise trains: producing the form, recognising it, building with it, noticing a wrong one
+enum Facet { form, recognise, build, notice }
 
 class LawEngine {
   final Store store;
@@ -25,6 +30,32 @@ class LawEngine {
 
   Mem? mem(Decree d) => Mem.from(_law[d.id]);
 
+  static Facet facetOf(ExKind k) => switch (k) {
+    ExKind.fill || ExKind.listen || ExKind.table => Facet.form,
+    ExKind.choose || ExKind.pair || ExKind.match || ExKind.sort => Facet.recognise,
+    ExKind.build || ExKind.change || ExKind.write => Facet.build,
+    ExKind.fix || ExKind.why => Facet.notice,
+  };
+
+  /// the facets a Decree's exercises train, in a fixed order
+  static List<Facet> facets(Decree d) {
+    final set = {for (final e in d.exs) facetOf(e.kind)};
+    return [
+      for (final f in Facet.values)
+        if (set.contains(f)) f,
+    ];
+  }
+
+  Mem? facetMem(Decree d, Facet f) => Mem.from(_law['${d.id}#${f.name}']);
+
+  static bool _solid(Mem m) => m.clean && m.s >= Engine.solidDays;
+
+  /// whether one facet of a learned Decree is solid (an older save without facets: the Decree's own memory)
+  bool facetSolid(Decree d, Facet f) {
+    final m = facetMem(d, f) ?? mem(d);
+    return m != null && _solid(m);
+  }
+
   bool sealedTier(int tier) => _law['@$tier'] == 1;
 
   /// the tiers open to this learner: up to the one above the title held in this kingdom
@@ -32,7 +63,7 @@ class LawEngine {
 
   LawState state(Decree d, int rank) {
     final m = mem(d);
-    if (m != null) return m.clean && m.s >= Engine.solidDays ? LawState.sealed : LawState.learned;
+    if (m != null) return facets(d).every((f) => facetSolid(d, f)) ? LawState.sealed : LawState.learned;
     if (!tierOpen(d.tier, rank)) return LawState.locked;
     // in order: a Decree opens once the one before it in its tier has been learned
     final list = book.tier(d.tier);
@@ -54,7 +85,7 @@ class LawEngine {
     final end = Engine.studyStart(now()) + Engine.day;
     return [
       for (final d in book.decrees)
-        if ((mem(d)?.due ?? end + 1) <= end) d,
+        if (mem(d) != null && (mem(d)!.due <= end || facets(d).any((f) => (facetMem(d, f)?.due ?? end + 1) <= end))) d,
     ];
   }
 
@@ -70,13 +101,25 @@ class LawEngine {
     return Fsrs.again;
   }
 
-  /// Records a round on a Decree (first learning or a review). The same study day again changes nothing.
+  /// Records a round on a Decree (first learning or a review): the Decree's memory from the whole round, and each
+  /// facet's from its own exercises ([byFacet]: right first time, asked). The same study day again changes nothing.
   /// Returns true when the memory moved.
-  bool record(Decree d, int right, int total) {
+  bool record(Decree d, int right, int total, {Map<Facet, (int, int)>? byFacet}) {
     final t = now();
-    final g = rating(right, total);
     final old = mem(d);
     if (old != null && Engine.studyDay(old.last) == Engine.studyDay(t)) return false;
+    _law[d.id] = _step(old, rating(right, total), t).toJson();
+    byFacet?.forEach((f, rn) {
+      final key = '${d.id}#${f.name}';
+      final fm = Mem.from(_law[key]);
+      if (fm != null && Engine.studyDay(fm.last) == Engine.studyDay(t)) return;
+      _law[key] = _step(fm, rating(rn.$1, rn.$2), t).toJson();
+    });
+    store.touch();
+    return true;
+  }
+
+  static Mem _step(Mem? old, int g, int t) {
     final elapsed = old == null ? 0.0 : max(0.0, (t - old.last) / Engine.day);
     final (s, dd) = Fsrs.next(old?.s ?? 0, old?.d ?? 5, elapsed, g);
     final m = old ?? Mem(0, t, 0, 0, t, false, 5);
@@ -89,9 +132,7 @@ class LawEngine {
       ..clean = g >= Fsrs.good;
     final days = max(1, Fsrs.interval(s).round());
     m.due = Engine.studyStart(t) + days * Engine.day;
-    _law[d.id] = m.toJson();
-    store.touch();
-    return true;
+    return m;
   }
 
   /// the hearing of a tier: twelve questions from all its Decrees, passed with ten right
@@ -117,6 +158,28 @@ class LawEngine {
       l.shuffle(r);
     }
     final kinds = byKind.keys.toList()..shuffle(r);
+    if (!learning) {
+      // a review asks first about the facets that need it most: never asked, then due soonest, then weakest
+      int need(ExKind k) {
+        final m = facetMem(d, facetOf(k));
+        return m == null ? -1 << 40 : m.due + (m.s * Engine.day).round();
+      }
+
+      kinds.sort((a, b) => need(a).compareTo(need(b)));
+      // one kind per facet before a second kind of the same facet
+      final seen = <Facet>{};
+      final first = [
+        for (final k in kinds)
+          if (seen.add(facetOf(k))) k,
+      ];
+      final rest = [
+        for (final k in kinds)
+          if (!first.contains(k)) k,
+      ];
+      kinds
+        ..clear()
+        ..addAll([...first, ...rest]);
+    }
     final want = learning ? n : 3;
     final out = <Ex>[];
     var pass = 0;

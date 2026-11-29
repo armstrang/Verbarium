@@ -58,12 +58,12 @@ name|fr|Le présent
 name|de|Das Präsens
 name|pt|O presente
 story|Am Morgen [arbeitet] Hans im Wald. Seine Frau [backt] Brot, die Kinder [spielen] und abends [essen] wir zusammen.
-rule|en|Drop -en, add -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen. Some swap a vowel for du and er: fahren → du fährst, essen → er isst, lesen → liest.
-rule|id|Buang -en, tambah -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen. Sebagian mengubah vokal untuk du dan er: fahren → du fährst, essen → er isst.
-rule|es|Quita -en y añade -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen. Algunos cambian la vocal con du y er: fahren → du fährst, essen → er isst.
-rule|fr|Enlève -en, ajoute -e, -st, -t, -en, -t, -en : ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen. Certains changent de voyelle avec du et er : fahren → du fährst, essen → er isst.
-rule|de|-en weg, dann -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen. Manche wechseln bei du und er den Vokal: fahren → du fährst, essen → er isst.
-rule|pt|Tire -en e acrescente -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen. Alguns mudam a vogal com du e er: fahren → du fährst, essen → er isst.
+rule|en|Drop -en, add -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen. Some swap a vowel for du and er: fahren → du fährst, essen → er isst, lesen → er liest.
+rule|id|Buang -en, tambah -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen. Sebagian mengubah vokal untuk du dan er: fahren → du fährst, essen → er isst, lesen → er liest.
+rule|es|Quita -en y añade -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen. Algunos cambian la vocal con du y er: fahren → du fährst, essen → er isst, lesen → er liest.
+rule|fr|Enlève -en, ajoute -e, -st, -t, -en, -t, -en : ich spiele, du spielst, er spielt, wir spielen. Certains changent de voyelle avec du et er : fahren → du fährst, essen → er isst, lesen → er liest.
+rule|de|-en weg, dann -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen. Manche wechseln bei du und er den Vokal: fahren → du fährst, essen → er isst, lesen → er liest.
+rule|pt|Tire -en e acrescente -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen. Alguns mudam a vogal com du e er: fahren → du fährst, essen → er isst, lesen → er liest.
 ex|fill|Wir [wohnen] in Berlin.|wohnen
 ex|fill|Du [kommst] aus Polen.|kommen
 ex|fill|Er [liest] die Zeitung.|lesen

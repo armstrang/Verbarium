@@ -153,7 +153,7 @@ class T {
 /// Leaving is quicker than arriving; with calm motion, [of] makes a movement instant.
 class Dur {
   // small changes
-  static const letter = Duration(milliseconds: 20); // ink writing a word, letter by letter
+  static const letter = Duration(milliseconds: 40); // ink writing a word, letter by letter
   static const hold = Duration(milliseconds: 60); // the stillness before a blow lands
   static const blink = Duration(milliseconds: 90); // a seal fading in
   static const tap = Duration(milliseconds: 110);
