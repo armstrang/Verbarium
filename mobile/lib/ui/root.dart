@@ -16,6 +16,7 @@ import 'banner.dart' show examOf;
 import 'chronicle.dart';
 import 'crest.dart' show KingdomArms;
 import 'hero.dart';
+import 'law.dart' show LawCard;
 import 'world.dart';
 import 'pixel.dart';
 import 'run.dart';
@@ -1661,6 +1662,7 @@ class Today extends StatelessWidget {
         ),
         if (g.ledger != null) LedgerCard(g.ledger!),
         const TodayStatus(),
+        const Padding(padding: EdgeInsets.only(top: 12), child: LawCard()),
         const SizedBox(height: 14),
         if (!plan.empty)
           InkButton(

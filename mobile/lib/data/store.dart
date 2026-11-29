@@ -17,6 +17,7 @@
 ///   ease, ret   the learner's own memory growth factor and the answers it is tuned from
 ///   er     {word id: last kind of slip}  ·  placed  1 after placement
 ///   game   everything of the game layer (engine/game.dart): xp, gear, quests, feats, figures
+///   law    Hukum Negeri (engine/law_engine.dart): {decree id: memory as in mem, '@' + tier: 1 once its hearing is won}
 ///   realms {de, es, fr, pt: one kingdom of another language each, with the same keys again (mem, log, rank, ev,
 ///          game, …) but without set: the settings are shared}. English (Aldmere) keeps the top-level keys.
 library;

@@ -1,0 +1,143 @@
+# Aldmere · Peasant (A1). Self-written. See mobile/lib/data/law.dart for the format.
+
+@ en-be
+name|en|To be: am, is, are
+name|id|To be: am, is, are
+story|The village [is] small. I [am] the miller's helper, and my sisters [are] at the well.
+rule|en|I am, you are, he/she/it is, we/they are. Short forms: I'm, you're, she's, they're. Not: am not / isn't / aren't.
+rule|id|I am, you are, he/she/it is, we/they are. Bentuk pendek: I'm, you're, she's, they're. Bentuk tidak: am not / isn't / aren't.
+ex|fill|The bread [is] warm.|be
+ex|fill|We [are] at the market today.|be
+ex|choose|I [am] tired after the harvest.|is,are
+ex|choose|The horses [are] in the field.|is,am
+ex|fix|My brother {are} a farmer.|is
+ex|fix|You {is} early this morning.|are
+ex|sort|is,are|the gate,my mother,the river;the cows,you,the children
+ex|change|She is at home.|negative|She isn't at home.
+ex|change|They are hungry.|question|Are they hungry?
+ex|pair|The soup is hot.|The soup are hot.
+ex|listen|It [is] a cold night.
+
+@ en-present-simple
+name|en|Present simple
+name|id|Present simple
+story|Every morning the baker [opens] her shop. Her sons [carry] the flour, and the whole street [smells] of bread.
+rule|en|For habits and facts: I/you/we/they work, he/she/it works (+s). Questions and negatives use do/does: Does she work? He doesn't work.
+link|third
+rule|id|Untuk kebiasaan dan fakta: I/you/we/they work, he/she/it works (+s). Tanya dan ingkar memakai do/does: Does she work? He doesn't work.
+ex|fill|My father [works] in the mill.|work
+ex|fill|The children [play] by the river after lunch.|play
+ex|choose|She [goes] to the market on Fridays.|go,going
+ex|choose|We [eat] supper at sunset.|eats,eating
+ex|fix|The blacksmith {make} horseshoes.|makes
+ex|fix|They {walks} to church on Sundays.|walk
+ex|table|live|I=live;you=live;he=lives;we=live;they=live
+ex|change|He likes apples.|negative|He doesn't like apples.
+ex|change|You speak English.|question|Do you speak English?
+ex|build|The shepherd counts his sheep every evening.
+ex|listen|The river [runs] past the old tower.
+
+@ en-there-is
+name|en|There is, there are
+name|id|There is, there are
+story|In the square [there is] a fountain, and around it [there are] four benches.
+rule|en|Say that something exists: there is + one thing, there are + more than one. Questions: Is there…? Are there…?
+rule|id|Untuk menyatakan sesuatu ada: there is + satu benda, there are + lebih dari satu. Tanya: Is there…? Are there…?
+ex|fill|There [is] a cat on the roof.|be
+ex|fill|There [are] two bridges over the river.|be
+ex|choose|There [are] many stars tonight.|is,am
+ex|choose|There [is] a letter for you.|are,am
+ex|fix|There {is} three apples in the basket.|are
+ex|fix|There {are} a key under the mat.|is
+ex|sort|there is,there are|a well,an inn,some milk;five horses,two gates,many people
+ex|change|There is a dog in the yard.|plural|There are dogs in the yard.
+ex|change|There are candles on the table.|question|Are there candles on the table?
+ex|pair|There is a tree near the house.|There are a tree near the house.
+
+@ en-articles
+name|en|A, an, the
+name|id|A, an, the
+story|I saw [a] fox and [an] owl in the forest. [The] fox ran away, but [the] owl stayed.
+rule|en|A or an for one thing not named before (an before a vowel sound: an apple, an hour). The for a thing already known or the only one.
+rule|id|A atau an untuk satu benda yang belum disebut (an sebelum bunyi vokal: an apple, an hour). The untuk benda yang sudah diketahui atau satu-satunya.
+ex|fill|She has [an] orange in her bag.|a/an
+ex|fill|Please close [the] door behind you.|a/an/the
+ex|choose|He is [an] honest man.|a,the
+ex|choose|I need [a] new pair of boots.|an,the
+ex|choose|[The] sun is very bright today.|A,An
+ex|fix|We waited for {a} hour.|an
+ex|fix|My uncle is {an} carpenter.|a
+ex|sort|a,an|horse,cup,uniform;egg,island,umbrella
+ex|pair|I ate an egg for breakfast.|I ate a egg for breakfast.
+ex|listen|There is [an] old castle on the hill.
+
+@ en-plurals
+name|en|Plurals
+name|id|Bentuk jamak
+story|The farmer has three [sheep], two [geese] and many [chickens].
+rule|en|Most nouns add -s (cats). After s, x, ch, sh add -es (boxes). Consonant + y becomes -ies (cities). Some change: man–men, child–children, foot–feet.
+link|plural
+rule|id|Kebanyakan kata benda + -s (cats). Setelah s, x, ch, sh + -es (boxes). Konsonan + y menjadi -ies (cities). Ada yang berubah: man–men, child–children, foot–feet.
+ex|fill|The [boxes] are in the cellar.|box
+ex|fill|Two [women] are singing at the well.|woman
+ex|fill|My [feet] are cold.|foot
+ex|choose|The [babies] are sleeping.|babys,babyes
+ex|choose|We picked ten [potatoes].|potatos,potatoe
+ex|fix|The {childs} are playing in the snow.|children
+ex|fix|There are many {knifes} in the kitchen.|knives
+ex|table|plural|city=cities;bus=buses;wolf=wolves;tooth=teeth;mouse=mice
+ex|sort|-s,-es,-ies|horse,road;church,dish;story,lady
+ex|change|The leaf is yellow.|plural|The leaves are yellow.
+ex|listen|The [men] are building a wall.
+
+@ en-this-that
+name|en|This, that, these, those
+name|id|This, that, these, those
+story|[This] cup is mine, [that] cup over there is yours, and [these] spoons are new.
+rule|en|This (one) and these (more) for things near you. That (one) and those (more) for things far from you.
+rule|id|This (satu) dan these (banyak) untuk benda yang dekat. That (satu) dan those (banyak) untuk benda yang jauh.
+ex|fill|[These] apples here are sweet.|this/these
+ex|fill|Look at [those] birds on the far tower.|that/those
+ex|choose|Is [this] your hat, in my hand?|these,those
+ex|choose|[Those] mountains in the distance are high.|That,This
+ex|fix|{This} shoes are too small.|These
+ex|fix|Who is {those} man by the gate?|that
+ex|sort|near,far|this,these;that,those
+ex|change|That house is old.|plural|Those houses are old.
+ex|pair|These coins are silver.|This coins are silver.
+ex|listen|Who lives in [that] cottage?
+
+@ en-can
+name|en|Can, can't
+name|id|Can, can't
+story|My grandmother [can] read old maps, but she [can't] see the small letters any more.
+rule|en|Can + base verb for ability and asking: I can swim. Can you help me? Never add -s or to: she can ride, not she cans to ride.
+rule|id|Can + kata kerja dasar untuk kemampuan dan meminta: I can swim. Can you help me? Tanpa -s atau to: she can ride, bukan she cans to ride.
+ex|fill|Birds [can] fly.|can
+ex|fill|I [can't] find my knife.|can (not)
+ex|choose|She can [ride] a horse.|rides,to ride
+ex|choose|[Can] you open the window?|Do,Are
+ex|fix|He {cans} speak three languages.|can
+ex|fix|My sister can {swims} across the lake.|swim
+ex|change|You can swim.|question|Can you swim?
+ex|change|The baby can walk.|negative|The baby can't walk.
+ex|build|Can you carry this basket for me?
+ex|pair|She can sing very well.|She can sings very well.
+ex|listen|They [can] come tomorrow.
+
+@ en-possessives
+name|en|My, your, his, her…
+name|id|My, your, his, her…
+story|This is [my] dog, and that is [her] cat. [Their] names are Bran and Willow.
+rule|en|Before a noun: my, your, his, her, its, our, their. 's shows the owner: the king's crown. Its (no apostrophe) belongs to a thing.
+rule|id|Sebelum kata benda: my, your, his, her, its, our, their. 's menunjukkan pemilik: the king's crown. Its (tanpa apostrof) milik benda.
+ex|fill|Tom lost [his] key.|he
+ex|fill|We love [our] village.|we
+ex|choose|The bird hurt [its] wing.|it's,her
+ex|choose|Anna and Ben sold [their] cow.|there,her
+ex|fix|Is this {you} coat?|your
+ex|fix|The children washed {they} hands.|their
+ex|match|I=my;she=her;they=their;we=our;he=his
+ex|fill|This is the [knight's] horse.|knight
+ex|pair|The dog wagged its tail.|The dog wagged it's tail.
+ex|listen|[Her] brother is a soldier.

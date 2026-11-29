@@ -16,6 +16,8 @@ import '../engine/game.dart';
 import '../engine/jobs.dart';
 import 'coronation.dart';
 import 'fx.dart';
+import 'law.dart' show SlipLaw;
+import '../engine/law_engine.dart' show LawEngine;
 import 'pixel.dart';
 import 'root.dart';
 import 'theme.dart';
@@ -1562,6 +1564,9 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         ],
         const SizedBox(height: 12),
         _noteLine(note),
+        // the word is right, its form is not: the law that governs that form, one tap away (Aldmere)
+        if (_phase == _Phase.near && _nearWhy == 'f' && App.I.realm == 'en' && w.inflected)
+          SlipLaw(LawEngine.slipKind(w.pos, w.id, w.answer(App.I.british))),
       ],
     );
   }

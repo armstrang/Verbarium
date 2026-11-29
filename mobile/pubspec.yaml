@@ -27,6 +27,11 @@ flutter:
     - assets/deck/de/
     - assets/deck/pt/
     - assets/realm/
+    - assets/law/en/
+    - assets/law/de/
+    - assets/law/es/
+    - assets/law/fr/
+    - assets/law/pt/
     - assets/hikayat/
     - assets/legal/
     - assets/crest/en/

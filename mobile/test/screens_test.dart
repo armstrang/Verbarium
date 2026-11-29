@@ -14,6 +14,7 @@ import 'package:verbarium/engine/engine.dart';
 import 'package:verbarium/engine/jobs.dart';
 import 'package:verbarium/ui/coronation.dart';
 import 'package:verbarium/ui/hikayat.dart';
+import 'package:verbarium/ui/law.dart';
 import 'package:verbarium/ui/crest.dart';
 import 'package:verbarium/ui/lore.dart';
 import 'package:verbarium/ui/pixel.dart';
@@ -509,6 +510,34 @@ void main() {
     await tester.drag(find.byType(ListView), const Offset(0, 600));
     await beat(tester);
     expect(find.textContaining('tingkat II ·'), findsOneWidget);
+    await tester.pump(const Duration(seconds: 1));
+  });
+
+  testWidgets('the Hall of Laws: a Decree opens with its tale, then its rule, then exercises', (tester) async {
+    phone(tester);
+    await learner(tester, rank: 1);
+    await tester.pumpWidget(
+      MaterialApp(
+        debugShowCheckedModeBanner: false,
+        builder: (c, child) => LookHost(child: child!),
+        home: const LawHall(),
+      ),
+    );
+    await beat(tester, 900);
+    expect(find.text('Hukum Peasant'), findsOneWidget);
+    await shot(tester, '90-balai-hukum');
+    await tester.tap(find.textContaining('Pelajari:'));
+    await beat(tester, 700);
+    expect(find.text('KISAH DARI KRONIK'), findsOneWidget);
+    await shot(tester, '91-dekrit-kisah');
+    await tester.tap(find.text('Lanjut'));
+    await beat(tester);
+    expect(find.text('BUNYI HUKUMNYA'), findsOneWidget);
+    await shot(tester, '92-dekrit-hukum');
+    await tester.tap(find.text('Mulai latihan'));
+    await beat(tester);
+    expect(find.textContaining('1 / '), findsOneWidget);
+    await shot(tester, '93-latihan');
     await tester.pump(const Duration(seconds: 1));
   });
 

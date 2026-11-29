@@ -415,6 +415,14 @@ class _EventRow extends StatelessWidget {
     final text = switch (kind) {
       'week' => weekLine(ev),
       'level' => levelStanza((ev['l'] as num?)?.toInt() ?? 10),
+      'law' => tr(
+        'Engkau memenangkan Sidang: hukum $name kini bersegel.',
+        'You won the hearing: the laws of the $name are sealed.',
+        'Ganaste la audiencia: las leyes del $name quedan selladas.',
+        'Tu as gagné l’audience : les lois du $name sont scellées.',
+        'Du hast die Anhörung gewonnen: die Gesetze des $name sind besiegelt.',
+        'Você venceu a audiência: as leis do $name estão seladas.',
+      ),
       'nemesis' => tr(
         'Nemesis "${ev['w']}" dikalahkan dan diturunkan dari Papan Buronan.',
         'The Nemesis "${ev['w']}" was beaten and taken down from the bounty board.',
@@ -506,7 +514,7 @@ class _EventRow extends StatelessWidget {
         'O título de $name ainda não foi defendido. $a de $b palavras certas.',
       ),
     };
-    final won = kind == 'crown' || kind == 'place' || kind == 'hold' || kind == 'sub' || kind == 'job';
+    final won = kind == 'crown' || kind == 'place' || kind == 'hold' || kind == 'sub' || kind == 'job' || kind == 'law';
     // a line of the chronicle: the date, then what happened, in the chronicle's own voice, on a thread of time
     return IntrinsicHeight(
       child: Row(

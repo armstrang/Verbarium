@@ -19,6 +19,7 @@ import 'realm.dart' show SourcesPage;
 import 'root.dart';
 import 'run.dart' show runRoute, stageName, RunScreen, RunKind;
 import 'motion.dart';
+import 'law.dart' show LawCard;
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -1163,6 +1164,9 @@ class KingdomScreen extends StatelessWidget {
                   ),
                 const SizedBox(height: 16),
                 const FightCard(),
+                const SizedBox(height: 12),
+                // the kingdom's laws: its grammar, Decree by Decree
+                const LawCard(),
                 const SizedBox(height: 16),
                 InkButton(
                   rank >= Engine.maxRank
