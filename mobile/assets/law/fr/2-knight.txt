@@ -1,0 +1,105 @@
+# Beaumarais · Knight (B1). Self-written. Français.
+
+@ fr-passe-compose-etre
+name|en|Passé composé with être
+name|id|Passé composé dengan être
+story|La chevalière [est partie] à l’aube. Elle [est montée] sur la colline, [est arrivée] au pont et [est tombée] dans la rivière. Ses compagnons [sont venus] la chercher.
+rule|en|Verbs of movement and change use être: aller, venir, partir, arriver, entrer, sortir, monter, descendre, naître, mourir, tomber, rester, devenir, and all reflexive verbs. The participle agrees with the subject: elle est partie, ils sont venus.
+rule|id|Kata kerja gerak dan perubahan memakai être: aller, venir, partir, arriver, entrer, sortir, monter, descendre, naître, mourir, tomber, rester, devenir, dan semua refleksif. Participe menyesuaikan subjek: elle est partie, ils sont venus.
+ex|fill|Hier, nous [sommes allés] au cinéma.|aller
+ex|fill|Ma grand-mère [est née] en 1940.|naître
+ex|fill|Elles [sont restées] à la maison.|rester
+ex|choose|Il [est sorti] sans manteau.|a sorti,est sortie
+ex|choose|Marie [est venue] avec son frère.|a venu,est venu
+ex|fix|Nous {avons} arrivés en retard.|sommes
+ex|fix|Ma sœur est {tombé} dans l’escalier.|tombée
+ex|sort|avoir,être|manger,dormir,voir;partir,venir,naître
+ex|change|Elle part tôt.|past|Elle est partie tôt.
+ex|write|est allé|Mon père est allé à Rome l’été dernier.
+ex|listen|Ils [sont] entrés sans frapper.
+
+@ fr-imparfait
+name|en|Imparfait or passé composé
+name|id|Imparfait atau passé composé
+story|Il [faisait] nuit. Le vent [soufflait] et le chevalier [dormait] près du feu. Soudain, un loup [est entré] dans la clairière.
+rule|en|Imparfait paints the scene, habits and what was going on: nous-stem + -ais, -ais, -ait, -ions, -iez, -aient (je parlais). Être: j’étais. The passé composé tells the events that move the story: soudain, il est entré.
+rule|id|Imparfait melukis latar, kebiasaan, dan yang sedang berlangsung: akar nous + -ais, -ais, -ait, -ions, -iez, -aient (je parlais). Être: j’étais. Passé composé menceritakan kejadian yang menggerakkan cerita: soudain, il est entré.
+ex|fill|Quand j’étais petit, je [jouais] au parc.|jouer
+ex|fill|Il [pleuvait] quand nous sommes sortis.|pleuvoir
+ex|choose|Hier soir, j’[ai vu] un bon film.|voyais,vois
+ex|choose|Avant, nous [habitions] à Nice.|habitons,habiterons
+ex|pair|Tous les étés, nous allions à la mer.|Tous les étés, nous sommes allés à la mer.
+ex|fix|Je lisais quand le téléphone {sonnait}.|a sonné
+ex|table|imparfait|être=j’étais;avoir=j’avais;faire=je faisais;aller=j’allais;finir=je finissais
+ex|sort|imparfait,passé composé|toujours,chaque jour,pendant que;soudain,hier à midi,une fois
+ex|why|Elle dormait quand le facteur est arrivé.
+ex|write|quand j’étais|Quand j’étais enfant, je passais l’été chez ma tante.
+ex|listen|Le ciel [était] gris.
+
+@ fr-cod-coi
+name|en|Object pronouns: le, lui, leur
+name|id|Pronomina objek: le, lui, leur
+story|La chevalière a perdu son épée. Un paysan [la] trouve et [la] [lui] rend. Elle [le] remercie et [lui] donne une pièce d’or.
+rule|en|Direct (whom, what): me, te, le, la, l’, nous, vous, les. Indirect (to whom): me, te, lui, nous, vous, leur. They go before the verb: je le vois, je lui parle. With two: le/la/les before lui/leur.
+rule|id|Langsung (siapa, apa): me, te, le, la, l’, nous, vous, les. Tak langsung (kepada siapa): me, te, lui, nous, vous, leur. Letaknya sebelum kata kerja: je le vois, je lui parle. Bila dua: le/la/les sebelum lui/leur.
+ex|fill|Tu vois Paul ? Oui, je [le] vois.|le/lui
+ex|fill|Tu parles à Marie ? Oui, je [lui] parle.|la/lui
+ex|choose|Mes parents ? Je [leur] téléphone chaque soir.|les,leurs
+ex|choose|Cette robe ? Je [l’]achète.|lui,la lui
+ex|fix|Les clés ? Je {leur} ai perdues.|les
+ex|fix|Mon frère ? Je {le} écris une lettre.|lui
+ex|match|Paul=le;Marie=la;à Paul=lui;à mes amis=leur
+ex|change|Je donne le livre à Marc.|pronoun|Je le lui donne.
+ex|pair|Je ne la connais pas.|Je ne connais la pas.
+ex|listen|Je [vous] remercie.
+
+@ fr-y-en
+name|en|Y and en
+name|id|Y dan en
+story|— Tu vas au château ? — Oui, j’[y] vais demain. — Tu as des pommes ? — J’[en] ai trois. — Tu penses à ton voyage ? — J’[y] pense tout le temps.
+rule|en|Y replaces à + a place or a thing: j’y vais, j’y pense. En replaces de + something, or a quantity: j’en viens, j’en ai deux, j’en veux. Both go before the verb: je n’y vais pas.
+rule|id|Y menggantikan à + tempat atau benda: j’y vais, j’y pense. En menggantikan de + sesuatu, atau jumlah: j’en viens, j’en ai deux, j’en veux. Keduanya sebelum kata kerja: je n’y vais pas.
+ex|fill|Tu vas à Paris ? Oui, j’[y] vais.|y/en
+ex|fill|Tu veux du thé ? Oui, j’[en] veux.|y/en
+ex|choose|Tu as des enfants ? Oui, j’[en] ai deux.|les,y
+ex|choose|Il pense à son examen ? Oui, il [y] pense.|en,lui
+ex|fix|Du pain ? Je n’{y} ai plus.|en
+ex|fix|Au cinéma ? Nous {en} allons ce soir.|y
+ex|sort|y,en|à la gare,à ce problème,au jardin;du café,des amis,de Lyon
+ex|change|Je viens de la poste.|pronoun|J’en viens.
+ex|pair|Je n’y vais pas.|Je ne vais y pas.
+ex|listen|Il y [en] a beaucoup.
+
+@ fr-imperatif
+name|en|Commands: parle, parlons, parlez
+name|id|Perintah: parle, parlons, parlez
+story|— [Écoute], écuyer ! [Prends] mon bouclier et [suis]-moi. [Allons] au combat ! Et vous, [restez] ici.
+rule|en|Use the present tu, nous, vous forms without the pronoun; -er verbs drop the -s of tu: parle, parlons, parlez. Irregular: sois, aie, sache, va. Pronouns follow with a hyphen: donne-le-moi. Negative: ne le donne pas.
+rule|id|Pakai bentuk kini tu, nous, vous tanpa pronomina; kata kerja -er membuang -s pada tu: parle, parlons, parlez. Tak beraturan: sois, aie, sache, va. Pronomina di belakang dengan tanda hubung: donne-le-moi. Ingkar: ne le donne pas.
+ex|fill|[Ferme] la porte, s’il te plaît.|fermer
+ex|fill|[Soyez] prudents sur la route.|être
+ex|choose|[Va] au lit, il est tard.|Vas,Aller
+ex|choose|[Dis]-moi la vérité.|Dites-tu,Dire
+ex|fix|{Manges} ta soupe !|Mange
+ex|fix|Donne-{me} le sel.|moi
+ex|table|impératif|parler=parle;finir=finis;aller=va;être=sois;avoir=aie
+ex|change|Tu dois écouter.|polite|Écoutez, s’il vous plaît.
+ex|pair|Ne le touche pas.|Ne touche-le pas.
+ex|listen|[Attendez]-moi ici.
+
+@ fr-comparatif
+name|en|Comparing: plus… que, le plus
+name|id|Membandingkan: plus… que, le plus
+story|Ce cheval est [plus rapide que] l’autre, mais le vieux destrier est [le plus courageux] de l’écurie. Il est [aussi fort qu’]un taureau.
+rule|en|Plus, moins or aussi + adjective + que: plus grand que, aussi grand que. Superlative: le/la/les plus + adjective (+ de): la plus belle de la ville. Irregular: bon → meilleur, le meilleur; bien → mieux.
+rule|id|Plus, moins, atau aussi + kata sifat + que: plus grand que, aussi grand que. Superlatif: le/la/les plus + kata sifat (+ de): la plus belle de la ville. Tak beraturan: bon → meilleur, le meilleur; bien → mieux.
+ex|fill|Paris est [plus] grand que Lyon.|plus/moins
+ex|fill|Ce gâteau est [meilleur] que l’autre.|bon
+ex|choose|Elle chante [mieux] que moi.|meilleur,plus bien
+ex|choose|C’est la ville [la plus] ancienne du pays.|le plus,plus de
+ex|fix|Mon frère est aussi grand que {je}.|moi
+ex|pair|Ton idée est meilleure que la mienne.|Ton idée est plus bonne que la mienne.
+ex|sort|meilleur,mieux|un vin,une idée,un ami;chanter,dormir,travailler
+ex|build|Le train est plus rapide que le bus.
+ex|write|le plus|C’est le plus beau jour de ma vie.
+ex|listen|Il est [moins] cher que l’autre.

@@ -1,0 +1,120 @@
+# Beaumarais · Peasant (A1). Self-written. Français.
+
+@ fr-etre-avoir
+name|en|Être and avoir
+name|id|Être dan avoir
+story|Je [suis] Jeanne, et je [suis] bergère. J’[ai] dix moutons et un chien. Mon frère [a] une vache. Nous [sommes] pauvres, mais nous [avons] du pain.
+rule|en|Être (to be): je suis, tu es, il est, nous sommes, vous êtes, ils sont. Avoir (to have): j’ai, tu as, il a, nous avons, vous avez, ils ont. Age uses avoir: j’ai vingt ans.
+rule|id|Être (adalah/berada): je suis, tu es, il est, nous sommes, vous êtes, ils sont. Avoir (punya): j’ai, tu as, il a, nous avons, vous avez, ils ont. Umur memakai avoir: j’ai vingt ans.
+ex|fill|Nous [sommes] fatigués.|être
+ex|fill|Tu [as] un frère ?|avoir
+ex|fill|Vous [êtes] de Paris ?|être
+ex|choose|Elle [a] vingt ans.|est,ai
+ex|choose|Ils [ont] une maison au village.|sont,avons
+ex|fix|Je {suis} trente ans.|ai
+ex|fix|Mes parents {est} gentils.|sont
+ex|table|être|je=suis;tu=es;il=est;nous=sommes;ils=sont
+ex|match|je=ai;tu=as;nous=avons;ils=ont
+ex|listen|Le chat [est] sous la table.
+
+@ fr-articles
+name|en|Articles: le, la, un, une
+name|id|Artikel: le, la, un, une
+story|Dans [le] village, il y a [une] église et [un] moulin. [La] meunière vend [des] œufs, et [l’]enfant garde [les] oies.
+rule|en|Every noun is masculine or feminine. Definite (the): le, la, l’ before a vowel, les. Indefinite (a, some): un, une, des. Learn each noun with its article: le pain, la pomme.
+rule|id|Setiap kata benda maskulin atau feminin. Tertentu: le, la, l’ sebelum vokal, les. Tak tentu: un, une, des. Hafalkan kata benda bersama artikelnya: le pain, la pomme.
+ex|fill|J’achète [une] pomme.|un/une
+ex|fill|[L’]arbre est grand.|le/la
+ex|choose|[Les] enfants jouent.|Le,La
+ex|choose|C’est [un] livre.|une,des
+ex|fix|{Le} maison est blanche.|La
+ex|fix|Il y a {un} fleurs dans le jardin.|des
+ex|sort|le,la|pain,soleil,cheval;lune,porte,table
+ex|match|le livre=un livre;la table=une table;les pommes=des pommes
+ex|pair|J’aime l’école.|J’aime la école.
+ex|listen|Je vois [la] mer.
+
+@ fr-present-er
+name|en|Present of -er verbs
+name|id|Kala kini kata kerja -er
+story|Le matin, je [travaille] aux champs. Mon père [chante], ma sœur [porte] l’eau et nous [mangeons] ensemble à midi.
+rule|en|Drop -er and add -e, -es, -e, -ons, -ez, -ent: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. The -e, -es and -ent endings sound the same.
+rule|id|Buang -er lalu tambah -e, -es, -e, -ons, -ez, -ent: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. Akhiran -e, -es, dan -ent dibaca sama.
+ex|fill|Nous [parlons] français.|parler
+ex|fill|Ils [habitent] à Lyon.|habiter
+ex|fill|Tu [aimes] le fromage ?|aimer
+ex|choose|Vous [regardez] la télé ?|regardons,regardent
+ex|choose|Elle [écoute] la radio.|écoutes,écoutent
+ex|fix|Je {joues} au foot le samedi.|joue
+ex|fix|Mes amis {danse} bien.|dansent
+ex|table|chanter|je=chante;tu=chantes;il=chante;nous=chantons;ils=chantent
+ex|build|Nous mangeons du pain le matin.
+ex|listen|Vous [travaillez] beaucoup.
+
+@ fr-negation
+name|en|Not: ne… pas
+name|id|Tidak: ne… pas
+story|Le loup [n’]est [pas] méchant. Il [ne] mange [pas] les moutons. Mais Jeanne [ne] le croit [pas] et elle [n’]ouvre [pas] la porte.
+rule|en|Wrap the verb: ne + verb + pas (je ne mange pas). Ne becomes n’ before a vowel (je n’aime pas). After a negative, un, une, des become de: je n’ai pas de chien.
+rule|id|Apit kata kerjanya: ne + kata kerja + pas (je ne mange pas). Ne menjadi n’ sebelum vokal (je n’aime pas). Setelah ingkar, un, une, des menjadi de: je n’ai pas de chien.
+ex|fill|Je [ne] parle pas anglais.|ne/n’
+ex|fill|Elle [n’]aime pas le café.|ne/n’
+ex|choose|Nous n’avons pas [de] voiture.|une,des
+ex|choose|Il ne [travaille] pas le dimanche.|pas travaille,travailler
+ex|fix|Je ne mange pas {des} viande.|de
+ex|fix|Tu {ne} écoutes pas.|n’
+ex|change|Il est content.|negative|Il n’est pas content.
+ex|change|J’ai un chat.|negative|Je n’ai pas de chat.
+ex|pair|Ils ne sont pas là.|Ils ne pas sont là.
+ex|listen|Ce [n’]est pas grave.
+
+@ fr-il-y-a
+name|en|Il y a
+name|id|Il y a
+story|Au marché, [il y a] des fromages et des poissons. [Il y a] aussi un vieux jongleur. Mais [il n’y a pas de] pain aujourd’hui.
+rule|en|Il y a means there is or there are, for one thing or many: il y a un chat, il y a trois chats. Negative: il n’y a pas de. Question: est-ce qu’il y a… ?
+rule|id|Il y a berarti ada, untuk satu atau banyak: il y a un chat, il y a trois chats. Ingkar: il n’y a pas de. Tanya: est-ce qu’il y a… ?
+ex|fill|[Il] y a un problème.|il
+ex|fill|Il n’y a pas [de] lait.|de/du
+ex|choose|Dans la classe, [il y a] vingt élèves.|ils sont,il est
+ex|choose|Est-ce qu’il y a [une] banque ici ?|de,un
+ex|fix|Il y {sont} des fleurs.|a
+ex|fix|Il n’y a pas {des} pommes.|de
+ex|change|Il y a du sucre.|negative|Il n’y a pas de sucre.
+ex|change|Il y a un hôtel ici.|question|Est-ce qu’il y a un hôtel ici ?
+ex|build|Il y a un chat sur le toit.
+ex|listen|Il y [a] beaucoup de monde.
+
+@ fr-adjectifs-accord
+name|en|Adjectives agree
+name|id|Kata sifat menyesuaikan
+story|Le château est [grand] et la tour est [grande]. Les chevaux sont [noirs], et les robes de la dame sont [blanches].
+rule|en|Adjectives agree with the noun: add -e for feminine (petit → petite), -s for plural (petits, petites). If it already ends in -e, no change: rouge. Some change more: beau/belle, blanc/blanche, heureux/heureuse.
+rule|id|Kata sifat menyesuaikan kata bendanya: tambah -e untuk feminin (petit → petite), -s untuk jamak (petits, petites). Yang sudah berakhir -e tetap: rouge. Ada yang berubah lebih: beau/belle, blanc/blanche, heureux/heureuse.
+ex|fill|Ma sœur est [petite].|petit
+ex|fill|Les maisons sont [vertes].|vert
+ex|choose|C’est une [belle] journée.|beau,beaux
+ex|choose|Mes frères sont [contents].|contente,content
+ex|fix|La fille est {heureux}.|heureuse
+ex|fix|Les murs sont {blanc}.|blancs
+ex|table|grand|il=grand;elle=grande;ils=grands;elles=grandes
+ex|sort|masculin,féminin|petit,blanc,heureux;petite,blanche,heureuse
+ex|pair|Une voiture rouge.|Une voiture rougee.
+ex|listen|La soupe est [chaude].
+
+@ fr-questions
+name|en|Asking: est-ce que, où, quand
+name|id|Bertanya: est-ce que, où, quand
+story|— [Est-ce que] tu viens au bal ? — [Où] est le bal ? — Au château. — [Quand] ? — Ce soir. — Et [qui] joue de la musique ?
+rule|en|Three ways: rising voice (Tu viens ?), est-ce que at the start (Est-ce que tu viens ?), or swap verb and pronoun (Viens-tu ?). Question words go first: où, quand, qui, comment, pourquoi, combien, qu’est-ce que.
+rule|id|Tiga cara: nada naik (Tu viens ?), est-ce que di awal (Est-ce que tu viens ?), atau tukar kata kerja dan pronomina (Viens-tu ?). Kata tanya di depan: où, quand, qui, comment, pourquoi, combien, qu’est-ce que.
+ex|fill|[Où] habites-tu ?|où/qui
+ex|fill|[Comment] tu t’appelles ?|comment/quand
+ex|choose|[Qu’est-ce que] tu manges ?|Qui,Où
+ex|choose|[Pourquoi] tu pleures ?|Combien,Quel
+ex|fix|{Qui} coûte ce pain ? Deux euros.|Combien
+ex|fix|Est-ce {qui} tu aimes le chocolat ?|que
+ex|change|Tu parles anglais.|question|Est-ce que tu parles anglais ?
+ex|match|où=un lieu;quand=un moment;qui=une personne;combien=un nombre
+ex|pair|Parlez-vous français ?|Parlez vous-français ?
+ex|listen|[Quand] est-ce que tu pars ?

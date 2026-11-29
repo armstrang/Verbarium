@@ -1,0 +1,89 @@
+# Beaumarais · Baron (B2). Self-written. Français.
+
+@ fr-futur-simple
+name|en|Future: je parlerai
+name|id|Masa depan: je parlerai
+story|Un jour, le baron [partira] en croisade. Il [traversera] la mer, il [verra] Jérusalem et, à son retour, nous [ferons] une grande fête.
+rule|en|Infinitive (drop the final -e of -re verbs) + -ai, -as, -a, -ons, -ez, -ont: je parlerai, je prendrai. Irregular stems: ser-, aur-, ir-, fer-, viendr-, pourr-, voudr-, verr-, devr-, saur-. Quand + future: quand il viendra.
+rule|id|Infinitif (buang -e akhir pada -re) + -ai, -as, -a, -ons, -ez, -ont: je parlerai, je prendrai. Akar tak beraturan: ser-, aur-, ir-, fer-, viendr-, pourr-, voudr-, verr-, devr-, saur-. Setelah quand untuk masa depan, pakai futur: quand il viendra.
+ex|fill|Demain, il [fera] beau.|faire
+ex|fill|L’an prochain, nous [irons] au Canada.|aller
+ex|fill|Je t’[écrirai] une lettre.|écrire
+ex|choose|Tu [seras] content de ton cadeau.|êteras,es
+ex|choose|Ils [pourront] venir samedi.|pouveront,peuvent
+ex|fix|Quand tu {viens} demain, apporte le gâteau.|viendras
+ex|fix|Je te téléphonerai quand j’{arrive} à Lyon.|arriverai
+ex|table|futur|avoir=j’aurai;être=je serai;voir=je verrai;venir=je viendrai;savoir=je saurai
+ex|change|Je vais partir.|future|Je partirai.
+ex|write|quand je serai|Quand je serai grand, je serai médecin.
+ex|listen|Vous [saurez] la réponse demain.
+
+@ fr-conditionnel
+name|en|Conditional: je voudrais
+name|id|Kondisional: je voudrais
+story|Le baron [voudrait] un nouveau château. Il [aimerait] des tours plus hautes et il [pourrait] demander de l’or au roi. Mais le roi [dirait] non.
+rule|en|Future stem + imparfait endings: -ais, -ais, -ait, -ions, -iez, -aient (je voudrais, nous serions). For polite requests (je voudrais un café), advice (tu devrais dormir) and imagined results.
+rule|id|Akar futur + akhiran imparfait: -ais, -ais, -ait, -ions, -iez, -aient (je voudrais, nous serions). Untuk permintaan sopan (je voudrais un café), saran (tu devrais dormir), dan hasil yang dibayangkan.
+ex|fill|Je [voudrais] un verre d’eau.|vouloir
+ex|fill|Tu [devrais] te reposer.|devoir
+ex|choose|[Pourriez]-vous m’aider ?|Pourrez,Pourrais
+ex|choose|Nous [aimerions] visiter le musée.|aimerons,aimions
+ex|fix|À ta place, je {partirai} plus tôt.|partirais
+ex|fix|Ce {sera} gentil de m’appeler, merci.|serait
+ex|table|conditionnel|être=je serais;avoir=j’aurais;faire=je ferais;aller=j’irais;pouvoir=je pourrais
+ex|change|Je veux un café.|polite|Je voudrais un café.
+ex|write|à ta place|À ta place, je dirais la vérité.
+ex|listen|On [pourrait] aller au cinéma.
+
+@ fr-si-imparfait
+name|en|Si + imparfait, conditional
+name|id|Si + imparfait, kondisional
+story|Si le baron [avait] un dragon, il [attaquerait] ses voisins. S’il [était] plus sage, il [vivrait] en paix. Si tu [viens] demain, je te [raconterai] la suite.
+rule|en|Real: si + present, then present or future (si tu viens, je serai là). Imagined: si + imparfait, then conditional (si j’étais riche, je voyagerais). Never future or conditional right after si. Si + il becomes s’il.
+rule|id|Nyata: si + kini, lalu kini atau futur (si tu viens, je serai là). Bayangan: si + imparfait, lalu kondisional (si j’étais riche, je voyagerais). Jangan futur atau kondisional tepat setelah si. Si + il menjadi s’il.
+ex|fill|Si j’[avais] le temps, je lirais plus.|avoir
+ex|fill|S’il pleut, nous [resterons] à la maison.|rester
+ex|choose|Si j’étais toi, je [ne ferais pas] ça.|ne ferai pas,ne fais pas
+ex|choose|Si tu [veux], on part maintenant.|voudrais,voudras
+ex|fix|Si j’{aurais} une voiture, je viendrais.|avais
+ex|fix|{Si} il fait beau, on ira à la plage.|S’
+ex|sort|réel,imaginé|si tu viens,s’il pleut,si je peux;si tu venais,s’il pleuvait,si je pouvais
+ex|change|Je n’ai pas d’argent, donc je ne voyage pas.|conditional|Si j’avais de l’argent, je voyagerais.
+ex|why|Si nous partions maintenant, nous arriverions à l’heure.
+ex|write|si j’étais|Si j’étais roi, je construirais des écoles.
+ex|listen|Si tu [savais] ce qui s’est passé !
+
+@ fr-relatifs
+name|en|Qui, que, où, dont
+name|id|Qui, que, où, dont
+story|Le baron [qui] habite ici a un fils [que] personne ne connaît. Le château [où] il vit est ancien, et c’est un homme [dont] tout le monde parle.
+rule|en|Qui is the subject (l’homme qui parle). Que is the object (l’homme que je vois; qu’ before a vowel). Où for place and time (la ville où, le jour où). Dont replaces de + noun (le livre dont je parle).
+rule|id|Qui adalah subjek (l’homme qui parle). Que adalah objek (l’homme que je vois; qu’ sebelum vokal). Où untuk tempat dan waktu (la ville où, le jour où). Dont menggantikan de + kata benda (le livre dont je parle).
+ex|fill|La femme [qui] chante est ma tante.|qui/que
+ex|fill|Le film [que] j’ai vu était long.|qui/que
+ex|fill|C’est la maison [où] je suis né.|où/que
+ex|choose|Voici le livre [dont] je t’ai parlé.|que,qui
+ex|choose|Je me souviens du jour [où] nous nous sommes rencontrés.|que,dont
+ex|fix|Le garçon {que} parle est mon cousin.|qui
+ex|fix|C’est l’outil {que} j’ai besoin.|dont
+ex|match|sujet=qui;objet=que;lieu=où;de + nom=dont
+ex|build|Le pain que tu as acheté est délicieux.
+ex|write|dont|C’est un projet dont je suis très fier.
+ex|listen|La ville [où] j’habite est petite.
+
+@ fr-temps-duree
+name|en|Depuis, il y a, pendant
+name|id|Depuis, il y a, pendant
+story|Le baron attend la reine [depuis] trois jours. Elle est partie [il y a] une semaine et elle a voyagé [pendant] cinq jours. Elle reviendra [dans] deux jours.
+rule|en|Depuis + present, still going on: j’habite ici depuis 2020. Il y a + time = ago: je suis arrivé il y a un an. Pendant: a closed span. Dans + time: in the future (dans une heure).
+rule|id|Depuis + kini, masih berlangsung: j’habite ici depuis 2020. Il y a + waktu = yang lalu: je suis arrivé il y a un an. Pendant: rentang tertutup. Dans + waktu: lagi (dans une heure).
+ex|fill|J’apprends le français [depuis] deux ans.|depuis/pendant
+ex|fill|Il est parti [il y a] dix minutes.|il y a/depuis
+ex|choose|Nous avons dormi [pendant] huit heures.|depuis,dans
+ex|choose|Le train part [dans] cinq minutes.|il y a,depuis
+ex|fix|J’habite à Lille {pendant} 2018.|depuis
+ex|fix|Je l’ai vu {depuis} trois jours, au marché.|il y a
+ex|sort|passé fini,encore vrai|il y a un an,pendant un mois;depuis un an,depuis lundi
+ex|why|Elle travaille ici depuis six mois.
+ex|write|depuis|Je connais Paul depuis l’école primaire.
+ex|listen|On se connaît [depuis] longtemps.

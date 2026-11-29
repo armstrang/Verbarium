@@ -1,0 +1,104 @@
+# Beaumarais · Squire (A2). Self-written. Français.
+
+@ fr-irreguliers
+name|en|Everyday irregular verbs
+name|id|Kata kerja tak beraturan sehari-hari
+story|L’écuyer [va] au marché. Il [fait] les courses, il [prend] du pain et il [vient] vite au château. Nous [allons] le remercier.
+rule|en|Learn these whole: aller (vais, vas, va, allons, allez, vont), faire (fais, fais, fait, faisons, faites, font), prendre (prends, prend, prenons, prennent), venir (viens, vient, venons, viennent).
+rule|id|Hafalkan utuh: aller (vais, vas, va, allons, allez, vont), faire (fais, fais, fait, faisons, faites, font), prendre (prends, prend, prenons, prennent), venir (viens, vient, venons, viennent).
+ex|fill|Je [vais] à l’école à pied.|aller
+ex|fill|Qu’est-ce que vous [faites] ce soir ?|faire
+ex|fill|Ils [viennent] de Marseille.|venir
+ex|choose|Nous [prenons] le train.|prendons,prennent
+ex|choose|Ils [font] du vélo le dimanche.|faisent,fait
+ex|fix|Mes cousins {allent} à la plage.|vont
+ex|fix|Tu {prendes} un café ?|prends
+ex|table|aller|je=vais;tu=vas;il=va;nous=allons;ils=vont
+ex|match|je=fais;il=fait;vous=faites;ils=font
+ex|listen|Elle [vient] avec nous.
+
+@ fr-passe-compose-avoir
+name|en|Passé composé with avoir
+name|id|Passé composé dengan avoir
+story|Hier, l’écuyer [a nettoyé] l’épée du chevalier. Il [a mangé] une soupe et il [a dormi] dans l’écurie. Nous [avons entendu] ses ronflements !
+rule|en|For a finished past action: avoir + past participle. -er → -é (parlé), -ir → -i (fini), many -re → -u (vendu). Irregular: fait, pris, vu, eu, été, dit, écrit, mis. Negative: je n’ai pas mangé.
+rule|id|Untuk tindakan lampau yang selesai: avoir + participe passé. -er → -é (parlé), -ir → -i (fini), banyak -re → -u (vendu). Tak beraturan: fait, pris, vu, eu, été, dit, écrit, mis. Ingkar: je n’ai pas mangé.
+ex|fill|Hier, j’[ai regardé] un film.|regarder
+ex|fill|Nous [avons fini] le travail.|finir
+ex|fill|Tu [as vu] mon chat ?|voir
+ex|choose|Elle [a pris] le bus ce matin.|a prendu,est prise
+ex|choose|Ils [ont fait] une erreur.|ont faisé,sont fait
+ex|fix|J’ai {écrivé} une lettre.|écrit
+ex|fix|Vous {êtes} mangé au restaurant ?|avez
+ex|table|participe|faire=fait;prendre=pris;voir=vu;avoir=eu;dire=dit
+ex|change|Je mange une pomme.|past|J’ai mangé une pomme.
+ex|change|Il a parlé.|negative|Il n’a pas parlé.
+ex|listen|On [a] bien dormi.
+
+@ fr-futur-proche
+name|en|Near future: aller + infinitive
+name|id|Masa depan dekat: aller + infinitif
+story|Demain, l’écuyer [va partir] à la guerre. Sa mère [va pleurer], et nous [allons préparer] un grand repas.
+rule|en|For plans and near events: aller in the present + infinitive (je vais manger). Negative wraps aller: je ne vais pas manger. Often with demain, ce soir, bientôt.
+rule|id|Untuk rencana dan hal yang segera terjadi: aller kala kini + infinitif (je vais manger). Ingkar mengapit aller: je ne vais pas manger. Sering dengan demain, ce soir, bientôt.
+ex|fill|Ce soir, je [vais] lire.|aller
+ex|fill|Ils vont [visiter] Paris.|visiter
+ex|choose|Attention, tu [vas tomber] !|vas tombé,vais tomber
+ex|choose|Nous [allons] déménager en juin.|allez,vont
+ex|fix|Il va {pleut} demain.|pleuvoir
+ex|fix|Vous {allons} manger avec nous ?|allez
+ex|change|Je travaille.|future|Je vais travailler.
+ex|pair|Je ne vais pas sortir.|Je vais pas ne sortir.
+ex|build|Nous allons voir nos grands-parents.
+ex|listen|Elle [va] chanter ce soir.
+
+@ fr-partitif
+name|en|Some: du, de la, des
+name|id|Sebagian: du, de la, des
+story|Pour le festin, il faut [du] pain, [de la] viande, [de l’]eau et [des] fruits. Mais il n’y a plus [de] vin !
+rule|en|For an unknown amount of something: du (masculine), de la (feminine), de l’ (before a vowel), des (plural). After a negative or a quantity, only de: pas de sel, beaucoup de sel, un kilo de pommes.
+rule|id|Untuk jumlah yang tak ditentukan: du (maskulin), de la (feminin), de l’ (sebelum vokal), des (jamak). Setelah ingkar atau ukuran, cukup de: pas de sel, beaucoup de sel, un kilo de pommes.
+ex|fill|Je bois [du] café le matin.|du/de la
+ex|fill|Tu veux [de la] soupe ?|du/de la
+ex|choose|Il y a [de l’]eau dans la carafe.|de la,du
+ex|choose|J’ai beaucoup [d’]amis.|des,les
+ex|fix|Je ne mange pas {du} poisson.|de
+ex|fix|Achète un kilo {des} tomates.|de
+ex|sort|du,de la|pain,fromage,riz;salade,confiture,crème
+ex|change|J’ai du temps.|negative|Je n’ai pas de temps.
+ex|pair|Elle prend du thé.|Elle prend de thé.
+ex|listen|On mange [des] pâtes ce soir.
+
+@ fr-place-adjectifs
+name|en|Where the adjective goes
+name|id|Letak kata sifat
+story|Dans un [petit] village vivait un [jeune] écuyer. Il avait un cheval [noir] et une [vieille] épée [rouillée].
+rule|en|Most adjectives follow the noun: une robe rouge. A short group comes before: beau, joli, bon, mauvais, grand, petit, jeune, vieux, nouveau. Before a vowel some change: un bel arbre, un vieil homme, un nouvel ami.
+rule|id|Kebanyakan kata sifat di belakang kata benda: une robe rouge. Sekelompok pendek di depan: beau, joli, bon, mauvais, grand, petit, jeune, vieux, nouveau. Sebelum vokal ada yang berubah: un bel arbre, un vieil homme, un nouvel ami.
+ex|fill|C’est un [bel] homme.|beau
+ex|fill|J’ai un [nouvel] ordinateur.|nouveau
+ex|choose|Elle porte une [robe bleue].|bleue robe,robe bleu
+ex|choose|C’est une [bonne] idée.|bon,bons
+ex|fix|Un {vieux} ami m’a écrit.|vieil
+ex|pair|J’aime les belles chansons anglaises.|J’aime les anglaises belles chansons.
+ex|sort|avant,après|petit,jeune,bon;rouge,anglais,intéressant
+ex|build|Nous habitons dans une grande maison blanche.
+ex|pair|Un livre intéressant.|Un intéressant livre.
+ex|listen|C’est un [petit] chien.
+
+@ fr-pronominaux
+name|en|Reflexive verbs: se lever
+name|id|Kata kerja refleksif: se lever
+story|L’écuyer [se lève] avant le soleil. Il [se lave] à la rivière, [s’habille] et [se dépêche]. Le soir, nous [nous couchons] tôt.
+rule|en|The pronoun agrees with the subject: me, te, se, nous, vous, se (m’, t’, s’ before a vowel). It comes before the verb: je me lève. Negative: je ne me lève pas. Passé composé uses être: je me suis levé.
+rule|id|Pronominanya sesuai subjek: me, te, se, nous, vous, se (m’, t’, s’ sebelum vokal). Letaknya sebelum kata kerja: je me lève. Ingkar: je ne me lève pas. Passé composé memakai être: je me suis levé.
+ex|fill|Je [me] réveille à six heures.|me/se
+ex|fill|Tu [t’]habilles vite ?|te/t’
+ex|choose|Nous [nous promenons] au parc.|se promenons,promenons nous
+ex|choose|Elle ne [se maquille] pas.|maquille se,me maquille
+ex|fix|Ils {nous} reposent après le déjeuner.|se
+ex|fix|Vous {se} couchez tard ?|vous
+ex|table|se lever|je=me lève;tu=te lèves;il=se lève;nous=nous levons;ils=se lèvent
+ex|change|Je me lave.|negative|Je ne me lave pas.
+ex|pair|Je me suis levé tôt.|Je m’ai levé tôt.
+ex|listen|Les enfants [s’]amusent.
