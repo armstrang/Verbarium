@@ -1,0 +1,106 @@
+# Beaumarais · King (C2). Self-written. Français.
+
+@ fr-passe-simple
+name|en|Passé simple: the tense of tales
+name|id|Passé simple: kala dongeng
+story|Le roi [entra] dans la salle. Il [regarda] ses barons, [prit] la couronne et [dit] : « Je suis votre roi. » Tous [furent] surpris.
+rule|en|Written stories and history use the passé simple where speech uses the passé composé. -er: -a, -èrent (il parla, ils parlèrent). -ir/-re: -it, -irent (il finit, il prit). Many irregular: il fut, il eut, il fit, il vint, il dut.
+rule|id|Cerita tertulis dan sejarah memakai passé simple, sedangkan lisan memakai passé composé. -er: -a, -èrent (il parla, ils parlèrent). -ir/-re: -it, -irent (il finit, il prit). Banyak tak beraturan: il fut, il eut, il fit, il vint, il dut.
+ex|fill|Le chevalier [monta] sur son cheval.|monter
+ex|fill|Ils [vinrent] au château à minuit.|venir
+ex|choose|Soudain, la reine [fut] prise de peur.|est,serait
+ex|choose|Elle [eut] un fils au printemps.|avit,aura
+ex|fix|Le roi {mangit} seul ce soir-là.|mangea
+ex|fix|Elle {prenit} la lettre et la lut.|prit
+ex|match|il fut=il a été;il eut=il a eu;il fit=il a fait;il vint=il est venu
+ex|table|passé simple|être=il fut;avoir=il eut;faire=il fit;voir=il vit;naître=il naquit
+ex|change|Le roi est mort en 1610.|past|Le roi mourut en 1610.
+ex|why|Napoléon naquit en Corse en 1769.
+ex|listen|Ce jour-là, le peuple [chanta].
+
+@ fr-subjonctif-nuances
+name|en|Subjunctive: the shades
+name|id|Subjonctif: nuansanya
+story|C’est le seul roi qui [ait] jamais pleuré en public. [Qu’]il [soit] sage ou fou, le peuple l’aime. Je ne pense pas qu’il [veuille] la guerre.
+rule|en|The subjunctive also follows a superlative or le seul, le premier when it is a judgement (le meilleur livre que je connaisse), a negative or questioned opinion (je ne crois pas qu’il vienne), and qu’il… ou… (whether… or).
+rule|id|Subjonctif juga dipakai setelah superlatif atau le seul, le premier bila berupa penilaian (le meilleur livre que je connaisse), pendapat yang diingkar atau ditanya (je ne crois pas qu’il vienne), dan qu’il… ou… (entah… atau).
+ex|fill|C’est le plus beau tableau que j’[aie] jamais vu.|avoir
+ex|fill|Crois-tu qu’il [puisse] venir ?|pouvoir
+ex|choose|Il n’y a personne qui [sache] la réponse.|sait,saura
+ex|choose|Qu’il [pleuve] ou non, nous partirons.|pleut,pleuvra
+ex|fix|Je ne crois pas qu’elle {a} raison.|ait
+ex|fix|Je crois qu’il {soit} honnête.|est
+ex|sort|indicatif,subjonctif|je crois qu’il vient,il est clair qu’il vient;je ne crois pas qu’il vienne,c’est le seul qui vienne
+ex|why|C’est le meilleur repas que nous ayons jamais fait.
+ex|write|seul ami qui|C’est le seul ami qui sache garder un secret.
+ex|listen|Je ne suis pas sûr qu’il [sache] nager.
+
+@ fr-inversion
+name|en|Inversion in careful French
+name|id|Inversi dalam bahasa Prancis cermat
+story|À peine le roi [fut-il] couronné que la guerre éclata. [Peut-être] [viendra-t-il] nous voir. [Sans doute] [a-t-il] raison. « Que voulez-vous ? » [demanda]-t-il.
+rule|en|Careful writing inverts the subject after à peine, peut-être, sans doute, ainsi, aussi (= therefore), and after quoted speech: dit-il. With a noun subject add a pronoun: Peut-être le roi viendra-t-il. A -t- joins two vowels: a-t-il.
+rule|id|Tulisan cermat membalik subjek setelah à peine, peut-être, sans doute, ainsi, aussi (= karena itu), dan setelah kutipan: dit-il. Dengan subjek kata benda tambah pronomina: Peut-être le roi viendra-t-il. -t- menyambung dua vokal: a-t-il.
+ex|fill|« Je pars », [dit]-elle.|dire
+ex|fill|Peut-être [viendra]-t-il demain.|venir
+ex|choose|À peine [était-il] arrivé qu’il repartit.|il était,était il
+ex|choose|Sans doute [a-t-elle] oublié.|elle a-t,a elle
+ex|pair|« Merci », répondit-il.|« Merci », il répondit-il.
+ex|pair|Peut-être a-t-il raison.|Peut-être a-il raison.
+ex|change|Il a peut-être raison.|formal|Peut-être a-t-il raison.
+ex|pair|Aussi le roi décida-t-il de partir.|Aussi le roi décida de partir.
+ex|why|À peine eut-il fini son discours que la foule applaudit.
+ex|write|peut-être|Peut-être faudra-t-il attendre le printemps.
+ex|listen|« Entrez », [murmura]-t-il.
+
+@ fr-ne-expletif
+name|en|The empty ne: avant qu’il ne parte
+name|id|Ne kosong: avant qu’il ne parte
+story|Le roi craint que la reine [ne] parte. Il veut la voir avant qu’elle [ne] s’en aille. Elle est plus fâchée qu’il [ne] le croit.
+rule|en|Careful style puts a ne that negates nothing, with no pas, after avoir peur que, craindre que, avant que, à moins que and comparisons: plus fort qu’il ne pense. Je ne sais, je n’ose may drop pas too.
+rule|id|Gaya cermat menaruh ne yang tidak mengingkar, tanpa pas, setelah avoir peur que, craindre que, avant que, à moins que, dan perbandingan: plus fort qu’il ne pense. Je ne sais, je n’ose boleh tanpa pas.
+ex|fill|J’ai peur qu’il [ne] soit trop tard.|ne/pas
+ex|fill|Partons avant qu’il [ne] pleuve.|ne/pas
+ex|choose|C’est plus difficile qu’on ne le [pense].|pense pas,pensait pas
+ex|choose|Je ne [sais] que dire.|sais pas rien,savons
+ex|fix|Je crains qu’il ne {vient} trop tôt.|vienne
+ex|fix|Elle est plus forte qu’elle {pas} le croit.|ne
+ex|sort|ne explétif,vraie négation|avant qu’il ne parte,j’ai peur qu’il ne vienne;il ne part pas,il ne vient jamais
+ex|why|Je crains qu’elle ne se fâche.
+ex|pair|Je n’ose le lui dire.|Je n’ose le lui dire pas.
+ex|listen|À moins qu’il [ne] change d’avis.
+
+@ fr-mise-en-relief
+name|en|Stressing: c’est… qui, ce que… c’est
+name|id|Penekanan: c’est… qui, ce que… c’est
+story|[C’est] le roi [qui] a gagné, pas son frère. [Ce que] le peuple veut, [c’est] la paix. [C’est] à toi [que] je parle.
+rule|en|C’est + subject + qui, the verb agreeing (c’est nous qui avons). C’est + another part + que (c’est demain que je pars). Ce qui / ce que…, c’est… saves the point for the end. Pronouns: moi, toi, lui.
+rule|id|C’est + subjek + qui, kata kerja menyesuaikan (c’est nous qui avons). C’est + bagian lain + que (c’est demain que je pars). Ce qui / ce que…, c’est… menaruh inti di akhir. Pronomina: moi, toi, lui.
+ex|fill|C’est moi [qui] ai fait ce gâteau.|qui/que
+ex|fill|C’est en France [que] j’ai appris à cuisiner.|qui/que
+ex|choose|C’est nous qui [avons] gagné.|ont,a
+ex|choose|[Ce qui] m’inquiète, c’est son silence.|Ce que,Qu’est-ce qui
+ex|fix|C’est {je} qui paie ce soir.|moi
+ex|fix|C’est toi qui {a} raison.|as
+ex|change|Marie a cassé le vase.|formal|C’est Marie qui a cassé le vase.
+ex|build|Ce que j’aime, c’est marcher sous la pluie.
+ex|write|ce qui|Ce qui compte, c’est d’essayer.
+ex|listen|C’est lui [qui] l’a dit.
+
+@ fr-registre
+name|en|Register: tu, vous, on, nous
+name|id|Ragam: tu, vous, on, nous
+story|— Sire, [vous] désirez ? — Laisse, petit, [tu] peux partir. Au marché, on dit « [on] y va », mais à la cour on dit « [nous] y allons ».
+rule|en|Vous for strangers, elders and work; tu for family, friends and children. Speech uses on for nous (on part, on est contents); careful writing keeps nous. Spoken French drops ne (je sais pas); writing keeps it.
+rule|id|Vous untuk orang asing, yang lebih tua, dan pekerjaan; tu untuk keluarga, teman, dan anak. Lisan memakai on untuk nous (on part, on est contents); tulisan cermat tetap nous. Lisan membuang ne (je sais pas); tulisan tetap memakainya.
+ex|fill|Monsieur, [pouvez]-vous m’aider ?|pouvoir
+ex|fill|Salut Léa, tu [veux] un café ?|vouloir
+ex|choose|Dans une lettre officielle : « [Nous vous] remercions de votre réponse. »|On te,On vous
+ex|choose|Entre amis : « [On] se voit demain ? »|Nous nous,Vous
+ex|fix|Madame, {tu} as oublié votre sac.|vous
+ex|fix|On {sommes} arrivés en retard.|est
+ex|change|On va au cinéma.|formal|Nous allons au cinéma.
+ex|sort|familier,soutenu|on y va,je sais pas,t’es où;nous y allons,je ne sais pas,où êtes-vous
+ex|match|tu=vous;on=nous;ouais=oui;je sais pas=je ne sais pas
+ex|write|vous|Je vous écris pour vous demander un rendez-vous.
+ex|listen|Vous [êtes] très aimable.

@@ -1,0 +1,104 @@
+# Beaumarais · Duke (C1+). Self-written. Français.
+
+@ fr-conditionnel-passe
+name|en|Si j’avais su, j’aurais…
+name|id|Si j’avais su, j’aurais…
+story|Si le duc [avait écouté] son conseiller, il [n’aurait pas perdu] la guerre. Il [aurait dû] attendre l’hiver. S’il [était resté] au château, il [serait] encore roi.
+rule|en|A past that did not happen: si + plus-que-parfait, then conditionnel passé (avoir/être in the conditional + participle): si j’avais su, je serais venu. Regret and blame: j’aurais dû, tu aurais pu.
+rule|id|Lampau yang tak terjadi: si + plus-que-parfait, lalu conditionnel passé (avoir/être kondisional + participe): si j’avais su, je serais venu. Penyesalan dan teguran: j’aurais dû, tu aurais pu.
+ex|fill|Si tu m’avais appelé, je [serais venu].|venir
+ex|fill|S’il [avait travaillé], il aurait réussi.|travailler
+ex|fill|Tu [aurais dû] me le dire.|devoir
+ex|choose|Si nous étions partis plus tôt, nous [aurions pris] le train.|aurions eu pris,prendrions
+ex|choose|Si j’[avais su], je ne serais pas venu.|aurais su,savais
+ex|fix|Si j’{aurais} eu de l’argent, j’aurais acheté la maison.|avais
+ex|fix|Elle {aurait} venue si elle avait pu.|serait
+ex|change|Je n’ai pas étudié, donc j’ai échoué.|conditional|Si j’avais étudié, je n’aurais pas échoué.
+ex|why|Si elle avait pris son parapluie, elle ne serait pas mouillée.
+ex|write|j’aurais dû|J’aurais dû partir avant l’orage.
+ex|listen|On [aurait] pu gagner.
+
+@ fr-subjonctif-passe
+name|en|Past subjunctive: que j’aie fini
+name|id|Subjonctif lampau: que j’aie fini
+story|Le duc est heureux que son fils [soit revenu] vivant. Il regrette qu’il [ait perdu] son cheval, mais il est fier qu’il [ait combattu] avec honneur.
+rule|en|Avoir or être in the subjunctive + participle (que j’aie fini, qu’elle soit partie) for something already done, after the same triggers as the subjunctive: je suis content qu’il soit venu. Être still makes the participle agree.
+rule|id|Avoir atau être dalam subjonctif + participe (que j’aie fini, qu’elle soit partie) untuk hal yang sudah terjadi, setelah pemicu subjonctif yang sama: je suis content qu’il soit venu. Être tetap membuat participe menyesuaikan.
+ex|fill|Je suis triste que tu [sois parti].|partir
+ex|fill|Il est possible qu’elle [ait oublié] le rendez-vous.|oublier
+ex|choose|Je doute qu’ils [aient compris] la question.|ont compris,auront compris
+ex|choose|Bien qu’elle [soit arrivée] tard, elle a tout fini.|est arrivée,a arrivé
+ex|fix|Je regrette que vous {avez} attendu si longtemps.|ayez
+ex|fix|Je suis ravi qu’elles soient {venu}.|venues
+ex|sort|maintenant,déjà fait|qu’il vienne,qu’il parte,qu’il finisse;qu’il soit venu,qu’il soit parti,qu’il ait fini
+ex|change|Je suis content qu’il vienne.|past|Je suis content qu’il soit venu.
+ex|write|que tu aies|Je suis heureux que tu aies trouvé ce travail.
+ex|listen|Il faut qu’on [ait] fini avant midi.
+
+@ fr-accord-participe
+name|en|Agreement with avoir
+name|id|Kesesuaian dengan avoir
+story|— Les lettres ? Le duc les [a lues] hier. — Et la bague ? — Il l’[a donnée] à la duchesse. — Quelles armes [a-t-il choisies] ? — Celles [qu’il a forgées] lui-même.
+rule|en|With avoir the participle stays unchanged, unless the direct object comes before the verb: then it agrees with it. Ces fleurs, je les ai achetées. La robe que j’ai choisie. Quelles villes as-tu vues ? No agreement with en.
+rule|id|Dengan avoir, participe tetap, kecuali objek langsung ada sebelum kata kerja: maka ia menyesuaikan. Ces fleurs, je les ai achetées. La robe que j’ai choisie. Quelles villes as-tu vues ? Tidak menyesuaikan dengan en.
+ex|fill|Ces chaussures, je les ai [achetées] à Rome.|acheter
+ex|fill|La lettre que tu as [écrite] est belle.|écrire
+ex|choose|Nous avons [mangé] des pommes.|mangées,mangés
+ex|choose|Quelles photos as-tu [prises] ?|pris,prise
+ex|fix|Ma clé ? Je l’ai {perdu} hier.|perdue
+ex|fix|Elle a {lavée} la voiture.|lavé
+ex|sort|accord,pas d’accord|les a vues,que j’ai faite,quelles villes as-tu visitées;a vu les,j’en ai mangé,elle a pris le bus
+ex|why|Les chansons qu’il a écrites sont tristes.
+ex|pair|Des gâteaux ? J’en ai mangé trois.|Des gâteaux ? J’en ai mangés trois.
+ex|listen|La table que j’ai [choisie] est en chêne.
+
+@ fr-lequel
+name|en|Lequel, auquel, duquel
+name|id|Lequel, auquel, duquel
+story|Voici la tour [dans laquelle] le duc garde ses trésors, le projet [auquel] il pense jour et nuit, et le jardin au milieu [duquel] se trouve une fontaine.
+rule|en|After a preposition for things: lequel, laquelle, lesquels, lesquelles (la table sur laquelle). À + lequel = auquel, auxquels; de + lequel = duquel (after près de, au milieu de). For people, qui is usual: l’ami avec qui.
+rule|id|Setelah preposisi untuk benda: lequel, laquelle, lesquels, lesquelles (la table sur laquelle). À + lequel = auquel, auxquels; de + lequel = duquel (setelah frasa seperti près de, au milieu de). Untuk orang, biasanya qui: l’ami avec qui.
+ex|fill|C’est la raison pour [laquelle] je pars.|lequel
+ex|fill|Le film [auquel] je pense est italien.|lequel
+ex|choose|Le stylo avec [lequel] j’écris est vieux.|que,laquelle
+ex|choose|Les questions [auxquelles] il a répondu étaient difficiles.|auxquels,lesquelles
+ex|fix|La table sur {lequel} tu écris est bancale.|laquelle
+ex|fix|Voici le parc au milieu {auquel} il y a un lac.|duquel
+ex|match|à + lequel=auquel;à + lesquelles=auxquelles;de + lequel=duquel;de + lesquels=desquels
+ex|build|La raison pour laquelle il est parti reste un mystère.
+ex|write|auquel|C’est un concours auquel je voudrais participer.
+ex|listen|La boîte dans [laquelle] je range mes clés.
+
+@ fr-concordance
+name|en|Sequence of tenses
+name|id|Urutan kala
+story|Le duc [croit] que la guerre [finira] bientôt. Hier, il [croyait] qu’elle [finirait] avant Noël. Il [espérait] que ses fils [seraient] rentrés.
+rule|en|When the main verb is past, the verb after que looks back from that past: simultaneous → imparfait, before → plus-que-parfait, after → conditionnel, after-but-finished → conditionnel passé. Je savais qu’il viendrait.
+rule|id|Bila kata kerja utama lampau, kata kerja setelah que melihat dari masa lampau itu: bersamaan → imparfait, sebelumnya → plus-que-parfait, sesudahnya → conditionnel, sesudah dan selesai → conditionnel passé. Je savais qu’il viendrait.
+ex|fill|Je pensais qu’il [pleuvrait] demain.|pleuvoir
+ex|fill|Elle savait que tu [avais menti].|mentir
+ex|choose|Nous espérions que vous [seriez] là.|serez,êtes
+ex|choose|Il croyait que je [dormais].|dors,dormirai
+ex|fix|Je savais qu’elle {viendra} plus tard.|viendrait
+ex|fix|On m’a dit que tu {as} déménagé l’an dernier.|avais
+ex|change|Je crois qu’il viendra.|past|Je croyais qu’il viendrait.
+ex|sort|il dit que,il a dit que|il vient,il viendra,il est venu;il venait,il viendrait,il était venu
+ex|why|Elle m’a assuré qu’elle aurait fini avant midi.
+ex|listen|Je ne savais pas qu’il [était] malade.
+
+@ fr-connecteurs
+name|en|Linking ideas: pourtant, donc, en effet
+name|id|Penghubung gagasan: pourtant, donc, en effet
+story|Le duc était riche ; [pourtant], il vivait simplement. Il aimait son peuple. [En effet], il baissait les impôts chaque hiver. [Par conséquent], tout le monde le respectait.
+rule|en|Contrast: pourtant, cependant, néanmoins, en revanche. Cause or proof: en effet, car, puisque. Result: donc, par conséquent, c’est pourquoi. Addition: de plus, en outre. In writing, a comma usually follows them at the start.
+rule|id|Pertentangan: pourtant, cependant, néanmoins, en revanche. Sebab atau bukti: en effet, car, puisque. Akibat: donc, par conséquent, c’est pourquoi. Tambahan: de plus, en outre. Dalam tulisan, biasanya diikuti koma di awal.
+ex|fill|Il a beaucoup étudié ; [pourtant], il a échoué.|pourtant/donc
+ex|fill|Je pense, [donc] je suis.|donc/car
+ex|choose|Il est absent ; [en effet], il est malade.|pourtant,en revanche
+ex|choose|Le train était en retard ; [par conséquent], j’ai raté le rendez-vous.|cependant,de plus
+ex|fix|Il pleuvait ; {donc}, nous sommes sortis sans parapluie.|pourtant
+ex|fix|Je reste à la maison {pourtant} je suis fatigué.|car
+ex|sort|opposition,conséquence,ajout|pourtant,cependant,en revanche;donc,par conséquent,c’est pourquoi;de plus,en outre,également
+ex|build|Le film était long ; cependant, personne ne s’est ennuyé.
+ex|write|en revanche|Paris est cher ; en revanche, la province est moins chère.
+ex|listen|Il fait froid ; [de plus], il pleut.

@@ -1,0 +1,106 @@
+# Beaumarais · Count (C1). Self-written. Français.
+
+@ fr-subjonctif
+name|en|Subjunctive: il faut que je parte
+name|id|Subjonctif: il faut que je parte
+story|Le comte veut que son fils [apprenne] l’escrime. Il faut qu’il [soit] fort et qu’il [sache] lire. Sa mère a peur qu’il [parte] trop tôt.
+rule|en|After wanting, necessity, feeling and doubt + que (je veux que, il faut que, j’ai peur que, je doute que), use the subjunctive: ils-stem + -e, -es, -e, -ions, -iez, -ent. Irregular: sois, aie, fasse, aille, puisse, sache.
+rule|id|Setelah keinginan, keharusan, perasaan, dan keraguan + que (je veux que, il faut que, j’ai peur que, je doute que), pakai subjonctif: akar ils + -e, -es, -e, -ions, -iez, -ent. Tak beraturan: sois, aie, fasse, aille, puisse, sache.
+ex|fill|Il faut que tu [viennes] demain.|venir
+ex|fill|Je veux que vous [soyez] à l’heure.|être
+ex|fill|Je suis content que tu [aies] réussi.|avoir
+ex|choose|Ma mère veut que je [fasse] mes devoirs.|fais,ferai
+ex|choose|Je pense qu’il [est] malade.|soit,soient
+ex|fix|Il faut que nous {partons} maintenant.|partions
+ex|fix|Je doute qu’il {peut} venir.|puisse
+ex|table|subjonctif|faire=que je fasse;aller=que j’aille;pouvoir=que je puisse;savoir=que je sache;vouloir=que je veuille
+ex|sort|indicatif,subjonctif|je pense que,je sais que,il est sûr que;il faut que,je veux que,je doute que
+ex|write|il faut que|Il faut que je finisse ce rapport ce soir.
+ex|listen|Il est important qu’on [dorme] bien.
+
+@ fr-conjonctions
+name|en|Bien que, pour que, avant que
+name|id|Bien que, pour que, avant que
+story|Le comte sort à cheval [bien qu’]il pleuve. Il porte un manteau [pour que] sa fille ne s’inquiète pas, et il rentre [avant que] la nuit tombe.
+rule|en|Some linking words always take the subjunctive: bien que, quoique (although), pour que, afin que (so that), avant que, jusqu’à ce que, à condition que, sans que. Après que takes the indicative. Same subject: pour, avant de + infinitive.
+rule|id|Sebagian kata penghubung selalu subjonctif: bien que, quoique (walaupun), pour que, afin que (supaya), avant que, jusqu’à ce que, à condition que, sans que. Après que memakai indikatif. Subjek sama: pour, avant de + infinitif.
+ex|fill|Je t’explique pour que tu [comprennes].|comprendre
+ex|fill|Bien qu’il [fasse] froid, nous sortons.|faire
+ex|choose|Range ta chambre avant que ton père [revienne].|revient,reviendra
+ex|choose|Je travaille pour [gagner] de l’argent.|que je gagne,gagne
+ex|fix|Attends ici jusqu’à ce que je {reviens}.|revienne
+ex|fix|Après qu’il {soit} parti, nous avons dîné.|était
+ex|sort|+ subjonctif,+ indicatif|bien que,pour que,avant que;parce que,après que,pendant que
+ex|pair|Bien qu’il soit malade, il travaille.|Bien qu’il est malade, il travaille.
+ex|write|bien que|Bien que le chemin soit long, nous arriverons ce soir.
+ex|listen|Parle fort pour qu’on t’[entende].
+
+@ fr-plus-que-parfait
+name|en|Past perfect: j’avais parlé
+name|id|Lampau sempurna: j’avais parlé
+story|Quand le comte est arrivé, les invités [étaient] déjà [partis]. Ils [avaient mangé] tout le gâteau et le musicien [avait oublié] sa flûte.
+rule|en|Avoir or être in the imparfait + past participle: j’avais fini, elle était partie. An action finished before another past action. With être the participle still agrees.
+rule|id|Avoir atau être dalam imparfait + participe passé: j’avais fini, elle était partie. Tindakan yang selesai sebelum tindakan lampau lain. Dengan être, participe tetap menyesuaikan.
+ex|fill|Quand je suis arrivé, le film [avait commencé].|commencer
+ex|fill|Elle m’a dit qu’elle [était venue] seule.|venir
+ex|choose|Nous [avions déjà mangé] quand il a appelé.|avons déjà mangé,mangions déjà
+ex|choose|Ils [étaient sortis] avant la pluie.|avaient sortis,sont sorti
+ex|fix|Je n’{ai} jamais vu la mer avant ce voyage-là.|avais
+ex|fix|Elles étaient {parti} avant midi.|parties
+ex|change|J’ai perdu mes clés.|perfect|J’avais perdu mes clés.
+ex|why|Il avait fini ses devoirs quand ses amis sont arrivés.
+ex|write|avait déjà|Quand la police est arrivée, le voleur avait déjà disparu.
+ex|listen|On [avait] tout préparé.
+
+@ fr-discours-indirect
+name|en|Reported speech
+name|id|Kalimat tak langsung
+story|Le messager a dit : « Le roi [arrive] demain. » Plus tard, on racontait que le roi [arrivait] le lendemain et qu’il [avait gagné] la bataille.
+rule|en|After a past verb (il a dit que), tenses move back: présent → imparfait, passé composé → plus-que-parfait, futur → conditionnel. Questions: si for yes/no, ce que for qu’est-ce que. Time words change: demain → le lendemain.
+rule|id|Setelah kata kerja lampau (il a dit que), kala mundur: présent → imparfait, passé composé → plus-que-parfait, futur → conditionnel. Tanya: si untuk ya/tidak, ce que untuk qu’est-ce que. Kata waktu berubah: demain → le lendemain.
+ex|fill|Il m’a dit qu’il [était] fatigué.|être
+ex|fill|Elle a répondu qu’elle [viendrait] le lendemain.|venir
+ex|choose|Il m’a demandé [si] j’avais faim.|que,ce que
+ex|choose|Elle voulait savoir [ce que] je faisais.|qu’est-ce que,que
+ex|fix|Paul a dit qu’il {est} malade depuis lundi.|était
+ex|fix|Ils ont annoncé qu’ils {partiront} le lendemain.|partiraient
+ex|change|« J’ai faim », dit Luc.|reported|Luc a dit qu’il avait faim.
+ex|change|« Tu viens ? » m’a-t-il demandé.|indirect|Il m’a demandé si je venais.
+ex|match|aujourd’hui=ce jour-là;demain=le lendemain;hier=la veille;ici=là
+ex|write|il a dit que|Il a dit que le train aurait du retard.
+ex|listen|Elle a dit qu’elle [partait].
+
+@ fr-passif
+name|en|Passive voice
+name|id|Kalimat pasif
+story|Le château [a été construit] au douzième siècle. Il [est visité] par des milliers de gens, et la tour [sera restaurée] l’an prochain.
+rule|en|Être in the needed tense + past participle, which agrees with the subject: la lettre est écrite, les portes ont été fermées. The doer comes with par. French often prefers on: on parle français ici.
+rule|id|Être dalam kala yang dibutuhkan + participe passé yang menyesuaikan subjek: la lettre est écrite, les portes ont été fermées. Pelaku memakai par. Bahasa Prancis sering memilih on: on parle français ici.
+ex|fill|Ce roman [a été écrit] par Hugo.|écrire
+ex|fill|Les résultats [seront publiés] demain.|publier
+ex|choose|La maison [a été vendue] l’an dernier.|a été vendu,est vendant
+ex|choose|Le voleur a été arrêté [par] la police.|de,avec
+ex|fix|Les fenêtres ont été {ouvert} ce matin.|ouvertes
+ex|fix|Ce pont {a} construit en 1900.|a été
+ex|change|Le chat mange la souris.|passive|La souris est mangée par le chat.
+ex|change|On a volé ma voiture.|passive|Ma voiture a été volée.
+ex|why|Le gâteau a été préparé par ma grand-mère.
+ex|write|a été|La décision a été prise hier soir.
+ex|listen|La porte [est] fermée à clé.
+
+@ fr-gerondif
+name|en|En + -ant: en marchant
+name|id|En + -ant: en marchant
+story|Le comte réfléchit [en marchant]. Il a appris le latin [en lisant] de vieux livres, et il s’est blessé [en tombant] de cheval.
+rule|en|En + present participle (nous-stem + -ant: parlant, finissant) says two actions at once, or how something is done: il chante en travaillant, on apprend en pratiquant. The subject is the same for both. Irregular: étant, ayant, sachant.
+rule|id|En + participe présent (akar nous + -ant: parlant, finissant) menyatakan dua tindakan sekaligus, atau caranya: il chante en travaillant, on apprend en pratiquant. Subjeknya sama. Tak beraturan: étant, ayant, sachant.
+ex|fill|Elle chante en [faisant] la cuisine.|faire
+ex|fill|On apprend en [pratiquant].|pratiquer
+ex|choose|Il s’est cassé la jambe en [skiant].|ski,skiait
+ex|choose|Je l’ai rencontré en [sortant] du métro.|sorti,sortir
+ex|fix|Ne lis pas en {mangeait}.|mangeant
+ex|fix|En {sachent} la vérité, il a pleuré.|sachant
+ex|table|gérondif|être=en étant;avoir=en ayant;savoir=en sachant;finir=en finissant;voir=en voyant
+ex|build|Il écoute de la musique en courant.
+ex|write|en lisant|J’ai appris beaucoup de mots en lisant des journaux.
+ex|listen|Elle est partie en [courant].
