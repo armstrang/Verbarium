@@ -1,0 +1,105 @@
+# Valdoro · Duke (C1+). Self-written. Español.
+
+@ es-subjuntivo-relativo
+name|en|Subjunctive in relative clauses
+name|id|Subjuntivo dalam anak kalimat relatif
+story|El duque busca un consejero que [sepa] griego. Tiene uno que lo [habla], pero quiere otro que [conozca] las leyes. No hay nadie que lo [sepa] todo.
+rule|en|If the person or thing is known to exist, use the indicative: tengo un amigo que vive en Roma. If it is wanted, unknown or denied: the subjunctive: busco un piso que tenga luz; no hay nadie que cante así.
+rule|id|Bila orang atau bendanya diketahui ada, pakai indikatif: tengo un amigo que vive en Roma. Bila dicari, belum diketahui, atau disangkal, pakai subjuntivo: busco un piso que tenga luz; no hay nadie que cante así.
+ex|fill|Busco un libro que [explique] bien la guerra.|explicar
+ex|fill|Tengo un vecino que [toca] el violín.|tocar
+ex|choose|No conozco a nadie que [hable] ruso.|habla,hablará
+ex|choose|Quiero una casa que [tenga] jardín.|tiene,tendría
+ex|fix|¿Hay alguien aquí que {puede} ayudarme?|pueda
+ex|fix|Vivo en una calle que {tenga} muchos árboles.|tiene
+ex|sort|indicativo,subjuntivo|tengo un coche que,conozco a alguien que;busco un coche que,no hay nadie que
+ex|why|Necesitamos un guía que conozca la montaña.
+ex|change|Conozco a alguien que lo sabe.|negative|No conozco a nadie que lo sepa.
+ex|write|no hay nadie que|No hay nadie que cocine como mi abuela.
+ex|listen|Haz lo que [quieras].
+
+@ es-subjuntivo-temporal
+name|en|Cuando + subjunctive for the future
+name|id|Cuando + subjuntivo untuk masa depan
+story|[Cuando] llegue el invierno, el duque cerrará las puertas. En cuanto [vuelvan] los cazadores, habrá fiesta. Antes de que [anochezca], todos estarán dentro.
+rule|en|Cuando, en cuanto, hasta que, mientras, después de que take the subjunctive when the event is still in the future: cuando llegues, llámame. For habits and the past, the indicative: cuando llego, ceno. Antes de que always takes the subjunctive.
+rule|id|Cuando, en cuanto, hasta que, mientras, después de que memakai subjuntivo bila peristiwanya masih akan datang: cuando llegues, llámame. Untuk kebiasaan dan lampau, indikatif: cuando llego, ceno. Antes de que selalu subjuntivo.
+ex|fill|Cuando [seas] mayor, lo entenderás.|ser
+ex|fill|Esperaré hasta que [termines].|terminar
+ex|choose|Cuando [llego] a casa, siempre me ducho.|llegue,llegaré
+ex|choose|Avísame en cuanto [sepas] algo.|sabes,sabrás
+ex|fix|Cuando {tendré} tiempo, te escribiré.|tenga
+ex|fix|Sal antes de que {empieza} a llover.|empiece
+ex|sort|hábito o pasado,futuro|cuando llego,cuando llegaba,cuando llegué;cuando llegue,en cuanto llegue,hasta que llegue
+ex|why|Te devolveré el libro cuando lo termine.
+ex|pair|Cuando vengas, traeré el vino.|Cuando vendrás, traeré el vino.
+ex|write|en cuanto|En cuanto acabe el examen, me iré de vacaciones.
+ex|listen|Mientras [vivas] aquí, cumplirás mis normas.
+
+@ es-finales-causales
+name|en|Para que, ya que, como
+name|id|Para que, ya que, como
+story|El duque abrió los graneros [para que] nadie pasara hambre. [Como] la cosecha había sido mala, [ya que] llovió poco, el pueblo se lo agradeció.
+rule|en|Para que + subjunctive for someone else’s purpose (para que lo veas); one subject keeps para + infinitive. Cause: porque, ya que, puesto que + indicative; como goes at the start of the sentence: como llovía, nos quedamos.
+rule|id|Para que + subjuntivo bila tujuannya untuk orang lain (para que lo veas); subjek sama tetap para + infinitif. Sebab: porque, ya que, puesto que + indikatif; como di awal kalimat: como llovía, nos quedamos.
+ex|fill|Te lo explico para que lo [entiendas].|entender
+ex|fill|Ahorro para [comprar] un coche.|comprar
+ex|choose|[Como] no tenía llave, esperé fuera.|Porque,Para que
+ex|choose|Hablo despacio para que me [comprendan].|comprenden,comprender
+ex|fix|Te doy dinero para que {compras} pan.|compres
+ex|fix|Ya que {estés} aquí, ayúdame.|estás
+ex|sort|finalidad,causa|para que,a fin de que,con el fin de;porque,ya que,puesto que
+ex|change|Llamo a Marta. Quiero que venga.|infinitive|Llamo a Marta para que venga.
+ex|write|para que|Dejé la luz encendida para que no tuvieras miedo.
+ex|listen|Lo hice [para que] estuvieras contento.
+
+@ es-conectores
+name|en|Linking ideas: sin embargo, por lo tanto
+name|id|Penghubung gagasan: sin embargo, por lo tanto
+story|El duque era rico; [sin embargo], vivía con modestia. Nunca perdonaba una traición. [Por lo tanto], sus enemigos lo temían. [Además], tenía el mejor ejército del reino.
+rule|en|Contrast: sin embargo, no obstante, en cambio. Result: por lo tanto, así que, por consiguiente. Addition: además, asimismo, incluso. Reformulation: es decir, o sea. In writing they usually take a comma after them.
+rule|id|Pertentangan: sin embargo, no obstante, en cambio. Akibat: por lo tanto, así que, por consiguiente. Tambahan: además, asimismo, incluso. Penjelasan ulang: es decir, o sea. Dalam tulisan biasanya diikuti koma.
+ex|fill|Estudió mucho; [sin embargo], suspendió.|sin embargo/además
+ex|fill|Llovía mucho, [así que] nos quedamos en casa.|así que/aunque
+ex|choose|Es caro; [no obstante], lo compraré.|por lo tanto,es decir
+ex|choose|Vive en la capital, [es decir], en Madrid.|sin embargo,además
+ex|fix|No tenía hambre; {además}, comí algo por educación.|sin embargo
+ex|pair|Perdí el tren; por eso, llegué tarde.|Perdí el tren; sin embargo, llegué tarde.
+ex|sort|contraste,consecuencia,adición|sin embargo,no obstante,en cambio;por lo tanto,así que,por consiguiente;además,asimismo,incluso
+ex|build|El camino era largo; por lo tanto, salimos temprano.
+ex|write|no obstante|El examen era difícil; no obstante, aprobé con nota.
+ex|listen|Es simpático; [además], es muy listo.
+
+@ es-se-involuntario
+name|en|Accidents: se me cayó
+name|id|Kecelakaan: se me cayó
+story|Al duque [se le cayó] la copa en el banquete. A su criado [se le olvidaron] las llaves y a mí [se me rompieron] las gafas. ¡Qué noche!
+rule|en|For things that happen by accident: se + me/te/le/nos/os/les + verb, and the verb agrees with the thing: se me cayó el vaso, se me cayeron los platos. The person goes with a: a Juan se le olvidó.
+rule|id|Untuk hal yang terjadi tak sengaja: se + me/te/le/nos/os/les + kata kerja, dan kata kerjanya menyesuaikan bendanya: se me cayó el vaso, se me cayeron los platos. Orangnya memakai a: a Juan se le olvidó.
+ex|fill|Se me [olvidó] tu cumpleaños.|olvidar
+ex|fill|A los niños se les [perdieron] los guantes.|perder
+ex|choose|Se nos [acabó] la leche.|acabamos,acabaron
+ex|choose|¿Se te [rompió] el móvil?|rompiste,rompí
+ex|fix|Se me {cayó} las llaves en la calle.|cayeron
+ex|fix|A Pedro se {lo} olvidó el paraguas.|le
+ex|match|a mí=se me;a ti=se te;a ella=se le;a nosotros=se nos
+ex|why|Se me quemó la cena mientras hablaba por teléfono.
+ex|pair|Se le ocurrió una idea brillante.|Él se ocurrió una idea brillante.
+ex|listen|Se me [olvidaron] los papeles.
+
+@ es-lo-adjetivo
+name|en|Lo + adjective, lo que
+name|id|Lo + kata sifat, lo que
+story|[Lo mejor] del castillo es el jardín. [Lo malo] es que hace frío. No sabes [lo difícil] que es mantenerlo, y [lo que] más le preocupa al duque es el tejado.
+rule|en|Lo + adjective turns a quality into an idea: lo bueno (the good thing), lo importante. Lo + adjective + que stresses how much: no sabes lo cansado que estoy. The adjective agrees with the noun after que.
+rule|id|Lo + kata sifat menjadikan sifat sebuah gagasan: lo bueno (hal baiknya), lo importante. Lo + kata sifat + que menekankan seberapa: no sabes lo cansado que estoy. Kata sifatnya menyesuaikan kata benda setelah que.
+ex|fill|[Lo] importante es participar.|lo/el
+ex|fill|No te imaginas lo [cansada] que está mi madre.|cansado
+ex|choose|[Lo peor] fue la espera.|El peor cosa,La peor
+ex|choose|¡Mira lo [altos] que están tus hijos!|alto,altas
+ex|fix|{El} curioso es que nadie lo vio.|Lo
+ex|fix|No sabes lo {bonito} que son estas playas.|bonitas
+ex|pair|Lo bueno es el precio.|El bueno es el precio.
+ex|build|Lo mejor del viaje fue la comida.
+ex|write|lo difícil|Lo difícil es empezar a escribir.
+ex|listen|[Lo] que dices no tiene sentido.

@@ -1,0 +1,109 @@
+# Valdoro · Count (C1). Self-written. Español.
+
+@ es-subjuntivo-imperfecto
+name|en|Past subjunctive: hablara
+name|id|Subjuntivo lampau: hablara
+story|El conde quería que su hija [aprendiera] latín. Le pidió al maestro que [viniera] cada mañana y que no le [permitiera] salir antes de leer.
+rule|en|When the main verb is in a past or conditional tense, the subjunctive moves to the past: quería que vinieras. Take the ellos indefinido, drop -ron, add -ra, -ras, -ra, -ramos, -rais, -ran (tuvieron → tuviera).
+rule|id|Bila kata kerja utama berkala lampau atau kondisional, subjuntivo ikut lampau: quería que vinieras. Ambil indefinido ellos, buang -ron, tambah -ra, -ras, -ra, -ramos, -rais, -ran (tuvieron → tuviera).
+ex|fill|Mi padre quería que yo [fuera] abogado.|ser
+ex|fill|Nos pidió que [trajéramos] vino.|traer
+ex|fill|Me gustaría que [vinieras] a la boda.|venir
+ex|choose|El profesor nos dijo que [leyéramos] el capítulo.|leamos,leíamos
+ex|choose|Era necesario que todos [estuvieran] presentes.|estén,estaban
+ex|fix|Le aconsejé que {descansa} más.|descansara
+ex|fix|Quería que me {dices} la verdad.|dijeras
+ex|table|subjuntivo imperfecto|tener=tuviera;poder=pudiera;hacer=hiciera;decir=dijera;saber=supiera
+ex|change|Quiero que vengas.|past|Quería que vinieras.
+ex|write|quería que|Mi abuela quería que aprendiera a coser.
+ex|listen|Ojalá [tuviera] más tiempo.
+
+@ es-condicionales
+name|en|If-clauses: si tuviera, si hubiera tenido
+name|id|Kalimat jika: si tuviera, si hubiera tenido
+story|Si el conde [tuviera] un barco, [navegaría] hasta las islas. Si lo [hubiera comprado] el año pasado, ya [habría llegado].
+rule|en|Real: si + present, present or future (si llueve, me quedo). Unlikely now: si + past subjunctive, conditional (si tuviera, viajaría). Past that did not happen: si + hubiera + participle, habría + participle. Never conditional after si.
+rule|id|Nyata: si + kini, kini atau masa depan (si llueve, me quedo). Tak mungkin kini: si + subjuntivo lampau, kondisional (si tuviera, viajaría). Lampau yang tak terjadi: si + hubiera + participle, habría + participle. Jangan kondisional setelah si.
+ex|fill|Si [tuviera] dinero, compraría una casa.|tener
+ex|fill|Si llueve mañana, nos [quedaremos] en casa.|quedarse
+ex|fill|Si hubieras estudiado, [habrías aprobado].|aprobar
+ex|choose|Si yo [fuera] tú, no lo haría.|sería,soy
+ex|choose|Si me [hubieras llamado], habría ido.|habrías llamado,llamarías
+ex|fix|Si {tendría} tiempo, te ayudaría.|tuviera
+ex|fix|Si hubiéramos salido antes, no {hubimos} perdido el tren.|habríamos
+ex|sort|real,irreal|si puedo,si llueve,si vienes;si pudiera,si lloviera,si vinieras
+ex|change|No tengo coche, así que no voy.|conditional|Si tuviera coche, iría.
+ex|why|Si lo hubiera sabido, te lo habría dicho.
+ex|write|si hubiera|Si hubiera sabido la verdad, no habría venido.
+ex|listen|Si [pudiera], volaría.
+
+@ es-estilo-indirecto
+name|en|Reported speech
+name|id|Kalimat tak langsung
+story|El mensajero dijo: «El rey [llega] mañana». Después, todos contaban que el rey [llegaba] al día siguiente y que [había mandado] preparar la fiesta.
+rule|en|After a past verb (dijo, contó), tenses move back: presente → imperfecto, indefinido → pluscuamperfecto, futuro → condicional, imperativo → subjuntivo imperfecto. Words of time and place change too: mañana → al día siguiente, aquí → allí.
+rule|id|Setelah kata kerja lampau (dijo, contó), kala mundur: presente → imperfecto, indefinido → pluscuamperfecto, futuro → kondisional, perintah → subjuntivo lampau. Kata waktu dan tempat ikut berubah: mañana → al día siguiente, aquí → allí.
+ex|fill|Ana dijo que [estaba] cansada.|estar
+ex|fill|Me contó que [había perdido] el tren.|perder
+ex|choose|Dijo que [vendría] al día siguiente.|vendrá,viene
+ex|choose|Nos pidió que [cerráramos] la puerta.|cerramos,cerremos
+ex|fix|Juan dijo que {es} médico desde niño.|era
+ex|fix|Dijeron que lo {harán} al día siguiente.|harían
+ex|change|«Tengo hambre», dijo Luis.|reported|Luis dijo que tenía hambre.
+ex|change|«Iré mañana», dijo ella.|reported|Ella dijo que iría al día siguiente.
+ex|match|hoy=aquel día;mañana=al día siguiente;aquí=allí;este=aquel
+ex|write|dijo que|Mi hermana dijo que vendría a cenar.
+ex|listen|Me preguntó si [quería] café.
+
+@ es-pasiva-se
+name|en|Passive with se and ser
+name|id|Pasif dengan se dan ser
+story|En este castillo [se habla] latín. Aquí [se venden] caballos, y la torre [fue construida] por los moros hace siglos.
+rule|en|Spanish usually makes the passive with se + verb, which agrees with the thing: se vende casa, se venden casas. Ser + participle (fue escrito por) sounds formal; the participle agrees in gender and number.
+rule|id|Pasif biasanya memakai se + kata kerja yang menyesuaikan bendanya: se vende casa, se venden casas. Ser + participle (fue escrito por) terdengar resmi; participle menyesuaikan gender dan jumlah.
+ex|fill|Aquí [se habla] inglés.|hablar
+ex|fill|En esta tienda [se venden] libros antiguos.|vender
+ex|choose|El puente fue [construido] en 1890.|construida,construyendo
+ex|choose|La novela fue [escrita] por una mujer.|escrito,escribida
+ex|fix|Se {alquila} pisos en el centro.|alquilan
+ex|fix|Las cartas fueron {enviado} ayer.|enviadas
+ex|change|Cervantes escribió el Quijote.|passive|El Quijote fue escrito por Cervantes.
+ex|sort|se + singular,se + plural|se vende casa,se busca camarero;se venden casas,se necesitan profesores
+ex|why|Se prohíbe fumar en el tren.
+ex|write|se necesita|Se necesita paciencia para aprender un idioma.
+ex|listen|Las puertas [se abren] a las nueve.
+
+@ es-concesivas
+name|en|Aunque with indicative or subjunctive
+name|id|Aunque dengan indikatif atau subjuntivo
+story|[Aunque] llueve, el conde sale a cazar. Dice que irá mañana [aunque] llueva, y [a pesar de que] está cansado, no descansa nunca.
+rule|en|Aunque + indicative states a known fact (aunque llueve: it is raining). Aunque + subjunctive leaves it open or unimportant (aunque llueva: even if it rains). A pesar de + infinitive or noun; a pesar de que works like aunque.
+rule|id|Aunque + indikatif menyatakan fakta yang diketahui (aunque llueve: memang sedang hujan). Aunque + subjuntivo membiarkannya terbuka atau tak penting (aunque llueva: walau hujan sekalipun). A pesar de + infinitif atau kata benda; a pesar de que seperti aunque.
+ex|fill|Iré a la fiesta aunque no me [inviten].|invitar
+ex|fill|Aunque [tiene] dinero, vive con sencillez.|tener
+ex|choose|[A pesar de] estar enfermo, fue a trabajar.|Aunque de,Sin embargo
+ex|choose|Aunque me lo [pidas] de rodillas, no lo haré.|pedirás,pedía
+ex|fix|A pesar {que} llovía, salimos.|de
+ex|fix|Aunque {estuve} cansado ahora, sigo trabajando.|estoy
+ex|why|Aunque sea caro, lo compraré.
+ex|pair|A pesar del frío, nadamos en el lago.|A pesar el frío, nadamos en el lago.
+ex|build|Aunque era tarde, seguimos hablando.
+ex|write|a pesar de|A pesar de la lluvia, el mercado estaba lleno.
+ex|listen|[Aunque] no lo creas, es verdad.
+
+@ es-perifrasis
+name|en|Verb phrases: acabar de, volver a, seguir
+name|id|Frasa kerja: acabar de, volver a, seguir
+story|El conde [acaba de] volver de la guerra. [Sigue] pensando en sus hombres, [ha dejado de] dormir y cada noche [vuelve a] leer las cartas.
+rule|en|Acabar de + infinitive: just did. Volver a + infinitive: do again. Dejar de + infinitive: stop. Seguir/continuar + gerund: keep on. Llevar + time + gerund: have been doing. Ponerse a + infinitive: start suddenly.
+rule|id|Acabar de + infinitif: baru saja. Volver a + infinitif: melakukan lagi. Dejar de + infinitif: berhenti. Seguir/continuar + gerundio: terus. Llevar + waktu + gerundio: sudah selama. Ponerse a + infinitif: tiba-tiba mulai.
+ex|fill|[Acabo] de llegar a casa.|acabar
+ex|fill|Llevo dos años [estudiando] chino.|estudiar
+ex|choose|Mi padre ha dejado [de] fumar.|a,por
+ex|choose|Después de la pausa, [siguió] hablando.|volvió de,dejó
+ex|fix|Nunca {vuelvo} de cometer ese error.|dejo
+ex|fix|Llevamos una hora {esperar} el autobús.|esperando
+ex|match|acabar de=hace muy poco;volver a=otra vez;dejar de=ya no;seguir=todavía
+ex|change|Lo he hecho otra vez.|infinitive|He vuelto a hacerlo.
+ex|write|llevo|Llevo tres meses viviendo en esta ciudad.
+ex|listen|De repente se [puso] a llorar.

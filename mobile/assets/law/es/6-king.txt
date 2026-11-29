@@ -1,0 +1,108 @@
+# Valdoro · King (C2). Self-written. Español.
+
+@ es-ser-estar-matices
+name|en|Ser and estar change the meaning
+name|id|Ser dan estar mengubah makna
+story|El rey [es] listo, pero hoy no [está] listo para la audiencia. El vino [es] bueno; la sopa, en cambio, [está] buenísima. Su bufón [es] aburrido y el rey [está] aburrido.
+rule|en|Some adjectives mean one thing with ser and another with estar: ser listo (clever) / estar listo (ready), ser aburrido (boring) / estar aburrido (bored), ser rico (wealthy) / estar rico (tasty), ser malo (bad) / estar malo (ill).
+rule|id|Sebagian kata sifat bermakna lain dengan ser dan dengan estar: ser listo (cerdas) / estar listo (siap), ser aburrido (membosankan) / estar aburrido (bosan), ser rico (kaya) / estar rico (lezat), ser malo (jahat) / estar malo (sakit).
+ex|fill|¡Qué rica [está] esta paella!|ser/estar
+ex|fill|Mi tío [es] muy rico: tiene tres casas.|ser/estar
+ex|choose|No voy al trabajo porque [estoy] malo.|soy,estaré
+ex|choose|Esta película [es] aburridísima.|está,estamos
+ex|fix|¿{Eres} listo? Nos vamos ya.|Estás
+ex|fix|Ese hombre {está} muy malo: roba a los niños.|es
+ex|match|ser listo=inteligente;estar listo=preparado;ser malo=cruel;estar malo=enfermo
+ex|sort|ser listo,estar listo|sabe mucho,aprende rápido;ya se ha vestido,puede salir ya
+ex|why|La niña es muy despierta y siempre pregunta.
+ex|write|listo para|¿Estás listo para el examen de mañana?
+ex|listen|El café ya [está] frío.
+
+@ es-futuro-probabilidad
+name|en|Future and conditional for guesses
+name|id|Futuro dan kondisional untuk dugaan
+story|— ¿Dónde [estará] el rey? — [Estará] en la capilla. — ¿Y anoche? — [Serían] las doce cuando salió; [habrá ido] a ver a la reina.
+rule|en|The future can guess about the present: estará en casa (he is probably at home). The future perfect guesses about a recent past: habrá salido. The conditional guesses about the past: serían las diez (it was probably ten).
+rule|id|Futuro bisa menduga hal kini: estará en casa (mungkin dia di rumah). Futuro perfecto menduga hal yang baru lewat: habrá salido. Kondisional menduga hal lampau: serían las diez (mungkin pukul sepuluh).
+ex|fill|No contesta. [Estará] durmiendo.|estar
+ex|fill|Cuando llegó, [serían] las nueve.|ser
+ex|choose|Tiene mala cara; [habrá dormido] poco.|dormirá,duerme
+ex|choose|¿Cuántos años [tendrá] esa mujer?|tuvo,tuviera
+ex|fix|Ana no ha venido; {está} enferma, supongo.|estará
+ex|fix|Ayer no vino Luis; {tendrá} mucho trabajo aquel día.|tendría
+ex|sort|ahora,antes|estará,tendrá,será;estaría,tendría,sería
+ex|change|Probablemente está en casa.|future|Estará en casa.
+ex|why|¿Qué hora será? Las cinco, más o menos.
+ex|write|habrá|Mi hermano no contesta; habrá perdido el móvil.
+ex|listen|Ya [habrán] llegado a Roma.
+
+@ es-preposiciones-regidas
+name|en|Verbs that carry their preposition
+name|id|Kata kerja yang membawa preposisinya
+story|El rey [piensa en] su hija, [sueña con] la paz y [depende de] sus consejeros. Se [enamoró de] una pastora y nunca se [atrevió a] decirlo.
+rule|en|Many verbs bring a fixed preposition that must stay: pensar en, soñar con, depender de, enamorarse de, atreverse a, acordarse de, contar con, consistir en, insistir en. Before que it stays too: me acuerdo de que.
+rule|id|Banyak kata kerja membawa preposisi tetap yang harus ada: pensar en, soñar con, depender de, enamorarse de, atreverse a, acordarse de, contar con, consistir en, insistir en. Sebelum que juga tetap: me acuerdo de que.
+ex|fill|Siempre sueño [con] volar.|con/de
+ex|fill|¿Te acuerdas [de] aquel verano?|de/en
+ex|choose|Puedes contar [con] nosotros.|en,de
+ex|choose|El trabajo consiste [en] traducir cartas.|de,a
+ex|fix|No me atrevo {de} decírselo.|a
+ex|fix|Insistió {de} que nos quedáramos.|en
+ex|match|pensar=en;soñar=con;depender=de;atreverse=a
+ex|sort|de,en,con|acordarse,enamorarse,depender;pensar,confiar,insistir;soñar,contar,casarse
+ex|pair|Me di cuenta de que era tarde.|Me di cuenta que de era tarde.
+ex|write|depende de|Todo depende de lo que decida el jurado.
+ex|listen|Pienso [en] ti cada día.
+
+@ es-concordancia
+name|en|Agreement in tricky cases
+name|id|Kesesuaian dalam kasus sulit
+story|La mayoría de los nobles [apoya] al rey. [Fuimos] nosotros quienes lo [coronamos]. Ni el duque ni el conde [vinieron], y [hubo] muchos murmullos.
+rule|en|Haber of existence stays singular: hubo fiestas, había dos hombres. La mayoría de + plural: singular in careful writing. Ni... ni and two subjects take a plural. Fui yo quien lo dijo: the verb after quien may agree with yo.
+rule|id|Haber yang berarti ada tetap tunggal: hubo fiestas, había dos hombres. La mayoría de + jamak: tunggal dalam tulisan cermat. Ni... ni dan dua subjek memakai jamak. Fui yo quien lo dijo: kata kerja setelah quien boleh ikut yo.
+ex|fill|Ayer [hubo] tres accidentes en la autopista.|haber
+ex|fill|Ni mi padre ni mi madre [saben] nadar.|saber
+ex|choose|En la sala [había] muchas personas.|habían,hubieron
+ex|choose|El rey y la reina [salieron] al balcón.|salió,salía
+ex|fix|{Hubieron} muchos problemas en la reunión.|Hubo
+ex|fix|Mañana {habrán} elecciones en el país.|habrá
+ex|why|Había muchos invitados en la boda.
+ex|pair|Fui yo quien lo encontró.|Fue yo quien lo encontró.
+ex|sort|singular,plural|había dos coches,hubo quejas;ni él ni ella vienen,Ana y Luis cantan
+ex|write|hubo|En la plaza hubo música hasta la madrugada.
+ex|listen|[Habrá] fuegos artificiales esta noche.
+
+@ es-cuanto-mas
+name|en|Cuanto más..., más...
+name|id|Cuanto más..., más...
+story|[Cuanto más] oro tiene el rey, [más] miedo tiene de perderlo. [Cuanto menos] duerme, peor gobierna. [Cuantas más] preguntas hace, menos respuestas recibe.
+rule|en|Cuanto más/menos..., más/menos... shows two things growing together. Cuanto agrees with a noun: cuanta más agua, cuantos más días, cuantas más horas. With a verb or adjective it stays cuanto. With bueno/malo: mejor, peor.
+rule|id|Cuanto más/menos..., más/menos... menunjukkan dua hal tumbuh bersama. Cuanto menyesuaikan kata benda: cuanta más agua, cuantos más días, cuantas más horas. Dengan kata kerja atau sifat tetap cuanto. Dengan bueno/malo: mejor, peor.
+ex|fill|Cuanto más estudias, [más] aprendes.|más/menos
+ex|fill|[Cuantas] más horas trabajo, más cansada estoy.|cuanto
+ex|choose|Cuanto antes salgamos, [mejor].|más mejor,más bien
+ex|choose|[Cuanta] más gente venga, más divertido será.|Cuanto,Cuantos
+ex|fix|{Cuantos} más dinero gana, más gasta.|Cuanto
+ex|fix|Cuanto más trabajas, {mucho} ganas.|más
+ex|build|Cuanto más corres, más rápido llegas.
+ex|change|Si comes mucho, engordas mucho.|conditional|Cuanto más comes, más engordas.
+ex|write|cuanto menos|Cuanto menos hablas, más escuchas.
+ex|listen|[Cuanto] más lo miro, más me gusta.
+
+@ es-registro
+name|en|Register: tú, usted, vosotros, ustedes
+name|id|Ragam: tú, usted, vosotros, ustedes
+story|— Majestad, ¿[desea] usted algo? — dijo el paje. El rey contestó a sus hijos: «[Venid] aquí, niños». En América el paje habría dicho a los niños: «[Vengan] ustedes».
+rule|en|Usted and ustedes take the él and ellos verb forms (usted tiene, ustedes tienen) and the pronouns su, le, se. Spain uses vosotros for a group of friends; Latin America uses ustedes for every group. Strangers get usted.
+rule|id|Usted dan ustedes memakai bentuk kata kerja él dan ellos (usted tiene, ustedes tienen) serta pronomina su, le, se. Spanyol memakai vosotros untuk kelompok teman; Amerika Latin memakai ustedes untuk semua kelompok. Kepada orang asing dalam tulisan, tetap usted.
+ex|fill|Señor, ¿[quiere] usted un café?|querer
+ex|fill|Chicos, ¿qué [queréis] cenar?|querer
+ex|choose|Señora, ¿es esta [su] maleta?|tu,vuestra
+ex|choose|Ustedes [pueden] pasar.|podéis,puede
+ex|fix|Doctor, ¿{tienes} usted un momento?|tiene
+ex|fix|Amigos, ¿{venís} ustedes mañana?|vienen
+ex|change|¿Puedes firmar aquí?|formal|¿Puede usted firmar aquí?
+ex|sort|informal,formal|tú tienes,vosotros tenéis,tu casa;usted tiene,ustedes tienen,su casa
+ex|match|tú=usted;vosotros=ustedes;tu=su;te=le
+ex|write|usted|Le escribo a usted para pedir información sobre el curso.
+ex|listen|¿Cómo se [llama] usted?
