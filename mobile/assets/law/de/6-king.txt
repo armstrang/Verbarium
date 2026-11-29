@@ -3,9 +3,17 @@
 @ de-modalpartikeln
 name|en|Small words with a tone: doch, mal, ja
 name|id|Kata kecil bernada: doch, mal, ja
+name|es|Palabritas con tono: doch, mal, ja
+name|fr|Les petits mots de ton : doch, mal, ja
+name|de|Modalpartikeln: doch, mal, ja
+name|pt|Palavrinhas de tom: doch, mal, ja
 story|— Komm [doch] herein, Wanderer! Setz dich [mal] ans Feuer. Du bist [ja] ganz nass! — Das ist [eben] so im Gebirge. — Na, dann trink [halt] einen Tee.
 rule|en|Particles add the speaker’s attitude, not facts. Mal softens a request (Komm mal her). Doch urges or contradicts (Komm doch!). Ja: shared knowledge or surprise (Das ist ja toll). Eben/halt: that is how it is. Denn makes questions friendly.
 rule|id|Partikel menambah sikap penutur, bukan fakta. Mal melunakkan permintaan (Komm mal her). Doch mendesak atau membantah (Komm doch!). Ja menandai hal yang sama-sama tahu atau kejutan (Das ist ja toll). Eben/halt: memang begitu. Denn membuat pertanyaan ramah.
+rule|es|Las partículas añaden la actitud del hablante, no hechos. Mal suaviza un ruego (Komm mal her). Doch insiste o contradice (Komm doch!). Ja: algo sabido o sorpresa (Das ist ja toll). Eben/halt: así es. Denn hace amable la pregunta.
+rule|fr|Les particules ajoutent l’attitude, pas des faits. Mal adoucit (Komm mal her). Doch insiste ou contredit (Komm doch!). Ja : chose connue ou surprise (Das ist ja toll). Eben/halt : c’est comme ça. Denn rend la question aimable.
+rule|de|Partikeln zeigen die Haltung, keine Fakten. Mal macht Bitten weicher (Komm mal her). Doch drängt oder widerspricht (Komm doch!). Ja: Bekanntes oder Staunen (Das ist ja toll). Eben/halt: so ist es. Denn macht Fragen freundlich.
+rule|pt|As partículas acrescentam a atitude de quem fala, não fatos. Mal suaviza um pedido (Komm mal her). Doch insiste ou contradiz (Komm doch!). Ja: algo sabido ou surpresa (Das ist ja toll). Eben/halt: é assim. Denn deixa a pergunta gentil.
 ex|fill|Kannst du mir [mal] helfen?|mal/ja
 ex|fill|Was machst du [denn] hier?|denn/doch
 ex|choose|Du kennst ihn [ja], er ist immer zu spät.|denn,mal
@@ -20,9 +28,17 @@ ex|listen|Hör [mal] zu.
 @ de-satzklammer
 name|en|The sentence bracket
 name|id|Kurung kalimat
+name|es|El marco de la oración
+name|fr|La parenthèse verbale
+name|de|Die Satzklammer
+name|pt|A moldura da frase
 story|Der König [hat] gestern Abend nach dem langen Gespräch mit seinen Beratern endlich eine Entscheidung [getroffen]. Er [wird] die Steuern im nächsten Jahr nicht [erhöhen].
 rule|en|German frames the sentence: the conjugated verb second, the rest of the verb (participle, infinitive, prefix) at the very end, and everything else, however long, in between. Only a comparison or a clause may follow the bracket.
 rule|id|Bahasa Jerman membingkai bagian tengah kalimat: kata kerja berkonjugasi di posisi kedua dan sisa kata kerjanya (participle, infinitif, awalan) di paling akhir. Semua yang lain, sepanjang apa pun, di antaranya. Hanya perbandingan atau anak kalimat boleh di luar.
+rule|es|El alemán enmarca la oración: el verbo conjugado en segundo lugar, el resto del verbo (participio, infinitivo, prefijo) al final del todo y todo lo demás en medio. Solo una comparación o una oración pueden ir detrás.
+rule|fr|L’allemand encadre la phrase : verbe conjugué en deuxième position, le reste du verbe (participe, infinitif, préfixe) tout à la fin, et tout le reste au milieu. Seules une comparaison ou une subordonnée la suivent.
+rule|de|Deutsch rahmt den Satz: das konjugierte Verb an zweiter Stelle, der Rest des Verbs (Partizip, Infinitiv, Vorsilbe) ganz am Ende, alles andere dazwischen. Nur ein Vergleich oder ein Nebensatz darf danach kommen.
+rule|pt|O alemão emoldura a frase: verbo conjugado em segundo lugar, o resto do verbo (particípio, infinitivo, prefixo) bem no fim e todo o resto, por mais longo que seja, no meio. Só uma comparação ou uma oração podem vir depois.
 ex|fill|Wir haben den ganzen Tag im Garten [gearbeitet].|arbeiten
 ex|fill|Ich rufe dich morgen nach der Arbeit [an].|anrufen
 ex|choose|Sie [hat] das Buch gestern in der Bibliothek ausgeliehen.|ausgeliehen hat,hat ausgeliehen
@@ -37,9 +53,17 @@ ex|listen|Ich habe dich lange nicht [gesehen].
 @ de-mittelfeld
 name|en|Order in the middle: time, cause, manner, place
 name|id|Urutan di tengah: waktu, sebab, cara, tempat
+name|es|El orden del medio: tiempo, causa, modo, lugar
+name|fr|L’ordre au milieu : temps, cause, manière, lieu
+name|de|Mittelfeld: Zeit, Grund, Art, Ort
+name|pt|A ordem do meio: tempo, causa, modo, lugar
 story|Der König reiste [gestern] [wegen des Sturms] [langsam] [nach Norden]. Er gab [seiner Tochter] [den Ring]. Er gab [ihn] [ihr] am Abend.
 rule|en|In the middle field the usual order is time, cause, manner, place (te-ka-mo-lo): Ich fahre morgen wegen der Arbeit mit dem Zug nach Bonn. Two nouns as objects: dative before accusative. Two pronouns: accusative before dative.
 rule|id|Di bagian tengah urutan lazimnya waktu, sebab, cara, tempat (te-ka-mo-lo): Ich fahre morgen wegen der Arbeit mit dem Zug nach Bonn. Dua objek kata benda: datif sebelum akusatif. Dua pronomina: akusatif sebelum datif.
+rule|es|En el medio el orden habitual es tiempo, causa, modo, lugar (te-ka-mo-lo): Ich fahre morgen wegen der Arbeit mit dem Zug nach Bonn. Dos sustantivos objeto: dativo antes que acusativo. Dos pronombres: acusativo antes que dativo.
+rule|fr|Au milieu, l’ordre habituel : temps, cause, manière, lieu (te-ka-mo-lo) : Ich fahre morgen wegen der Arbeit mit dem Zug nach Bonn. Deux noms : datif puis accusatif. Deux pronoms : accusatif puis datif.
+rule|de|Im Mittelfeld gilt meist: Zeit, Grund, Art, Ort (te-ka-mo-lo): Ich fahre morgen wegen der Arbeit mit dem Zug nach Bonn. Zwei Nomen als Objekte: Dativ vor Akkusativ. Zwei Pronomen: Akkusativ vor Dativ.
+rule|pt|No meio a ordem habitual é tempo, causa, modo, lugar (te-ka-mo-lo): Ich fahre morgen wegen der Arbeit mit dem Zug nach Bonn. Dois substantivos objeto: dativo antes do acusativo. Dois pronomes: acusativo antes do dativo.
 ex|fill|Ich gebe [ihm] das Buch.|er
 ex|fill|Ich gebe es [ihm] morgen.|er
 ex|choose|Wir fahren [heute mit dem Bus] in die Stadt.|mit dem Bus heute,in die Stadt heute mit dem Bus
@@ -54,9 +78,17 @@ ex|listen|Ich erkläre [es] dir gleich.
 @ de-register
 name|en|Register: Sie, du, and written style
 name|id|Ragam: Sie, du, dan gaya tulisan
+name|es|Registro: Sie, du y el estilo escrito
+name|fr|Le registre : Sie, du et l’écrit
+name|de|Register: Sie, du und Schriftsprache
+name|pt|Registro: Sie, du e o estilo escrito
 story|— [Würden] Sie bitte Platz nehmen, Majestät? — fragte der Diener. Der König sagte zu seinem Sohn: „[Setz] dich, Junge.“ Im Brief stand: „[Sehr geehrte] Damen und Herren …“
 rule|en|Sie (capital S) with ihr/Ihr forms for strangers, work and elders; du for family, friends, children and colleagues who offer it. Formal letters: Sehr geehrte…, Mit freundlichen Grüßen. Speech shortens (hab, is, nich); writing does not.
 rule|id|Sie (S besar) dengan bentuk Ihr untuk orang asing, pekerjaan, dan yang lebih tua; du untuk keluarga, teman, anak, dan banyak tempat kerja setelah ditawarkan. Surat resmi: Sehr geehrte…, Mit freundlichen Grüßen. Lisan memendekkan (hab, is, nich); tulisan tidak.
+rule|es|Sie (con mayúscula) y las formas Ihr para desconocidos, trabajo y mayores; du para familia, amigos, niños y colegas que lo ofrecen. Cartas formales: Sehr geehrte…, Mit freundlichen Grüßen. El habla acorta (hab, is, nich); la escritura no.
+rule|fr|Sie (majuscule) et Ihr pour les inconnus, le travail, les aînés ; du pour la famille, les amis, les enfants, les collègues qui le proposent. Lettre officielle : Sehr geehrte…, Mit freundlichen Grüßen. L’oral abrège (hab, nich).
+rule|de|Sie (groß) mit Ihr für Fremde, Arbeit und Ältere; du für Familie, Freunde, Kinder und Kollegen, die es anbieten. Formelle Briefe: Sehr geehrte…, Mit freundlichen Grüßen. Gesprochen kürzt man (hab, is, nich), geschrieben nicht.
+rule|pt|Sie (com maiúscula) e Ihr para desconhecidos, trabalho e mais velhos; du para família, amigos, crianças e colegas que oferecem. Cartas formais: Sehr geehrte…, Mit freundlichen Grüßen. A fala encurta (hab, is, nich); a escrita não.
 ex|fill|Herr Weber, [haben] Sie einen Moment Zeit?|haben
 ex|fill|Anna, [hast] du Hunger?|haben
 ex|choose|Sehr geehrte Frau Klein, ich danke [Ihnen] für Ihre Antwort.|dir,ihnen
@@ -72,9 +104,17 @@ ex|listen|Wie [geht] es Ihnen?
 @ de-es-platzhalter
 name|en|Es as a placeholder
 name|id|Es sebagai pengisi tempat
+name|es|Es como relleno
+name|fr|Es comme sujet d’attente
+name|de|Es als Platzhalter
+name|pt|Es como marcador de lugar
 story|[Es] war einmal ein König. [Es] regnete seit Tagen. [Es] kamen viele Gäste zur Hochzeit, und [es] wurde bis zum Morgen getanzt.
 rule|en|Es fills first place when the real subject comes later (Es kamen viele Gäste: the verb agrees with Gäste) and in an impersonal passive (Es wird getanzt). If anything else comes first, this es goes: Gestern kamen viele Gäste.
 rule|id|Es mengisi tempat pertama bila subjek sebenarnya di belakang (Es kamen viele Gäste: kata kerja ikut Gäste) dan pada pasif tanpa subjek (Es wird getanzt). Bila hal lain di depan, es ini hilang: Gestern kamen viele Gäste.
+rule|es|Es ocupa el primer lugar cuando el sujeto real viene después (Es kamen viele Gäste: el verbo concuerda con Gäste) y en la pasiva impersonal (Es wird getanzt). Si otra cosa va delante, este es desaparece: Gestern kamen viele Gäste.
+rule|fr|Es occupe la première place quand le vrai sujet vient après (Es kamen viele Gäste : le verbe s’accorde avec Gäste) et au passif impersonnel (Es wird getanzt). Autre chose en tête : ce es disparaît.
+rule|de|Es besetzt die erste Stelle, wenn das echte Subjekt später kommt (Es kamen viele Gäste: das Verb richtet sich nach Gäste), und im unpersönlichen Passiv (Es wird getanzt). Steht etwas anderes vorn, fällt es weg.
+rule|pt|Es ocupa o primeiro lugar quando o sujeito real vem depois (Es kamen viele Gäste: o verbo concorda com Gäste) e na passiva impessoal (Es wird getanzt). Se outra coisa vem antes, esse es some: Gestern kamen viele Gäste.
 ex|fill|[Es] gibt hier keinen Bahnhof.|es/das
 ex|fill|Es [kamen] drei Briefe für dich.|kommen
 ex|choose|Heute [wird] im Saal getanzt.|wird es,es wird
@@ -89,9 +129,17 @@ ex|listen|[Es] klingelt an der Tür.
 @ de-konj2-hoeflich
 name|en|Konjunktiv II for tact
 name|id|Konjunktiv II untuk sopan santun
+name|es|Konjunktiv II para el tacto
+name|fr|Le Konjunktiv II pour le tact
+name|de|Konjunktiv II für Takt
+name|pt|Konjunktiv II para o tato
 story|„[Wären] Sie so freundlich, die Tür zu schließen?“ fragte der König. „Ich [hätte] da noch eine Bitte. Es [wäre] schön, wenn Sie morgen [kämen]. Sie [sollten] aber pünktlich sein.“
 rule|en|Konjunktiv II makes requests, advice and criticism softer: Würden Sie…? Wären Sie so nett…? Ich hätte gern… Sie sollten… Es wäre besser, wenn… Careful writing also keeps old forms like käme, ginge, wüsste instead of würde + infinitive.
 rule|id|Konjunktiv II melunakkan permintaan, saran, dan kritik: Würden Sie…? Wären Sie so nett…? Ich hätte gern… Sie sollten… Es wäre besser, wenn… Tulisan cermat juga mempertahankan bentuk lama seperti käme, ginge, wüsste alih-alih würde + infinitif.
+rule|es|El Konjunktiv II suaviza peticiones, consejos y críticas: Würden Sie…? Wären Sie so nett…? Ich hätte gern… Sie sollten… Es wäre besser, wenn… La escritura cuidada conserva formas antiguas como käme, ginge, wüsste en vez de würde + infinitivo.
+rule|fr|Le Konjunktiv II adoucit demandes, conseils et critiques : Würden Sie…? Wären Sie so nett…? Ich hätte gern… Sie sollten… L’écrit soigné garde käme, ginge, wüsste au lieu de würde + infinitif.
+rule|de|Konjunktiv II macht Bitten, Rat und Kritik weicher: Würden Sie…? Wären Sie so nett…? Ich hätte gern… Sie sollten… Es wäre besser, wenn… Gepflegte Texte behalten käme, ginge, wüsste statt würde + Infinitiv.
+rule|pt|O Konjunktiv II suaviza pedidos, conselhos e críticas: Würden Sie…? Wären Sie so nett…? Ich hätte gern… Sie sollten… Es wäre besser, wenn… A escrita cuidada mantém formas antigas como käme, ginge, wüsste em vez de würde + infinitivo.
 ex|fill|[Wären] Sie so nett, mir zu helfen?|sein
 ex|fill|Ich [wüsste] gern, wie spät es ist.|wissen
 ex|choose|Sie [sollten] mehr Wasser trinken.|sollt,solltet

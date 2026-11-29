@@ -3,9 +3,17 @@
 @ de-sein-haben
 name|en|Sein and haben
 name|id|Sein dan haben
+name|es|Sein y haben
+name|fr|Sein et haben
+name|de|Sein und haben
+name|pt|Sein e haben
 story|Ich [bin] Hans, der Holzfäller. Ich [habe] eine Axt und zwei Ziegen. Meine Frau [ist] Bäckerin. Wir [sind] nicht reich, aber wir [haben] ein warmes Haus.
 rule|en|Sein (to be): ich bin, du bist, er ist, wir sind, ihr seid, sie sind. Haben (to have): ich habe, du hast, er hat, wir haben, ihr habt, sie haben. Sie (polite you) takes the sie forms.
 rule|id|Sein (adalah): ich bin, du bist, er ist, wir sind, ihr seid, sie sind. Haben (punya): ich habe, du hast, er hat, wir haben, ihr habt, sie haben. Sie (Anda) memakai bentuk sie.
+rule|es|Sein (ser/estar): ich bin, du bist, er ist, wir sind, ihr seid, sie sind. Haben (tener): ich habe, du hast, er hat, wir haben, ihr habt, sie haben. Sie (usted) usa las formas de sie.
+rule|fr|Sein (être) : ich bin, du bist, er ist, wir sind, ihr seid, sie sind. Haben (avoir) : ich habe, du hast, er hat, wir haben, ihr habt, sie haben. Sie (vous) prend les formes de sie.
+rule|de|Sein: ich bin, du bist, er ist, wir sind, ihr seid, sie sind. Haben: ich habe, du hast, er hat, wir haben, ihr habt, sie haben. Die Höflichkeitsform Sie hat die Formen von sie.
+rule|pt|Sein (ser/estar): ich bin, du bist, er ist, wir sind, ihr seid, sie sind. Haben (ter): ich habe, du hast, er hat, wir haben, ihr habt, sie haben. Sie (o senhor) usa as formas de sie.
 ex|fill|Wir [sind] müde.|sein
 ex|fill|Du [hast] einen Bruder.|haben
 ex|fill|Ihr [seid] aus Wien.|sein
@@ -20,9 +28,17 @@ ex|listen|Die Katze [ist] im Garten.
 @ de-artikel
 name|en|Der, die, das
 name|id|Der, die, das
+name|es|Der, die, das
+name|fr|Der, die, das
+name|de|Der, die, das
+name|pt|Der, die, das
 story|Im Dorf steht [die] Mühle. [Der] Müller mahlt [das] Korn, und [ein] Junge trägt [eine] Kiste. [Die] Kinder spielen am Bach.
 rule|en|German nouns have three genders: der (masculine), die (feminine), das (neuter). Plural is always die. Indefinite: ein, eine, ein. Nouns always start with a capital. Learn every noun with its article.
 rule|id|Kata benda Jerman punya tiga gender: der (maskulin), die (feminin), das (netral). Jamak selalu die. Tak tentu: ein, eine, ein. Kata benda selalu berhuruf besar. Hafalkan setiap kata benda dengan artikelnya.
+rule|es|El alemán tiene tres géneros: der (masculino), die (femenino), das (neutro). El plural es siempre die. Indefinido: ein, eine, ein. Los sustantivos van con mayúscula. Aprende cada uno con su artículo.
+rule|fr|L’allemand a trois genres : der (masculin), die (féminin), das (neutre). Le pluriel est toujours die. Indéfini : ein, eine, ein. Les noms prennent une majuscule. Apprends chacun avec son article.
+rule|de|Deutsche Nomen haben drei Genera: der (maskulin), die (feminin), das (neutrum). Plural immer die. Unbestimmt: ein, eine, ein. Nomen schreibt man groß. Lerne jedes Nomen mit Artikel.
+rule|pt|O alemão tem três gêneros: der (masculino), die (feminino), das (neutro). O plural é sempre die. Indefinido: ein, eine, ein. Substantivos começam com maiúscula. Aprenda cada um com o artigo.
 ex|fill|[Die] Sonne scheint.|der/die/das
 ex|fill|[Das] Kind schläft.|der/die/das
 ex|choose|[Der] Tisch ist alt.|Die,Das
@@ -37,9 +53,17 @@ ex|listen|[Der] Wald ist dunkel.
 @ de-praesens
 name|en|The present tense
 name|id|Kala kini
+name|es|El presente
+name|fr|Le présent
+name|de|Das Präsens
+name|pt|O presente
 story|Am Morgen [arbeitet] Hans im Wald. Seine Frau [backt] Brot, die Kinder [spielen] und abends [essen] wir zusammen.
 rule|en|Drop -en, add -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen. Some swap a vowel for du and er: fahren → du fährst, essen → er isst, lesen → liest.
-rule|id|Buang -en, tambah -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen. Sebagian mengubah vokal untuk du dan er: fahren → du fährst, essen → er isst, lesen → er liest.
+rule|id|Buang -en, tambah -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen. Sebagian mengubah vokal untuk du dan er: fahren → du fährst, essen → er isst.
+rule|es|Quita -en y añade -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen. Algunos cambian la vocal con du y er: fahren → du fährst, essen → er isst.
+rule|fr|Enlève -en, ajoute -e, -st, -t, -en, -t, -en : ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen. Certains changent de voyelle avec du et er : fahren → du fährst, essen → er isst.
+rule|de|-en weg, dann -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen. Manche wechseln bei du und er den Vokal: fahren → du fährst, essen → er isst.
+rule|pt|Tire -en e acrescente -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen. Alguns mudam a vogal com du e er: fahren → du fährst, essen → er isst.
 ex|fill|Wir [wohnen] in Berlin.|wohnen
 ex|fill|Du [kommst] aus Polen.|kommen
 ex|fill|Er [liest] die Zeitung.|lesen
@@ -54,9 +78,17 @@ ex|listen|Ihr [arbeitet] viel.
 @ de-verbzweit
 name|en|The verb comes second
 name|id|Kata kerja di posisi kedua
+name|es|El verbo va en segundo lugar
+name|fr|Le verbe en deuxième position
+name|de|Das Verb steht an zweiter Stelle
+name|pt|O verbo vem em segundo lugar
 story|Heute [geht] Hans zum Markt. Dort [kauft] er Käse. Am Abend [kommt] er nach Hause und [erzählt] alles.
 rule|en|In a statement the conjugated verb is always the second element. If something else comes first (heute, im Winter, dort), the subject moves after the verb: Heute gehe ich. Yes/no questions start with the verb: Gehst du?
 rule|id|Dalam pernyataan, kata kerja berkonjugasi selalu unsur kedua. Bila hal lain di depan (heute, im Winter, dort), subjek pindah ke belakang kata kerja: Heute gehe ich. Pertanyaan ya/tidak dimulai kata kerja: Gehst du?
+rule|es|En una afirmación el verbo conjugado es siempre el segundo elemento. Si delante va otra cosa (heute, im Winter, dort), el sujeto pasa detrás del verbo: Heute gehe ich. Las preguntas de sí/no empiezan por el verbo: Gehst du?
+rule|fr|Dans une affirmation, le verbe conjugué est toujours en deuxième position. Si autre chose ouvre la phrase (heute, im Winter, dort), le sujet passe après : Heute gehe ich. Question fermée : le verbe en tête (Gehst du?).
+rule|de|Im Aussagesatz steht das konjugierte Verb immer an zweiter Stelle. Steht etwas anderes vorn (heute, im Winter, dort), kommt das Subjekt hinter das Verb: Heute gehe ich. Ja/Nein-Fragen beginnen mit dem Verb: Gehst du?
+rule|pt|Na afirmação, o verbo conjugado é sempre o segundo elemento. Se outra coisa vem antes (heute, im Winter, dort), o sujeito passa para depois do verbo: Heute gehe ich. Perguntas de sim/não começam pelo verbo: Gehst du?
 ex|fill|Morgen [fahre] ich nach Hamburg.|fahren
 ex|fill|Am Sonntag [schlafen] wir lange.|schlafen
 ex|choose|Heute [bin ich] müde.|ich bin,ich müde bin
@@ -71,9 +103,17 @@ ex|listen|Hier [wohnt] meine Oma.
 @ de-akkusativ
 name|en|Accusative: den, einen
 name|id|Akusatif: den, einen
+name|es|Acusativo: den, einen
+name|fr|L’accusatif : den, einen
+name|de|Akkusativ: den, einen
+name|pt|Acusativo: den, einen
 story|Hans sieht [den] Wolf. Er nimmt [einen] Stock und ruft [den] Hund. Der Wolf frisst [kein] Schaf, er läuft weg.
 rule|en|The direct object takes the accusative. Only the masculine changes: der → den, ein → einen, kein → keinen. Feminine, neuter and plural stay the same. Verbs like haben, sehen, kaufen, brauchen, es gibt take the accusative.
 rule|id|Objek langsung memakai akusatif. Hanya maskulin yang berubah: der → den, ein → einen, kein → keinen. Feminin, netral, dan jamak tetap. Kata kerja seperti haben, sehen, kaufen, brauchen, es gibt memakai akusatif.
+rule|es|El complemento directo va en acusativo. Solo cambia el masculino: der → den, ein → einen, kein → keinen. Femenino, neutro y plural no cambian. Verbos como haben, sehen, kaufen, brauchen, es gibt piden acusativo.
+rule|fr|Le complément d’objet direct est à l’accusatif. Seul le masculin change : der → den, ein → einen, kein → keinen. Féminin, neutre et pluriel restent pareils. Haben, sehen, kaufen, brauchen, es gibt le demandent.
+rule|de|Das direkte Objekt steht im Akkusativ. Nur das Maskulinum ändert sich: der → den, ein → einen, kein → keinen. Feminin, Neutrum und Plural bleiben gleich. Haben, sehen, kaufen, brauchen, es gibt verlangen ihn.
+rule|pt|O objeto direto vai no acusativo. Só o masculino muda: der → den, ein → einen, kein → keinen. Feminino, neutro e plural ficam iguais. Verbos como haben, sehen, kaufen, brauchen, es gibt pedem acusativo.
 ex|fill|Ich kaufe [einen] Apfel.|ein
 ex|fill|Siehst du [den] Mann?|der
 ex|fill|Wir haben [eine] Katze.|ein
@@ -88,9 +128,17 @@ ex|listen|Ich suche [den] Schlüssel.
 @ de-nicht-kein
 name|en|Nicht or kein
 name|id|Nicht atau kein
+name|es|Nicht o kein
+name|fr|Nicht ou kein
+name|de|Nicht oder kein
+name|pt|Nicht ou kein
 story|Hans hat [kein] Pferd und [keine] Kuh. Er ist [nicht] traurig. Er braucht [kein] Geld, er arbeitet [nicht] für den Grafen.
 rule|en|Kein replaces ein or no article before a noun: Ich habe kein Auto, keine Zeit, keine Kinder. Nicht negates everything else (verbs, adjectives, names, the): Ich komme nicht. Das ist nicht mein Hund.
 rule|id|Kein menggantikan ein atau tanpa artikel sebelum kata benda: Ich habe kein Auto, keine Zeit, keine Kinder. Nicht mengingkar yang lain (kata kerja, kata sifat, nama, artikel tertentu): Ich komme nicht. Das ist nicht mein Hund.
+rule|es|Kein sustituye a ein o a la falta de artículo ante un sustantivo: Ich habe kein Auto, keine Zeit, keine Kinder. Nicht niega todo lo demás (verbos, adjetivos, nombres, der/die/das): Ich komme nicht. Das ist nicht mein Hund.
+rule|fr|Kein remplace ein ou l’absence d’article devant un nom : Ich habe kein Auto, keine Zeit, keine Kinder. Nicht nie tout le reste (verbes, adjectifs, noms propres, der/die/das) : Ich komme nicht. Das ist nicht mein Hund.
+rule|de|Kein ersetzt ein oder den fehlenden Artikel vor einem Nomen: Ich habe kein Auto, keine Zeit, keine Kinder. Nicht verneint alles andere (Verben, Adjektive, Namen, der/die/das): Ich komme nicht. Das ist nicht mein Hund.
+rule|pt|Kein substitui ein ou a falta de artigo antes do substantivo: Ich habe kein Auto, keine Zeit, keine Kinder. Nicht nega todo o resto (verbos, adjetivos, nomes, der/die/das): Ich komme nicht. Das ist nicht mein Hund.
 ex|fill|Ich habe [keine] Zeit.|kein
 ex|fill|Das Wetter ist [nicht] gut.|nicht/kein
 ex|choose|Er trinkt [keinen] Alkohol.|nicht,kein
@@ -105,9 +153,17 @@ ex|listen|Das ist [kein] Problem.
 @ de-w-fragen
 name|en|Questions: wer, was, wo
 name|id|Pertanyaan: wer, was, wo
+name|es|Preguntas: wer, was, wo
+name|fr|Les questions : wer, was, wo
+name|de|W-Fragen: wer, was, wo
+name|pt|Perguntas: wer, was, wo
 story|— [Wer] klopft da? — Ein Wanderer. — [Woher] kommst du? — Aus dem Norden. — Und [wohin] gehst du? — Zur Burg. — [Warum]? — Das sage ich nicht.
 rule|en|Question word first, verb second, then the subject: Wo wohnst du? Wer (who), was (what), wo (where), woher (from where), wohin (where to), wann (when), wie (how), warum (why), wie viel (how much).
 rule|id|Kata tanya di depan, kata kerja kedua, lalu subjek: Wo wohnst du? Wer (siapa), was (apa), wo (di mana), woher (dari mana), wohin (ke mana), wann (kapan), wie (bagaimana), warum (mengapa), wie viel (berapa).
+rule|es|Palabra interrogativa primero, verbo segundo, luego el sujeto: Wo wohnst du? Wer (quién), was (qué), wo (dónde), woher (de dónde), wohin (adónde), wann (cuándo), wie (cómo), warum (por qué), wie viel (cuánto).
+rule|fr|Mot interrogatif d’abord, verbe ensuite, puis le sujet : Wo wohnst du? Wer (qui), was (quoi), wo (où), woher (d’où), wohin (vers où), wann (quand), wie (comment), warum (pourquoi), wie viel (combien).
+rule|de|Fragewort zuerst, Verb an zweiter Stelle, dann das Subjekt: Wo wohnst du? Wer, was, wo, woher (Herkunft), wohin (Richtung), wann, wie, warum, wie viel.
+rule|pt|Palavra interrogativa primeiro, verbo em segundo, depois o sujeito: Wo wohnst du? Wer (quem), was (o quê), wo (onde), woher (de onde), wohin (para onde), wann (quando), wie (como), warum (por quê), wie viel (quanto).
 ex|fill|[Wo] wohnst du?|wo/wer
 ex|fill|[Wie] heißt du?|wie/was
 ex|choose|[Woher] kommen Sie?|Wohin,Wo

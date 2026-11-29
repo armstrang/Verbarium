@@ -3,9 +3,17 @@
 @ de-perfekt
 name|en|Perfekt: ich habe gemacht
 name|id|Perfekt: ich habe gemacht
+name|es|Perfekt: ich habe gemacht
+name|fr|Le Perfekt : ich habe gemacht
+name|de|Perfekt: ich habe gemacht
+name|pt|Perfekt: ich habe gemacht
 story|Gestern [hat] der Knappe das Schwert [geputzt]. Dann [ist] er in die Stadt [gegangen] und [hat] ein Brot [gekauft]. Wir [haben] lange [gelacht].
 rule|en|Spoken past: haben or sein in second place + participle at the end. Regular: ge- + stem + -t (gemacht). Irregular: ge- + -en (gegangen, gesehen). Sein for movement and change: gehen, fahren, kommen, bleiben, werden.
 rule|id|Lampau lisan: haben atau sein di posisi kedua + participle di akhir. Beraturan: ge- + akar + -t (gemacht). Tak beraturan: ge- + -en (gegangen, gesehen). Sein untuk gerak dan perubahan: gehen, fahren, kommen, bleiben, werden.
+rule|es|Pasado hablado: haben o sein en segundo lugar + participio al final. Regular: ge- + raíz + -t (gemacht). Irregular: ge- + -en (gegangen, gesehen). Sein para movimiento y cambio: gehen, fahren, kommen, bleiben, werden.
+rule|fr|Passé de l’oral : haben ou sein en deuxième position + participe à la fin. Régulier : ge- + radical + -t (gemacht). Irrégulier : ge- + -en (gegangen, gesehen). Sein pour mouvement et changement : gehen, fahren, kommen, werden.
+rule|de|Gesprochene Vergangenheit: haben oder sein an zweiter Stelle + Partizip am Ende. Regelmäßig: ge- + Stamm + -t (gemacht). Unregelmäßig: ge- + -en (gegangen, gesehen). Sein bei Bewegung und Veränderung: gehen, fahren, kommen, bleiben, werden.
+rule|pt|Passado falado: haben ou sein em segundo lugar + particípio no fim. Regular: ge- + raiz + -t (gemacht). Irregular: ge- + -en (gegangen, gesehen). Sein para movimento e mudança: gehen, fahren, kommen, bleiben, werden.
 ex|fill|Ich habe einen Film [gesehen].|sehen
 ex|fill|Wir [sind] nach Rom gefahren.|sein/haben
 ex|fill|Hast du Pizza [gegessen]?|essen
@@ -21,9 +29,17 @@ ex|listen|Wir haben gut [geschlafen].
 @ de-modalverben
 name|en|Modal verbs: können, müssen, wollen
 name|id|Kata kerja modal: können, müssen, wollen
+name|es|Verbos modales: können, müssen, wollen
+name|fr|Les verbes de modalité : können, müssen, wollen
+name|de|Modalverben: können, müssen, wollen
+name|pt|Verbos modais: können, müssen, wollen
 story|Der Knappe [will] Ritter werden. Er [muss] jeden Tag üben. Er [kann] schon reiten, aber er [darf] noch kein Schwert tragen.
 rule|en|Können (can), müssen (must), wollen (want), dürfen (may), sollen (should), möchten (would like). The modal is second, the infinitive goes to the end: Ich kann schwimmen. Ich, er have no ending: ich kann, er muss.
 rule|id|Können (bisa), müssen (harus), wollen (mau), dürfen (boleh), sollen (sebaiknya), möchten (ingin). Modal di posisi kedua, infinitif ke akhir: Ich kann schwimmen. Ich dan er tanpa akhiran: ich kann, er muss.
+rule|es|Können (poder), müssen (deber), wollen (querer), dürfen (tener permiso), sollen (deber, consejo), möchten (querría). El modal va segundo y el infinitivo al final: Ich kann schwimmen. Ich y er sin terminación: ich kann, er muss.
+rule|fr|Können (pouvoir), müssen (devoir), wollen (vouloir), dürfen (avoir le droit), sollen (être censé), möchten (aimerais). Le modal en deuxième, l’infinitif à la fin : Ich kann schwimmen. Ich et er sans terminaison : ich kann, er muss.
+rule|de|Können, müssen, wollen, dürfen, sollen, möchten. Das Modalverb steht an zweiter Stelle, der Infinitiv am Ende: Ich kann schwimmen. Ich und er haben keine Endung: ich kann, er muss.
+rule|pt|Können (poder), müssen (dever), wollen (querer), dürfen (ter permissão), sollen (dever, conselho), möchten (gostaria). O modal vem em segundo, o infinitivo no fim: Ich kann schwimmen. Ich e er sem terminação: ich kann, er muss.
 ex|fill|Ich [kann] gut kochen.|können
 ex|fill|Du [musst] jetzt schlafen.|müssen
 ex|fill|Wir [möchten] einen Kaffee.|möchten
@@ -39,9 +55,17 @@ ex|listen|Ihr [sollt] leise sein.
 @ de-trennbar
 name|en|Separable verbs: aufstehen
 name|id|Kata kerja terpisah: aufstehen
+name|es|Verbos separables: aufstehen
+name|fr|Les verbes séparables : aufstehen
+name|de|Trennbare Verben: aufstehen
+name|pt|Verbos separáveis: aufstehen
 story|Der Knappe [steht] um fünf Uhr [auf]. Er [zieht] die Stiefel [an], [macht] das Tor [auf] und [kommt] erst am Abend [zurück].
 rule|en|Prefixes like auf-, an-, aus-, ein-, mit-, zu-, zurück- split off and go to the end: aufstehen → Ich stehe um sieben auf. With a modal they stay together: Ich muss aufstehen. Perfekt: aufgestanden.
 rule|id|Awalan seperti auf-, an-, aus-, ein-, mit-, zu-, zurück- terpisah dan ke akhir: aufstehen → Ich stehe um sieben auf. Dengan modal tetap bersatu: Ich muss aufstehen. Perfekt: aufgestanden.
+rule|es|Prefijos como auf-, an-, aus-, ein-, mit-, zu-, zurück- se separan y van al final: aufstehen → Ich stehe um sieben auf. Con un modal quedan juntos: Ich muss aufstehen. Perfekt: aufgestanden.
+rule|fr|Les préfixes auf-, an-, aus-, ein-, mit-, zu-, zurück- se détachent et vont à la fin : aufstehen → Ich stehe um sieben auf. Avec un modal, ils restent collés : Ich muss aufstehen. Perfekt : aufgestanden.
+rule|de|Vorsilben wie auf-, an-, aus-, ein-, mit-, zu-, zurück- trennen sich ab und gehen ans Ende: aufstehen → Ich stehe um sieben auf. Mit Modalverb bleiben sie zusammen: Ich muss aufstehen. Perfekt: aufgestanden.
+rule|pt|Prefixos como auf-, an-, aus-, ein-, mit-, zu-, zurück- se separam e vão para o fim: aufstehen → Ich stehe um sieben auf. Com modal ficam juntos: Ich muss aufstehen. Perfekt: aufgestanden.
 ex|fill|Wann [rufst] du mich an?|anrufen
 ex|fill|Der Zug kommt um acht [an].|ankommen
 ex|choose|Ich [kaufe] im Supermarkt ein.|einkaufe,kaufen
@@ -56,9 +80,17 @@ ex|listen|Mach bitte das Licht [aus].
 @ de-dativ
 name|en|Dative: dem, der, den…n
 name|id|Datif: dem, der, den…n
+name|es|Dativo: dem, der, den…n
+name|fr|Le datif : dem, der, den…n
+name|de|Dativ: dem, der, den…n
+name|pt|Dativo: dem, der, den…n
 story|Der Knappe gibt [dem] Ritter das Schwert. Er hilft [der] Köchin und bringt [den] Kindern Äpfel. Mit [einem] Lächeln dankt er [ihnen].
 rule|en|The receiver (to whom) takes the dative: der → dem, die → der, das → dem, plural die → den + -n. Ein → einem/einer. Always with: helfen, danken, gehören, gefallen. Pronouns: mir, dir, ihm, ihr, uns, euch, ihnen.
 rule|id|Penerima (kepada siapa) memakai datif: der → dem, die → der, das → dem, jamak die → den + -n. Ein → einem/einer. Sebagian kata kerja selalu datif: helfen, danken, gehören, gefallen. Pronomina: mir, dir, ihm, ihr, uns, euch, ihnen.
+rule|es|Quien recibe (a quién) va en dativo: der → dem, die → der, das → dem, plural die → den + -n. Ein → einem/einer. Siempre con: helfen, danken, gehören, gefallen. Pronombres: mir, dir, ihm, ihr, uns, euch, ihnen.
+rule|fr|Le destinataire est au datif : der → dem, die → der, das → dem, pluriel die → den + -n. Ein → einem/einer. Toujours avec helfen, danken, gehören, gefallen. Pronoms : mir, dir, ihm, ihr, uns, euch, ihnen.
+rule|de|Der Empfänger (wem?) steht im Dativ: der → dem, die → der, das → dem, Plural die → den + -n. Ein → einem/einer. Immer mit helfen, danken, gehören, gefallen. Pronomen: mir, dir, ihm, ihr, uns, euch, ihnen.
+rule|pt|Quem recebe (a quem) vai no dativo: der → dem, die → der, das → dem, plural die → den + -n. Ein → einem/einer. Sempre com: helfen, danken, gehören, gefallen. Pronomes: mir, dir, ihm, ihr, uns, euch, ihnen.
 ex|fill|Ich schenke [der] Mutter Blumen.|die
 ex|fill|Bitte antworte [mir] schnell.|ich
 ex|fill|Das Buch gehört [dem] Lehrer.|der
@@ -73,9 +105,17 @@ ex|listen|Ich gebe [ihm] das Geld.
 @ de-praepositionen
 name|en|Prepositions with dative or accusative
 name|id|Preposisi dengan datif atau akusatif
+name|es|Preposiciones con dativo o acusativo
+name|fr|Prépositions + datif ou accusatif
+name|de|Präpositionen mit Dativ oder Akkusativ
+name|pt|Preposições com dativo ou acusativo
 story|Der Knappe reitet [mit dem] Ritter [durch den] Wald, [zu der] Burg. [Seit einem] Jahr dient er ihm, [für den] König.
 rule|en|Always dative: aus, bei, mit, nach, seit, von, zu (zum = zu dem, zur = zu der, vom, beim). Always accusative: durch, für, gegen, ohne, um. Learn the preposition and the case together.
 rule|id|Selalu datif: aus, bei, mit, nach, seit, von, zu (zum = zu dem, zur = zu der, vom, beim). Selalu akusatif: durch, für, gegen, ohne, um. Hafalkan preposisi bersama kasusnya.
+rule|es|Siempre dativo: aus, bei, mit, nach, seit, von, zu (zum = zu dem, zur = zu der, vom, beim). Siempre acusativo: durch, für, gegen, ohne, um. Aprende la preposición junto con su caso.
+rule|fr|Toujours datif : aus, bei, mit, nach, seit, von, zu (zum = zu dem, zur = zu der, vom, beim). Toujours accusatif : durch, für, gegen, ohne, um. Apprends la préposition avec son cas.
+rule|de|Immer Dativ: aus, bei, mit, nach, seit, von, zu (zum = zu dem, zur = zu der, vom, beim). Immer Akkusativ: durch, für, gegen, ohne, um. Präposition und Kasus zusammen lernen.
+rule|pt|Sempre dativo: aus, bei, mit, nach, seit, von, zu (zum = zu dem, zur = zu der, vom, beim). Sempre acusativo: durch, für, gegen, ohne, um. Aprenda a preposição junto com o caso.
 ex|fill|Ich fahre mit [dem] Bus.|der
 ex|fill|Das Geschenk ist für [den] Vater.|der
 ex|fill|Wir gehen [zur] Schule.|zu + die
@@ -90,9 +130,17 @@ ex|listen|Ich gehe [zum] Arzt.
 @ de-possessiv
 name|en|Possessives: mein, dein, sein, ihr
 name|id|Kata milik: mein, dein, sein, ihr
+name|es|Posesivos: mein, dein, sein, ihr
+name|fr|Les possessifs : mein, dein, sein, ihr
+name|de|Possessivartikel: mein, dein, sein, ihr
+name|pt|Possessivos: mein, dein, sein, ihr
 story|Das ist [mein] Pferd, und das ist [meine] Lanze. [Sein] Helm glänzt, [ihre] Fahne weht, und [unser] Dorf liegt dort unten.
 rule|en|Mein, dein, sein (his/its), ihr (her/their), unser, euer, Ihr (your, polite). They take the endings of ein: mein Hund, meine Katze, meinen Hund (accusative), meinem Hund (dative). Euer drops an e: eure.
 rule|id|Mein, dein, sein (miliknya, laki-laki/netral), ihr (miliknya, perempuan/mereka), unser, euer, Ihr (milik Anda). Akhirannya seperti ein: mein Hund, meine Katze, meinen Hund (akusatif), meinem Hund (datif). Euer kehilangan e: eure.
+rule|es|Mein, dein, sein (de él), ihr (de ella/ellos), unser, euer, Ihr (de usted). Llevan las terminaciones de ein: mein Hund, meine Katze, meinen Hund (acusativo), meinem Hund (dativo). Euer pierde una e: eure.
+rule|fr|Mein, dein, sein (à lui), ihr (à elle, à eux), unser, euer, Ihr (à vous). Ils prennent les terminaisons de ein : mein Hund, meine Katze, meinen Hund (accusatif), meinem Hund (datif). Euer perd un e : eure.
+rule|de|Mein, dein, sein, ihr, unser, euer, Ihr (höflich). Sie haben die Endungen von ein: mein Hund, meine Katze, meinen Hund (Akkusativ), meinem Hund (Dativ). Euer verliert ein e: eure.
+rule|pt|Mein, dein, sein (dele), ihr (dela/deles), unser, euer, Ihr (do senhor). Têm as terminações de ein: mein Hund, meine Katze, meinen Hund (acusativo), meinem Hund (dativo). Euer perde um e: eure.
 ex|fill|Das ist [meine] Schwester.|mein
 ex|fill|Anna sucht [ihren] Schlüssel.|ihr
 ex|choose|Peter liebt [seine] Frau.|ihre,seinen

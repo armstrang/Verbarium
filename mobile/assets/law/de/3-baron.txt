@@ -3,9 +3,17 @@
 @ de-konjunktiv2
 name|en|Konjunktiv II: würde, hätte, wäre
 name|id|Konjunktiv II: würde, hätte, wäre
+name|es|Konjunktiv II: würde, hätte, wäre
+name|fr|Le Konjunktiv II : würde, hätte, wäre
+name|de|Konjunktiv II: würde, hätte, wäre
+name|pt|Konjunktiv II: würde, hätte, wäre
 story|[Wenn] der Baron mehr Gold [hätte], [würde] er eine Brücke [bauen]. [Wäre] ich an seiner Stelle, [würde] ich zuerst die Straßen reparieren. [Könnten] Sie mir helfen?
 rule|en|For wishes, unreal conditions and polite requests: würde + infinitive (ich würde reisen). Sein, haben and modals have their own forms: wäre, hätte, könnte, müsste, dürfte, sollte. Wenn ich Zeit hätte, würde ich kommen.
 rule|id|Untuk keinginan, kondisi tak nyata, dan permintaan sopan: würde + infinitif (ich würde reisen). Sein, haben, dan modal punya bentuk sendiri: wäre, hätte, könnte, müsste, dürfte, sollte. Wenn ich Zeit hätte, würde ich kommen.
+rule|es|Para deseos, condiciones irreales y peticiones corteses: würde + infinitivo (ich würde reisen). Sein, haben y los modales tienen forma propia: wäre, hätte, könnte, müsste, dürfte, sollte. Wenn ich Zeit hätte, würde ich kommen.
+rule|fr|Pour un souhait, une condition irréelle, une demande polie : würde + infinitif (ich würde reisen). Sein, haben et les modaux ont leur forme : wäre, hätte, könnte, müsste, dürfte, sollte. Wenn ich Zeit hätte, würde ich kommen.
+rule|de|Für Wünsche, irreale Bedingungen und höfliche Bitten: würde + Infinitiv (ich würde reisen). Sein, haben und Modalverben haben eigene Formen: wäre, hätte, könnte, müsste, dürfte, sollte. Wenn ich Zeit hätte, würde ich kommen.
+rule|pt|Para desejos, condições irreais e pedidos educados: würde + infinitivo (ich würde reisen). Sein, haben e os modais têm forma própria: wäre, hätte, könnte, müsste, dürfte, sollte. Wenn ich Zeit hätte, würde ich kommen.
 ex|fill|Wenn ich reich [wäre], würde ich reisen.|sein
 ex|fill|[Könnten] Sie das Fenster öffnen?|können
 ex|fill|Ich [hätte] gern ein Glas Wasser.|haben
@@ -22,9 +30,17 @@ ex|listen|Das [wäre] schön.
 @ de-passiv
 name|en|Passive: wird gebaut, wurde gebaut
 name|id|Pasif: wird gebaut, wurde gebaut
+name|es|Pasiva: wird gebaut, wurde gebaut
+name|fr|Le passif : wird gebaut, wurde gebaut
+name|de|Passiv: wird gebaut, wurde gebaut
+name|pt|Passiva: wird gebaut, wurde gebaut
 story|Die Burg [wurde] im Jahr 1200 [gebaut]. Heute [wird] sie von vielen Touristen [besucht], und jedes Jahr [wird] ein Fest [gefeiert].
 rule|en|Werden in second place + participle at the end. Present: Das Haus wird gebaut. Past: Das Haus wurde gebaut. Perfect: ist gebaut worden. The doer comes with von (+ dative). Focus on the action, not the person.
 rule|id|Werden di posisi kedua + participle di akhir. Kini: Das Haus wird gebaut. Lampau: Das Haus wurde gebaut. Perfekt: ist gebaut worden. Pelaku memakai von (+ datif). Fokus pada tindakan, bukan orangnya.
+rule|es|Werden en segundo lugar + participio al final. Presente: Das Haus wird gebaut. Pasado: Das Haus wurde gebaut. Perfekt: ist gebaut worden. Quien lo hace va con von (+ dativo). Importa la acción, no la persona.
+rule|fr|Werden en deuxième position + participe à la fin. Présent : Das Haus wird gebaut. Passé : Das Haus wurde gebaut. Perfekt : ist gebaut worden. L’agent avec von (+ datif). L’action compte plus que l’auteur.
+rule|de|Werden an zweiter Stelle + Partizip am Ende. Präsens: Das Haus wird gebaut. Präteritum: Das Haus wurde gebaut. Perfekt: ist gebaut worden. Der Täter mit von (+ Dativ). Im Blick steht die Handlung, nicht die Person.
+rule|pt|Werden em segundo lugar + particípio no fim. Presente: Das Haus wird gebaut. Passado: Das Haus wurde gebaut. Perfekt: ist gebaut worden. Quem faz vem com von (+ dativo). O foco é a ação, não a pessoa.
 ex|fill|Hier [wird] Deutsch gesprochen.|werden
 ex|fill|Das Auto wurde gestern [repariert].|reparieren
 ex|choose|Die Briefe [werden] morgen geschickt.|wird,würden
@@ -40,9 +56,17 @@ ex|listen|Der Dieb [wurde] gefangen.
 @ de-relativsatz
 name|en|Relative clauses: der, die, das
 name|id|Anak kalimat relatif: der, die, das
+name|es|Oraciones de relativo: der, die, das
+name|fr|Les relatives : der, die, das
+name|de|Relativsätze: der, die, das
+name|pt|Orações relativas: der, die, das
 story|Das ist der Baron, [der] die Brücke gebaut hat. Die Frau, [die] neben ihm steht, ist seine Schwester. Das Pferd, [dem] er Hafer gibt, heißt Blitz.
 rule|en|The relative pronoun takes the noun’s gender but the case of its own role: der Mann, den ich sehe; der Mann, dem ich helfe. Dative plural: denen; genitive: dessen, deren. The verb goes to the end.
 rule|id|Pronomina relatif seperti der/die/das, mengikuti gender kata benda tetapi kasus menurut perannya dalam anak kalimat: der Mann, den ich sehe; der Mann, dem ich helfe. Datif jamak: denen; genitif: dessen, deren. Kata kerja ke akhir.
+rule|es|El pronombre relativo toma el género del sustantivo y el caso de su función: der Mann, den ich sehe; der Mann, dem ich helfe. Dativo plural: denen; genitivo: dessen, deren. El verbo va al final.
+rule|fr|Le relatif prend le genre du nom, le cas de sa fonction : der Mann, den ich sehe ; der Mann, dem ich helfe. Datif pluriel : denen ; génitif : dessen, deren. Le verbe à la fin.
+rule|de|Das Relativpronomen hat das Genus des Nomens, aber den Kasus seiner eigenen Rolle: der Mann, den ich sehe; der Mann, dem ich helfe. Dativ Plural: denen; Genitiv: dessen, deren. Verb ans Ende.
+rule|pt|O pronome relativo pega o gênero do substantivo e o caso da própria função: der Mann, den ich sehe; der Mann, dem ich helfe. Dativo plural: denen; genitivo: dessen, deren. O verbo vai para o fim.
 ex|fill|Der Mann, [der] dort steht, ist mein Onkel.|der/den
 ex|fill|Die Stadt, in [der] ich wohne, ist klein.|die/der
 ex|fill|Das ist der Freund, [dem] ich das Buch gebe.|der/dem
@@ -58,9 +82,17 @@ ex|listen|Das Buch, [das] du liest, ist alt.
 @ de-genitiv
 name|en|Genitive: des Mannes, wegen
 name|id|Genitif: des Mannes, wegen
+name|es|Genitivo: des Mannes, wegen
+name|fr|Le génitif : des Mannes, wegen
+name|de|Genitiv: des Mannes, wegen
+name|pt|Genitivo: des Mannes, wegen
 story|Das Schloss [des Barons] steht am Ende [des] Tals. [Wegen des] Sturms blieb die Tür [der] Kapelle geschlossen, und [während des] Winters schlief das Dorf.
 rule|en|Genitive (whose): der → des (+ -s/-es), die → der, das → des (+ -s), plural der. Names add -s: Annas Buch. Wegen, während, trotz, statt take it in writing; speech often uses von + dative.
 rule|id|Genitif (milik siapa): der → des (+ -s/-es), die → der, das → des (+ -s), jamak der. Nama + -s: Annas Buch. Wegen, während, trotz, statt memakainya dalam tulisan; lisan sering von + datif.
+rule|es|Genitivo (de quién): der → des (+ -s/-es), die → der, das → des (+ -s), plural der. Los nombres añaden -s: Annas Buch. Wegen, während, trotz, statt lo piden por escrito; al hablar se usa von + dativo.
+rule|fr|Génitif (à qui) : der → des (+ -s/-es), die → der, das → des (+ -s), pluriel der. Noms propres + -s : Annas Buch. Wegen, während, trotz, statt le veulent à l’écrit ; à l’oral, von + datif.
+rule|de|Genitiv (wessen?): der → des (+ -s/-es), die → der, das → des (+ -s), Plural der. Namen mit -s: Annas Buch. Wegen, während, trotz, statt verlangen ihn schriftlich; mündlich oft von + Dativ.
+rule|pt|Genitivo (de quem): der → des (+ -s/-es), die → der, das → des (+ -s), plural der. Nomes ganham -s: Annas Buch. Wegen, während, trotz, statt pedem genitivo na escrita; na fala, von + dativo.
 ex|fill|Das ist das Auto [des] Lehrers.|der
 ex|fill|Die Farbe [der] Blume ist rot.|die
 ex|fill|[Wegen] des Regens bleiben wir hier.|wegen/trotz
@@ -75,9 +107,17 @@ ex|listen|Das Dach [des] Hauses ist neu.
 @ de-zu-infinitiv
 name|en|Zu + infinitive, um… zu
 name|id|Zu + infinitif, um… zu
+name|es|Zu + infinitivo, um… zu
+name|fr|Zu + infinitif, um… zu
+name|de|Zu + Infinitiv, um… zu
+name|pt|Zu + infinitivo, um… zu
 story|Der Baron hat keine Zeit, Briefe [zu] lesen. Er versucht, das Dorf [zu] schützen. Er reitet jeden Tag aus, [um] die Felder [zu] sehen.
 rule|en|After many verbs and phrases (versuchen, vergessen, anfangen, Lust haben, es ist schwer) use zu + infinitive at the end: Ich versuche zu schlafen. Separable verbs put zu inside: anzurufen. Purpose: um… zu (in order to). Modals never take zu.
 rule|id|Setelah banyak kata kerja dan frasa (versuchen, vergessen, anfangen, Lust haben, es ist schwer) pakai zu + infinitif di akhir: Ich versuche zu schlafen. Kata kerja terpisah menaruh zu di tengah: anzurufen. Tujuan: um… zu. Modal tak pernah memakai zu.
+rule|es|Tras muchos verbos y giros (versuchen, vergessen, anfangen, Lust haben, es ist schwer), zu + infinitivo al final: Ich versuche zu schlafen. En los separables zu va dentro: anzurufen. Finalidad: um… zu. Los modales nunca llevan zu.
+rule|fr|Après beaucoup de verbes et tournures (versuchen, vergessen, anfangen, Lust haben, es ist schwer) : zu + infinitif à la fin. Verbes séparables : zu au milieu (anzurufen). But : um… zu. Jamais zu après un modal.
+rule|de|Nach vielen Verben und Ausdrücken (versuchen, vergessen, anfangen, Lust haben, es ist schwer) steht zu + Infinitiv am Ende: Ich versuche zu schlafen. Trennbare Verben: anzurufen. Zweck: um… zu. Modalverben nie mit zu.
+rule|pt|Depois de muitos verbos e expressões (versuchen, vergessen, anfangen, Lust haben, es ist schwer), zu + infinitivo no fim: Ich versuche zu schlafen. Nos separáveis, zu no meio: anzurufen. Finalidade: um… zu. Modais nunca levam zu.
 ex|fill|Ich habe vergessen, dich [anzurufen].|anrufen
 ex|fill|Es ist schwer, Chinesisch [zu] lernen.|zu/um
 ex|choose|Er spart Geld, [um] ein Auto zu kaufen.|für,damit zu
@@ -92,9 +132,17 @@ ex|listen|Er hört auf [zu] rauchen.
 @ de-futur
 name|en|Future: ich werde gehen
 name|id|Masa depan: ich werde gehen
+name|es|Futuro: ich werde gehen
+name|fr|Le futur : ich werde gehen
+name|de|Futur: ich werde gehen
+name|pt|Futuro: ich werde gehen
 story|Morgen [wird] der Baron nach Wien [reiten]. Er [wird] dort den Kaiser [treffen]. Er [wird] wohl müde [sein], wenn er ankommt.
 rule|en|Werden in second place + infinitive at the end: Ich werde morgen arbeiten. Often the present with a time word is enough: Morgen arbeite ich. With wohl or sicher, the future also guesses: Er wird wohl krank sein.
 rule|id|Werden di posisi kedua + infinitif di akhir: Ich werde morgen arbeiten. Sering cukup kala kini dengan kata waktu: Morgen arbeite ich. Dengan wohl atau sicher, futur juga menduga: Er wird wohl krank sein.
+rule|es|Werden en segundo lugar + infinitivo al final: Ich werde morgen arbeiten. A menudo basta el presente con una expresión de tiempo: Morgen arbeite ich. Con wohl o sicher, el futuro también supone: Er wird wohl krank sein.
+rule|fr|Werden en deuxième position + infinitif à la fin : Ich werde morgen arbeiten. Souvent, le présent avec un mot de temps suffit : Morgen arbeite ich. Avec wohl ou sicher, le futur suppose : Er wird wohl krank sein.
+rule|de|Werden an zweiter Stelle + Infinitiv am Ende: Ich werde morgen arbeiten. Oft reicht das Präsens mit Zeitangabe: Morgen arbeite ich. Mit wohl oder sicher drückt das Futur eine Vermutung aus: Er wird wohl krank sein.
+rule|pt|Werden em segundo lugar + infinitivo no fim: Ich werde morgen arbeiten. Muitas vezes basta o presente com uma expressão de tempo: Morgen arbeite ich. Com wohl ou sicher, o futuro também supõe: Er wird wohl krank sein.
 ex|fill|Nächstes Jahr [werde] ich in Wien wohnen.|werden
 ex|fill|Es wird morgen [regnen].|regnen
 ex|choose|Ihr [werdet] das schaffen.|wird,würdet

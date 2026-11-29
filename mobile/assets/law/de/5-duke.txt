@@ -3,9 +3,17 @@
 @ de-nominalstil
 name|en|Nominal style: die Lösung des Problems
 name|id|Gaya nominal: die Lösung des Problems
+name|es|Estilo nominal: die Lösung des Problems
+name|fr|Le style nominal : die Lösung des Problems
+name|de|Nominalstil: die Lösung des Problems
+name|pt|Estilo nominal: die Lösung des Problems
 story|[Nach der Ankunft] des Herzogs begann [die Beratung]. [Wegen der Erhöhung] der Steuern kam es [zur Verärgerung] des Volkes.
 rule|en|Formal writing turns verbs into nouns: lösen → die Lösung, ankommen → die Ankunft. The object becomes a genitive: das Problem lösen → die Lösung des Problems. Clauses become prepositions: als er ankam → nach seiner Ankunft.
 rule|id|Tulisan resmi mengubah kata kerja menjadi kata benda: lösen → die Lösung, ankommen → die Ankunft. Objek menjadi genitif: das Problem lösen → die Lösung des Problems. Anak kalimat menjadi preposisi: als er ankam → nach seiner Ankunft.
+rule|es|La escritura formal convierte verbos en sustantivos: lösen → die Lösung, ankommen → die Ankunft. El objeto pasa a genitivo: das Problem lösen → die Lösung des Problems. Las oraciones se vuelven preposiciones: als er ankam → nach seiner Ankunft.
+rule|fr|L’écrit soutenu transforme les verbes en noms : lösen → die Lösung, ankommen → die Ankunft. Le complément passe au génitif : die Lösung des Problems. La subordonnée devient préposition : als er ankam → nach seiner Ankunft.
+rule|de|Formelle Texte machen aus Verben Nomen: lösen → die Lösung, ankommen → die Ankunft. Das Objekt wird zum Genitiv: das Problem lösen → die Lösung des Problems. Aus Nebensätzen werden Präpositionen: als er ankam → nach seiner Ankunft.
+rule|pt|A escrita formal transforma verbos em substantivos: lösen → die Lösung, ankommen → die Ankunft. O objeto vira genitivo: das Problem lösen → die Lösung des Problems. Orações viram preposições: als er ankam → nach seiner Ankunft.
 ex|fill|Nach der [Ankunft] des Zuges stiegen alle aus.|ankommen
 ex|fill|Die [Entscheidung] fiel gestern.|entscheiden
 ex|choose|Wegen [der Verspätung] verpassten wir den Anschluss.|dem Verspäten,des Verspätung
@@ -20,9 +28,17 @@ ex|listen|Bei [Gefahr] Scheibe einschlagen.
 @ de-funktionsverb
 name|en|Fixed noun-verb phrases
 name|id|Frasa kata benda-kata kerja tetap
+name|es|Locuciones sustantivo-verbo fijas
+name|fr|Les locutions verbales figées
+name|de|Funktionsverbgefüge
+name|pt|Locuções substantivo-verbo fixas
 story|Der Herzog [stellt] dem Dorf Holz [zur Verfügung]. Der Plan [kommt] [in Frage], wenn der Rat [eine Entscheidung trifft]. Der Bau [nimmt] viel Zeit [in Anspruch].
 rule|en|Formal German pairs a noun with a light verb: eine Entscheidung treffen (entscheiden), zur Verfügung stellen (bereitstellen), in Frage kommen (möglich sein), in Anspruch nehmen (brauchen), Kritik üben (kritisieren). Learn the verb and preposition with the noun.
 rule|id|Bahasa Jerman resmi memasangkan kata benda dengan kata kerja ringan: eine Entscheidung treffen (entscheiden), zur Verfügung stellen (menyediakan), in Frage kommen (mungkin), in Anspruch nehmen (memerlukan), Kritik üben (mengkritik). Hafalkan kata kerja dan preposisinya bersama kata bendanya.
+rule|es|El alemán formal une un sustantivo a un verbo ligero: eine Entscheidung treffen (decidir), zur Verfügung stellen (poner a disposición), in Frage kommen (ser posible), in Anspruch nehmen (requerir), Kritik üben (criticar). Aprende verbo y preposición con el sustantivo.
+rule|fr|L’allemand soutenu associe un nom à un verbe léger : eine Entscheidung treffen (décider), zur Verfügung stellen (mettre à disposition), in Frage kommen (être possible), in Anspruch nehmen (demander), Kritik üben (critiquer).
+rule|de|Formelles Deutsch verbindet ein Nomen mit einem schwachen Verb: eine Entscheidung treffen, zur Verfügung stellen, in Frage kommen, in Anspruch nehmen, Kritik üben. Verb und Präposition mit dem Nomen zusammen lernen.
+rule|pt|O alemão formal junta um substantivo a um verbo leve: eine Entscheidung treffen (decidir), zur Verfügung stellen (disponibilizar), in Frage kommen (ser possível), in Anspruch nehmen (exigir), Kritik üben (criticar). Aprenda verbo e preposição com o substantivo.
 ex|fill|Wir müssen bald eine Entscheidung [treffen].|treffen/machen
 ex|fill|Die Firma stellt uns Laptops zur [Verfügung].|Verfügung
 ex|choose|Diese Lösung kommt nicht in [Frage].|Rede,Sinn
@@ -37,9 +53,17 @@ ex|listen|Das spielt keine [Rolle].
 @ de-doppelkonnektoren
 name|en|Zwar… aber, weder… noch
 name|id|Zwar… aber, weder… noch
+name|es|Zwar… aber, weder… noch
+name|fr|Zwar… aber, weder… noch
+name|de|Zwar… aber, weder… noch
+name|pt|Zwar… aber, weder… noch
 story|Der Herzog ist [zwar] streng, [aber] gerecht. Er liebt [sowohl] die Jagd [als auch] die Musik, doch er trinkt [weder] Wein [noch] Bier.
 rule|en|Zwar… aber (it is true… but), sowohl… als auch (both… and), weder… noch (neither… nor), entweder… oder (either… or), nicht nur… sondern auch (not only… but also). After weder… noch, no extra nicht or kein.
 rule|id|Zwar… aber (memang… tetapi), sowohl… als auch (baik… maupun), weder… noch (bukan… dan bukan pula), entweder… oder (entah… atau), nicht nur… sondern auch (bukan hanya… tetapi juga). Setelah weder… noch, tanpa nicht atau kein lagi.
+rule|es|Zwar… aber (es cierto… pero), sowohl… als auch (tanto… como), weder… noch (ni… ni), entweder… oder (o… o), nicht nur… sondern auch (no solo… sino también). Tras weder… noch, sin nicht ni kein de más.
+rule|fr|Zwar… aber (certes… mais), sowohl… als auch (aussi bien… que), weder… noch (ni… ni), entweder… oder (soit… soit), nicht nur… sondern auch (non seulement… mais aussi). Avec weder… noch, pas de nicht ni kein en plus.
+rule|de|Zwar… aber, sowohl… als auch, weder… noch, entweder… oder, nicht nur… sondern auch. Nach weder… noch kein zusätzliches nicht oder kein.
+rule|pt|Zwar… aber (é verdade… mas), sowohl… als auch (tanto… quanto), weder… noch (nem… nem), entweder… oder (ou… ou), nicht nur… sondern auch (não só… mas também). Com weder… noch, nada de nicht ou kein a mais.
 ex|fill|Ich spreche [sowohl] Deutsch als auch Englisch.|sowohl/weder
 ex|fill|Er hat weder Zeit [noch] Geld.|noch/oder
 ex|choose|Wir fahren [entweder] mit dem Zug oder mit dem Bus.|weder,sowohl
@@ -54,9 +78,17 @@ ex|listen|[Entweder] du kommst jetzt, oder ich gehe.
 @ de-praepositionaladverb
 name|en|Darauf, worauf: verbs with prepositions
 name|id|Darauf, worauf: kata kerja berpreposisi
+name|es|Darauf, worauf: verbos con preposición
+name|fr|Darauf, worauf : verbes à préposition
+name|de|Darauf, worauf: Verben mit Präposition
+name|pt|Darauf, worauf: verbos com preposição
 story|Der Herzog wartet [auf] den Frühling. [Darauf] freut er sich schon lange. [Worüber] spricht er? [Über] die Ernte, und [daran] denkt er jeden Tag.
 rule|en|Many verbs carry a fixed preposition: warten auf, denken an, sich freuen über, sprechen über, sich kümmern um. For things, replace it by da(r)- + preposition (darauf, daran) and ask with wo(r)- (worauf?). For people keep the preposition: auf wen?
 rule|id|Banyak kata kerja membawa preposisi tetap: warten auf, denken an, sich freuen über, sprechen über, sich kümmern um. Untuk benda, ganti dengan da(r)- + preposisi (darauf, daran) dan tanya dengan wo(r)- (worauf?). Untuk orang tetap preposisi: auf wen?
+rule|es|Muchos verbos llevan preposición fija: warten auf, denken an, sich freuen über, sprechen über, sich kümmern um. Para cosas se sustituye por da(r)- + preposición (darauf, daran) y se pregunta con wo(r)- (worauf?). Para personas: auf wen?
+rule|fr|Beaucoup de verbes ont une préposition fixe : warten auf, denken an, sich freuen über, sich kümmern um. Pour une chose : da(r)- + préposition (darauf, daran), question en wo(r)- (worauf?). Personne : auf wen?
+rule|de|Viele Verben haben eine feste Präposition: warten auf, denken an, sich freuen über, sprechen über, sich kümmern um. Für Sachen da(r)- + Präposition (darauf, daran), Frage mit wo(r)- (worauf?). Für Personen bleibt die Präposition: auf wen?
+rule|pt|Muitos verbos têm preposição fixa: warten auf, denken an, sich freuen über, sprechen über, sich kümmern um. Para coisas, troque por da(r)- + preposição (darauf, daran) e pergunte com wo(r)- (worauf?). Para pessoas: auf wen?
 ex|fill|Ich warte [auf] den Bus.|auf/an
 ex|fill|[Woran] denkst du gerade?|woran/wo
 ex|choose|Er interessiert sich [für] Geschichte.|an,über
@@ -71,9 +103,17 @@ ex|listen|Ich bin stolz [darauf].
 @ de-modal-subjektiv
 name|en|Modals that guess: muss, soll, dürfte
 name|id|Modal yang menduga: muss, soll, dürfte
+name|es|Modales que suponen: muss, soll, dürfte
+name|fr|Les modaux qui supposent : muss, soll, dürfte
+name|de|Modalverben als Vermutung: muss, soll, dürfte
+name|pt|Modais que supõem: muss, soll, dürfte
 story|Der Herzog [muss] sehr reich sein, sein Schloss ist riesig. Er [soll] drei Sprachen sprechen, sagt man. Seine Tochter [dürfte] zwanzig sein, und sie [will] den Kaiser getroffen haben.
 rule|en|Modals can say how sure the speaker is: muss (almost certainly), dürfte (probably), kann/könnte (possibly), soll (people say), will (he claims). For the past: modal + participle + haben/sein: Er muss krank gewesen sein.
 rule|id|Modal bisa menyatakan seberapa yakin penutur: muss (hampir pasti), dürfte (mungkin sekali), kann/könnte (mungkin), soll (katanya), will (ia mengaku). Untuk lampau: modal + participle + haben/sein: Er muss krank gewesen sein.
+rule|es|Los modales dicen cuán seguro está quien habla: muss (casi seguro), dürfte (probablemente), kann/könnte (posiblemente), soll (dicen que), will (él afirma). Para el pasado: modal + participio + haben/sein: Er muss krank gewesen sein.
+rule|fr|Les modaux disent le degré de certitude : muss (presque sûr), dürfte (probable), kann/könnte (possible), soll (on dit que), will (il prétend). Au passé : modal + participe + haben/sein : Er muss krank gewesen sein.
+rule|de|Modalverben zeigen, wie sicher der Sprecher ist: muss (fast sicher), dürfte (wahrscheinlich), kann/könnte (möglich), soll (man sagt), will (er behauptet). Vergangenheit: Modalverb + Partizip + haben/sein: Er muss krank gewesen sein.
+rule|pt|Os modais mostram a certeza de quem fala: muss (quase certo), dürfte (provável), kann/könnte (possível), soll (dizem que), will (ele afirma). No passado: modal + particípio + haben/sein: Er muss krank gewesen sein.
 ex|fill|Er ist nicht da. Er [muss] krank sein.|müssen
 ex|fill|Die Sängerin [soll] sehr nett sein.|sollen
 ex|choose|Es [dürfte] morgen regnen.|darf,durfte
@@ -89,9 +129,17 @@ ex|listen|Er [könnte] recht haben.
 @ de-erweitertes-attribut
 name|en|Long attributes in written German
 name|id|Atribut panjang dalam tulisan Jerman
+name|es|Atributos largos en el alemán escrito
+name|fr|Les longs attributs de l’allemand écrit
+name|de|Erweitertes Attribut
+name|pt|Atributos longos no alemão escrito
 story|Der [vor zwei Jahren gegründete] Verein hilft den [vom Hochwasser betroffenen] Familien. Die [im Archiv des Herzogs aufbewahrten] Briefe sind über dreihundert Jahre alt.
 rule|en|Written German packs a relative clause before the noun: article + extra words + participle with ending + noun. Die Frau, die in Berlin lebt → die in Berlin lebende Frau. Read article and noun first, then the middle.
 rule|id|Tulisan Jerman memadatkan anak kalimat relatif sebelum kata benda: artikel + kata tambahan + partisip berakhiran + kata benda. Die Frau, die in Berlin lebt → die in Berlin lebende Frau. Baca artikel dan kata benda dulu, lalu bagian tengah.
+rule|es|El alemán escrito mete una relativa delante del sustantivo: artículo + palabras + participio con terminación + sustantivo. Die Frau, die in Berlin lebt → die in Berlin lebende Frau. Lee primero artículo y sustantivo, luego el medio.
+rule|fr|L’allemand écrit place une relative avant le nom : article + compléments + participe décliné + nom. Die Frau, die in Berlin lebt → die in Berlin lebende Frau. Lis l’article et le nom, puis le milieu.
+rule|de|Geschriebenes Deutsch packt einen Relativsatz vor das Nomen: Artikel + Ergänzungen + Partizip mit Endung + Nomen. Die Frau, die in Berlin lebt → die in Berlin lebende Frau. Erst Artikel und Nomen lesen, dann die Mitte.
+rule|pt|O alemão escrito põe uma relativa antes do substantivo: artigo + palavras + particípio com terminação + substantivo. Die Frau, die in Berlin lebt → die in Berlin lebende Frau. Leia artigo e substantivo primeiro, depois o meio.
 ex|fill|Die gestern [gekauften] Äpfel sind schon weg.|kaufen
 ex|fill|Der seit Jahren [leer] stehende Laden wird abgerissen.|leer
 ex|choose|Das [von vielen Touristen besuchte] Museum schließt.|besuchte von vielen Touristen,von vielen Touristen besuchend

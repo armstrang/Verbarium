@@ -3,9 +3,17 @@
 @ de-nebensatz
 name|en|Weil, dass, wenn: verb at the end
 name|id|Weil, dass, wenn: kata kerja di akhir
+name|es|Weil, dass, wenn: el verbo al final
+name|fr|Weil, dass, wenn : le verbe à la fin
+name|de|Weil, dass, wenn: Verb am Ende
+name|pt|Weil, dass, wenn: o verbo no fim
 story|Die Ritterin bleibt im Lager, [weil] ihr Pferd lahm [ist]. Sie weiß, [dass] der Feind morgen [kommt]. [Wenn] es [regnet], greift er nicht an.
 rule|en|After weil (because), dass (that), wenn (if, whenever), ob (whether), als (when, once in the past), obwohl (although) the verb goes to the end. If the clause comes first, the main verb follows it: Wenn es regnet, bleibe ich.
 rule|id|Setelah weil (karena), dass (bahwa), wenn (jika, setiap kali), ob (apakah), als (ketika, sekali di masa lalu), obwohl (walaupun), kata kerja berkonjugasi ke paling akhir. Bila anak kalimat di depan, kata kerja utama menyusul: Wenn es regnet, bleibe ich.
+rule|es|Tras weil (porque), dass (que), wenn (si, cada vez que), ob (si), als (cuando, una vez en el pasado), obwohl (aunque) el verbo va al final. Si la oración va primero, sigue el verbo principal: Wenn es regnet, bleibe ich.
+rule|fr|Après weil (parce que), dass (que), wenn (si), ob (si), als (quand, une fois au passé), obwohl (bien que), le verbe va à la fin. Subordonnée en tête : le verbe principal suit (Wenn es regnet, bleibe ich).
+rule|de|Nach weil, dass, wenn, ob, als (einmal in der Vergangenheit) und obwohl steht das konjugierte Verb am Ende. Steht der Nebensatz vorn, folgt gleich das Hauptverb: Wenn es regnet, bleibe ich.
+rule|pt|Depois de weil (porque), dass (que), wenn (se, sempre que), ob (se), als (quando, uma vez no passado), obwohl (embora), o verbo vai para o fim. Se a oração vem primeiro, segue o verbo principal: Wenn es regnet, bleibe ich.
 ex|fill|Ich bleibe zu Hause, weil ich krank [bin].|sein
 ex|fill|Er sagt, dass er keine Zeit [hat].|haben
 ex|choose|Ich weiß nicht, [ob] er kommt.|wenn,weil
@@ -20,9 +28,17 @@ ex|listen|Ich hoffe, dass du bald [kommst].
 @ de-praeteritum
 name|en|Präteritum: war, hatte, konnte
 name|id|Präteritum: war, hatte, konnte
+name|es|Präteritum: war, hatte, konnte
+name|fr|Le prétérit : war, hatte, konnte
+name|de|Präteritum: war, hatte, konnte
+name|pt|Präteritum: war, hatte, konnte
 story|Es [war] einmal eine Ritterin. Sie [hatte] ein graues Pferd und [wollte] die Welt sehen. Sie [konnte] lesen, aber sie [musste] oft allein reisen.
 rule|en|For sein, haben and the modals, German prefers the Präteritum even in speech: war, hatte, konnte, musste, wollte, durfte, sollte. Ich and er share one form: ich war, er war. Stories use it for all verbs: sie ging, er sagte.
 rule|id|Untuk sein, haben, dan modal, bahasa Jerman lebih memilih Präteritum walau lisan: war, hatte, konnte, musste, wollte, durfte, sollte. Ich dan er sama: ich war, er war. Cerita memakainya untuk semua kata kerja: sie ging, er sagte.
+rule|es|Con sein, haben y los modales el alemán prefiere el Präteritum incluso al hablar: war, hatte, konnte, musste, wollte, durfte, sollte. Ich y er comparten forma: ich war, er war. Los relatos lo usan con todos: sie ging, er sagte.
+rule|fr|Pour sein, haben et les modaux, l’allemand préfère le prétérit même à l’oral : war, hatte, konnte, musste, wollte, durfte, sollte. Ich et er : même forme (ich war, er war). Les récits l’emploient partout : sie ging.
+rule|de|Bei sein, haben und Modalverben nimmt man auch mündlich lieber das Präteritum: war, hatte, konnte, musste, wollte, durfte, sollte. Ich und er gleich: ich war, er war. Erzählungen nutzen es für alle Verben: sie ging, er sagte.
+rule|pt|Com sein, haben e os modais, o alemão prefere o Präteritum até na fala: war, hatte, konnte, musste, wollte, durfte, sollte. Ich e er têm a mesma forma: ich war, er war. Histórias usam com todos: sie ging.
 ex|fill|Gestern [war] ich krank.|sein
 ex|fill|Wir [hatten] keine Zeit.|haben
 ex|fill|Als Kind [konnte] ich nicht schwimmen.|können
@@ -38,9 +54,17 @@ ex|listen|Das [durfte] man nicht.
 @ de-wechselpraep
 name|en|In, an, auf: where or where to
 name|id|In, an, auf: di mana atau ke mana
+name|es|In, an, auf: dónde o adónde
+name|fr|In, an, auf : où ou vers où
+name|de|In, an, auf: wo oder wohin
+name|pt|In, an, auf: onde ou para onde
 story|Die Ritterin legt das Schwert [auf den] Tisch. Jetzt liegt es [auf dem] Tisch. Sie hängt den Helm [an die] Wand, und er hängt [an der] Wand.
 rule|en|In, an, auf, über, unter, vor, hinter, neben, zwischen take the accusative for movement towards (wohin? Ich gehe in die Stadt) and the dative for a place (wo? Ich bin in der Stadt). Legen, stellen, hängen → liegen, stehen, hängen.
 rule|id|In, an, auf, über, unter, vor, hinter, neben, zwischen memakai akusatif untuk gerak menuju (wohin? Ich gehe in die Stadt) dan datif untuk tempat (wo? Ich bin in der Stadt). Legen, stellen, hängen → liegen, stehen, hängen.
+rule|es|In, an, auf, über, unter, vor, hinter, neben, zwischen llevan acusativo para el movimiento hacia (wohin? Ich gehe in die Stadt) y dativo para el lugar (wo? Ich bin in der Stadt). Legen, stellen, hängen → liegen, stehen, hängen.
+rule|fr|In, an, auf, über, unter, vor, hinter, neben, zwischen : accusatif pour un mouvement vers (wohin? Ich gehe in die Stadt), datif pour un lieu (wo? Ich bin in der Stadt). Legen, stellen, hängen → liegen, stehen, hängen.
+rule|de|In, an, auf, über, unter, vor, hinter, neben, zwischen: Akkusativ für die Richtung (wohin? Ich gehe in die Stadt), Dativ für den Ort (wo? Ich bin in der Stadt). Legen, stellen, hängen → liegen, stehen, hängen.
+rule|pt|In, an, auf, über, unter, vor, hinter, neben, zwischen levam acusativo para movimento em direção (wohin? Ich gehe in die Stadt) e dativo para lugar (wo? Ich bin in der Stadt). Legen, stellen, hängen → liegen, stehen, hängen.
 ex|fill|Ich gehe in [die] Küche.|die
 ex|fill|Das Buch liegt auf [dem] Tisch.|der
 ex|choose|Wir sitzen [im] Garten.|in den,ins
@@ -55,9 +79,17 @@ ex|listen|Wir fahren [ans] Meer.
 @ de-adjektiv
 name|en|Adjective endings
 name|id|Akhiran kata sifat
+name|es|Terminaciones del adjetivo
+name|fr|Les terminaisons de l’adjectif
+name|de|Adjektivendungen
+name|pt|Terminações do adjetivo
 story|Die [junge] Ritterin reitet ein [weißes] Pferd. Sie trägt einen [schweren] Helm und einen [roten] Mantel mit [goldenen] Knöpfen.
 rule|en|Before a noun: after der/die/das, -e in the nominative singular, otherwise mostly -en (der alte Mann, den alten Mann). After ein: it shows the gender (ein alter Mann, ein altes Haus). Without article: like der (kalter Kaffee).
 rule|id|Sebelum kata benda, kata sifat berakhiran. Setelah der/die/das: -e di nominatif tunggal, selebihnya kebanyakan -en (der alte Mann, den alten Mann). Setelah ein: akhiran menunjukkan gender (ein alter Mann, ein altes Haus). Tanpa artikel: seperti der (kalter Kaffee).
+rule|es|Ante sustantivo: tras der/die/das, -e en nominativo singular; si no, casi siempre -en (der alte Mann, den alten Mann). Tras ein marca el género (ein alter Mann, ein altes Haus). Sin artículo, como der (kalter Kaffee).
+rule|fr|Devant un nom : après der/die/das, -e au nominatif singulier, sinon surtout -en (der alte Mann, den alten Mann). Après ein, il montre le genre (ein alter Mann, ein altes Haus). Sans article : comme der (kalter Kaffee).
+rule|de|Vor dem Nomen: nach der/die/das -e im Nominativ Singular, sonst meist -en (der alte Mann, den alten Mann). Nach ein zeigt die Endung das Genus (ein alter Mann, ein altes Haus). Ohne Artikel wie der (kalter Kaffee).
+rule|pt|Antes do substantivo: depois de der/die/das, -e no nominativo singular, senão quase sempre -en (der alte Mann, den alten Mann). Depois de ein mostra o gênero (ein alter Mann, ein altes Haus). Sem artigo, como der (kalter Kaffee).
 ex|fill|Das ist ein [schönes] Haus.|schön
 ex|fill|Ich sehe den [großen] Hund.|groß
 ex|fill|Sie trinkt [heißen] Tee.|heiß
@@ -73,9 +105,17 @@ ex|listen|Das ist eine [gute] Idee.
 @ de-komparativ
 name|en|Comparing: größer als, am größten
 name|id|Membandingkan: größer als, am größten
+name|es|Comparar: größer als, am größten
+name|fr|Comparer : größer als, am größten
+name|de|Vergleichen: größer als, am größten
+name|pt|Comparar: größer als, am größten
 story|Der Turm ist [höher als] die Mauer. Das Schwert der Ritterin ist [schärfer als] meins, aber ihr Pferd ist [am schnellsten]. Sie ist [so mutig wie] ein Löwe.
-rule|en|Comparative: adjective + -er + als (schneller als). Equal: so + adjective + wie. Superlative: am + adjective + -sten (am schnellsten), or der/die/das -ste. Often an umlaut: alt → älter. Irregular: gut, besser, am besten; viel, mehr; gern, lieber.
-rule|id|Komparatif: + -er + als (schneller als). Setara: so … wie. Superlatif: am + -sten (am schnellsten) atau der/die/das -ste. Sering diberi umlaut: alt → älter. Tak beraturan: gut, besser, am besten; viel, mehr; gern, lieber.
+rule|en|Comparative: adjective + -er + als (schneller als). Equal: so + adjective + wie. Superlative: am + adjective + -sten (am schnellsten), or der/die/das -ste. Often an umlaut: alt → älter. Irregular: gut, besser, am besten; gern, lieber.
+rule|id|Komparatif: + -er + als (schneller als). Setara: so … wie. Superlatif: am + -sten (am schnellsten) atau der/die/das -ste. Sering diberi umlaut: alt → älter. Tak beraturan: gut, besser, am besten; gern, lieber.
+rule|es|Comparativo: adjetivo + -er + als (schneller als). Igualdad: so + adjetivo + wie. Superlativo: am + adjetivo + -sten (am schnellsten) o der/die/das -ste. A menudo con diéresis: alt → älter. Irregulares: gut, besser, am besten; gern, lieber.
+rule|fr|Comparatif : adjectif + -er + als (schneller als). Égalité : so + adjectif + wie. Superlatif : am + -sten (am schnellsten) ou der/die/das -ste. Souvent Umlaut : alt → älter. Irréguliers : gut, besser ; gern, lieber.
+rule|de|Komparativ: Adjektiv + -er + als (schneller als). Gleichheit: so + Adjektiv + wie. Superlativ: am + Adjektiv + -sten (am schnellsten) oder der/die/das -ste. Oft Umlaut: alt → älter. Unregelmäßig: gut, besser, am besten; gern, lieber.
+rule|pt|Comparativo: adjetivo + -er + als (schneller als). Igualdade: so + adjetivo + wie. Superlativo: am + adjetivo + -sten (am schnellsten) ou der/die/das -ste. Muitas vezes com trema: alt → älter. Irregulares: gut, besser, am besten; gern, lieber.
 ex|fill|Mein Bruder ist [älter] als ich.|alt
 ex|fill|Ich trinke [lieber] Tee als Kaffee.|gern
 ex|choose|Berlin ist größer [als] München.|wie,dann
@@ -90,9 +130,17 @@ ex|listen|Heute ist es [wärmer] als gestern.
 @ de-reflexiv
 name|en|Reflexive verbs: sich freuen
 name|id|Kata kerja refleksif: sich freuen
+name|es|Verbos reflexivos: sich freuen
+name|fr|Les verbes pronominaux : sich freuen
+name|de|Reflexive Verben: sich freuen
+name|pt|Verbos reflexivos: sich freuen
 story|Die Ritterin [wäscht sich] am Brunnen und [zieht sich] an. Sie [freut sich] auf das Turnier. Ihr Knappe [beeilt sich], denn er [interessiert sich] für die Pferde.
 rule|en|The pronoun matches the subject: mich, dich, sich, uns, euch, sich. It follows the verb, or the subject when inverted: Ich freue mich. Heute freue ich mich. Some take fixed prepositions: sich freuen auf, sich interessieren für.
 rule|id|Pronominanya sesuai subjek: mich, dich, sich, uns, euch, sich. Letaknya tepat setelah kata kerja, atau setelah subjek bila dibalik: Ich freue mich. Heute freue ich mich. Sebagian berpreposisi tetap: sich freuen auf, sich interessieren für.
+rule|es|El pronombre concuerda con el sujeto: mich, dich, sich, uns, euch, sich. Va tras el verbo, o tras el sujeto si hay inversión: Ich freue mich. Heute freue ich mich. Algunos llevan preposición fija: sich freuen auf, sich interessieren für.
+rule|fr|Le pronom suit le sujet : mich, dich, sich, uns, euch, sich. Il suit le verbe, ou le sujet inversé : Ich freue mich. Heute freue ich mich. Préposition fixe : sich freuen auf, sich interessieren für.
+rule|de|Das Pronomen passt zum Subjekt: mich, dich, sich, uns, euch, sich. Es steht nach dem Verb oder bei Inversion nach dem Subjekt: Ich freue mich. Heute freue ich mich. Feste Präpositionen: sich freuen auf, sich interessieren für.
+rule|pt|O pronome concorda com o sujeito: mich, dich, sich, uns, euch, sich. Vem depois do verbo, ou do sujeito quando há inversão: Ich freue mich. Heute freue ich mich. Alguns têm preposição fixa: sich freuen auf, sich interessieren für.
 ex|fill|Ich freue [mich] auf die Ferien.|mich/sich
 ex|fill|Interessierst du [dich] für Musik?|dich/sich
 ex|choose|Wir treffen [uns] um acht.|sich,euch
