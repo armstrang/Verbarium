@@ -1,0 +1,120 @@
+# Alvamar · Peasant (A1). Self-written. Português do Brasil.
+
+@ pt-ser-estar
+name|en|Ser or estar
+name|id|Ser atau estar
+story|Eu [sou] pescador e [sou] de Alvamar. Hoje [estou] cansado, porque o mar [está] bravo. Minha casa [é] pequena e [está] perto do porto.
+rule|en|Ser for what someone or something is: name, origin, job, character (sou médico, é alto). Estar for states and moods that change (estou cansado, está frio) and for where people are (estou em casa). Fixed places: ficar (fica no centro).
+rule|id|Ser untuk jati diri: nama, asal, pekerjaan, watak (sou médico, é alto). Estar untuk keadaan dan suasana yang berubah (estou cansado, está frio) dan untuk tempat orang (estou em casa). Gedung dan kota bisa memakai ficar: fica no centro.
+ex|fill|Eu [sou] brasileira.|ser
+ex|fill|Você [está] bem?|estar
+ex|fill|Nós [estamos] na praia.|estar
+ex|choose|Meu pai [é] professor.|está,estou
+ex|choose|A sopa [está] quente.|é,sou
+ex|fix|Hoje eu {sou} muito feliz com a notícia.|estou
+ex|fix|Eles {estão} de Portugal.|são
+ex|table|ser|eu=sou;você=é;ele=é;nós=somos;eles=são
+ex|sort|ser,estar|alto,de Recife,engenheiro;cansado,doente,em casa
+ex|listen|O céu [está] azul hoje.
+
+@ pt-artigos
+name|en|Articles: o, a, um, uma
+name|id|Artikel: o, a, um, uma
+story|Na vila tem [uma] igreja e [um] farol. [O] farol é branco e [a] igreja é amarela. [Os] barcos dormem no porto e [as] gaivotas voam.
+rule|en|Nouns are masculine or feminine. The: o, a, os, as. A/some: um, uma, uns, umas. Most -o nouns are masculine (o livro) and most -a nouns feminine (a casa), but not all: o dia, o mapa, a mão.
+rule|id|Kata benda maskulin atau feminin. Tertentu: o, a, os, as. Tak tentu: um, uma, uns, umas. Kebanyakan -o maskulin (o livro) dan -a feminin (a casa), tetapi tidak semua: o dia, o mapa, a mão.
+ex|fill|[O] carro é novo.|o/a
+ex|fill|Comprei [uma] camisa.|um/uma
+ex|choose|[As] crianças brincam.|Os,A
+ex|choose|Que dia lindo! [O] dia está perfeito.|A,Uns
+ex|fix|{A} problema é sério.|O
+ex|fix|Tenho {um} irmãs.|duas
+ex|sort|o,a|livro,dia,mapa;casa,mão,flor
+ex|match|o gato=os gatos;a gata=as gatas;um ovo=uns ovos
+ex|pair|A mão está fria.|O mão está frio.
+ex|listen|Abra [a] janela, por favor.
+
+@ pt-presente
+name|en|The present: falo, como, abro
+name|id|Kala kini: falo, como, abro
+story|De manhã, eu [pesco] com meu irmão. Minha mãe [vende] peixe na feira, e à noite a gente [come] junto e [conversa] muito.
+rule|en|-ar: falo, fala, falamos, falam. -er: como, come, comemos, comem. -ir: abro, abre, abrimos, abrem. Você and a gente use the ele form (você fala, a gente fala). Tu is regional.
+rule|id|-ar: falo, fala, falamos, falam. -er: como, come, comemos, comem. -ir: abro, abre, abrimos, abrem. Você dan a gente memakai bentuk ele (você fala, a gente fala). Tu hanya di sebagian daerah.
+ex|fill|Nós [moramos] em Salvador.|morar
+ex|fill|Você [bebe] café?|beber
+ex|fill|Eles [partem] amanhã.|partir
+ex|choose|A gente [trabalha] muito.|trabalhamos,trabalham
+ex|choose|Eu [escrevo] cartas.|escreve,escrevemos
+ex|fix|Meus amigos {fala} inglês.|falam
+ex|fix|Eu {abre} a porta.|abro
+ex|table|falar|eu=falo;você=fala;ele=fala;nós=falamos;eles=falam
+ex|build|Nós estudamos português à noite.
+ex|listen|Você [mora] aqui?
+
+@ pt-tem
+name|en|Tem: there is, to have
+name|id|Tem: ada, punya
+story|Na feira [tem] peixe, fruta e farinha. [Tem] um velho que canta. Mas hoje [não tem] pão. Eu [tenho] uma moeda e meu filho [tem] fome.
+rule|en|Ter means to have: tenho, tem, temos, têm. In Brazil tem also means there is or there are: tem um problema, tem muitas pessoas. Haver (há) does the same in writing. Negative: não tem.
+rule|id|Ter berarti punya: tenho, tem, temos, têm. Di Brasil tem juga berarti ada: tem um problema, tem muitas pessoas. Haver (há) sama maksudnya dalam tulisan. Ingkar: não tem.
+ex|fill|Eu [tenho] dois filhos.|ter
+ex|fill|Aqui [tem] um banco?|ter
+ex|choose|Eles [têm] uma casa na praia.|tem,temos
+ex|choose|Na sala [tem] muitas cadeiras.|têm,tenho
+ex|fix|Nós {tem} pouco tempo.|temos
+ex|fix|Na geladeira {são} leite e ovos.|tem
+ex|change|Tem açúcar.|negative|Não tem açúcar.
+ex|change|Tem um mercado aqui.|question|Tem um mercado aqui?
+ex|pair|Há muitas árvores no parque.|Hão muitas árvores no parque.
+ex|listen|Você [tem] irmãos?
+
+@ pt-possessivos
+name|en|Possessives: meu, seu, nosso
+name|id|Kata milik: meu, seu, nosso
+story|[Meu] barco é azul. [Minha] rede é velha. [Nossa] vila é pequena, e o barco [dele] é o maior do porto.
+rule|en|Meu/minha, seu/sua, nosso/nossa agree with the thing owned: meu livro, minha casa, meus livros. In Brazil seu usually means your (você); for his/her/their use dele, dela, deles after the noun: o carro dela.
+rule|id|Meu/minha, seu/sua, nosso/nossa menyesuaikan benda yang dimiliki: meu livro, minha casa, meus livros. Di Brasil seu biasanya berarti milikmu (você); untuk miliknya/milik mereka pakai dele, dela, deles setelah kata benda: o carro dela.
+ex|fill|[Minha] mãe é de Belém.|meu
+ex|fill|[Nossos] amigos chegam hoje.|nosso
+ex|choose|Ana, este é o [seu] livro?|sua,dele
+ex|choose|Pedro perdeu a chave [dele].|seu,dela
+ex|fix|{Meu} irmã mora em São Paulo.|Minha
+ex|fix|Maria, essa bolsa é {dela}? Você esqueceu aqui.|sua
+ex|match|eu=meu;você=seu;nós=nosso;ele=dele
+ex|table|meu|o livro=meu livro;a casa=minha casa;os livros=meus livros;as casas=minhas casas
+ex|pair|A bicicleta dela é nova.|A dela bicicleta é nova.
+ex|listen|[Meus] pais moram longe.
+
+@ pt-negacao-perguntas
+name|en|No and questions
+name|id|Ingkar dan pertanyaan
+story|— Você [não] vem? — [Não], hoje [não]. — [Onde] você vai? — Ao mercado. — [Quando] volta? — Não sei. — [Por que] não sabe?
+rule|en|Não goes before the verb: não falo. Spoken Brazil often doubles it: não sei não. Questions keep the order and raise the voice: Você vem? Question words go first: onde, quando, quem, como, quanto, por que (why); porque answers.
+rule|id|Não sebelum kata kerja: não falo. Lisan Brasil sering menggandakan: não sei não. Pertanyaan tetap urutannya dengan nada naik: Você vem? Kata tanya di depan: onde, quando, quem, como, quanto, por que (mengapa); porque menjawab.
+ex|fill|Eu [não] gosto de chuva.|não/nem
+ex|fill|[Onde] fica o hotel?|onde/quem
+ex|choose|[Quanto] custa isso?|Quando,Como
+ex|choose|Por que você chora? [Porque] estou triste.|Por que,Por quê
+ex|pair|Eu não falo espanhol.|Eu falo não espanhol.
+ex|fix|{Porque} você está aqui?|Por que
+ex|change|Ela trabalha hoje.|negative|Ela não trabalha hoje.
+ex|change|Ele mora aqui.|question|Ele mora aqui?
+ex|match|onde=um lugar;quando=um tempo;quem=uma pessoa;quanto=um preço
+ex|listen|[Quem] é você?
+
+@ pt-adjetivos
+name|en|Adjectives agree
+name|id|Kata sifat menyesuaikan
+story|O mar está [calmo] e a água está [fria]. Os barcos são [velhos], mas as velas são [novas] e [brancas].
+rule|en|Adjectives follow the noun and agree: -o → -a for feminine (bonito, bonita), + -s for plural. Endings in -e or a consonant keep one form for both genders: grande, feliz, azul. Plurals: azul → azuis, feliz → felizes.
+rule|id|Kata sifat di belakang kata benda dan menyesuaikan: -o → -a untuk feminin (bonito, bonita), + -s untuk jamak. Berakhiran -e atau konsonan satu bentuk untuk kedua gender: grande, feliz, azul. Jamak: azul → azuis, feliz → felizes.
+ex|fill|A casa é [bonita].|bonito
+ex|fill|Os meninos estão [felizes].|feliz
+ex|choose|Tenho duas camisas [azuis].|azul,azules
+ex|choose|É uma cidade [grande].|grand,granda
+ex|fix|A menina é muito {alto}.|alta
+ex|fix|Os livros são {nova}.|novos
+ex|table|bonito|o=bonito;a=bonita;os=bonitos;as=bonitas
+ex|sort|muda,não muda|bonito,pequeno,cansado;grande,feliz,azul
+ex|pair|Comprei uma blusa vermelha.|Comprei uma blusa vermelho.
+ex|listen|A comida está [ótima].

@@ -1,0 +1,104 @@
+# Alvamar · Knight (B1). Self-written. Português do Brasil.
+
+@ pt-imperfeito
+name|en|Imperfeito or perfeito
+name|id|Imperfeito atau perfeito
+story|Quando eu [era] criança, [morava] num farol. Toda noite meu avô [contava] histórias do mar. Um dia, um navio [apareceu] na neblina.
+rule|en|The imperfeito paints the scene, habits and what was going on: -ar → -ava (falava), -er/-ir → -ia (comia, partia); ser: era, ter: tinha, ir: ia. The perfeito tells single finished events that move the story: um dia, chegou.
+rule|id|Imperfeito melukis latar, kebiasaan, dan yang sedang berlangsung: -ar → -ava (falava), -er/-ir → -ia (comia, partia); ser: era, ter: tinha, ir: ia. Perfeito menceritakan kejadian tunggal yang selesai: um dia, chegou.
+ex|fill|Quando eu era pequeno, [brincava] na rua.|brincar
+ex|fill|Enquanto a gente jantava, o telefone [tocou].|tocar
+ex|choose|Antigamente nós [tínhamos] um cachorro.|tivemos,temos
+ex|choose|Ontem eu [encontrei] a Júlia na rua.|encontrava,encontro
+ex|fix|Todo verão a gente {foi} para a praia.|ia
+ex|fix|De repente a porta se {abria}.|abriu
+ex|sort|imperfeito,perfeito|sempre,todo dia,enquanto;ontem,de repente,em 2010
+ex|why|Eu lia um livro quando meu irmão chegou.
+ex|table|imperfeito|ser=era;ter=tinha;ir=ia;vir=vinha;pôr=punha
+ex|write|quando eu era|Quando eu era jovem, eu corria todos os dias.
+ex|listen|Minha avó sempre [cantava] na cozinha.
+
+@ pt-obliquos
+name|en|Object pronouns, the Brazilian way
+name|id|Pronomina objek, gaya Brasil
+story|A cavaleira perdeu a espada. Um menino [a] encontrou e [lhe] devolveu. Ela [me] contou tudo depois: “Eu [te] conto um segredo: fiquei muito feliz.”
+rule|en|In Brazil me, te, lhe, nos usually come before the verb: ele me ligou, eu te amo. For him/her/it, writing uses o/a (eu o vi); speech often says ele/ela after the verb (eu vi ele). Lhe: to him, her, you.
+rule|id|Di Brasil me, te, lhe, nos biasanya sebelum kata kerja: ele me ligou, eu te amo. Untuk dia/itu, tulisan memakai o/a (eu o vi); lisan sering ele/ela setelah kata kerja (eu vi ele). Lhe: kepadanya, kepada Anda.
+ex|fill|Ele [me] ligou ontem.|me/eu
+ex|fill|O livro? Eu [o] li na semana passada.|o/lhe
+ex|choose|Eu [te] espero na porta.|tu,ti
+ex|choose|Senhor, eu [lhe] agradeço a ajuda.|o,ele
+ex|fix|A notícia? Eu {lhe} li no jornal.|a
+ex|fix|Ela nunca {mim} escreve.|me
+ex|sort|escrita,fala|eu o vi,ela me disse,vou encontrá-lo;eu vi ele,me diz uma coisa,vou encontrar ele
+ex|change|Eu vi a Maria.|pronoun|Eu a vi.
+ex|pair|Ele nos convidou para a festa.|Ele convidou nós para a festa.
+ex|listen|Você [me] ajuda?
+
+@ pt-imperativo
+name|en|Commands: fala, fale
+name|id|Perintah: fala, fale
+story|— [Abra] a porta, escudeiro! [Traga] meu escudo e [venha] comigo. — E você, menino, [fica] aqui e [não sai]!
+rule|en|With você, the standard command uses the subjunctive: fale, coma, venha, faça. Speech in Brazil often uses the present ele form: fala, come, vem. Negative always the subjunctive: não fale. Irregular: seja, esteja, vá, dê, traga.
+rule|id|Dengan você, perintah baku memakai subjuntivo: fale, coma, venha, faça. Lisan Brasil sering memakai bentuk ele kala kini: fala, come, vem. Larangan selalu subjuntivo: não fale. Tak beraturan: seja, esteja, vá, dê, traga.
+ex|fill|[Feche] a janela, por favor.|fechar
+ex|fill|Não [faça] barulho!|fazer
+ex|choose|[Venha] cá, depressa!|Vem você,Vir
+ex|choose|Por favor, [seja] paciente.|é,ser
+ex|fix|Não {fala} com estranhos, filho.|fale
+ex|fix|{Traze} o sal, por favor.|Traga
+ex|table|imperativo (você)|falar=fale;comer=coma;ir=vá;dar=dê;fazer=faça
+ex|change|Você precisa estudar.|polite|Estude, por favor.
+ex|pair|Não se preocupe!|Não preocupe-se!
+ex|listen|[Espere] um minuto.
+
+@ pt-reflexivos
+name|en|Reflexive verbs: me levanto
+name|id|Kata kerja refleksif: me levanto
+story|A cavaleira [se levanta] antes do sol. Ela [se lava] no rio, [se veste] depressa e [se despede] da família. Nós [nos encontramos] no portão.
+rule|en|The pronoun matches the subject: me, te, se, nos, se. In Brazil it goes before the verb: eu me chamo, ela se sente. With você and a gente: se. Some lose it in relaxed speech: a gente encontrou no bar.
+rule|id|Pronominanya sesuai subjek: me, te, se, nos, se. Di Brasil letaknya sebelum kata kerja: eu me chamo, ela se sente. Dengan você dan a gente: se. Sebagian hilang dalam lisan santai: a gente encontrou no bar.
+ex|fill|Eu [me] chamo Rafael.|me/se
+ex|fill|Vocês [se] lembram de mim?|se/nos
+ex|choose|Nós [nos] vemos amanhã.|se,os
+ex|choose|Você [se] sente melhor?|te sente,me
+ex|fix|Eu {se} preocupo com você.|me
+ex|fix|Eles {nos} casaram em maio.|se
+ex|table|levantar-se|eu=me levanto;você=se levanta;ele=se levanta;nós=nos levantamos;eles=se levantam
+ex|change|Eu me lembro.|negative|Eu não me lembro.
+ex|pair|Ela se olhou no espelho.|Ela se olhou-se no espelho.
+ex|listen|As crianças [se] divertem.
+
+@ pt-por-para
+name|en|Por or para
+name|id|Por atau para
+story|O mensageiro saiu [para] Lisboa. Passou [pelo] bosque, viajou [por] três dias e levava uma carta [para] a rainha.
+rule|en|Para: goal, destination, receiver, deadline (para você, para o Rio, para estudar, para amanhã). Por: cause, route, means, exchange, time span (por causa da chuva, pelo parque, por e-mail, por dez reais). Por + o = pelo.
+rule|id|Para: tujuan, tempat tujuan, penerima, tenggat (para você, para o Rio, para estudar, para amanhã). Por: sebab, jalur, sarana, tukar, rentang waktu (por causa da chuva, pelo parque, por e-mail, por dez reais). Por + o = pelo.
+ex|fill|Este presente é [para] você.|por/para
+ex|fill|Obrigado [pela] ajuda.|por + a
+ex|choose|Estudo muito [para] passar na prova.|por,pelo
+ex|choose|Caminhamos [pela] praia.|para a,na pela
+ex|fix|Te mando a foto {para} e-mail.|por
+ex|fix|Preciso do relatório {por} sexta-feira.|para
+ex|sort|por,para|por causa da chuva,pela janela,por uma hora;para minha mãe,para Brasília,para amanhã
+ex|why|Comprei a bicicleta por cem reais.
+ex|write|para|Economizo dinheiro para viajar no fim do ano.
+ex|listen|Ela saiu [para] o trabalho.
+
+@ pt-perfeito-composto
+name|en|Tenho feito: something that keeps happening
+name|id|Tenho feito: sesuatu yang terus terjadi
+story|Este mês [tem chovido] muito. O cavaleiro [tem treinado] todo dia, e nós [temos comido] pouco. A vida [tem sido] difícil.
+rule|en|Ter in the present + participle means a repeated or ongoing action up to now: tenho trabalhado muito (I have been working a lot). Unlike English, one finished act takes the simple past: já comi.
+rule|id|Ter kala kini + participle berarti tindakan berulang atau berlangsung sampai sekarang: tenho trabalhado muito (akhir-akhir ini banyak bekerja). Ini bukan present perfect Inggris: untuk satu tindakan selesai, pakai lampau sederhana: já comi.
+ex|fill|Ultimamente eu [tenho dormido] mal.|dormir
+ex|fill|Nós [temos estudado] muito para a prova.|estudar
+ex|choose|Você já [almoçou]?|tem almoçado,almoçava
+ex|choose|Este ano [tem feito] muito calor.|fez,faz tido
+ex|pair|Ontem eu visitei meus pais.|Ontem eu tenho visitado meus pais.
+ex|fix|Eles têm {fazido} muito barulho.|feito
+ex|sort|uma vez,várias vezes|ontem eu saí,já terminei,ela chegou;tenho saído,temos lido,ela tem chegado tarde
+ex|why|Ela tem trabalhado até tarde nesta semana.
+ex|write|tenho|Eu tenho lido muitos livros neste mês.
+ex|listen|Tem [feito] frio à noite.

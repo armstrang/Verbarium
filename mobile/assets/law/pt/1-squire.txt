@@ -1,0 +1,103 @@
+# Alvamar · Squire (A2). Self-written. Português do Brasil.
+
+@ pt-irregulares
+name|en|Everyday irregular verbs
+name|id|Kata kerja tak beraturan sehari-hari
+story|O escudeiro [vai] ao porto toda manhã. Ele [faz] o café, [traz] as redes e [diz] bom-dia a todos. Eu [quero] ser como ele, mas não [posso] acordar tão cedo.
+rule|en|Learn these whole: ir (vou, vai, vamos, vão), fazer (faço, faz, fazemos, fazem), poder (posso, pode), querer (quero, quer), dizer (digo, diz), trazer (trago, traz), ver (vejo, vê, veem), dar (dou, dá, dão).
+rule|id|Hafalkan utuh: ir (vou, vai, vamos, vão), fazer (faço, faz, fazemos, fazem), poder (posso, pode), querer (quero, quer), dizer (digo, diz), trazer (trago, traz), ver (vejo, vê, veem), dar (dou, dá, dão).
+ex|fill|Eu [vou] ao trabalho de ônibus.|ir
+ex|fill|O que você [faz] no domingo?|fazer
+ex|fill|Eu não [posso] sair hoje.|poder
+ex|choose|Eles [vão] à praia amanhã.|vam,vai
+ex|choose|Eu [trago] o vinho.|trazo,traz
+ex|fix|Eu {fazo} o almoço todo dia.|faço
+ex|fix|Nós {vai} ao cinema.|vamos
+ex|table|ir|eu=vou;você=vai;ele=vai;nós=vamos;eles=vão
+ex|match|eu=digo;você=diz;nós=dizemos;eles=dizem
+ex|listen|Eu [vejo] o mar daqui.
+
+@ pt-preterito-perfeito
+name|en|Simple past: falei, comi
+name|id|Lampau sederhana: falei, comi
+story|Ontem o escudeiro [chegou] tarde. Ele [comeu] pouco, [dormiu] na cozinha e [sonhou] com dragões. Eu [ri] muito quando ele [contou].
+rule|en|For finished actions: -ar: falei, falou, falamos, falaram. -er: comi, comeu, comemos, comeram. -ir: abri, abriu, abrimos, abriram. Irregular: fui (ser and ir), fiz, tive, estive, pude, disse, quis.
+rule|id|Untuk tindakan yang selesai: -ar: falei, falou, falamos, falaram. -er: comi, comeu, comemos, comeram. -ir: abri, abriu, abrimos, abriram. Tak beraturan: fui (ser dan ir), fiz, tive, estive, pude, disse, quis.
+ex|fill|Ontem eu [trabalhei] até tarde.|trabalhar
+ex|fill|Vocês [viram] o jogo?|ver
+ex|fill|Eu [fiz] um bolo para você.|fazer
+ex|choose|Ela [foi] ao médico ontem.|ia,vai
+ex|choose|Nós [tivemos] sorte.|temos,tiveram
+ex|fix|Eu {fazi} o dever de casa.|fiz
+ex|fix|Ontem eles {come} pizza.|comeram
+ex|table|perfeito|ter=tive;estar=estive;poder=pude;dizer=disse;querer=quis
+ex|change|Eu falo com ela.|past|Eu falei com ela.
+ex|listen|Eu [nasci] em Fortaleza.
+
+@ pt-ir-infinitivo
+name|en|Future with ir + infinitive
+name|id|Masa depan dengan ir + infinitif
+story|Amanhã o escudeiro [vai partir]. Ele [vai atravessar] o rio, e nós [vamos esperar] notícias. Tenho certeza de que [vai dar] tudo certo.
+rule|en|In Brazil, the usual future is ir in the present + infinitive: vou viajar, vai chover, vamos comer. Negative: não vou viajar. The simple future (viajarei) belongs to writing and formal speech.
+rule|id|Di Brasil, masa depan yang lazim adalah ir kala kini + infinitif: vou viajar, vai chover, vamos comer. Ingkar: não vou viajar. Futur sederhana (viajarei) untuk tulisan dan bicara resmi.
+ex|fill|Eu [vou] estudar à noite.|ir
+ex|fill|Vai [chover] amanhã.|chover
+ex|choose|Nós [vamos] viajar em julho.|vai,vão
+ex|choose|Você vai [gostar] do filme.|gosta,gostou
+ex|fix|Eles {vai} mudar de casa.|vão
+ex|fix|Eu vou {comprando} pão mais tarde.|comprar
+ex|change|Eu trabalho.|future|Eu vou trabalhar.
+ex|pair|Não vou sair hoje.|Vou não sair hoje.
+ex|build|A gente vai jantar fora hoje.
+ex|listen|O que você [vai] fazer?
+
+@ pt-estar-gerundio
+name|en|Estar + gerund: estou falando
+name|id|Estar + gerúndio: estou falando
+story|Silêncio! O menestrel [está cantando] e as crianças [estão ouvindo]. O cachorro [está dormindo] debaixo da mesa.
+rule|en|For something going on now, Brazil uses estar + gerund: -ar → -ando, -er → -endo, -ir → -indo (falando, comendo, partindo). Portugal often says estar a + infinitive instead (estou a falar).
+rule|id|Untuk yang sedang terjadi, Brasil memakai estar + gerúndio: -ar → -ando, -er → -endo, -ir → -indo (falando, comendo, partindo). Portugal sering memakai estar a + infinitif (estou a falar).
+ex|fill|O que você está [fazendo]?|fazer
+ex|fill|Minha mãe [está] cozinhando agora.|estar
+ex|choose|Eles estão [assistindo] TV.|assistando,assistir
+ex|choose|Agora eu [estou] lendo.|sou,estava
+ex|fix|O bebê está {dorme}.|dormindo
+ex|fix|Nós {somos} trabalhando muito.|estamos
+ex|sort|-ando,-endo|falar,cantar,jogar;comer,beber,correr
+ex|change|Eu leio o jornal.|present|Eu estou lendo o jornal.
+ex|pair|Está chovendo muito.|É chovendo muito.
+ex|listen|Os pássaros estão [cantando].
+
+@ pt-comparativos
+name|en|Comparing: mais… do que
+name|id|Membandingkan: mais… do que
+story|Este barco é [mais rápido do que] o outro, mas o velho navio é [o mais seguro] do porto e [tão antigo quanto] a muralha.
+rule|en|Mais/menos + adjective + (do) que: mais alto do que. Equal: tão + adjective + quanto (or como). Superlative: o/a mais + adjective (+ de). Irregular: melhor, pior, maior, menor (never mais bom).
+rule|id|Mais/menos + kata sifat + (do) que: mais alto do que. Setara: tão + kata sifat + quanto (atau como). Superlatif: o/a mais + kata sifat (+ de). Tak beraturan: melhor, pior, maior, menor (jangan mais bom).
+ex|fill|Meu irmão é [mais] velho do que eu.|mais/menos
+ex|fill|Este suco é [melhor] que aquele.|bom
+ex|choose|Ela é tão inteligente [quanto] a mãe.|do que,de
+ex|choose|É o prédio [mais alto] da cidade.|mais alta,altíssimo de
+ex|pair|O Brasil é maior do que a França.|O Brasil é mais grande do que a França.
+ex|fix|Hoje está mais quente {como} ontem.|do que
+ex|sort|melhor,maior|bom,bem;grande,enorme
+ex|pair|Este filme é pior que o outro.|Este filme é mais ruim que o outro.
+ex|build|O rio é mais largo do que a estrada.
+ex|listen|É o dia [mais] longo do ano.
+
+@ pt-contracoes
+name|en|Contractions: no, na, do, da, ao
+name|id|Penggabungan: no, na, do, da, ao
+story|O escudeiro mora [na] vila, perto [do] porto. Ele vai [ao] mercado e volta [da] feira com um peixe. Gosta [das] histórias [dos] velhos.
+rule|en|Em, de, a and por merge with the article: no, na, do, da, ao, à, pelo, pela (and plurals: nos, das, aos, pelas). They also merge with ele: dele, nele.
+rule|id|Em, de, a, dan por bergabung dengan artikel: no, na, do, da, ao, à, pelo, pela (dan jamaknya: nos, das, aos, pelas). Juga bergabung dengan ele: dele, nele.
+ex|fill|Eu moro [no] Rio de Janeiro.|em + o
+ex|fill|Ele é [da] Bahia.|de + a
+ex|choose|Vamos [à] praia?|a a,na
+ex|choose|Passamos [pelo] centro.|por o,pela
+ex|fix|O livro está {em} armário.|no
+ex|fix|Gosto muito {de} sua comida.|da
+ex|match|em + o=no;de + a=da;a + o=ao;por + a=pela
+ex|sort|no,na|carro,Brasil,mar;casa,rua,Itália
+ex|pair|Ela saiu do trabalho às seis.|Ela saiu de o trabalho a as seis.
+ex|listen|Os livros estão [na] mesa.
