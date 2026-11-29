@@ -2,6 +2,34 @@
 
 ## v0.8 (in progress, branch v0.8)
 
+### Hukum Negeri: the laws of the five kingdoms
+
+- **A Hall of Laws in every kingdom** (Negeri, and a card on Today): grammar as Decrees, seven chapters that follow
+  the titles from Peasant to King. 228 Decrees and 2,341 exercises: English 56, and 43 each in Spanish, French, German and
+  Brazilian Portuguese, each written for Verbarium, levelled by the official CEFR inventories (English Grammar Profile,
+  Plan curricular del Instituto Cervantes, Profile deutsch, the CECR référentiels, QuaREPE adapted to Brazil).
+- **Each Decree is a tale, a rule, then practice:** a few lines from the Chronicler with the forms underlined, the
+  rule on one card (at most 40 words, in Indonesian or English), then ten exercises of at least four kinds out of
+  twelve: fill the gap, choose, build the sentence, find the mistake, change the sentence, match, sort, fill the
+  table, listen and write, pick the right one of two, say which law it shows, and (from the Knight) write your own
+  sentence with the form, compared with a model.
+- **Laws are remembered like words:** FSRS schedules each Decree; only the first round of a study day counts; a
+  Decree remembered well is sealed in gold. A chapter ends with a hearing of twelve questions; ten right seal it.
+  A chapter opens with the title before it.
+- **The letters each language needs** (á ñ ç ß ã…) sit under every field of a law exercise, as in the vocabulary.
+- **A wrong form in a gap points to its law** (Aldmere): "walked" for "walk" shows the past-tense Decree.
+
+### Wanting to come back
+
+- **Honest XP:** a word answered again on the same study day gives half; an honest "Belum tahu" keeps the combo.
+- **A spare candle:** one missed day is forgiven when the week before it was kept (four days of seven), once a week.
+- **The harvest:** the day a word becomes solid it is harvested, +15 XP, with a gold dot in the book of words.
+- **A week's ledger** on Monday: new words, reviews, accuracy, days, the harvest, the family of words that slipped.
+- **Levels that show:** an ornament under the job grows every five levels; every tenth level is a stanza in the
+  chronicle. With nothing left to do today, the hero sits and reads.
+
+### Motion and touch
+
 - **One tempo for the whole app.** Every timing lives in `Dur`; a test refuses one written anywhere else.
   Calm motion is honoured everywhere, the arena included.
 - **Blows that weigh.** The hero draws the weapon back, leaps, and swings it through; a breath of stillness
