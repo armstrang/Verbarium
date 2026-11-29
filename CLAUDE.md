@@ -37,7 +37,7 @@ Cloud sessions: Flutter comes from XueCi's `dev-flutter-sdk` release (public dow
 `FLUTTER_ROOT=/opt/flutter dart pub get --offline`, `flutter analyze --no-pub`, `flutter test --no-pub --update-goldens`.
 Only packages in that cache resolve offline, so **no third-party plugins**: native needs go through the method
 channel. No Android SDK here: Kotlin is compiled by CI only. CI (`.github/workflows/flutter.yml`) pushes its
-output to the branch `ci-out/main` and publishes `v0.7-alpha-N` when everything passes.
+output to the branch `ci-out/main` and publishes `v0.8-alpha-N` when everything passes.
 
 ## Rules
 
