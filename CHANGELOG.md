@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.8 (in progress, branch v0.8)
+
+- **One tempo for the whole app.** Every timing lives in `Dur`; a test refuses one written anywhere else.
+  Calm motion is honoured everywhere, the arena included.
+- **Blows that weigh.** The hero draws the weapon back, leaps, and swings it through; a breath of stillness
+  before the blow lands, then the sound, sparks and the foe knocked back. Dust where the leap lands. Three right
+  in a row and the hero raises the weapon. A coronation boss draws back before it strikes and shakes the arena.
+- **Ink that writes.** A found word is written letter by letter with its line inked under it; a wrong word stays
+  a moment, struck through, then fades.
+- **Pages that turn.** Pages are laid on the desk; the Hikayat and the book of words turn like a book. The
+  kingdom's arms travel from Today to the desk.
+- **The phone buzzes by weight**, and Pengaturan → Getar turns it off. XP in a fight and the words you hold count
+  up. Candlelight wavers over Today at night.
+
 ## v0.7 (alpha, not released)
 
 ### v0.7-alpha-1: FSRS, a profile read from how you learn, and a world that shows your memory

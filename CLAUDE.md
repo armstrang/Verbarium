@@ -88,6 +88,10 @@ output to the branch `ci-out/main` and publishes `v0.7-alpha-N` when everything 
   the Duke's theme hangs at half speed, the King's comes home for the first time and returns to the village. Each
   piece is followed by its place alone (wind, town, hall, night). Taps and blows sound like the character's line
   (`App.sfx`). Every melody stays Verbarium's own: a mood may be an inspiration, a melody may not be copied.
-- Motion: transform/opacity, leaving faster than arriving (`Dur`), everything honours calm motion (`Look.calm`).
+- Motion: transform/opacity, leaving faster than arriving, everything honours calm motion (`Look.calm`). Every
+  timing is a token in `Dur` and every curve in `Ease` (`theme.dart`); `motion_test` refuses a `Duration(...)`
+  written elsewhere in `lib/ui/` (a game clock says `// a clock, not motion`). Pages go through `paperRoute` or
+  `pageTurnRoute` (`motion.dart`); effects drawn by code (dust, sparks, `Odometer`, `CandleLight`) live in `fx.dart`.
+  The phone buzzes through `App.haptic(Buzz…)`, off with `set.hp = 0`.
 - Screens draw from `Look.of(context)`; `Look.stamp` changes on every `App.notifyListeners()`, which is what
   redraws them.
