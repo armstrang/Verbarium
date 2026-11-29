@@ -346,6 +346,45 @@ void main() {
     });
   }
 
+  testWidgets('the phone buzzes unless Getar is turned off', (tester) async {
+    final app = await learner(tester);
+    final buzz = <String>[];
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(SystemChannels.platform, (call) async {
+      if (call.method == 'HapticFeedback.vibrate') buzz.add(call.arguments as String);
+      return null;
+    });
+    expect(app.buzzOn, isTrue);
+    app.haptic(Buzz.heavy);
+    expect(buzz, ['HapticFeedbackType.heavyImpact']);
+    app.put('hp', 0);
+    expect(app.buzzOn, isFalse);
+    app.haptic(Buzz.heavy);
+    expect(buzz, hasLength(1));
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(SystemChannels.platform, null);
+    await tester.pump(const Duration(seconds: 1));
+  });
+
+  testWidgets('a wrong word stays a moment, struck through, then fades', (tester) async {
+    final semantics = tester.ensureSemantics();
+    phone(tester);
+    await learner(tester);
+    await tester.pumpWidget(const VerbariumApp());
+    await beat(tester, 900);
+    await tester.tap(find.text('Lanjut belajar'));
+    await beat(tester);
+    await untilGap(tester);
+    await tester.enterText(find.byKey(const ValueKey('gap-field')), 'qqqqq');
+    await tester.tap(find.text('Periksa'));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 200));
+    expect(find.bySemanticsLabel(RegExp(r'^Salah: \w?qqqqq$')), findsOneWidget);
+    await tester.pump(Dur.settle);
+    await tester.pump(const Duration(milliseconds: 40));
+    expect(find.bySemanticsLabel(RegExp('^Salah: ')), findsNothing);
+    await tester.pump(const Duration(seconds: 1));
+    semantics.dispose();
+  });
+
   testWidgets('a sitting mixes the three kinds; typing happens in the gap itself', (tester) async {
     phone(tester);
     final app = await learner(tester);

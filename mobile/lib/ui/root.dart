@@ -20,6 +20,8 @@ import 'world.dart';
 import 'pixel.dart';
 import 'run.dart';
 import 'settings.dart';
+import 'motion.dart';
+import 'fx.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -162,7 +164,7 @@ class _SplashState extends State<Splash> with SingleTickerProviderStateMixin {
       if (!_sealed && _c.value > 0.72) {
         _sealed = true;
         App.I.sfx('seal', 0.9);
-        App.I.haptic(strong: true);
+        App.I.haptic(Buzz.medium);
       }
     });
     _c.forward().whenComplete(() => Future.delayed(Dur.openingHold, _finish));
@@ -1119,11 +1121,14 @@ class _ShellState extends State<Shell> {
 /// A tab's content: safe area on top, centred column, scrolls when the screen is short.
 class TabBody extends StatelessWidget {
   final List<Widget> children;
-  const TabBody({super.key, required this.children});
+
+  /// candlelight wavering over the page at night (Today)
+  final bool candle;
+  const TabBody({super.key, required this.children, this.candle = false});
 
   @override
   Widget build(BuildContext context) {
-    return SafeArea(
+    final body = SafeArea(
       bottom: false,
       child: Center(
         child: ConstrainedBox(
@@ -1131,6 +1136,13 @@ class TabBody extends StatelessWidget {
           child: ListView(padding: const EdgeInsets.fromLTRB(24, 18, 24, 24), children: children),
         ),
       ),
+    );
+    if (!candle) return body;
+    return Stack(
+      children: [
+        const Positioned.fill(child: CandleLight()),
+        body,
+      ],
     );
   }
 }
@@ -1495,6 +1507,7 @@ class Today extends StatelessWidget {
     final next = min(rank + 1, Engine.maxRank);
     final road = e.stat(next);
     return TabBody(
+      candle: true,
       children: [
         Row(
           children: [
@@ -1521,7 +1534,7 @@ class Today extends StatelessWidget {
               ),
             const DonateButton(),
             Press(
-              onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const SettingsPage())),
+              onTap: () => Navigator.of(context).push(paperRoute<void>(context, const SettingsPage())),
               label: tr('Pengaturan', 'Settings', 'Ajustes', 'Réglages', 'Einstellungen', 'Configurações'),
               child: SizedBox(width: 48, height: 48, child: Icon(Icons.tune, color: pal.ink, size: 24)),
             ),

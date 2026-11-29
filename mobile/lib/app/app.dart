@@ -15,6 +15,9 @@ import 'lang.dart' as lang;
 import 'home_widget.dart';
 import 'native.dart';
 
+/// how strongly the phone buzzes
+enum Buzz { tap, light, medium, heavy }
+
 class App extends ChangeNotifier {
   static late App I;
 
@@ -233,11 +236,21 @@ class App extends ChangeNotifier {
     }
   }
 
-  void haptic({bool strong = false}) {
-    if (strong) {
-      HapticFeedback.mediumImpact();
-    } else {
-      HapticFeedback.selectionClick();
+  /// the phone buzzes in the hand (`set.hp`, on unless turned off): a tick for a tap, a knock for an answer,
+  /// a blow for a critical strike, and the full weight once, when a seal comes down
+  bool get buzzOn => _set['hp'] != 0;
+
+  void haptic([Buzz level = Buzz.tap]) {
+    if (!buzzOn) return;
+    switch (level) {
+      case Buzz.tap:
+        HapticFeedback.selectionClick();
+      case Buzz.light:
+        HapticFeedback.lightImpact();
+      case Buzz.medium:
+        HapticFeedback.mediumImpact();
+      case Buzz.heavy:
+        HapticFeedback.heavyImpact();
     }
   }
 

@@ -12,6 +12,7 @@ import '../app/native.dart';
 import '../data/deck.dart';
 import '../data/store.dart';
 import 'realm.dart';
+import 'motion.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -214,6 +215,11 @@ class SettingsPage extends StatelessWidget {
                         app.sayOn,
                         (v) => app.put('say', v ? 1 : 0),
                       ),
+                      _Toggle(
+                        tr('Getar', 'Vibration', 'Vibración', 'Vibration', 'Vibration', 'Vibração'),
+                        app.buzzOn,
+                        (v) => app.put('hp', v ? 1 : 0),
+                      ),
                       _Note(
                         tr(
                           'Kata diucapkan dengan suara bawaan ponselmu, tanpa internet, setelah jawabannya ketemu. Kalau tak terdengar, pasang suara bahasa itu di pengaturan Text-to-speech ponsel.',
@@ -310,7 +316,7 @@ class SettingsPage extends StatelessWidget {
                           'Woher die Spannen kommen',
                           'De onde vêm as faixas de nota',
                         ),
-                        () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const SourcesPage())),
+                        () => Navigator.of(context).push(paperRoute<void>(context, const SourcesPage())),
                       ),
                       _Link(
                         tr(
@@ -321,7 +327,7 @@ class SettingsPage extends StatelessWidget {
                           'Schriftlizenzen',
                           'Licenças das fontes',
                         ),
-                        () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const LicencesPage())),
+                        () => Navigator.of(context).push(paperRoute<void>(context, const LicencesPage())),
                       ),
                       _Link(
                         tr(
@@ -338,7 +344,7 @@ class SettingsPage extends StatelessWidget {
                       const _SupportLink(),
                       _Link(
                         tr('Privasi', 'Privacy', 'Privacidad', 'Confidentialité', 'Datenschutz', 'Privacidade'),
-                        () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const PrivacyPage())),
+                        () => Navigator.of(context).push(paperRoute<void>(context, const PrivacyPage())),
                       ),
                       const SizedBox(height: 8),
                       Text(
@@ -940,7 +946,7 @@ class _SupportLinkState extends State<_SupportLink> {
         'Verbarium unterstützen',
         'Apoiar o Verbarium',
       ),
-      () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const SupportPage())),
+      () => Navigator.of(context).push(paperRoute<void>(context, const SupportPage())),
     );
   }
 }
@@ -1163,7 +1169,7 @@ class DonateButton extends StatelessWidget {
     final play = await Native.fromPlay();
     if (!context.mounted) return;
     if (play) {
-      await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const SupportPage()));
+      await Navigator.of(context).push(paperRoute<void>(context, const SupportPage()));
       return;
     }
     await notice(

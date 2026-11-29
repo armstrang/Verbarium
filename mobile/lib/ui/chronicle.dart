@@ -13,6 +13,8 @@ import '../engine/jobs.dart';
 import 'root.dart';
 import 'hero.dart' show familyName;
 import 'hikayat.dart';
+import 'motion.dart';
+import 'fx.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -120,7 +122,7 @@ class ChronicleTab extends StatelessWidget {
           InkButton(
             'Hikayat Aldmere',
             outline: true,
-            onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const HikayatPage())),
+            onTap: () => Navigator.of(context).push(pageTurnRoute<void>(context, const HikayatPage())),
           ),
         ],
         const SizedBox(height: 18),
@@ -297,16 +299,19 @@ class VocabSize extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(
-            tr(
-              'Perkiraan kata yang kamu pegang: $n',
-              'Words you hold, as estimated: $n',
-              'Palabras que dominas, según el cálculo: $n',
-              'Mots que tu tiens, d’après l’estimation : $n',
-              'Wörter, die du sicher kannst, geschätzt: $n',
-              'Palavras que você domina, pela estimativa: $n',
-            ),
+          // the figure counts up to itself each time the Chronicle is opened
+          Odometer(
+            n,
+            from: 0,
             style: T.body(16, pal.ink, w: FontWeight.w600),
+            format: (v) => tr(
+              'Perkiraan kata yang kamu pegang: $v',
+              'Words you hold, as estimated: $v',
+              'Palabras que dominas, según el cálculo: $v',
+              'Mots que tu tiens, d’après l’estimation : $v',
+              'Wörter, die du sicher kannst, geschätzt: $v',
+              'Palavras que você domina, pela estimativa: $v',
+            ),
           ),
           const SizedBox(height: 4),
           Text(

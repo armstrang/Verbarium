@@ -18,6 +18,7 @@ import 'pixel.dart';
 import 'realm.dart' show SourcesPage;
 import 'root.dart';
 import 'run.dart' show runRoute, stageName, RunScreen, RunKind;
+import 'motion.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -464,7 +465,8 @@ class KingdomName extends StatelessWidget {
     final row = Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        KingdomArms(k.code, height: 26),
+        // the arms travel with the learner from Today to the desk
+        Hero(tag: 'arms-here', child: KingdomArms(k.code, height: 26)),
         const SizedBox(width: 8),
         Flexible(
           child: Text(
@@ -1892,7 +1894,7 @@ class LadderPage extends StatelessWidget {
                     style: T.body(13.5, pal.muted, height: 1.4),
                   ),
                 Press(
-                  onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const SourcesPage())),
+                  onTap: () => Navigator.of(context).push(paperRoute<void>(context, const SourcesPage())),
                   child: Container(
                     height: 48,
                     alignment: Alignment.centerLeft,

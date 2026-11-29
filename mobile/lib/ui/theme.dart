@@ -153,13 +153,20 @@ class T {
 /// Leaving is quicker than arriving; with calm motion, [of] makes a movement instant.
 class Dur {
   // small changes
+  static const letter = Duration(milliseconds: 20); // ink writing a word, letter by letter
+  static const hold = Duration(milliseconds: 60); // the stillness before a blow lands
   static const blink = Duration(milliseconds: 90); // a seal fading in
   static const tap = Duration(milliseconds: 110);
   static const beat = Duration(milliseconds: 120); // the keyboard pushing the page, a short wait before something comes in
   static const out = Duration(milliseconds: 140);
-  static const pop = Duration(milliseconds: 220); // a seal pressed, the arms' page opening
+  static const windup = Duration(milliseconds: 110); // a weapon drawn back
+  static const pop = Duration(milliseconds: 220); // a seal pressed, the arms' page opening, a heavy foe drawing back
   static const enter = Duration(milliseconds: 260);
+  static const spark = Duration(milliseconds: 300);
+  static const page = Duration(milliseconds: 300); // a page laid on the desk
   static const write = Duration(milliseconds: 380);
+  static const dust = Duration(milliseconds: 400);
+  static const turn = Duration(milliseconds: 420); // a page of a book turned
   static const slow = Duration(milliseconds: 520);
 
   // one after another in a list
@@ -171,7 +178,8 @@ class Dur {
   static const flash = Duration(milliseconds: 360);
   static const fade = Duration(milliseconds: 700); // a beaten foe fading out
   static const float = Duration(milliseconds: 800); // a number rising over the arena
-  static const settle = Duration(milliseconds: 900); // a figure counting up, a card settling
+  static const count = Duration(milliseconds: 600); // a number counting up to its new value
+  static const settle = Duration(milliseconds: 900); // a card settling
   static const travelIn = Duration(milliseconds: 950);
   static const zoom = Duration(milliseconds: 1000);
   static const draw = Duration(milliseconds: 1600); // the road drawn on the map
@@ -194,6 +202,7 @@ class Dur {
   static const idle = Duration(milliseconds: 1000); // the hero breathing
   static const bob = Duration(milliseconds: 1600); // a foe bobbing
   static const air = Duration(milliseconds: 3200); // the arena sky
+  static const candle = Duration(milliseconds: 6000); // candlelight wavering on the night page
   static const sky = Duration(milliseconds: 12000); // the coronation sky
   static const life = Duration(milliseconds: 30000); // fog and life on a road
   static const clouds = Duration(milliseconds: 40000);

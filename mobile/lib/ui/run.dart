@@ -15,6 +15,7 @@ import '../engine/engine.dart';
 import '../engine/game.dart';
 import '../engine/jobs.dart';
 import 'coronation.dart';
+import 'fx.dart';
 import 'pixel.dart';
 import 'root.dart';
 import 'theme.dart';
@@ -134,6 +135,10 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
   late final AnimationController _flash = AnimationController(vsync: this, duration: Dur.flash);
   bool _flashBad = false;
 
+  /// the arena alone jolts: under a critical blow, or when a heavy foe strikes (the sentence does not move)
+  late final AnimationController _jolt = AnimationController(vsync: this, duration: Dur.pop);
+  double _joltPx = 0;
+
   /// one mark per word of a fight: true right, false missed
   final List<bool> _marks = [];
   final _watch = Stopwatch();
@@ -183,6 +188,20 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
   bool _struck = false;
   String _float = '';
   int _floatN = 0;
+
+  /// counters that start a movement each: a leap or a recoil, a landing (dust), a blow landing (sparks)
+  int _moveN = 0, _landN = 0, _hitN = 0;
+  bool _hitCrit = false;
+
+  /// between the answer and the blow landing: the foe is not shown beaten before it is struck
+  bool _charging = false;
+
+  /// a heavy foe draws back before it strikes
+  bool _foeWind = false;
+
+  /// the wrong word last typed, shown struck through for a moment
+  String _crossed = '';
+  int _crossN = 0, _crossAt = -1;
 
   Engine get _e => App.I.engine;
   Game get _g => App.I.game;
@@ -302,6 +321,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     _clock.dispose();
     _air.dispose();
     _flash.dispose();
+    _jolt.dispose();
     super.dispose();
   }
 
@@ -348,8 +368,18 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     }
   }
 
+  /// the word typed stays a moment, struck through, so it is plain what was wrong
+  void _cross() {
+    final typed = _input.text.trim();
+    if (_item.quiz != Quiz.cloze || typed.isEmpty) return;
+    _crossed = _typedWith(typed);
+    _crossN++;
+    _crossAt = _i;
+  }
+
   /// the first miss on a gap while learning: no grade yet, the meaning opens, and the gap waits for one more try
   void _missFirst() {
+    _cross();
     setState(() {
       _missOnce = true;
       _phase = _Phase.near;
@@ -357,7 +387,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
       _input.clear();
     });
     _shake.forward(from: 0);
-    App.I.haptic(strong: true);
+    App.I.haptic(Buzz.light);
     App.I.sfx('wrong', 0.6);
   }
 
@@ -530,42 +560,38 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
       }
       _marks.add(true);
       _flashBad = false;
-      _flash.forward(from: 0);
-      _blow(
-        HeroPose.attack,
-        crit ? tr('KRITIS!', 'CRITICAL!', '¡CRÍTICO!', 'CRITIQUE !', 'KRITISCH!', 'CRÍTICO!') : '−1',
-        true,
-      );
+      _strike(crit ? tr('KRITIS!', 'CRITICAL!', '¡CRÍTICO!', 'CRITIQUE !', 'KRITISCH!', 'CRÍTICO!') : '−1', crit);
       if (calmBefore && _rage) {
         _clock.duration = Duration(seconds: _seconds); // a clock, not motion
         App.I.sfx('crit');
       }
-      App.I.sfx(crit ? 'crit' : 'hit');
     } else {
       App.I.sfx('quill');
       if (_item.w != null && _item.quiz == Quiz.cloze) App.I.say(_item.w!.answer(App.I.british));
     }
-    App.I.haptic();
+    App.I.haptic(crit ? Buzz.medium : Buzz.light);
     setState(() => _phase = _Phase.right);
+    // ink writes the word letter by letter, never longer than 300 ms
+    final letters = _item.w?.answer(App.I.british).length ?? 8;
+    _write.duration = Dur.letter * letters.clamp(4, 15);
     _write.forward(from: 0);
     final quick = _item.quiz == Quiz.choice;
     _pause = Timer(quick || Look.of(context).calm ? Dur.readQuick : Dur.read, _advance);
   }
 
   void _wrong(String err) {
+    _cross();
     _grade(Grade.wrong, err);
     _clock.stop();
     _wrongN++;
-    App.I.haptic(strong: true);
+    App.I.haptic(Buzz.light);
     _shake.forward(from: 0);
     if (_item.fresh) _freshSeen++;
     if (_fight) {
       _heroHp = max(0, _heroHp - 1);
       _marks.add(false);
       _flashBad = true;
-      _flash.forward(from: 0);
-      _blow(HeroPose.hurt, '−1', false);
-      App.I.sfx('hurt');
+      _struckBy();
     } else {
       App.I.sfx('wrong');
     }
@@ -585,6 +611,75 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     }
   }
 
+  /// The hero's blow: draw back, leap, land, and a breath of stillness before it lands on the foe, so it weighs.
+  /// With calm motion the blow simply lands.
+  void _strike(String text, bool crit) {
+    final calm = Look.of(context).calm;
+    void land() {
+      _charging = false;
+      _flash.forward(from: 0);
+      _hitN++;
+      _hitCrit = crit;
+      if (crit && !calm) {
+        _joltPx = 4;
+        _jolt.forward(from: 0);
+      }
+      App.I.sfx(crit ? 'crit' : 'hit');
+      _blow(HeroPose.strike, text, true);
+    }
+
+    _blowT?.cancel();
+    if (calm) {
+      land();
+      return;
+    }
+    _charging = true;
+    _pose = HeroPose.windup;
+    _blowT = Timer(Dur.windup, () {
+      if (!mounted) return;
+      setState(() {
+        _pose = HeroPose.strike;
+        _moveN++;
+      });
+      _blowT = Timer(Dur.out, () {
+        if (!mounted) return;
+        setState(() => _landN++);
+        _blowT = Timer(Dur.hold, () {
+          if (mounted) setState(land);
+        });
+      });
+    });
+  }
+
+  /// The foe's blow. A quick foe strikes at once; a heavy one (a coronation boss) draws back first and shakes the arena.
+  void _struckBy() {
+    final calm = Look.of(context).calm;
+    final heavy = (_enemy?.boss ?? false) && !calm;
+    void land() {
+      _foeWind = false;
+      _flash.forward(from: 0);
+      _moveN++;
+      _blow(HeroPose.hurt, '−1', false);
+      App.I.sfx('hurt');
+      if (heavy) {
+        _joltPx = 3;
+        _jolt.forward(from: 0);
+        App.I.haptic(Buzz.medium);
+      }
+    }
+
+    _blowT?.cancel();
+    _charging = false;
+    if (!heavy) {
+      land();
+      return;
+    }
+    _foeWind = true;
+    _blowT = Timer(Dur.pop, () {
+      if (mounted) setState(land);
+    });
+  }
+
   void _blow(HeroPose pose, String text, bool onEnemy) {
     _pose = pose;
     _struck = onEnemy;
@@ -597,7 +692,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
       // three right in a row: the hero raises the weapon for a moment before standing easy again
       final run = _marks.length >= 3 && _marks.sublist(_marks.length - 3).every((m) => m);
       setState(() {
-        _pose = pose == HeroPose.attack && run ? HeroPose.cheer : HeroPose.idle;
+        _pose = pose == HeroPose.strike && run ? HeroPose.cheer : HeroPose.idle;
         _struck = false;
       });
       if (_pose == HeroPose.cheer) {
@@ -838,19 +933,20 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                 padding: const EdgeInsets.only(right: 10),
                 child: Text('Combo ×$combo', style: T.body(15.5, pal.ink, w: FontWeight.w700)),
               ),
-            Text(
-              _fight
-                  ? '+$_xp XP'
-                  : tr(
-                      '${_done + 1} dari $total',
-                      '${_done + 1} of $total',
-                      '${_done + 1} de $total',
-                      '${_done + 1} sur $total',
-                      '${_done + 1} von $total',
-                      '${_done + 1} de $total',
-                    ),
-              style: T.body(15.5, pal.muted),
-            ),
+            if (_fight)
+              Odometer(_xp, style: T.body(15.5, pal.muted), format: (n) => '+$n XP')
+            else
+              Text(
+                tr(
+                  '${_done + 1} dari $total',
+                  '${_done + 1} of $total',
+                  '${_done + 1} de $total',
+                  '${_done + 1} sur $total',
+                  '${_done + 1} von $total',
+                  '${_done + 1} de $total',
+                ),
+                style: T.body(15.5, pal.muted),
+              ),
             const SizedBox(width: 8),
           ],
         ),
@@ -1016,53 +1112,99 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
       builder: (context, box) {
         final h = box.maxHeight;
         final foe = big ? min(h - 6, 176.0) : min(h - 10, 104.0);
+        final foeRight = big ? 0.0 : 14.0;
+        final heroSize = min(h - 10, 86.0);
         return Stack(
           clipBehavior: Clip.none,
           children: [
             AnimatedPositioned(
               duration: Dur.of(Dur.out, look.calm),
               curve: Curves.easeOut,
-              left: _pose == HeroPose.attack ? 64 : (_pose == HeroPose.hurt ? 4 : 18),
+              left: _pose == HeroPose.strike || _pose == HeroPose.attack
+                  ? 64
+                  : (_pose == HeroPose.hurt ? 4 : (_pose == HeroPose.windup ? 12 : 18)),
               bottom: 6,
               // a blow is a leap: the hero rises on the way in and lands on the foe; a hit throws the hero back, leaning
               child: TweenAnimationBuilder<double>(
-                key: ValueKey('blow$_floatN'),
+                key: ValueKey('move$_moveN'),
                 tween: Tween(begin: 0, end: 1),
-                duration: Dur.of(Dur.write, look.calm),
+                duration: Dur.of(Dur.pop, look.calm),
                 curve: Ease.enter,
                 builder: (context, t, child) {
                   final arc = sin(pi * t);
-                  final lift = _pose == HeroPose.attack ? -10 * arc : 0.0;
-                  final lean = _pose == HeroPose.hurt ? -0.06 * arc : (_pose == HeroPose.attack ? 0.04 * arc : 0.0);
+                  final leap = _pose == HeroPose.strike || _pose == HeroPose.attack;
+                  final lift = leap ? -10 * arc : 0.0;
+                  final lean = _pose == HeroPose.hurt ? -0.06 * arc : (leap ? 0.04 * arc : 0.0);
                   return Transform.translate(
                     offset: Offset(0, lift),
                     child: Transform.rotate(angle: lean, alignment: Alignment.bottomCenter, child: child),
                   );
                 },
                 child: HeroSprite(
-                garb: g.job.garb,
-                tier: g.job.tier,
-                weapon: g.tone('weapon'),
-                shield: g.tone('shield'),
-                cloak: g.tone('cloak'),
-                livery: App.I.livery,
-                pose: _pose,
-                size: min(h - 10, 86.0),
-              ),
+                  garb: g.job.garb,
+                  tier: g.job.tier,
+                  weapon: g.tone('weapon'),
+                  shield: g.tone('shield'),
+                  cloak: g.tone('cloak'),
+                  livery: App.I.livery,
+                  pose: _pose,
+                  size: heroSize,
+                ),
               ),
             ),
             AnimatedPositioned(
-              duration: Dur.of(Dur.out, look.calm),
-              // struck, the foe is knocked back a step and reels; striking, it lunges at the hero
-              right: _pose == HeroPose.hurt ? 40 : (big ? 0 : 14) - (_struck ? 8 : 0),
+              // struck, the foe is knocked back a step and reels; striking, it lunges at the hero (a heavy foe slower,
+              // after drawing back)
+              duration: Dur.of(en.boss ? Dur.enter : Dur.out, look.calm),
+              curve: Ease.enter,
+              right: _pose == HeroPose.hurt ? 40 : foeRight - (_struck ? 8 : 0) - (_foeWind ? 6 : 0),
               bottom: 4,
               child: AnimatedRotation(
                 turns: _struck ? 0.012 : 0,
                 duration: Dur.of(Dur.out, look.calm),
                 alignment: Alignment.bottomCenter,
-                child: EnemySprite(sprite: en.sprite, tone: en.tone, size: foe, struck: _struck, beaten: _enemyHp <= 0),
+                child: EnemySprite(
+                  sprite: en.sprite,
+                  tone: en.tone,
+                  size: foe,
+                  struck: _struck,
+                  beaten: _enemyHp <= 0 && !_charging,
+                ),
               ),
             ),
+            // dust under the hero's feet where the leap lands, and sparks where the blow lands
+            if (!look.calm && _landN > 0)
+              Positioned(
+                left: 64 + heroSize * 0.42 - 24,
+                bottom: 0,
+                width: 48,
+                height: 20,
+                child: IgnorePointer(
+                  child: TweenAnimationBuilder<double>(
+                    key: ValueKey('dust$_landN'),
+                    tween: Tween(begin: 0, end: 1),
+                    duration: Dur.dust,
+                    builder: (context, t, _) => CustomPaint(painter: DustPainter(t, pal.line, heroSize / figW, _landN)),
+                  ),
+                ),
+              ),
+            if (!look.calm && _hitN > 0)
+              Positioned(
+                right: foeRight - 8 + foe * 0.7 - 32,
+                bottom: 4 + foe * 0.45 - 32,
+                width: 64,
+                height: 64,
+                child: IgnorePointer(
+                  child: TweenAnimationBuilder<double>(
+                    key: ValueKey('spark$_hitN'),
+                    tween: Tween(begin: 0, end: 1),
+                    duration: Dur.spark,
+                    builder: (context, t, _) => CustomPaint(
+                      painter: SparkPainter(t, _hitCrit ? pal.gold : pal.ink, foe / 32, _hitN, _hitCrit ? 8 : 5),
+                    ),
+                  ),
+                ),
+              ),
             if (_float.isNotEmpty)
               Positioned.fill(
                 child: IgnorePointer(
@@ -1098,11 +1240,12 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
       },
     );
     return AnimatedBuilder(
-      animation: _shake,
+      animation: Listenable.merge([_shake, _jolt]),
       builder: (context, child) {
-        final t = _shake.value;
-        final dx = look.calm || !_flashBad ? 0.0 : sin(t * pi * 6) * 6 * (1 - t);
-        return Transform.translate(offset: Offset(dx, 0), child: child);
+        final t = _shake.value, j = _jolt.value;
+        final miss = look.calm || !_flashBad ? 0.0 : sin(t * pi * 6) * 6 * (1 - t);
+        final jolt = look.calm || !_jolt.isAnimating ? 0.0 : sin(j * pi * 4) * _joltPx * (1 - j);
+        return Transform.translate(offset: Offset(miss + jolt, 0), child: child);
       },
       child: AnimatedContainer(
         duration: look.calm ? Duration.zero : Dur.enter,
@@ -1346,6 +1489,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
             ),
           ),
         ),
+        if (_crossN > 0 && _crossAt == _i) _Crossed(_crossed, key: ValueKey('crossed$_crossN')),
         const SizedBox(height: 16),
         if (_meaningOpen)
           Text.rich(
@@ -2043,24 +2187,36 @@ class _GapWord extends StatelessWidget {
   Widget build(BuildContext context) {
     final look = Look.of(context);
     final pal = look.pal;
-    final style = T.display(29, told ? pal.bad : (pal.dark ? pal.ink : look.accent), height: 1.2);
+    final ink = told ? pal.bad : (pal.dark ? pal.ink : look.accent);
+    final style = T.display(29, ink, height: 1.2);
     Widget word = Text(answer, key: const ValueKey('gap-word'), style: style);
     if (!told && !look.calm) {
-      word = Stack(
-        children: [
-          Opacity(opacity: 0, child: Text(answer, style: style)),
-          AnimatedBuilder(
-            animation: write,
-            builder: (context, child) => ClipRect(
-              child: Align(
-                alignment: Alignment.centerLeft,
-                widthFactor: Curves.easeOut.transform(write.value).clamp(0.0, 1.0),
-                child: child,
-              ),
+      // the ink writes letter by letter; the newest letter is still wet (a little heavier) until the next comes
+      word = AnimatedBuilder(
+        animation: write,
+        builder: (context, _) {
+          final t = write.value;
+          final shown = t >= 1 ? answer.length : (answer.length * t).ceil();
+          final wet = t < 1 && shown > 0;
+          return Text.rich(
+            TextSpan(
+              style: style,
+              children: [
+                TextSpan(text: answer.substring(0, wet ? shown - 1 : shown)),
+                if (wet)
+                  TextSpan(
+                    text: answer.substring(shown - 1, shown),
+                    style: TextStyle(shadows: [Shadow(color: ink, blurRadius: 0.8)]),
+                  ),
+                TextSpan(
+                  text: answer.substring(shown),
+                  style: const TextStyle(color: Colors.transparent),
+                ),
+              ],
             ),
-            child: word,
-          ),
-        ],
+            key: const ValueKey('gap-word'),
+          );
+        },
       );
     }
     return Container(
@@ -2069,6 +2225,8 @@ class _GapWord extends StatelessWidget {
       decoration: BoxDecoration(
         border: Border(bottom: BorderSide(color: pal.ink, width: 2)),
       ),
+      // the line under the gap takes the ink's colour, running left to right with the word
+      foregroundDecoration: told || look.calm ? null : _InkLine(write, ink),
       child: word,
     );
   }
@@ -2571,4 +2729,104 @@ class _TallyPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(_TallyPainter old) => true;
+}
+
+/// the line under a found word inked in its colour, from left to right, as the word is written
+class _InkLine extends Decoration {
+  final Animation<double> t;
+  final Color color;
+  const _InkLine(this.t, this.color);
+
+  @override
+  BoxPainter createBoxPainter([VoidCallback? onChanged]) => _InkLinePainter(this, onChanged);
+}
+
+class _InkLinePainter extends BoxPainter {
+  final _InkLine d;
+  _InkLinePainter(this.d, VoidCallback? onChanged) : super(onChanged) {
+    if (onChanged != null) d.t.addListener(onChanged);
+  }
+
+  @override
+  void paint(Canvas canvas, Offset offset, ImageConfiguration cfg) {
+    final size = cfg.size;
+    if (size == null) return;
+    final w = size.width * Ease.ink.transform(d.t.value.clamp(0.0, 1.0));
+    canvas.drawRect(Rect.fromLTWH(offset.dx, offset.dy + size.height - 2, w, 2), Paint()..color = d.color);
+  }
+
+  @override
+  void dispose() {
+    if (onChanged != null) d.t.removeListener(onChanged!);
+    super.dispose();
+  }
+}
+
+/// a wrong word, struck through: the line is drawn, the word stays to be read, then fades away
+class _Crossed extends StatelessWidget {
+  final String word;
+  const _Crossed(this.word, {super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final look = Look.of(context);
+    final pal = look.pal;
+    final style = T.body(18, pal.bad);
+    final label = tr(
+      'Salah: $word',
+      'Wrong: $word',
+      'Incorrecto: $word',
+      'Faux : $word',
+      'Falsch: $word',
+      'Errado: $word',
+    );
+    return TweenAnimationBuilder<double>(
+      tween: Tween(begin: 0, end: 1),
+      duration: Dur.settle,
+      builder: (context, t, _) {
+        final ms = t * Dur.settle.inMilliseconds;
+        final line = look.calm ? 1.0 : (ms / Dur.out.inMilliseconds).clamp(0.0, 1.0);
+        final fade = 1 - ((ms - (Dur.settle - Dur.enter).inMilliseconds) / Dur.enter.inMilliseconds).clamp(0.0, 1.0);
+        // gone from the screen, gone from the screen reader too
+        if (fade <= 0) return const SizedBox.shrink();
+        return Semantics(
+          liveRegion: true,
+          label: label,
+          child: ExcludeSemantics(
+            child: Padding(
+              padding: const EdgeInsets.only(top: 6),
+              child: Opacity(
+                opacity: fade,
+                child: CustomPaint(
+                  foregroundPainter: _StrikePainter(line, pal.bad),
+                  child: Text(word, style: style),
+                ),
+              ),
+            ),
+          ),
+        );
+      },
+    );
+  }
+}
+
+class _StrikePainter extends CustomPainter {
+  final double t;
+  final Color color;
+  const _StrikePainter(this.t, this.color);
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final y = size.height * 0.55;
+    canvas.drawLine(
+      Offset(0, y),
+      Offset(size.width * t, y),
+      Paint()
+        ..color = color
+        ..strokeWidth = 1.5,
+    );
+  }
+
+  @override
+  bool shouldRepaint(_StrikePainter o) => o.t != t || o.color != color;
 }

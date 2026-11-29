@@ -207,7 +207,8 @@ class _B {
 
 // ---------------------------------------------------------------------------- figures (hero and the people you fight)
 
-enum HeroPose { idle, walk, attack, hurt, cheer }
+/// windup and strike are the two halves of one blow in the arena: the weapon drawn back, then swung through
+enum HeroPose { idle, walk, attack, hurt, cheer, windup, strike }
 
 /// width and height of a figure's grid; the body stands in the left 35 columns, the rest is room for a swing
 const figW = 40, figH = 43;
@@ -336,6 +337,8 @@ void _weapon(_B b, int arm, double hx, double hy, double dx, double dy, int len,
 void _figure(_B b, _Fig f, HeroPose pose, int frame) {
   final wp = switch (pose) {
     HeroPose.attack => frame % 3 == 0 ? 1 : 2,
+    HeroPose.windup => 1,
+    HeroPose.strike => 2,
     HeroPose.cheer => 3,
     _ => 0,
   };

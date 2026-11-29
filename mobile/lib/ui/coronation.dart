@@ -72,16 +72,16 @@ class _CoronationState extends State<_Crowning> with TickerProviderStateMixin {
       if (!_horn && _c.value > 0.2) {
         _horn = true;
         App.I.sfx('fanfare');
-        App.I.haptic(strong: true);
+        App.I.haptic(Buzz.medium);
       }
       if (!_crowned && _c.value > 0.6) {
         _crowned = true;
-        App.I.haptic();
+        App.I.haptic(Buzz.light);
       }
       if (!_sealed && _c.value > 0.86) {
         _sealed = true;
         App.I.sfx('seal');
-        App.I.haptic(strong: true);
+        App.I.haptic(Buzz.heavy);
       }
     });
     _c.forward();

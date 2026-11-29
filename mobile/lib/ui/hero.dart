@@ -14,6 +14,7 @@ import 'pixel.dart';
 import 'root.dart';
 import 'lore.dart';
 import 'run.dart' show runRoute, stageName;
+import 'motion.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -239,7 +240,7 @@ class HeroTab extends StatelessWidget {
             'Livro das palavras',
           ),
           outline: true,
-          onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const CodexPage())),
+          onTap: () => Navigator.of(context).push(pageTurnRoute<void>(context, const CodexPage())),
         ),
         const SizedBox(height: 22),
         Label(tr('Kemampuan', 'Figures', 'Cifras', 'Chiffres', 'Kennzahlen', 'Números')),
@@ -681,7 +682,7 @@ class _BuildBlock extends StatelessWidget {
             'Mapa das profissões',
           ),
           outline: true,
-          onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const JobMapPage())),
+          onTap: () => Navigator.of(context).push(paperRoute<void>(context, const JobMapPage())),
         ),
       ],
     );

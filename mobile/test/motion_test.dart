@@ -5,6 +5,9 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:verbarium/engine/jobs.dart';
+import 'package:verbarium/ui/fx.dart';
+import 'package:verbarium/ui/pixel.dart';
 import 'package:verbarium/ui/theme.dart';
 
 void main() {
@@ -43,5 +46,43 @@ void main() {
       }
     }
     expect(Ease.seal, isA<Curve>());
+  });
+
+  Widget host(Widget child, {bool calm = false, Pal pal = Pal.day}) => MaterialApp(
+    home: Look(pal: pal, rank: 2, calm: calm, child: Material(child: Center(child: child))),
+  );
+
+  testWidgets('a number counts up to its new value, and with calm motion is simply there', (tester) async {
+    await tester.pumpWidget(host(const Odometer(120, from: 0, style: TextStyle(fontSize: 20))));
+    await tester.pump(Dur.count ~/ 3);
+    final mid = int.parse((tester.widget<Text>(find.byType(Text)).data)!);
+    expect(mid, inExclusiveRange(0, 120));
+    await tester.pump(Dur.count);
+    expect(find.text('120'), findsOneWidget);
+
+    await tester.pumpWidget(host(const Odometer(80, from: 0, style: TextStyle(fontSize: 20)), calm: true));
+    await tester.pump();
+    expect(find.text('80'), findsOneWidget);
+    // screen readers hear the value, not the count
+    expect(find.bySemanticsLabel('80'), findsOneWidget);
+  });
+
+  testWidgets('candlelight is drawn only at night, and never with calm motion', (tester) async {
+    await tester.pumpWidget(host(const SizedBox(width: 200, height: 200, child: CandleLight())));
+    expect(find.byType(DecoratedBox), findsNothing);
+    await tester.pumpWidget(host(const SizedBox(width: 200, height: 200, child: CandleLight()), pal: Pal.night));
+    expect(find.byType(DecoratedBox), findsOneWidget);
+    await tester.pumpWidget(
+      host(const SizedBox(width: 200, height: 200, child: CandleLight()), pal: Pal.night, calm: true),
+    );
+    expect(tester.hasRunningAnimations, isFalse);
+  });
+
+  test('a blow is drawn back and swung through: two poses of their own', () {
+    expect(HeroPose.values, containsAll([HeroPose.windup, HeroPose.strike]));
+    final garb = Jobs.byId('blade').garb;
+    PixelArt art(HeroPose p) => heroArt(p, 0, weapon: 0, shield: 0, cloak: 0, garb: garb);
+    final back = art(HeroPose.windup), through = art(HeroPose.strike);
+    expect(back.grid, isNot(equals(through.grid)));
   });
 }
