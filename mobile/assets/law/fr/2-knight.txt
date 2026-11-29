@@ -3,9 +3,17 @@
 @ fr-passe-compose-etre
 name|en|Passé composé with être
 name|id|Passé composé dengan être
+name|es|Passé composé con être
+name|fr|Le passé composé avec être
+name|de|Passé composé mit être
+name|pt|Passé composé com être
 story|La chevalière [est partie] à l’aube. Elle [est montée] sur la colline, [est arrivée] au pont et [est tombée] dans la rivière. Ses compagnons [sont venus] la chercher.
 rule|en|Verbs of movement and change use être: aller, venir, partir, arriver, entrer, sortir, monter, descendre, naître, mourir, tomber, rester, devenir, and all reflexive verbs. The participle agrees with the subject: elle est partie, ils sont venus.
 rule|id|Kata kerja gerak dan perubahan memakai être: aller, venir, partir, arriver, entrer, sortir, monter, descendre, naître, mourir, tomber, rester, devenir, dan semua refleksif. Participe menyesuaikan subjek: elle est partie, ils sont venus.
+rule|es|Los verbos de movimiento y cambio usan être: aller, venir, partir, arriver, entrer, sortir, monter, descendre, naître, mourir, tomber, rester, devenir y todos los pronominales. El participio concuerda con el sujeto: elle est partie.
+rule|fr|Les verbes de mouvement et de changement prennent être : aller, venir, partir, arriver, entrer, sortir, monter, descendre, naître, mourir, tomber, rester, devenir, et tous les pronominaux. Le participe s’accorde : elle est partie.
+rule|de|Verben der Bewegung und Veränderung nehmen être: aller, venir, partir, arriver, entrer, sortir, monter, descendre, naître, mourir, tomber, rester, devenir und alle reflexiven. Das Partizip passt sich an: elle est partie.
+rule|pt|Verbos de movimento e mudança usam être: aller, venir, partir, arriver, entrer, sortir, monter, descendre, naître, mourir, tomber, rester, devenir e todos os pronominais. O particípio concorda com o sujeito: elle est partie.
 ex|fill|Hier, nous [sommes allés] au cinéma.|aller
 ex|fill|Ma grand-mère [est née] en 1940.|naître
 ex|fill|Elles [sont restées] à la maison.|rester
@@ -21,9 +29,17 @@ ex|listen|Ils [sont] entrés sans frapper.
 @ fr-imparfait
 name|en|Imparfait or passé composé
 name|id|Imparfait atau passé composé
+name|es|Imparfait o passé composé
+name|fr|Imparfait ou passé composé
+name|de|Imparfait oder passé composé
+name|pt|Imparfait ou passé composé
 story|Il [faisait] nuit. Le vent [soufflait] et le chevalier [dormait] près du feu. Soudain, un loup [est entré] dans la clairière.
 rule|en|Imparfait paints the scene, habits and what was going on: nous-stem + -ais, -ais, -ait, -ions, -iez, -aient (je parlais). Être: j’étais. The passé composé tells the events that move the story: soudain, il est entré.
 rule|id|Imparfait melukis latar, kebiasaan, dan yang sedang berlangsung: akar nous + -ais, -ais, -ait, -ions, -iez, -aient (je parlais). Être: j’étais. Passé composé menceritakan kejadian yang menggerakkan cerita: soudain, il est entré.
+rule|es|El imparfait pinta la escena, los hábitos y lo que pasaba: raíz de nous + -ais, -ais, -ait, -ions, -iez, -aient (je parlais). Être: j’étais. El passé composé cuenta los hechos que mueven la historia: soudain, il est entré.
+rule|fr|L’imparfait peint le décor, les habitudes et ce qui se passait : radical de nous + -ais, -ais, -ait, -ions, -iez, -aient (je parlais). Être : j’étais. Le passé composé raconte les faits qui font avancer l’histoire.
+rule|de|Das imparfait malt Szene, Gewohnheiten und Laufendes: Stamm von nous + -ais, -ais, -ait, -ions, -iez, -aient (je parlais). Être: j’étais. Das passé composé erzählt die Ereignisse: soudain, il est entré.
+rule|pt|O imparfait pinta o cenário, os hábitos e o que acontecia: raiz de nous + -ais, -ais, -ait, -ions, -iez, -aient (je parlais). Être: j’étais. O passé composé conta os fatos que movem a história: soudain, il est entré.
 ex|fill|Quand j’étais petit, je [jouais] au parc.|jouer
 ex|fill|Il [pleuvait] quand nous sommes sortis.|pleuvoir
 ex|choose|Hier soir, j’[ai vu] un bon film.|voyais,vois
@@ -39,9 +55,17 @@ ex|listen|Le ciel [était] gris.
 @ fr-cod-coi
 name|en|Object pronouns: le, lui, leur
 name|id|Pronomina objek: le, lui, leur
+name|es|Pronombres de objeto: le, lui, leur
+name|fr|Les pronoms COD et COI : le, lui, leur
+name|de|Objektpronomen: le, lui, leur
+name|pt|Pronomes objeto: le, lui, leur
 story|La chevalière a perdu son épée. Un paysan [la] trouve et [la] [lui] rend. Elle [le] remercie et [lui] donne une pièce d’or.
 rule|en|Direct (whom, what): me, te, le, la, l’, nous, vous, les. Indirect (to whom): me, te, lui, nous, vous, leur. They go before the verb: je le vois, je lui parle. With two: le/la/les before lui/leur.
 rule|id|Langsung (siapa, apa): me, te, le, la, l’, nous, vous, les. Tak langsung (kepada siapa): me, te, lui, nous, vous, leur. Letaknya sebelum kata kerja: je le vois, je lui parle. Bila dua: le/la/les sebelum lui/leur.
+rule|es|Directo: me, te, le, la, l’, nous, vous, les. Indirecto (a quién): me, te, lui, nous, vous, leur. Van antes del verbo: je le vois, je lui parle. Con dos: le/la/les antes de lui/leur.
+rule|fr|COD (qui, quoi) : me, te, le, la, l’, nous, vous, les. COI (à qui) : me, te, lui, nous, vous, leur. Ils précèdent le verbe : je le vois, je lui parle. Avec deux : le/la/les avant lui/leur.
+rule|de|Direkt (wen, was): me, te, le, la, l’, nous, vous, les. Indirekt (wem): me, te, lui, nous, vous, leur. Sie stehen vor dem Verb: je le vois, je lui parle. Bei zweien: le/la/les vor lui/leur.
+rule|pt|Direto: me, te, le, la, l’, nous, vous, les. Indireto (a quem): me, te, lui, nous, vous, leur. Vêm antes do verbo: je le vois, je lui parle. Com dois: le/la/les antes de lui/leur.
 ex|fill|Tu vois Paul ? Oui, je [le] vois.|le/lui
 ex|fill|Tu parles à Marie ? Oui, je [lui] parle.|la/lui
 ex|choose|Mes parents ? Je [leur] téléphone chaque soir.|les,leurs
@@ -56,9 +80,17 @@ ex|listen|Je [vous] remercie.
 @ fr-y-en
 name|en|Y and en
 name|id|Y dan en
+name|es|Y y en
+name|fr|Y et en
+name|de|Y und en
+name|pt|Y e en
 story|— Tu vas au château ? — Oui, j’[y] vais demain. — Tu as des pommes ? — J’[en] ai trois. — Tu penses à ton voyage ? — J’[y] pense tout le temps.
 rule|en|Y replaces à + a place or a thing: j’y vais, j’y pense. En replaces de + something, or a quantity: j’en viens, j’en ai deux, j’en veux. Both go before the verb: je n’y vais pas.
 rule|id|Y menggantikan à + tempat atau benda: j’y vais, j’y pense. En menggantikan de + sesuatu, atau jumlah: j’en viens, j’en ai deux, j’en veux. Keduanya sebelum kata kerja: je n’y vais pas.
+rule|es|Y sustituye à + lugar o cosa: j’y vais, j’y pense. En sustituye de + algo, o una cantidad: j’en viens, j’en ai deux, j’en veux. Ambos van antes del verbo: je n’y vais pas.
+rule|fr|Y remplace à + lieu ou chose : j’y vais, j’y pense. En remplace de + quelque chose, ou une quantité : j’en viens, j’en ai deux, j’en veux. Tous deux avant le verbe : je n’y vais pas.
+rule|de|Y ersetzt à + Ort oder Sache: j’y vais, j’y pense. En ersetzt de + etwas oder eine Menge: j’en viens, j’en ai deux, j’en veux. Beide vor dem Verb: je n’y vais pas.
+rule|pt|Y substitui à + lugar ou coisa: j’y vais, j’y pense. En substitui de + algo, ou uma quantidade: j’en viens, j’en ai deux, j’en veux. Os dois vêm antes do verbo: je n’y vais pas.
 ex|fill|Tu vas à Paris ? Oui, j’[y] vais.|y/en
 ex|fill|Tu veux du thé ? Oui, j’[en] veux.|y/en
 ex|choose|Tu as des enfants ? Oui, j’[en] ai deux.|les,y
@@ -73,9 +105,17 @@ ex|listen|Il y [en] a beaucoup.
 @ fr-imperatif
 name|en|Commands: parle, parlons, parlez
 name|id|Perintah: parle, parlons, parlez
+name|es|Imperativo: parle, parlons, parlez
+name|fr|L’impératif : parle, parlons, parlez
+name|de|Imperativ: parle, parlons, parlez
+name|pt|Imperativo: parle, parlons, parlez
 story|— [Écoute], écuyer ! [Prends] mon bouclier et [suis]-moi. [Allons] au combat ! Et vous, [restez] ici.
 rule|en|Use the present tu, nous, vous forms without the pronoun; -er verbs drop the -s of tu: parle, parlons, parlez. Irregular: sois, aie, sache, va. Pronouns follow with a hyphen: donne-le-moi. Negative: ne le donne pas.
 rule|id|Pakai bentuk kini tu, nous, vous tanpa pronomina; kata kerja -er membuang -s pada tu: parle, parlons, parlez. Tak beraturan: sois, aie, sache, va. Pronomina di belakang dengan tanda hubung: donne-le-moi. Ingkar: ne le donne pas.
+rule|es|Usa las formas tu, nous, vous del presente sin pronombre; los verbos en -er pierden la -s de tu: parle, parlons, parlez. Irregulares: sois, aie, sache, va. Pronombres detrás con guion: donne-le-moi. Negación: ne le donne pas.
+rule|fr|Présent de tu, nous, vous sans pronom ; les verbes en -er perdent le -s de tu : parle, parlons, parlez. Irréguliers : sois, aie, sache, va. Pronoms après, avec trait d’union : donne-le-moi. Négation : ne le donne pas.
+rule|de|Präsensformen von tu, nous, vous ohne Pronomen; -er-Verben verlieren das -s bei tu: parle, parlons, parlez. Unregelmäßig: sois, aie, sache, va. Pronomen hinten mit Bindestrich: donne-le-moi. Verneint: ne le donne pas.
+rule|pt|Use as formas tu, nous, vous do presente sem pronome; verbos em -er perdem o -s de tu: parle, parlons, parlez. Irregulares: sois, aie, sache, va. Pronomes depois, com hífen: donne-le-moi. Negação: ne le donne pas.
 ex|fill|[Ferme] la porte, s’il te plaît.|fermer
 ex|fill|[Soyez] prudents sur la route.|être
 ex|choose|[Va] au lit, il est tard.|Vas,Aller
@@ -90,9 +130,17 @@ ex|listen|[Attendez]-moi ici.
 @ fr-comparatif
 name|en|Comparing: plus… que, le plus
 name|id|Membandingkan: plus… que, le plus
+name|es|Comparar: plus… que, le plus
+name|fr|Comparer : plus… que, le plus
+name|de|Vergleichen: plus… que, le plus
+name|pt|Comparar: plus… que, le plus
 story|Ce cheval est [plus rapide que] l’autre, mais le vieux destrier est [le plus courageux] de l’écurie. Il est [aussi fort qu’]un taureau.
 rule|en|Plus, moins or aussi + adjective + que: plus grand que, aussi grand que. Superlative: le/la/les plus + adjective (+ de): la plus belle de la ville. Irregular: bon → meilleur, le meilleur; bien → mieux.
 rule|id|Plus, moins, atau aussi + kata sifat + que: plus grand que, aussi grand que. Superlatif: le/la/les plus + kata sifat (+ de): la plus belle de la ville. Tak beraturan: bon → meilleur, le meilleur; bien → mieux.
+rule|es|Plus, moins o aussi + adjetivo + que: plus grand que, aussi grand que. Superlativo: le/la/les plus + adjetivo (+ de): la plus belle de la ville. Irregulares: bon → meilleur, le meilleur; bien → mieux.
+rule|fr|Plus, moins ou aussi + adjectif + que : plus grand que, aussi grand que. Superlatif : le/la/les plus + adjectif (+ de) : la plus belle de la ville. Irréguliers : bon → meilleur ; bien → mieux.
+rule|de|Plus, moins oder aussi + Adjektiv + que: plus grand que, aussi grand que. Superlativ: le/la/les plus + Adjektiv (+ de): la plus belle de la ville. Unregelmäßig: bon → meilleur, le meilleur; bien → mieux.
+rule|pt|Plus, moins ou aussi + adjetivo + que: plus grand que, aussi grand que. Superlativo: le/la/les plus + adjetivo (+ de): la plus belle de la ville. Irregulares: bon → meilleur, le meilleur; bien → mieux.
 ex|fill|Paris est [plus] grand que Lyon.|plus/moins
 ex|fill|Ce gâteau est [meilleur] que l’autre.|bon
 ex|choose|Elle chante [mieux] que moi.|meilleur,plus bien

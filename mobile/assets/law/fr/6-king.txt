@@ -3,9 +3,17 @@
 @ fr-passe-simple
 name|en|Passé simple: the tense of tales
 name|id|Passé simple: kala dongeng
+name|es|Passé simple: el tiempo de los cuentos
+name|fr|Le passé simple : le temps des récits
+name|de|Passé simple: die Zeit der Erzählung
+name|pt|Passé simple: o tempo dos contos
 story|Le roi [entra] dans la salle. Il [regarda] ses barons, [prit] la couronne et [dit] : « Je suis votre roi. » Tous [furent] surpris.
 rule|en|Written stories and history use the passé simple where speech uses the passé composé. -er: -a, -èrent (il parla, ils parlèrent). -ir/-re: -it, -irent (il finit, il prit). Many irregular: il fut, il eut, il fit, il vint, il dut.
 rule|id|Cerita tertulis dan sejarah memakai passé simple, sedangkan lisan memakai passé composé. -er: -a, -èrent (il parla, ils parlèrent). -ir/-re: -it, -irent (il finit, il prit). Banyak tak beraturan: il fut, il eut, il fit, il vint, il dut.
+rule|es|Los relatos escritos y la historia usan el passé simple donde el habla usa el passé composé. -er: -a, -èrent (il parla, ils parlèrent). -ir/-re: -it, -irent (il finit, il prit). Irregulares: il fut, il eut, il fit, il vint.
+rule|fr|Le récit écrit et l’histoire emploient le passé simple là où l’oral dit le passé composé. -er : -a, -èrent (il parla, ils parlèrent). -ir/-re : -it, -irent (il finit, il prit). Irréguliers : il fut, il eut, il fit.
+rule|de|Geschriebene Erzählungen und Geschichtstexte nehmen das passé simple, wo man mündlich passé composé sagt. -er: -a, -èrent (il parla, ils parlèrent). -ir/-re: -it, -irent (il finit, il prit). Unregelmäßig: il fut, il eut, il fit, il vint.
+rule|pt|Contos escritos e textos de história usam o passé simple onde a fala usa o passé composé. -er: -a, -èrent (il parla, ils parlèrent). -ir/-re: -it, -irent (il finit, il prit). Irregulares: il fut, il eut, il fit, il vint.
 ex|fill|Le chevalier [monta] sur son cheval.|monter
 ex|fill|Ils [vinrent] au château à minuit.|venir
 ex|choose|Soudain, la reine [fut] prise de peur.|est,serait
@@ -21,9 +29,17 @@ ex|listen|Ce jour-là, le peuple [chanta].
 @ fr-subjonctif-nuances
 name|en|Subjunctive: the shades
 name|id|Subjonctif: nuansanya
+name|es|Subjuntivo: los matices
+name|fr|Le subjonctif : les nuances
+name|de|Subjonctif: die Feinheiten
+name|pt|Subjuntivo: as nuances
 story|C’est le seul roi qui [ait] jamais pleuré en public. [Qu’]il [soit] sage ou fou, le peuple l’aime. Je ne pense pas qu’il [veuille] la guerre.
 rule|en|The subjunctive also follows a superlative or le seul, le premier when it is a judgement (le meilleur livre que je connaisse), a negative or questioned opinion (je ne crois pas qu’il vienne), and qu’il… ou… (whether… or).
 rule|id|Subjonctif juga dipakai setelah superlatif atau le seul, le premier bila berupa penilaian (le meilleur livre que je connaisse), pendapat yang diingkar atau ditanya (je ne crois pas qu’il vienne), dan qu’il… ou… (entah… atau).
+rule|es|El subjuntivo sigue también a un superlativo o a le seul, le premier si es un juicio (le meilleur livre que je connaisse), a una opinión negada o preguntada (je ne crois pas qu’il vienne) y a qu’il… ou….
+rule|fr|Le subjonctif suit aussi un superlatif ou le seul, le premier quand c’est un jugement (le meilleur livre que je connaisse), une opinion niée ou interrogée (je ne crois pas qu’il vienne), et qu’il… ou…
+rule|de|Der Subjonctif folgt auch einem Superlativ oder le seul, le premier als Urteil (le meilleur livre que je connaisse), einer verneinten oder erfragten Meinung (je ne crois pas qu’il vienne) und qu’il… ou… (ob… oder).
+rule|pt|O subjuntivo também vem depois de superlativo ou de le seul, le premier quando é um juízo (le meilleur livre que je connaisse), de uma opinião negada ou perguntada (je ne crois pas qu’il vienne) e de qu’il… ou….
 ex|fill|C’est le plus beau tableau que j’[aie] jamais vu.|avoir
 ex|fill|Crois-tu qu’il [puisse] venir ?|pouvoir
 ex|choose|Il n’y a personne qui [sache] la réponse.|sait,saura
@@ -38,9 +54,17 @@ ex|listen|Je ne suis pas sûr qu’il [sache] nager.
 @ fr-inversion
 name|en|Inversion in careful French
 name|id|Inversi dalam bahasa Prancis cermat
+name|es|La inversión en el francés cuidado
+name|fr|L’inversion dans la langue soignée
+name|de|Inversion im gehobenen Französisch
+name|pt|A inversão no francês cuidado
 story|À peine le roi [fut-il] couronné que la guerre éclata. [Peut-être] [viendra-t-il] nous voir. [Sans doute] [a-t-il] raison. « Que voulez-vous ? » [demanda]-t-il.
 rule|en|Careful writing inverts the subject after à peine, peut-être, sans doute, ainsi, aussi (= therefore), and after quoted speech: dit-il. With a noun subject add a pronoun: Peut-être le roi viendra-t-il. A -t- joins two vowels: a-t-il.
 rule|id|Tulisan cermat membalik subjek setelah à peine, peut-être, sans doute, ainsi, aussi (= karena itu), dan setelah kutipan: dit-il. Dengan subjek kata benda tambah pronomina: Peut-être le roi viendra-t-il. -t- menyambung dua vokal: a-t-il.
+rule|es|La escritura cuidada invierte el sujeto tras à peine, peut-être, sans doute, ainsi, aussi (= por eso) y tras una cita: dit-il. Con sujeto nominal se añade pronombre: Peut-être le roi viendra-t-il. Una -t- une dos vocales: a-t-il.
+rule|fr|L’écrit soigné inverse le sujet après à peine, peut-être, sans doute, ainsi, aussi (= donc) et après une citation : dit-il. Sujet nom : on ajoute un pronom (Peut-être le roi viendra-t-il). -t- entre deux voyelles : a-t-il.
+rule|de|Gehobene Sprache stellt das Subjekt nach à peine, peut-être, sans doute, ainsi, aussi (= daher) und nach Zitaten um: dit-il. Bei Nomen als Subjekt Pronomen dazu: Peut-être le roi viendra-t-il. -t- trennt zwei Vokale: a-t-il.
+rule|pt|A escrita cuidada inverte o sujeito depois de à peine, peut-être, sans doute, ainsi, aussi (= portanto) e depois de citação: dit-il. Com sujeito substantivo, acrescenta-se pronome: Peut-être le roi viendra-t-il. Um -t- liga vogais: a-t-il.
 ex|fill|« Je pars », [dit]-elle.|dire
 ex|fill|Peut-être [viendra]-t-il demain.|venir
 ex|choose|À peine [était-il] arrivé qu’il repartit.|il était,était il
@@ -56,9 +80,17 @@ ex|listen|« Entrez », [murmura]-t-il.
 @ fr-ne-expletif
 name|en|The empty ne: avant qu’il ne parte
 name|id|Ne kosong: avant qu’il ne parte
+name|es|El ne vacío: avant qu’il ne parte
+name|fr|Le ne explétif : avant qu’il ne parte
+name|de|Das leere ne: avant qu’il ne parte
+name|pt|O ne expletivo: avant qu’il ne parte
 story|Le roi craint que la reine [ne] parte. Il veut la voir avant qu’elle [ne] s’en aille. Elle est plus fâchée qu’il [ne] le croit.
 rule|en|Careful style puts a ne that negates nothing, with no pas, after avoir peur que, craindre que, avant que, à moins que and comparisons: plus fort qu’il ne pense. Je ne sais, je n’ose may drop pas too.
 rule|id|Gaya cermat menaruh ne yang tidak mengingkar, tanpa pas, setelah avoir peur que, craindre que, avant que, à moins que, dan perbandingan: plus fort qu’il ne pense. Je ne sais, je n’ose boleh tanpa pas.
+rule|es|El estilo cuidado pone un ne que no niega nada, sin pas, tras avoir peur que, craindre que, avant que, à moins que y comparaciones: plus fort qu’il ne pense. Je ne sais, je n’ose pueden ir sin pas.
+rule|fr|La langue soignée met un ne qui ne nie rien, sans pas, après avoir peur que, craindre que, avant que, à moins que et une comparaison : plus fort qu’il ne pense. Je ne sais, je n’ose : pas facultatif.
+rule|de|Gehobener Stil setzt ein ne ohne verneinende Kraft, ohne pas, nach avoir peur que, craindre que, avant que, à moins que und Vergleichen: plus fort qu’il ne pense. Je ne sais, je n’ose auch ohne pas.
+rule|pt|O estilo cuidado põe um ne que não nega nada, sem pas, depois de avoir peur que, craindre que, avant que, à moins que e comparações: plus fort qu’il ne pense. Je ne sais, je n’ose podem ficar sem pas.
 ex|fill|J’ai peur qu’il [ne] soit trop tard.|ne/pas
 ex|fill|Partons avant qu’il [ne] pleuve.|ne/pas
 ex|choose|C’est plus difficile qu’on ne le [pense].|pense pas,pensait pas
@@ -73,9 +105,17 @@ ex|listen|À moins qu’il [ne] change d’avis.
 @ fr-mise-en-relief
 name|en|Stressing: c’est… qui, ce que… c’est
 name|id|Penekanan: c’est… qui, ce que… c’est
+name|es|Destacar: c’est… qui, ce que… c’est
+name|fr|La mise en relief : c’est… qui, ce que… c’est
+name|de|Hervorheben: c’est… qui, ce que… c’est
+name|pt|Destacar: c’est… qui, ce que… c’est
 story|[C’est] le roi [qui] a gagné, pas son frère. [Ce que] le peuple veut, [c’est] la paix. [C’est] à toi [que] je parle.
 rule|en|C’est + subject + qui, the verb agreeing (c’est nous qui avons). C’est + another part + que (c’est demain que je pars). Ce qui / ce que…, c’est… saves the point for the end. Pronouns: moi, toi, lui.
 rule|id|C’est + subjek + qui, kata kerja menyesuaikan (c’est nous qui avons). C’est + bagian lain + que (c’est demain que je pars). Ce qui / ce que…, c’est… menaruh inti di akhir. Pronomina: moi, toi, lui.
+rule|es|C’est + sujeto + qui, con el verbo concordando (c’est nous qui avons). C’est + otra parte + que (c’est demain que je pars). Ce qui / ce que…, c’est… deja la idea para el final. Pronombres: moi, toi, lui.
+rule|fr|C’est + sujet + qui, verbe accordé (c’est nous qui avons). C’est + autre élément + que (c’est demain que je pars). Ce qui / ce que…, c’est… garde l’essentiel pour la fin. Pronoms : moi, toi, lui.
+rule|de|C’est + Subjekt + qui, Verb angepasst (c’est nous qui avons). C’est + anderer Teil + que (c’est demain que je pars). Ce qui / ce que…, c’est… spart den Kern bis zum Schluss. Pronomen: moi, toi, lui.
+rule|pt|C’est + sujeito + qui, com o verbo concordando (c’est nous qui avons). C’est + outra parte + que (c’est demain que je pars). Ce qui / ce que…, c’est… guarda a ideia para o fim. Pronomes: moi, toi, lui.
 ex|fill|C’est moi [qui] ai fait ce gâteau.|qui/que
 ex|fill|C’est en France [que] j’ai appris à cuisiner.|qui/que
 ex|choose|C’est nous qui [avons] gagné.|ont,a
@@ -90,9 +130,17 @@ ex|listen|C’est lui [qui] l’a dit.
 @ fr-registre
 name|en|Register: tu, vous, on, nous
 name|id|Ragam: tu, vous, on, nous
+name|es|Registro: tu, vous, on, nous
+name|fr|Le registre : tu, vous, on, nous
+name|de|Register: tu, vous, on, nous
+name|pt|Registro: tu, vous, on, nous
 story|— Sire, [vous] désirez ? — Laisse, petit, [tu] peux partir. Au marché, on dit « [on] y va », mais à la cour on dit « [nous] y allons ».
 rule|en|Vous for strangers, elders and work; tu for family, friends and children. Speech uses on for nous (on part, on est contents); careful writing keeps nous. Spoken French drops ne (je sais pas); writing keeps it.
 rule|id|Vous untuk orang asing, yang lebih tua, dan pekerjaan; tu untuk keluarga, teman, dan anak. Lisan memakai on untuk nous (on part, on est contents); tulisan cermat tetap nous. Lisan membuang ne (je sais pas); tulisan tetap memakainya.
+rule|es|Vous para desconocidos, mayores y trabajo; tu para familia, amigos y niños. El habla usa on por nous (on part, on est contents); la escritura cuidada conserva nous. El francés hablado quita ne (je sais pas); la escritura lo mantiene.
+rule|fr|Vous aux inconnus, aux aînés, au travail ; tu à la famille, aux amis, aux enfants. À l’oral, on remplace nous (on part) ; l’écrit soigné garde nous. L’oral laisse tomber ne (je sais pas) ; l’écrit le garde.
+rule|de|Vous für Fremde, Ältere und Arbeit; tu für Familie, Freunde und Kinder. Mündlich steht on für nous (on part, on est contents); gepflegtes Schreiben behält nous. Gesprochen fällt ne weg (je sais pas), geschrieben nicht.
+rule|pt|Vous para desconhecidos, mais velhos e trabalho; tu para família, amigos e crianças. A fala usa on por nous (on part, on est contents); a escrita cuidada mantém nous. A fala tira o ne (je sais pas); a escrita não.
 ex|fill|Monsieur, [pouvez]-vous m’aider ?|pouvoir
 ex|fill|Salut Léa, tu [veux] un café ?|vouloir
 ex|choose|Dans une lettre officielle : « [Nous vous] remercions de votre réponse. »|On te,On vous

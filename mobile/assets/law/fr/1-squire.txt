@@ -3,9 +3,17 @@
 @ fr-irreguliers
 name|en|Everyday irregular verbs
 name|id|Kata kerja tak beraturan sehari-hari
+name|es|Verbos irregulares de cada día
+name|fr|Les verbes irréguliers du quotidien
+name|de|Unregelmäßige Verben des Alltags
+name|pt|Verbos irregulares do dia a dia
 story|L’écuyer [va] au marché. Il [fait] les courses, il [prend] du pain et il [vient] vite au château. Nous [allons] le remercier.
 rule|en|Learn these whole: aller (vais, vas, va, allons, allez, vont), faire (fais, fais, fait, faisons, faites, font), prendre (prends, prend, prenons, prennent), venir (viens, vient, venons, viennent).
 rule|id|Hafalkan utuh: aller (vais, vas, va, allons, allez, vont), faire (fais, fais, fait, faisons, faites, font), prendre (prends, prend, prenons, prennent), venir (viens, vient, venons, viennent).
+rule|es|Apréndelos enteros: aller (vais, vas, va, allons, allez, vont), faire (fais, fais, fait, faisons, faites, font), prendre (prends, prend, prenons, prennent), venir (viens, vient, venons, viennent).
+rule|fr|À apprendre en entier : aller (vais, vas, va, allons, allez, vont), faire (fais, fais, fait, faisons, faites, font), prendre (prends, prend, prenons, prennent), venir (viens, vient, venons, viennent).
+rule|de|Ganz lernen: aller (vais, vas, va, allons, allez, vont), faire (fais, fais, fait, faisons, faites, font), prendre (prends, prend, prenons, prennent), venir (viens, vient, venons, viennent).
+rule|pt|Aprenda inteiros: aller (vais, vas, va, allons, allez, vont), faire (fais, fais, fait, faisons, faites, font), prendre (prends, prend, prenons, prennent), venir (viens, vient, venons, viennent).
 ex|fill|Je [vais] à l’école à pied.|aller
 ex|fill|Qu’est-ce que vous [faites] ce soir ?|faire
 ex|fill|Ils [viennent] de Marseille.|venir
@@ -20,9 +28,17 @@ ex|listen|Elle [vient] avec nous.
 @ fr-passe-compose-avoir
 name|en|Passé composé with avoir
 name|id|Passé composé dengan avoir
+name|es|Passé composé con avoir
+name|fr|Le passé composé avec avoir
+name|de|Passé composé mit avoir
+name|pt|Passé composé com avoir
 story|Hier, l’écuyer [a nettoyé] l’épée du chevalier. Il [a mangé] une soupe et il [a dormi] dans l’écurie. Nous [avons entendu] ses ronflements !
 rule|en|For a finished past action: avoir + past participle. -er → -é (parlé), -ir → -i (fini), many -re → -u (vendu). Irregular: fait, pris, vu, eu, été, dit, écrit, mis. Negative: je n’ai pas mangé.
 rule|id|Untuk tindakan lampau yang selesai: avoir + participe passé. -er → -é (parlé), -ir → -i (fini), banyak -re → -u (vendu). Tak beraturan: fait, pris, vu, eu, été, dit, écrit, mis. Ingkar: je n’ai pas mangé.
+rule|es|Para una acción pasada terminada: avoir + participio. -er → -é (parlé), -ir → -i (fini), muchos -re → -u (vendu). Irregulares: fait, pris, vu, eu, été, dit, écrit, mis. Negación: je n’ai pas mangé.
+rule|fr|Action passée et finie : avoir + participe passé. -er → -é (parlé), -ir → -i (fini), beaucoup de -re → -u (vendu). Irréguliers : fait, pris, vu, eu, été, dit, écrit, mis. Négation : je n’ai pas mangé.
+rule|de|Für eine abgeschlossene Handlung: avoir + Partizip. -er → -é (parlé), -ir → -i (fini), viele -re → -u (vendu). Unregelmäßig: fait, pris, vu, eu, été, dit, écrit, mis. Verneinung: je n’ai pas mangé.
+rule|pt|Para uma ação passada e terminada: avoir + particípio. -er → -é (parlé), -ir → -i (fini), muitos -re → -u (vendu). Irregulares: fait, pris, vu, eu, été, dit, écrit, mis. Negação: je n’ai pas mangé.
 ex|fill|Hier, j’[ai regardé] un film.|regarder
 ex|fill|Nous [avons fini] le travail.|finir
 ex|fill|Tu [as vu] mon chat ?|voir
@@ -38,9 +54,17 @@ ex|listen|On [a] bien dormi.
 @ fr-futur-proche
 name|en|Near future: aller + infinitive
 name|id|Masa depan dekat: aller + infinitif
+name|es|Futuro próximo: aller + infinitivo
+name|fr|Le futur proche : aller + infinitif
+name|de|Nahe Zukunft: aller + Infinitiv
+name|pt|Futuro próximo: aller + infinitivo
 story|Demain, l’écuyer [va partir] à la guerre. Sa mère [va pleurer], et nous [allons préparer] un grand repas.
 rule|en|For plans and near events: aller in the present + infinitive (je vais manger). Negative wraps aller: je ne vais pas manger. Often with demain, ce soir, bientôt.
 rule|id|Untuk rencana dan hal yang segera terjadi: aller kala kini + infinitif (je vais manger). Ingkar mengapit aller: je ne vais pas manger. Sering dengan demain, ce soir, bientôt.
+rule|es|Para planes y lo que va a pasar pronto: aller en presente + infinitivo (je vais manger). La negación rodea aller: je ne vais pas manger. Suele ir con demain, ce soir, bientôt.
+rule|fr|Pour un projet ou un fait proche : aller au présent + infinitif (je vais manger). La négation entoure aller : je ne vais pas manger. Souvent avec demain, ce soir, bientôt.
+rule|de|Für Pläne und baldige Ereignisse: aller im Präsens + Infinitiv (je vais manger). Die Verneinung rahmt aller: je ne vais pas manger. Oft mit demain, ce soir, bientôt.
+rule|pt|Para planos e o que vai acontecer logo: aller no presente + infinitivo (je vais manger). A negação envolve aller: je ne vais pas manger. Muitas vezes com demain, ce soir, bientôt.
 ex|fill|Ce soir, je [vais] lire.|aller
 ex|fill|Ils vont [visiter] Paris.|visiter
 ex|choose|Attention, tu [vas tomber] !|vas tombé,vais tomber
@@ -55,9 +79,17 @@ ex|listen|Elle [va] chanter ce soir.
 @ fr-partitif
 name|en|Some: du, de la, des
 name|id|Sebagian: du, de la, des
+name|es|Partitivos: du, de la, des
+name|fr|Le partitif : du, de la, des
+name|de|Teilungsartikel: du, de la, des
+name|pt|Partitivos: du, de la, des
 story|Pour le festin, il faut [du] pain, [de la] viande, [de l’]eau et [des] fruits. Mais il n’y a plus [de] vin !
 rule|en|For an unknown amount of something: du (masculine), de la (feminine), de l’ (before a vowel), des (plural). After a negative or a quantity, only de: pas de sel, beaucoup de sel, un kilo de pommes.
 rule|id|Untuk jumlah yang tak ditentukan: du (maskulin), de la (feminin), de l’ (sebelum vokal), des (jamak). Setelah ingkar atau ukuran, cukup de: pas de sel, beaucoup de sel, un kilo de pommes.
+rule|es|Para una cantidad sin precisar: du (masculino), de la (femenino), de l’ (ante vocal), des (plural). Tras negación o cantidad, solo de: pas de sel, beaucoup de sel, un kilo de pommes.
+rule|fr|Pour une quantité non précisée : du (masculin), de la (féminin), de l’ (devant une voyelle), des (pluriel). Après une négation ou une quantité, seulement de : pas de sel, beaucoup de sel, un kilo de pommes.
+rule|de|Für eine unbestimmte Menge: du (männlich), de la (weiblich), de l’ (vor Vokal), des (Plural). Nach Verneinung oder Mengenangabe nur de: pas de sel, beaucoup de sel, un kilo de pommes.
+rule|pt|Para uma quantidade não definida: du (masculino), de la (feminino), de l’ (antes de vogal), des (plural). Depois de negação ou quantidade, só de: pas de sel, beaucoup de sel, un kilo de pommes.
 ex|fill|Je bois [du] café le matin.|du/de la
 ex|fill|Tu veux [de la] soupe ?|du/de la
 ex|choose|Il y a [de l’]eau dans la carafe.|de la,du
@@ -72,9 +104,17 @@ ex|listen|On mange [des] pâtes ce soir.
 @ fr-place-adjectifs
 name|en|Where the adjective goes
 name|id|Letak kata sifat
+name|es|Dónde va el adjetivo
+name|fr|La place de l’adjectif
+name|de|Wo das Adjektiv steht
+name|pt|Onde fica o adjetivo
 story|Dans un [petit] village vivait un [jeune] écuyer. Il avait un cheval [noir] et une [vieille] épée [rouillée].
 rule|en|Most adjectives follow the noun: une robe rouge. A short group comes before: beau, joli, bon, mauvais, grand, petit, jeune, vieux, nouveau. Before a vowel some change: un bel arbre, un vieil homme, un nouvel ami.
 rule|id|Kebanyakan kata sifat di belakang kata benda: une robe rouge. Sekelompok pendek di depan: beau, joli, bon, mauvais, grand, petit, jeune, vieux, nouveau. Sebelum vokal ada yang berubah: un bel arbre, un vieil homme, un nouvel ami.
+rule|es|Casi todos los adjetivos van detrás: une robe rouge. Un grupo corto va delante: beau, joli, bon, mauvais, grand, petit, jeune, vieux, nouveau. Ante vocal algunos cambian: un bel arbre, un vieil homme, un nouvel ami.
+rule|fr|La plupart des adjectifs suivent le nom : une robe rouge. Un petit groupe le précède : beau, joli, bon, mauvais, grand, petit, jeune, vieux, nouveau. Devant une voyelle : un bel arbre, un vieil homme, un nouvel ami.
+rule|de|Meist steht das Adjektiv hinter dem Nomen: une robe rouge. Eine kleine Gruppe davor: beau, joli, bon, mauvais, grand, petit, jeune, vieux, nouveau. Vor Vokal: un bel arbre, un vieil homme, un nouvel ami.
+rule|pt|Quase todos os adjetivos vêm depois: une robe rouge. Um grupo curto vem antes: beau, joli, bon, mauvais, grand, petit, jeune, vieux, nouveau. Antes de vogal alguns mudam: un bel arbre, un vieil homme, un nouvel ami.
 ex|fill|C’est un [bel] homme.|beau
 ex|fill|J’ai un [nouvel] ordinateur.|nouveau
 ex|choose|Elle porte une [robe bleue].|bleue robe,robe bleu
@@ -89,9 +129,17 @@ ex|listen|C’est un [petit] chien.
 @ fr-pronominaux
 name|en|Reflexive verbs: se lever
 name|id|Kata kerja refleksif: se lever
+name|es|Verbos pronominales: se lever
+name|fr|Les verbes pronominaux : se lever
+name|de|Reflexive Verben: se lever
+name|pt|Verbos pronominais: se lever
 story|L’écuyer [se lève] avant le soleil. Il [se lave] à la rivière, [s’habille] et [se dépêche]. Le soir, nous [nous couchons] tôt.
 rule|en|The pronoun agrees with the subject: me, te, se, nous, vous, se (m’, t’, s’ before a vowel). It comes before the verb: je me lève. Negative: je ne me lève pas. Passé composé uses être: je me suis levé.
 rule|id|Pronominanya sesuai subjek: me, te, se, nous, vous, se (m’, t’, s’ sebelum vokal). Letaknya sebelum kata kerja: je me lève. Ingkar: je ne me lève pas. Passé composé memakai être: je me suis levé.
+rule|es|El pronombre concuerda con el sujeto: me, te, se, nous, vous, se (m’, t’, s’ ante vocal). Va antes del verbo: je me lève. Negación: je ne me lève pas. El passé composé usa être: je me suis levé.
+rule|fr|Le pronom suit le sujet : me, te, se, nous, vous, se (m’, t’, s’ devant voyelle), avant le verbe : je me lève, je ne me lève pas. Passé composé avec être : je me suis levé.
+rule|de|Das Pronomen passt zum Subjekt: me, te, se, nous, vous, se (m’, t’, s’ vor Vokal). Es steht vor dem Verb: je me lève. Verneinung: je ne me lève pas. Passé composé mit être: je me suis levé.
+rule|pt|O pronome concorda com o sujeito: me, te, se, nous, vous, se (m’, t’, s’ antes de vogal). Vem antes do verbo: je me lève. Negação: je ne me lève pas. O passé composé usa être: je me suis levé.
 ex|fill|Je [me] réveille à six heures.|me/se
 ex|fill|Tu [t’]habilles vite ?|te/t’
 ex|choose|Nous [nous promenons] au parc.|se promenons,promenons nous

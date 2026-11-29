@@ -3,9 +3,17 @@
 @ fr-etre-avoir
 name|en|Être and avoir
 name|id|Être dan avoir
+name|es|Être y avoir
+name|fr|Être et avoir
+name|de|Être und avoir
+name|pt|Être e avoir
 story|Je [suis] Jeanne, et je [suis] bergère. J’[ai] dix moutons et un chien. Mon frère [a] une vache. Nous [sommes] pauvres, mais nous [avons] du pain.
 rule|en|Être (to be): je suis, tu es, il est, nous sommes, vous êtes, ils sont. Avoir (to have): j’ai, tu as, il a, nous avons, vous avez, ils ont. Age uses avoir: j’ai vingt ans.
 rule|id|Être (adalah/berada): je suis, tu es, il est, nous sommes, vous êtes, ils sont. Avoir (punya): j’ai, tu as, il a, nous avons, vous avez, ils ont. Umur memakai avoir: j’ai vingt ans.
+rule|es|Être (ser/estar): je suis, tu es, il est, nous sommes, vous êtes, ils sont. Avoir (tener): j’ai, tu as, il a, nous avons, vous avez, ils ont. La edad va con avoir: j’ai vingt ans.
+rule|fr|Être : je suis, tu es, il est, nous sommes, vous êtes, ils sont. Avoir : j’ai, tu as, il a, nous avons, vous avez, ils ont. L’âge se dit avec avoir : j’ai vingt ans.
+rule|de|Être (sein): je suis, tu es, il est, nous sommes, vous êtes, ils sont. Avoir (haben): j’ai, tu as, il a, nous avons, vous avez, ils ont. Das Alter mit avoir: j’ai vingt ans.
+rule|pt|Être (ser/estar): je suis, tu es, il est, nous sommes, vous êtes, ils sont. Avoir (ter): j’ai, tu as, il a, nous avons, vous avez, ils ont. A idade vai com avoir: j’ai vingt ans.
 ex|fill|Nous [sommes] fatigués.|être
 ex|fill|Tu [as] un frère ?|avoir
 ex|fill|Vous [êtes] de Paris ?|être
@@ -20,9 +28,17 @@ ex|listen|Le chat [est] sous la table.
 @ fr-articles
 name|en|Articles: le, la, un, une
 name|id|Artikel: le, la, un, une
+name|es|Artículos: le, la, un, une
+name|fr|Les articles : le, la, un, une
+name|de|Artikel: le, la, un, une
+name|pt|Artigos: le, la, un, une
 story|Dans [le] village, il y a [une] église et [un] moulin. [La] meunière vend [des] œufs, et [l’]enfant garde [les] oies.
 rule|en|Every noun is masculine or feminine. Definite (the): le, la, l’ before a vowel, les. Indefinite (a, some): un, une, des. Learn each noun with its article: le pain, la pomme.
 rule|id|Setiap kata benda maskulin atau feminin. Tertentu: le, la, l’ sebelum vokal, les. Tak tentu: un, une, des. Hafalkan kata benda bersama artikelnya: le pain, la pomme.
+rule|es|Todo sustantivo es masculino o femenino. Definidos: le, la, l’ ante vocal, les. Indefinidos: un, une, des. Aprende cada sustantivo con su artículo: le pain, la pomme.
+rule|fr|Chaque nom est masculin ou féminin. Définis : le, la, l’ devant une voyelle, les. Indéfinis : un, une, des. Apprends chaque nom avec son article : le pain, la pomme.
+rule|de|Jedes Nomen ist männlich oder weiblich. Bestimmt: le, la, l’ vor Vokal, les. Unbestimmt: un, une, des. Lerne jedes Nomen mit Artikel: le pain, la pomme.
+rule|pt|Todo substantivo é masculino ou feminino. Definidos: le, la, l’ antes de vogal, les. Indefinidos: un, une, des. Aprenda cada substantivo com o artigo: le pain, la pomme.
 ex|fill|J’achète [une] pomme.|un/une
 ex|fill|[L’]arbre est grand.|le/la
 ex|choose|[Les] enfants jouent.|Le,La
@@ -37,9 +53,17 @@ ex|listen|Je vois [la] mer.
 @ fr-present-er
 name|en|Present of -er verbs
 name|id|Kala kini kata kerja -er
+name|es|Presente de los verbos en -er
+name|fr|Le présent des verbes en -er
+name|de|Präsens der Verben auf -er
+name|pt|Presente dos verbos em -er
 story|Le matin, je [travaille] aux champs. Mon père [chante], ma sœur [porte] l’eau et nous [mangeons] ensemble à midi.
 rule|en|Drop -er and add -e, -es, -e, -ons, -ez, -ent: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. The -e, -es and -ent endings sound the same.
 rule|id|Buang -er lalu tambah -e, -es, -e, -ons, -ez, -ent: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. Akhiran -e, -es, dan -ent dibaca sama.
+rule|es|Quita -er y añade -e, -es, -e, -ons, -ez, -ent: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. Las terminaciones -e, -es y -ent suenan igual.
+rule|fr|Enlève -er et ajoute -e, -es, -e, -ons, -ez, -ent : je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. Les terminaisons -e, -es et -ent se prononcent pareil.
+rule|de|-er weg, dann -e, -es, -e, -ons, -ez, -ent: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. Die Endungen -e, -es und -ent klingen gleich.
+rule|pt|Tire -er e acrescente -e, -es, -e, -ons, -ez, -ent: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. As terminações -e, -es e -ent soam iguais.
 ex|fill|Nous [parlons] français.|parler
 ex|fill|Ils [habitent] à Lyon.|habiter
 ex|fill|Tu [aimes] le fromage ?|aimer
@@ -54,9 +78,17 @@ ex|listen|Vous [travaillez] beaucoup.
 @ fr-negation
 name|en|Not: ne… pas
 name|id|Tidak: ne… pas
+name|es|La negación: ne… pas
+name|fr|La négation : ne… pas
+name|de|Verneinung: ne… pas
+name|pt|A negação: ne… pas
 story|Le loup [n’]est [pas] méchant. Il [ne] mange [pas] les moutons. Mais Jeanne [ne] le croit [pas] et elle [n’]ouvre [pas] la porte.
 rule|en|Wrap the verb: ne + verb + pas (je ne mange pas). Ne becomes n’ before a vowel (je n’aime pas). After a negative, un, une, des become de: je n’ai pas de chien.
 rule|id|Apit kata kerjanya: ne + kata kerja + pas (je ne mange pas). Ne menjadi n’ sebelum vokal (je n’aime pas). Setelah ingkar, un, une, des menjadi de: je n’ai pas de chien.
+rule|es|Rodea el verbo: ne + verbo + pas (je ne mange pas). Ne pasa a n’ ante vocal (je n’aime pas). Tras una negación, un, une, des pasan a de: je n’ai pas de chien.
+rule|fr|Entoure le verbe : ne + verbe + pas (je ne mange pas). Ne devient n’ devant une voyelle (je n’aime pas). Après une négation, un, une, des deviennent de : je n’ai pas de chien.
+rule|de|Das Verb einrahmen: ne + Verb + pas (je ne mange pas). Ne wird vor Vokal zu n’ (je n’aime pas). Nach Verneinung werden un, une, des zu de: je n’ai pas de chien.
+rule|pt|Envolva o verbo: ne + verbo + pas (je ne mange pas). Ne vira n’ antes de vogal (je n’aime pas). Depois da negação, un, une, des viram de: je n’ai pas de chien.
 ex|fill|Je [ne] parle pas anglais.|ne/n’
 ex|fill|Elle [n’]aime pas le café.|ne/n’
 ex|choose|Nous n’avons pas [de] voiture.|une,des
@@ -71,9 +103,17 @@ ex|listen|Ce [n’]est pas grave.
 @ fr-il-y-a
 name|en|Il y a
 name|id|Il y a
+name|es|Il y a
+name|fr|Il y a
+name|de|Il y a
+name|pt|Il y a
 story|Au marché, [il y a] des fromages et des poissons. [Il y a] aussi un vieux jongleur. Mais [il n’y a pas de] pain aujourd’hui.
 rule|en|Il y a means there is or there are, for one thing or many: il y a un chat, il y a trois chats. Negative: il n’y a pas de. Question: est-ce qu’il y a… ?
 rule|id|Il y a berarti ada, untuk satu atau banyak: il y a un chat, il y a trois chats. Ingkar: il n’y a pas de. Tanya: est-ce qu’il y a… ?
+rule|es|Il y a significa hay, para una o varias cosas: il y a un chat, il y a trois chats. Negación: il n’y a pas de. Pregunta: est-ce qu’il y a… ?
+rule|fr|Il y a dit qu’une chose existe, une ou plusieurs : il y a un chat, il y a trois chats. Négation : il n’y a pas de. Question : est-ce qu’il y a… ?
+rule|de|Il y a heißt es gibt, für eins oder mehrere: il y a un chat, il y a trois chats. Verneinung: il n’y a pas de. Frage: est-ce qu’il y a… ?
+rule|pt|Il y a quer dizer há ou tem, para uma ou várias coisas: il y a un chat, il y a trois chats. Negação: il n’y a pas de. Pergunta: est-ce qu’il y a… ?
 ex|fill|[Il] y a un problème.|il
 ex|fill|Il n’y a pas [de] lait.|de/du
 ex|choose|Dans la classe, [il y a] vingt élèves.|ils sont,il est
@@ -88,9 +128,17 @@ ex|listen|Il y [a] beaucoup de monde.
 @ fr-adjectifs-accord
 name|en|Adjectives agree
 name|id|Kata sifat menyesuaikan
+name|es|Los adjetivos concuerdan
+name|fr|L’accord des adjectifs
+name|de|Adjektive passen sich an
+name|pt|Os adjetivos concordam
 story|Le château est [grand] et la tour est [grande]. Les chevaux sont [noirs], et les robes de la dame sont [blanches].
 rule|en|Adjectives agree with the noun: add -e for feminine (petit → petite), -s for plural (petits, petites). If it already ends in -e, no change: rouge. Some change more: beau/belle, blanc/blanche, heureux/heureuse.
 rule|id|Kata sifat menyesuaikan kata bendanya: tambah -e untuk feminin (petit → petite), -s untuk jamak (petits, petites). Yang sudah berakhir -e tetap: rouge. Ada yang berubah lebih: beau/belle, blanc/blanche, heureux/heureuse.
+rule|es|El adjetivo concuerda con el sustantivo: -e para el femenino (petit → petite), -s para el plural (petits, petites). Si ya acaba en -e, no cambia: rouge. Algunos cambian más: beau/belle, blanc/blanche, heureux/heureuse.
+rule|fr|L’adjectif s’accorde avec le nom : -e au féminin (petit → petite), -s au pluriel (petits, petites). S’il finit déjà par -e, rien ne change : rouge. Certains changent plus : beau/belle, blanc/blanche, heureux/heureuse.
+rule|de|Adjektive richten sich nach dem Nomen: -e für weiblich (petit → petite), -s für Plural (petits, petites). Endet es schon auf -e, bleibt es: rouge. Manche ändern mehr: beau/belle, blanc/blanche, heureux/heureuse.
+rule|pt|O adjetivo concorda com o substantivo: -e no feminino (petit → petite), -s no plural (petits, petites). Se já termina em -e, não muda: rouge. Alguns mudam mais: beau/belle, blanc/blanche, heureux/heureuse.
 ex|fill|Ma sœur est [petite].|petit
 ex|fill|Les maisons sont [vertes].|vert
 ex|choose|C’est une [belle] journée.|beau,beaux
@@ -105,9 +153,17 @@ ex|listen|La soupe est [chaude].
 @ fr-questions
 name|en|Asking: est-ce que, où, quand
 name|id|Bertanya: est-ce que, où, quand
+name|es|Preguntar: est-ce que, où, quand
+name|fr|Poser une question : est-ce que, où, quand
+name|de|Fragen: est-ce que, où, quand
+name|pt|Perguntar: est-ce que, où, quand
 story|— [Est-ce que] tu viens au bal ? — [Où] est le bal ? — Au château. — [Quand] ? — Ce soir. — Et [qui] joue de la musique ?
 rule|en|Three ways: rising voice (Tu viens ?), est-ce que at the start (Est-ce que tu viens ?), or swap verb and pronoun (Viens-tu ?). Question words go first: où, quand, qui, comment, pourquoi, combien, qu’est-ce que.
 rule|id|Tiga cara: nada naik (Tu viens ?), est-ce que di awal (Est-ce que tu viens ?), atau tukar kata kerja dan pronomina (Viens-tu ?). Kata tanya di depan: où, quand, qui, comment, pourquoi, combien, qu’est-ce que.
+rule|es|Tres maneras: entonación ascendente (Tu viens ?), est-ce que al principio (Est-ce que tu viens ?) o invertir verbo y pronombre (Viens-tu ?). Las palabras interrogativas van delante: où, quand, qui, comment, pourquoi, combien, qu’est-ce que.
+rule|fr|Trois façons : l’intonation (Tu viens ?), est-ce que en tête (Est-ce que tu viens ?) ou l’inversion verbe-pronom (Viens-tu ?). Les mots interrogatifs viennent en premier : où, quand, qui, comment, pourquoi, combien, qu’est-ce que.
+rule|de|Drei Wege: steigende Stimme (Tu viens ?), est-ce que vorn (Est-ce que tu viens ?) oder Verb und Pronomen tauschen (Viens-tu ?). Fragewörter stehen vorn: où, quand, qui, comment, pourquoi, combien, qu’est-ce que.
+rule|pt|Três jeitos: entonação subindo (Tu viens ?), est-ce que no início (Est-ce que tu viens ?) ou inverter verbo e pronome (Viens-tu ?). As palavras interrogativas vêm primeiro: où, quand, qui, comment, pourquoi, combien, qu’est-ce que.
 ex|fill|[Où] habites-tu ?|où/qui
 ex|fill|[Comment] tu t’appelles ?|comment/quand
 ex|choose|[Qu’est-ce que] tu manges ?|Qui,Où

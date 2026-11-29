@@ -3,9 +3,17 @@
 @ fr-futur-simple
 name|en|Future: je parlerai
 name|id|Masa depan: je parlerai
+name|es|Futuro: je parlerai
+name|fr|Le futur simple : je parlerai
+name|de|Futur: je parlerai
+name|pt|Futuro: je parlerai
 story|Un jour, le baron [partira] en croisade. Il [traversera] la mer, il [verra] Jérusalem et, à son retour, nous [ferons] une grande fête.
 rule|en|Infinitive (drop the final -e of -re verbs) + -ai, -as, -a, -ons, -ez, -ont: je parlerai, je prendrai. Irregular stems: ser-, aur-, ir-, fer-, viendr-, pourr-, voudr-, verr-, devr-, saur-. Quand + future: quand il viendra.
 rule|id|Infinitif (buang -e akhir pada -re) + -ai, -as, -a, -ons, -ez, -ont: je parlerai, je prendrai. Akar tak beraturan: ser-, aur-, ir-, fer-, viendr-, pourr-, voudr-, verr-, devr-, saur-. Setelah quand untuk masa depan, pakai futur: quand il viendra.
+rule|es|Infinitivo (los verbos en -re pierden la -e) + -ai, -as, -a, -ons, -ez, -ont: je parlerai, je prendrai. Raíces irregulares: ser-, aur-, ir-, fer-, viendr-, pourr-, voudr-, verr-, devr-, saur-. Quand + futuro: quand il viendra.
+rule|fr|Infinitif (sans le -e final des verbes en -re) + -ai, -as, -a, -ons, -ez, -ont : je parlerai, je prendrai. Radicaux irréguliers : ser-, aur-, ir-, fer-, viendr-, pourr-, voudr-, verr-, devr-, saur-. Quand + futur.
+rule|de|Infinitiv (-re-Verben ohne -e) + -ai, -as, -a, -ons, -ez, -ont: je parlerai, je prendrai. Unregelmäßige Stämme: ser-, aur-, ir-, fer-, viendr-, pourr-, voudr-, verr-, devr-, saur-. Quand + Futur: quand il viendra.
+rule|pt|Infinitivo (verbos em -re perdem o -e) + -ai, -as, -a, -ons, -ez, -ont: je parlerai, je prendrai. Raízes irregulares: ser-, aur-, ir-, fer-, viendr-, pourr-, voudr-, verr-, devr-, saur-. Quand + futuro: quand il viendra.
 ex|fill|Demain, il [fera] beau.|faire
 ex|fill|L’an prochain, nous [irons] au Canada.|aller
 ex|fill|Je t’[écrirai] une lettre.|écrire
@@ -21,9 +29,17 @@ ex|listen|Vous [saurez] la réponse demain.
 @ fr-conditionnel
 name|en|Conditional: je voudrais
 name|id|Kondisional: je voudrais
+name|es|Condicional: je voudrais
+name|fr|Le conditionnel : je voudrais
+name|de|Konditional: je voudrais
+name|pt|Condicional: je voudrais
 story|Le baron [voudrait] un nouveau château. Il [aimerait] des tours plus hautes et il [pourrait] demander de l’or au roi. Mais le roi [dirait] non.
 rule|en|Future stem + imparfait endings: -ais, -ais, -ait, -ions, -iez, -aient (je voudrais, nous serions). For polite requests (je voudrais un café), advice (tu devrais dormir) and imagined results.
 rule|id|Akar futur + akhiran imparfait: -ais, -ais, -ait, -ions, -iez, -aient (je voudrais, nous serions). Untuk permintaan sopan (je voudrais un café), saran (tu devrais dormir), dan hasil yang dibayangkan.
+rule|es|Raíz del futuro + terminaciones del imparfait: -ais, -ais, -ait, -ions, -iez, -aient (je voudrais, nous serions). Para pedir con cortesía (je voudrais un café), aconsejar (tu devrais dormir) e imaginar resultados.
+rule|fr|Radical du futur + terminaisons de l’imparfait : -ais, -ais, -ait, -ions, -iez, -aient (je voudrais, nous serions). Pour demander poliment (je voudrais un café), conseiller (tu devrais dormir), imaginer.
+rule|de|Futurstamm + Endungen des imparfait: -ais, -ais, -ait, -ions, -iez, -aient (je voudrais, nous serions). Für höfliche Bitten (je voudrais un café), Rat (tu devrais dormir) und Vorgestelltes.
+rule|pt|Raiz do futuro + terminações do imparfait: -ais, -ais, -ait, -ions, -iez, -aient (je voudrais, nous serions). Para pedir com educação (je voudrais un café), aconselhar (tu devrais dormir) e imaginar resultados.
 ex|fill|Je [voudrais] un verre d’eau.|vouloir
 ex|fill|Tu [devrais] te reposer.|devoir
 ex|choose|[Pourriez]-vous m’aider ?|Pourrez,Pourrais
@@ -38,9 +54,17 @@ ex|listen|On [pourrait] aller au cinéma.
 @ fr-si-imparfait
 name|en|Si + imparfait, conditional
 name|id|Si + imparfait, kondisional
+name|es|Si + imparfait, condicional
+name|fr|Si + imparfait, conditionnel
+name|de|Si + imparfait, Konditional
+name|pt|Si + imparfait, condicional
 story|Si le baron [avait] un dragon, il [attaquerait] ses voisins. S’il [était] plus sage, il [vivrait] en paix. Si tu [viens] demain, je te [raconterai] la suite.
 rule|en|Real: si + present, then present or future (si tu viens, je serai là). Imagined: si + imparfait, then conditional (si j’étais riche, je voyagerais). Never future or conditional right after si. Si + il becomes s’il.
 rule|id|Nyata: si + kini, lalu kini atau futur (si tu viens, je serai là). Bayangan: si + imparfait, lalu kondisional (si j’étais riche, je voyagerais). Jangan futur atau kondisional tepat setelah si. Si + il menjadi s’il.
+rule|es|Real: si + presente, luego presente o futuro (si tu viens, je serai là). Imaginado: si + imparfait, luego condicional (si j’étais riche, je voyagerais). Nunca futuro ni condicional justo tras si. Si + il da s’il.
+rule|fr|Réel : si + présent, puis présent ou futur (si tu viens, je serai là). Imaginé : si + imparfait, puis conditionnel (si j’étais riche, je voyagerais). Jamais futur ni conditionnel après si. Si + il = s’il.
+rule|de|Real: si + Präsens, dann Präsens oder Futur (si tu viens, je serai là). Vorgestellt: si + imparfait, dann Konditional (si j’étais riche, je voyagerais). Nie Futur oder Konditional direkt nach si. Si + il = s’il.
+rule|pt|Real: si + presente, depois presente ou futuro (si tu viens, je serai là). Imaginado: si + imparfait, depois condicional (si j’étais riche, je voyagerais). Nunca futuro nem condicional logo após si. Si + il vira s’il.
 ex|fill|Si j’[avais] le temps, je lirais plus.|avoir
 ex|fill|S’il pleut, nous [resterons] à la maison.|rester
 ex|choose|Si j’étais toi, je [ne ferais pas] ça.|ne ferai pas,ne fais pas
@@ -56,9 +80,17 @@ ex|listen|Si tu [savais] ce qui s’est passé !
 @ fr-relatifs
 name|en|Qui, que, où, dont
 name|id|Qui, que, où, dont
+name|es|Qui, que, où, dont
+name|fr|Qui, que, où, dont
+name|de|Qui, que, où, dont
+name|pt|Qui, que, où, dont
 story|Le baron [qui] habite ici a un fils [que] personne ne connaît. Le château [où] il vit est ancien, et c’est un homme [dont] tout le monde parle.
 rule|en|Qui is the subject (l’homme qui parle). Que is the object (l’homme que je vois; qu’ before a vowel). Où for place and time (la ville où, le jour où). Dont replaces de + noun (le livre dont je parle).
 rule|id|Qui adalah subjek (l’homme qui parle). Que adalah objek (l’homme que je vois; qu’ sebelum vokal). Où untuk tempat dan waktu (la ville où, le jour où). Dont menggantikan de + kata benda (le livre dont je parle).
+rule|es|Qui es el sujeto (l’homme qui parle). Que es el objeto (l’homme que je vois; qu’ ante vocal). Où para lugar y tiempo (la ville où, le jour où). Dont sustituye de + sustantivo (le livre dont je parle).
+rule|fr|Qui est sujet (l’homme qui parle). Que est complément (l’homme que je vois ; qu’ devant voyelle). Où pour le lieu et le temps (la ville où, le jour où). Dont remplace de + nom (le livre dont je parle).
+rule|de|Qui ist Subjekt (l’homme qui parle). Que ist Objekt (l’homme que je vois; qu’ vor Vokal). Où für Ort und Zeit (la ville où, le jour où). Dont ersetzt de + Nomen (le livre dont je parle).
+rule|pt|Qui é o sujeito (l’homme qui parle). Que é o objeto (l’homme que je vois; qu’ antes de vogal). Où para lugar e tempo (la ville où, le jour où). Dont substitui de + substantivo (le livre dont je parle).
 ex|fill|La femme [qui] chante est ma tante.|qui/que
 ex|fill|Le film [que] j’ai vu était long.|qui/que
 ex|fill|C’est la maison [où] je suis né.|où/que
@@ -74,9 +106,17 @@ ex|listen|La ville [où] j’habite est petite.
 @ fr-temps-duree
 name|en|Depuis, il y a, pendant
 name|id|Depuis, il y a, pendant
+name|es|Depuis, il y a, pendant
+name|fr|Depuis, il y a, pendant
+name|de|Depuis, il y a, pendant
+name|pt|Depuis, il y a, pendant
 story|Le baron attend la reine [depuis] trois jours. Elle est partie [il y a] une semaine et elle a voyagé [pendant] cinq jours. Elle reviendra [dans] deux jours.
 rule|en|Depuis + present, still going on: j’habite ici depuis 2020. Il y a + time = ago: je suis arrivé il y a un an. Pendant: a closed span. Dans + time: in the future (dans une heure).
 rule|id|Depuis + kini, masih berlangsung: j’habite ici depuis 2020. Il y a + waktu = yang lalu: je suis arrivé il y a un an. Pendant: rentang tertutup. Dans + waktu: lagi (dans une heure).
+rule|es|Depuis + presente, aún en curso: j’habite ici depuis 2020. Il y a + tiempo = hace: je suis arrivé il y a un an. Pendant: un lapso cerrado. Dans + tiempo: dentro de (dans une heure).
+rule|fr|Depuis + présent, encore vrai : j’habite ici depuis 2020. Il y a + durée, c’est passé : arrivé il y a un an. Pendant : durée close. Dans : à venir (dans une heure).
+rule|de|Depuis + Präsens, dauert noch an: j’habite ici depuis 2020. Il y a + Zeit = vor: je suis arrivé il y a un an. Pendant: eine abgeschlossene Dauer. Dans + Zeit: in (dans une heure).
+rule|pt|Depuis + presente, ainda em curso: j’habite ici depuis 2020. Il y a + tempo = há: je suis arrivé il y a un an. Pendant: um período fechado. Dans + tempo: daqui a (dans une heure).
 ex|fill|J’apprends le français [depuis] deux ans.|depuis/pendant
 ex|fill|Il est parti [il y a] dix minutes.|il y a/depuis
 ex|choose|Nous avons dormi [pendant] huit heures.|depuis,dans
@@ -91,9 +131,17 @@ ex|listen|On se connaît [depuis] longtemps.
 @ fr-demonstratifs
 name|en|Celui, celle, ce qui, ce que
 name|id|Celui, celle, ce qui, ce que
+name|es|Celui, celle, ce qui, ce que
+name|fr|Celui, celle, ce qui, ce que
+name|de|Celui, celle, ce qui, ce que
+name|pt|Celui, celle, ce qui, ce que
 story|De ces deux épées, le baron préfère [celle] de son père. [Celui] qui la portera sera son fils. [Ce qui] l’inquiète, c’est la guerre ; [ce qu’]il veut, c’est la paix.
 rule|en|Celui, celle, ceux, celles replace a noun already named: mon livre et celui de Paul; -ci is this one, -là that one. Ce qui (subject) and ce que (object) mean what: ce qui arrive, ce que tu veux.
 rule|id|Celui, celle, ceux, celles menggantikan kata benda yang sudah disebut: mon livre et celui de Paul; -ci yang ini, -là yang itu. Ce qui (subjek) dan ce que (objek) berarti apa yang: ce qui arrive, ce que tu veux.
+rule|es|Celui, celle, ceux, celles sustituyen un sustantivo ya nombrado: mon livre et celui de Paul; -ci es este, -là ese. Ce qui (sujeto) y ce que (objeto) significan lo que: ce qui arrive, ce que tu veux.
+rule|fr|Celui, celle, ceux, celles remplacent un nom déjà dit : mon livre et celui de Paul ; -ci pour le proche, -là pour le lointain. Ce qui (sujet), ce que (complément) : ce qui arrive, ce que tu veux.
+rule|de|Celui, celle, ceux, celles ersetzen ein schon genanntes Nomen: mon livre et celui de Paul; -ci dieser, -là jener. Ce qui (Subjekt) und ce que (Objekt) heißen was: ce qui arrive, ce que tu veux.
+rule|pt|Celui, celle, ceux, celles substituem um substantivo já dito: mon livre et celui de Paul; -ci é este, -là aquele. Ce qui (sujeito) e ce que (objeto) significam o que: ce qui arrive, ce que tu veux.
 ex|fill|Ma voiture est rouge, [celle] de Marc est bleue.|celui/celle
 ex|fill|Je ne comprends pas [ce que] tu dis.|ce qui/ce que
 ex|choose|[Ce qui] me plaît, c’est la musique.|Ce que,Celui
