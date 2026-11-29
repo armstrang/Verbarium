@@ -9,7 +9,7 @@
   Brazilian Portuguese, each written for Verbarium, levelled by the official CEFR inventories (English Grammar Profile,
   Plan curricular del Instituto Cervantes, Profile deutsch, the CECR référentiels, QuaREPE adapted to Brazil).
 - **Each Decree is a tale, a rule, then practice:** a few lines from the Chronicler with the forms underlined, the
-  rule on one card (at most 40 words, in Indonesian or English), then ten exercises of at least four kinds out of
+  rule on one card (at most 40 words, in all six languages of the app), then ten exercises of at least four kinds out of
   twelve: fill the gap, choose, build the sentence, find the mistake, change the sentence, match, sort, fill the
   table, listen and write, pick the right one of two, say which law it shows, and (from the Knight) write your own
   sentence with the form, compared with a model.

@@ -97,7 +97,7 @@ for kingdom_dir in sorted(glob.glob(os.path.join(root, "*"))):
             if d is None:
                 return
             w = f"{kingdom}/{name} @{d['id']}"
-            for l in ("en", "id"):
+            for l in sorted(LANGS):
                 if l not in d["name"]: bad.append(f"{w}: no name|{l}")
                 if l not in d["rule"]: bad.append(f"{w}: no rule|{l}")
             for l, r in d["rule"].items():

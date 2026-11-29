@@ -3,9 +3,17 @@
 @ pt-subjuntivo-presente
 name|en|Present subjunctive after wishes
 name|id|Subjuntivo kini setelah keinginan
+name|es|Presente de subjuntivo tras un deseo
+name|fr|Le subjonctif présent après un souhait
+name|de|Konjunktiv Präsens nach Wünschen
+name|pt|Presente do subjuntivo depois de desejo
 story|O barão quer que os pescadores [voltem] cedo. Espera que o mar [esteja] calmo e pede que ninguém [saia] à noite.
 rule|en|When someone wants, asks, hopes or advises something of another: que + present subjunctive (quero que você venha). Take the eu form, drop -o, swap the vowel: falo → fale, como → coma. Irregular: seja, esteja, vá, tenha, faça, saiba.
 rule|id|Bila seseorang ingin, meminta, berharap, atau menyarankan sesuatu kepada orang lain: que + subjuntivo kini (quero que você venha). Ambil bentuk eu, buang -o, tukar vokal: falo → fale, como → coma. Tak beraturan: seja, esteja, vá, tenha, faça, saiba.
+rule|es|Cuando alguien quiere, pide, espera o aconseja algo a otro: que + presente de subjuntivo (quero que você venha). Forma eu sin -o, vocal cruzada: falo → fale, como → coma. Irregulares: seja, esteja, vá, tenha, faça, saiba.
+rule|fr|Quand quelqu’un veut, demande, espère ou conseille quelque chose à un autre : que + subjonctif présent (quero que você venha). Forme eu sans -o, voyelle croisée : falo → fale, como → coma. Irréguliers : seja, vá, faça.
+rule|de|Will, bittet, hofft oder rät jemand einem anderen etwas: que + Konjunktiv Präsens (quero que você venha). eu-Form ohne -o, Vokal tauschen: falo → fale, como → coma. Unregelmäßig: seja, esteja, vá, tenha, faça, saiba.
+rule|pt|Quando alguém quer, pede, espera ou aconselha algo a outro: que + presente do subjuntivo (quero que você venha). Forma eu sem -o, vogal trocada: falo → fale, como → coma. Irregulares: seja, esteja, vá, tenha, faça, saiba.
 ex|fill|Minha mãe quer que eu [estude] medicina.|estudar
 ex|fill|Espero que você [tenha] uma boa viagem.|ter
 ex|fill|Peço que vocês [falem] mais baixo.|falar
@@ -21,9 +29,17 @@ ex|listen|Preciso que você me [ajude].
 @ pt-subjuntivo-duvida
 name|en|Subjunctive: feelings and doubt
 name|id|Subjuntivo: perasaan dan keraguan
+name|es|Subjuntivo: sentimientos y duda
+name|fr|Le subjonctif : sentiments et doute
+name|de|Konjunktiv: Gefühle und Zweifel
+name|pt|Subjuntivo: sentimentos e dúvida
 story|Fico feliz que você [esteja] aqui. É uma pena que seu irmão não [possa] vir, e duvido que a estrada [esteja] aberta amanhã. Talvez ele [chegue] depois.
 rule|en|After feelings (fico feliz que, tenho medo que), judgements (é importante que, é bom que), doubt (duvido que, não acho que) and talvez before the verb, use the subjunctive. Certainty keeps the indicative: acho que ele vem.
 rule|id|Setelah perasaan (fico feliz que, tenho medo que), penilaian (é importante que, é bom que), keraguan (duvido que, não acho que), dan talvez sebelum kata kerja, pakai subjuntivo. Kepastian tetap indikatif: acho que ele vem.
+rule|es|Tras sentimientos (fico feliz que, tenho medo que), valoraciones (é importante que, é bom que), duda (duvido que, não acho que) y talvez antes del verbo, subjuntivo. La certeza mantiene el indicativo: acho que ele vem.
+rule|fr|Après un sentiment (fico feliz que, tenho medo que), un jugement (é importante que, é bom que), un doute (duvido que, não acho que) et talvez devant le verbe : subjonctif. Certitude : indicatif (acho que ele vem).
+rule|de|Nach Gefühlen (fico feliz que, tenho medo que), Bewertungen (é importante que, é bom que), Zweifel (duvido que, não acho que) und talvez vor dem Verb: Konjunktiv. Gewissheit bleibt im Indikativ: acho que ele vem.
+rule|pt|Depois de sentimentos (fico feliz que, tenho medo que), avaliações (é importante que, é bom que), dúvida (duvido que, não acho que) e talvez antes do verbo, subjuntivo. A certeza fica no indicativo: acho que ele vem.
 ex|fill|É importante que você [beba] água.|beber
 ex|fill|Talvez eles [cheguem] amanhã.|chegar
 ex|choose|Não acho que [seja] verdade.|é,será
@@ -39,9 +55,17 @@ ex|listen|Tenho medo que [chova].
 @ pt-futuro-preterito
 name|en|Conditional: falaria
 name|id|Kondisional: falaria
+name|es|Condicional: falaria
+name|fr|Le conditionnel : falaria
+name|de|Konditional: falaria
+name|pt|Futuro do pretérito: falaria
 story|No seu lugar, eu [falaria] com o barão. Ele te [ouviria] e [deixaria] você ficar no castelo. Você [faria] isso por mim?
 rule|en|Futuro do pretérito (conditional): infinitive + -ia, -ia, -íamos, -iam (falaria). Irregular: faria, diria, traria. For advice, polite requests and imagined results. Speech in Brazil often replaces it with the imperfeito: eu ia gostar.
 rule|id|Futuro do pretérito (kondisional): infinitif + -ia, -ia, -íamos, -iam (falaria). Tak beraturan: faria, diria, traria. Untuk saran, permintaan sopan, dan hasil yang dibayangkan. Lisan Brasil sering menggantinya dengan imperfeito: eu ia gostar.
+rule|es|Futuro do pretérito (condicional): infinitivo + -ia, -ia, -íamos, -iam (falaria). Irregulares: faria, diria, traria. Para consejos, peticiones corteses y resultados imaginados. Al hablar, Brasil lo cambia a menudo por el imperfeito: eu ia gostar.
+rule|fr|Futuro do pretérito (conditionnel) : infinitif + -ia, -ia, -íamos, -iam (falaria). Irréguliers : faria, diria, traria. Pour conseiller, demander poliment, imaginer. À l’oral, le Brésil met souvent l’imperfeito : eu ia gostar.
+rule|de|Futuro do pretérito (Konditional): Infinitiv + -ia, -ia, -íamos, -iam (falaria). Unregelmäßig: faria, diria, traria. Für Rat, höfliche Bitten und Vorgestelltes. Mündlich ersetzt Brasilien es oft durch das imperfeito: eu ia gostar.
+rule|pt|Futuro do pretérito: infinitivo + -ia, -ia, -íamos, -iam (falaria). Irregulares: faria, diria, traria. Para conselhos, pedidos educados e resultados imaginados. Na fala, o Brasil muitas vezes troca pelo imperfeito: eu ia gostar.
 ex|fill|Você [poderia] fechar a janela?|poder
 ex|fill|No seu lugar, eu não [diria] nada.|dizer
 ex|choose|Eu [gostaria] de um café, por favor.|gostarei,gosto
@@ -56,9 +80,17 @@ ex|listen|O que você [faria]?
 @ pt-voz-passiva
 name|en|Passive: foi construído, vende-se
 name|id|Pasif: foi construído, vende-se
+name|es|Pasiva: foi construído, vende-se
+name|fr|Le passif : foi construído, vende-se
+name|de|Passiv: foi construído, vende-se
+name|pt|Voz passiva: foi construído, vende-se
 story|O castelo [foi construído] pelos mouros. Hoje ele [é visitado] por muitos turistas, e na entrada [vendem-se] mapas antigos.
 rule|en|Ser + participle, which agrees with the subject: a casa foi vendida, os livros foram escritos. The doer comes with por (pelo, pela). Signs and writing also use se: vende-se casa, alugam-se quartos. Speech prefers the active.
 rule|id|Ser + participle yang menyesuaikan subjek: a casa foi vendida, os livros foram escritos. Pelaku memakai por (pelo, pela). Papan dan tulisan juga memakai se: vende-se casa, alugam-se quartos. Lisan lebih suka bentuk aktif.
+rule|es|Ser + participio, que concuerda con el sujeto: a casa foi vendida, os livros foram escritos. Quien lo hace va con por (pelo, pela). Carteles y escritos usan también se: vende-se casa, alugam-se quartos. Al hablar se prefiere la activa.
+rule|fr|Ser + participe accordé au sujet : a casa foi vendida, os livros foram escritos. L’agent avec por (pelo, pela). Les panneaux et l’écrit emploient aussi se : vende-se casa, alugam-se quartos. L’oral préfère l’actif.
+rule|de|Ser + Partizip, das sich nach dem Subjekt richtet: a casa foi vendida, os livros foram escritos. Der Täter mit por (pelo, pela). Schilder und Texte nutzen auch se: vende-se casa, alugam-se quartos. Mündlich lieber Aktiv.
+rule|pt|Ser + particípio, que concorda com o sujeito: a casa foi vendida, os livros foram escritos. Quem faz vem com por (pelo, pela). Placas e textos também usam se: vende-se casa, alugam-se quartos. A fala prefere a voz ativa.
 ex|fill|A ponte [foi construída] em 1950.|construir
 ex|fill|Os resultados [serão divulgados] amanhã.|divulgar
 ex|choose|O livro foi escrito [por] uma mulher.|de,pela
@@ -74,9 +106,17 @@ ex|listen|As portas [são] abertas às nove.
 @ pt-relativos
 name|en|Relative words: que, quem, onde, cujo
 name|id|Kata penghubung: que, quem, onde, cujo
+name|es|Relativos: que, quem, onde, cujo
+name|fr|Les relatifs : que, quem, onde, cujo
+name|de|Relativwörter: que, quem, onde, cujo
+name|pt|Relativos: que, quem, onde, cujo
 story|O barão [que] mora na colina tem um cavalo [cujo] pelo brilha ao sol. A vila [onde] nasci fica do outro lado, e a moça com [quem] falei é a filha dele.
 rule|en|Que for people and things (o livro que li). Quem after a preposition, for people (a moça com quem falei). Onde for places. Cujo/cuja agrees with what is owned (o autor cujos livros). O que means what, the thing that.
 rule|id|Que untuk orang dan benda (o livro que li). Quem setelah preposisi, untuk orang (a moça com quem falei). Onde untuk tempat. Cujo/cuja menyesuaikan yang dimiliki (o autor cujos livros). O que berarti apa yang.
+rule|es|Que para personas y cosas (o livro que li). Quem tras preposición, para personas (a moça com quem falei). Onde para lugares. Cujo/cuja concuerda con lo poseído (o autor cujos livros). O que significa lo que.
+rule|fr|Que pour personnes et choses (o livro que li). Quem après une préposition, pour les personnes (a moça com quem falei). Onde pour les lieux. Cujo/cuja s’accorde avec le possédé (o autor cujos livros). O que : ce que.
+rule|de|Que für Personen und Dinge (o livro que li). Quem nach Präposition für Personen (a moça com quem falei). Onde für Orte. Cujo/cuja richtet sich nach dem Besessenen (o autor cujos livros). O que heißt was.
+rule|pt|Que para pessoas e coisas (o livro que li). Quem depois de preposição, para pessoas (a moça com quem falei). Onde para lugares. Cujo/cuja concorda com o que é possuído (o autor cujos livros). O que = a coisa que.
 ex|fill|O menino [que] canta é meu primo.|que/quem
 ex|fill|É a cidade [onde] eu nasci.|onde/que
 ex|choose|Não entendo [o que] você diz.|que coisa,quem
@@ -91,9 +131,17 @@ ex|listen|O homem [que] veio ontem é médico.
 @ pt-futuro-presente
 name|en|Simple future: falarei
 name|id|Masa depan sederhana: falarei
+name|es|Futuro simple: falarei
+name|fr|Le futur simple : falarei
+name|de|Einfaches Futur: falarei
+name|pt|Futuro do presente: falarei
 story|Amanhã [partiremos] ao amanhecer. [Atravessaremos] a serra e, se tudo correr bem, domingo [estaremos] na capital. Lá você [saberá] a notícia.
 rule|en|Infinitive + -ei, -á, -emos, -ão (falarei, falará). Irregular: farei, direi, trarei. In Brazil it sounds formal or written; speech uses ir + infinitive. It can also guess about the present: Onde estará ele?
 rule|id|Infinitif + -ei, -á, -emos, -ão (falarei, falará). Tak beraturan: farei, direi, trarei. Di Brasil terdengar resmi atau tulisan; lisan memakai ir + infinitif. Bisa juga menduga hal kini: Onde estará ele?
+rule|es|Infinitivo + -ei, -á, -emos, -ão (falarei, falará). Irregulares: farei, direi, trarei. En Brasil suena formal o escrito; al hablar se usa ir + infinitivo. También supone sobre el presente: Onde estará ele?
+rule|fr|Infinitif + -ei, -á, -emos, -ão (falarei, falará). Irréguliers : farei, direi, trarei. Au Brésil, il sonne soutenu ou écrit ; l’oral dit ir + infinitif. Il sert aussi à supposer : Onde estará ele?
+rule|de|Infinitiv + -ei, -á, -emos, -ão (falarei, falará). Unregelmäßig: farei, direi, trarei. In Brasilien klingt es förmlich oder schriftlich; mündlich ir + Infinitiv. Es vermutet auch über die Gegenwart: Onde estará ele?
+rule|pt|Infinitivo + -ei, -á, -emos, -ão (falarei, falará). Irregulares: farei, direi, trarei. No Brasil soa formal ou escrito; na fala se usa ir + infinitivo. Também serve para supor: Onde estará ele?
 ex|fill|No ano que vem, [morarei] em Recife.|morar
 ex|fill|A reunião [será] às dez.|ser
 ex|choose|O que você [fará] nas férias?|fazerá,faz

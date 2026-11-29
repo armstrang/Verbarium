@@ -3,9 +3,17 @@
 @ pt-imperfeito
 name|en|Imperfeito or perfeito
 name|id|Imperfeito atau perfeito
+name|es|Imperfeito o perfeito
+name|fr|Imperfeito ou perfeito
+name|de|Imperfeito oder perfeito
+name|pt|Imperfeito ou perfeito
 story|Quando eu [era] criança, [morava] num farol. Toda noite meu avô [contava] histórias do mar. Um dia, um navio [apareceu] na neblina.
 rule|en|The imperfeito paints the scene, habits and what was going on: -ar → -ava (falava), -er/-ir → -ia (comia, partia); ser: era, ter: tinha, ir: ia. The perfeito tells single finished events that move the story: um dia, chegou.
 rule|id|Imperfeito melukis latar, kebiasaan, dan yang sedang berlangsung: -ar → -ava (falava), -er/-ir → -ia (comia, partia); ser: era, ter: tinha, ir: ia. Perfeito menceritakan kejadian tunggal yang selesai: um dia, chegou.
+rule|es|El imperfeito pinta la escena, los hábitos y lo que pasaba: -ar → -ava (falava), -er/-ir → -ia (comia, partia); ser: era, ter: tinha, ir: ia. El perfeito cuenta hechos únicos que mueven la historia: um dia, chegou.
+rule|fr|L’imperfeito peint le décor, les habitudes et ce qui se passait : -ar → -ava (falava), -er/-ir → -ia (comia, partia) ; ser : era, ter : tinha, ir : ia. Le perfeito raconte les faits : chegou.
+rule|de|Das imperfeito malt Szene, Gewohnheiten und Laufendes: -ar → -ava (falava), -er/-ir → -ia (comia, partia); ser: era, ter: tinha, ir: ia. Das perfeito erzählt einzelne Ereignisse: um dia, chegou.
+rule|pt|O imperfeito pinta o cenário, os hábitos e o que acontecia: -ar → -ava (falava), -er/-ir → -ia (comia, partia); ser: era, ter: tinha, ir: ia. O perfeito conta fatos únicos que movem a história: um dia, chegou.
 ex|fill|Quando eu era pequeno, [brincava] na rua.|brincar
 ex|fill|Enquanto a gente jantava, o telefone [tocou].|tocar
 ex|choose|Antigamente nós [tínhamos] um cachorro.|tivemos,temos
@@ -21,9 +29,17 @@ ex|listen|Minha avó sempre [cantava] na cozinha.
 @ pt-obliquos
 name|en|Object pronouns, the Brazilian way
 name|id|Pronomina objek, gaya Brasil
+name|es|Pronombres de objeto, al estilo brasileño
+name|fr|Les pronoms compléments, à la brésilienne
+name|de|Objektpronomen auf brasilianische Art
+name|pt|Pronomes oblíquos, do jeito brasileiro
 story|A cavaleira perdeu a espada. Um menino [a] encontrou e [lhe] devolveu. Ela [me] contou tudo depois: “Eu [te] conto um segredo: fiquei muito feliz.”
 rule|en|In Brazil me, te, lhe, nos usually come before the verb: ele me ligou, eu te amo. For him/her/it, writing uses o/a (eu o vi); speech often says ele/ela after the verb (eu vi ele). Lhe: to him, her, you.
 rule|id|Di Brasil me, te, lhe, nos biasanya sebelum kata kerja: ele me ligou, eu te amo. Untuk dia/itu, tulisan memakai o/a (eu o vi); lisan sering ele/ela setelah kata kerja (eu vi ele). Lhe: kepadanya, kepada Anda.
+rule|es|En Brasil me, te, lhe, nos van antes del verbo: ele me ligou, eu te amo. Para lo/la se escribe o/a (eu o vi); se dice ele/ela tras el verbo (eu vi ele). Lhe: a él, a usted.
+rule|fr|Au Brésil, me, te, lhe, nos précèdent le verbe : ele me ligou, eu te amo. Le/la : o/a à l’écrit (eu o vi), ele/ela après le verbe à l’oral (eu vi ele). Lhe : à lui.
+rule|de|In Brasilien stehen me, te, lhe, nos meist vor dem Verb: ele me ligou, eu te amo. Für ihn/sie/es schreibt man o/a (eu o vi); gesprochen oft ele/ela nach dem Verb (eu vi ele). Lhe: ihm, ihr, Ihnen.
+rule|pt|No Brasil me, te, lhe, nos vêm antes do verbo: ele me ligou, eu te amo. A escrita usa o/a (eu o vi); a fala diz ele/ela depois do verbo (eu vi ele). Lhe: a ele, a você.
 ex|fill|Ele [me] ligou ontem.|me/eu
 ex|fill|O livro? Eu [o] li na semana passada.|o/lhe
 ex|choose|Eu [te] espero na porta.|tu,ti
@@ -38,9 +54,17 @@ ex|listen|Você [me] ajuda?
 @ pt-imperativo
 name|en|Commands: fala, fale
 name|id|Perintah: fala, fale
+name|es|Imperativo: fala, fale
+name|fr|L’impératif : fala, fale
+name|de|Imperativ: fala, fale
+name|pt|Imperativo: fala, fale
 story|— [Abra] a porta, escudeiro! [Traga] meu escudo e [venha] comigo. — E você, menino, [fica] aqui e [não sai]!
 rule|en|With você, the standard command uses the subjunctive: fale, coma, venha, faça. Speech in Brazil often uses the present ele form: fala, come, vem. Negative always the subjunctive: não fale. Irregular: seja, esteja, vá, dê, traga.
 rule|id|Dengan você, perintah baku memakai subjuntivo: fale, coma, venha, faça. Lisan Brasil sering memakai bentuk ele kala kini: fala, come, vem. Larangan selalu subjuntivo: não fale. Tak beraturan: seja, esteja, vá, dê, traga.
+rule|es|Con você, el imperativo normativo usa el subjuntivo: fale, coma, venha, faça. Al hablar, Brasil usa a menudo la forma ele del presente: fala, come, vem. La negación siempre en subjuntivo: não fale. Irregulares: seja, esteja, vá, dê, traga.
+rule|fr|Avec você, l’impératif normé prend le subjonctif : fale, coma, venha, faça. À l’oral, le Brésil dit souvent la forme ele du présent : fala, come, vem. Négation toujours au subjonctif : não fale. Irréguliers : seja, vá, dê.
+rule|de|Mit você nimmt der Standard-Imperativ den Konjunktiv: fale, coma, venha, faça. Gesprochen nutzt Brasilien oft die ele-Form des Präsens: fala, come, vem. Verneint immer Konjunktiv: não fale. Unregelmäßig: seja, esteja, vá, dê, traga.
+rule|pt|Com você, o imperativo padrão usa o subjuntivo: fale, coma, venha, faça. Na fala, o Brasil muitas vezes usa a forma ele do presente: fala, come, vem. Negação sempre no subjuntivo: não fale. Irregulares: seja, esteja, vá, dê, traga.
 ex|fill|[Feche] a janela, por favor.|fechar
 ex|fill|Não [faça] barulho!|fazer
 ex|choose|[Venha] cá, depressa!|Vem você,Vir
@@ -55,9 +79,17 @@ ex|listen|[Espere] um minuto.
 @ pt-reflexivos
 name|en|Reflexive verbs: me levanto
 name|id|Kata kerja refleksif: me levanto
+name|es|Verbos reflexivos: me levanto
+name|fr|Les verbes pronominaux : me levanto
+name|de|Reflexive Verben: me levanto
+name|pt|Verbos reflexivos: me levanto
 story|A cavaleira [se levanta] antes do sol. Ela [se lava] no rio, [se veste] depressa e [se despede] da família. Nós [nos encontramos] no portão.
 rule|en|The pronoun matches the subject: me, te, se, nos, se. In Brazil it goes before the verb: eu me chamo, ela se sente. With você and a gente: se. Some lose it in relaxed speech: a gente encontrou no bar.
 rule|id|Pronominanya sesuai subjek: me, te, se, nos, se. Di Brasil letaknya sebelum kata kerja: eu me chamo, ela se sente. Dengan você dan a gente: se. Sebagian hilang dalam lisan santai: a gente encontrou no bar.
+rule|es|El pronombre concuerda con el sujeto: me, te, se, nos, se. En Brasil va antes del verbo: eu me chamo, ela se sente. Con você y a gente: se. Al hablar a veces cae: a gente encontrou no bar.
+rule|fr|Le pronom suit le sujet : me, te, se, nos, se, avant le verbe au Brésil (eu me chamo, ela se sente). Você et a gente : se. À l’oral, il tombe parfois : a gente encontrou no bar.
+rule|de|Das Pronomen passt zum Subjekt: me, te, se, nos, se. In Brasilien steht es vor dem Verb: eu me chamo, ela se sente. Mit você und a gente: se. Locker gesprochen fällt es manchmal weg: a gente encontrou no bar.
+rule|pt|O pronome concorda com o sujeito: me, te, se, nos, se. No Brasil vem antes do verbo: eu me chamo, ela se sente. Com você e a gente: se. Na fala solta alguns somem: a gente encontrou no bar.
 ex|fill|Eu [me] chamo Rafael.|me/se
 ex|fill|Vocês [se] lembram de mim?|se/nos
 ex|choose|Nós [nos] vemos amanhã.|se,os
@@ -72,9 +104,17 @@ ex|listen|As crianças [se] divertem.
 @ pt-por-para
 name|en|Por or para
 name|id|Por atau para
+name|es|Por o para
+name|fr|Por ou para
+name|de|Por oder para
+name|pt|Por ou para
 story|O mensageiro saiu [para] Lisboa. Passou [pelo] bosque, viajou [por] três dias e levava uma carta [para] a rainha.
 rule|en|Para: goal, destination, receiver, deadline (para você, para o Rio, para estudar, para amanhã). Por: cause, route, means, exchange, time span (por causa da chuva, pelo parque, por e-mail, por dez reais). Por + o = pelo.
 rule|id|Para: tujuan, tempat tujuan, penerima, tenggat (para você, para o Rio, para estudar, para amanhã). Por: sebab, jalur, sarana, tukar, rentang waktu (por causa da chuva, pelo parque, por e-mail, por dez reais). Por + o = pelo.
+rule|es|Para: meta, destino, destinatario, plazo (para você, para o Rio, para estudar, para amanhã). Por: causa, camino, medio, intercambio, duración (por causa da chuva, pelo parque, por e-mail, por dez reais). Por + o = pelo.
+rule|fr|Para : but, destination, destinataire, échéance (para você, para o Rio, para estudar, para amanhã). Por : cause, passage, moyen, échange, durée (por causa da chuva, pelo parque, por e-mail, por dez reais). Por + o = pelo.
+rule|de|Para: Ziel, Zielort, Empfänger, Frist (para você, para o Rio, para estudar, para amanhã). Por: Grund, Weg, Mittel, Tausch, Dauer (por causa da chuva, pelo parque, por e-mail, por dez reais). Por + o = pelo.
+rule|pt|Para: meta, destino, destinatário, prazo (para você, para o Rio, para estudar, para amanhã). Por: causa, caminho, meio, troca, duração (por causa da chuva, pelo parque, por e-mail, por dez reais). Por + o = pelo.
 ex|fill|Este presente é [para] você.|por/para
 ex|fill|Obrigado [pela] ajuda.|por + a
 ex|choose|Estudo muito [para] passar na prova.|por,pelo
@@ -89,9 +129,17 @@ ex|listen|Ela saiu [para] o trabalho.
 @ pt-perfeito-composto
 name|en|Tenho feito: something that keeps happening
 name|id|Tenho feito: sesuatu yang terus terjadi
+name|es|Tenho feito: algo que sigue pasando
+name|fr|Tenho feito : ce qui se répète
+name|de|Tenho feito: was immer wieder geschieht
+name|pt|Tenho feito: algo que continua acontecendo
 story|Este mês [tem chovido] muito. O cavaleiro [tem treinado] todo dia, e nós [temos comido] pouco. A vida [tem sido] difícil.
 rule|en|Ter in the present + participle means a repeated or ongoing action up to now: tenho trabalhado muito (I have been working a lot). Unlike English, one finished act takes the simple past: já comi.
 rule|id|Ter kala kini + participle berarti tindakan berulang atau berlangsung sampai sekarang: tenho trabalhado muito (akhir-akhir ini banyak bekerja). Ini bukan present perfect Inggris: untuk satu tindakan selesai, pakai lampau sederhana: já comi.
+rule|es|Ter en presente + participio indica una acción repetida o en curso hasta hoy: tenho trabalhado muito (últimamente trabajo mucho). Para un solo hecho terminado, pasado simple: já comi.
+rule|fr|Ter au présent + participe dit une action répétée ou continue jusqu’à maintenant : tenho trabalhado muito (je travaille beaucoup ces temps-ci). Pour un fait unique et fini, le passé simple : já comi.
+rule|de|Ter im Präsens + Partizip heißt: wiederholt oder andauernd bis jetzt (tenho trabalhado muito, in letzter Zeit arbeite ich viel). Für ein einzelnes abgeschlossenes Ereignis die einfache Vergangenheit: já comi.
+rule|pt|Ter no presente + particípio indica ação repetida ou contínua até agora: tenho trabalhado muito (ultimamente trabalho muito). Para um fato único e terminado, o pretérito perfeito: já comi.
 ex|fill|Ultimamente eu [tenho dormido] mal.|dormir
 ex|fill|Nós [temos estudado] muito para a prova.|estudar
 ex|choose|Você já [almoçou]?|tem almoçado,almoçava

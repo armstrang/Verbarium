@@ -3,9 +3,17 @@
 @ pt-concordancia
 name|en|Agreement in tricky cases
 name|id|Kesesuaian dalam kasus sulit
+name|es|Concordancia en casos difíciles
+name|fr|L’accord dans les cas délicats
+name|de|Übereinstimmung in schwierigen Fällen
+name|pt|Concordância em casos difíceis
 story|[Faz] dois anos que o duque partiu. [Houve] muitas festas no castelo, e a maioria dos nobres [apoia] o rei. [Fomos] nós que o [coroamos].
 rule|en|Haver meaning there is and fazer for time stay singular: houve problemas, faz três anos. A maioria de + plural: singular in careful writing. Two subjects take a plural. Fomos nós que fizemos: after que the verb follows the pronoun.
 rule|id|Haver yang berarti ada dan fazer untuk waktu tetap tunggal: houve problemas, faz três anos. A maioria de + jamak: tunggal dalam tulisan cermat. Dua subjek memakai jamak. Fomos nós que fizemos: setelah que kata kerja ikut pronomina.
+rule|es|Haver de existencia y fazer de tiempo van en singular: houve problemas, faz três anos. A maioria de + plural: singular en escritura cuidada. Dos sujetos llevan plural. Fomos nós que fizemos: tras que el verbo sigue al pronombre.
+rule|fr|Haver (il y a) et fazer (durée) restent au singulier : houve problemas, faz três anos. A maioria de + pluriel : singulier à l’écrit soigné. Deux sujets : pluriel. Fomos nós que fizemos : le verbe suit le pronom.
+rule|de|Haver im Sinn von es gibt und fazer für Zeit bleiben Singular: houve problemas, faz três anos. A maioria de + Plural: sorgfältig Singular. Zwei Subjekte: Plural. Fomos nós que fizemos: nach que richtet sich das Verb nach dem Pronomen.
+rule|pt|Haver (existir) e fazer (tempo) ficam no singular: houve problemas, faz três anos. A maioria de + plural: singular na escrita cuidada. Dois sujeitos: plural. Fomos nós que fizemos: depois de que, o verbo segue o pronome.
 ex|fill|Ontem [houve] três acidentes na estrada.|haver
 ex|fill|[Faz] cinco anos que moro aqui.|fazer
 ex|choose|Na sala [havia] muitas pessoas.|haviam,houveram
@@ -21,9 +29,17 @@ ex|listen|[Haverá] fogos esta noite.
 @ pt-conectores
 name|en|Linking ideas: contudo, portanto, além disso
 name|id|Penghubung gagasan: contudo, portanto, além disso
+name|es|Conectores: contudo, portanto, além disso
+name|fr|Les connecteurs : contudo, portanto, além disso
+name|de|Konnektoren: contudo, portanto, além disso
+name|pt|Conectores: contudo, portanto, além disso
 story|O duque era rico; [contudo], vivia com modéstia. Nunca perdoava uma traição; [portanto], seus inimigos o temiam. [Além disso], tinha o melhor exército do reino.
 rule|en|Contrast: contudo, entretanto, no entanto, porém. Result: portanto, por isso, logo, por conseguinte. Addition: além disso, ademais, inclusive. Reformulation: ou seja, isto é. In writing they usually take commas around them.
 rule|id|Pertentangan: contudo, entretanto, no entanto, porém. Akibat: portanto, por isso, logo, por conseguinte. Tambahan: além disso, ademais, inclusive. Penjelasan ulang: ou seja, isto é. Dalam tulisan biasanya diapit koma.
+rule|es|Contraste: contudo, entretanto, no entanto, porém. Consecuencia: portanto, por isso, logo, por conseguinte. Adición: além disso, ademais, inclusive. Reformulación: ou seja, isto é. Por escrito suelen ir entre comas.
+rule|fr|Opposition : contudo, entretanto, no entanto, porém. Conséquence : portanto, por isso, logo, por conseguinte. Ajout : além disso, ademais, inclusive. Reformulation : ou seja, isto é. À l’écrit, entre virgules.
+rule|de|Gegensatz: contudo, entretanto, no entanto, porém. Folge: portanto, por isso, logo, por conseguinte. Zusatz: além disso, ademais, inclusive. Umformulierung: ou seja, isto é. Schriftlich meist zwischen Kommas.
+rule|pt|Contraste: contudo, entretanto, no entanto, porém. Consequência: portanto, por isso, logo, por conseguinte. Adição: além disso, ademais, inclusive. Reformulação: ou seja, isto é. Na escrita costumam vir entre vírgulas.
 ex|fill|Estudou muito; [contudo], não passou.|contudo/além disso
 ex|fill|Choveu muito, [por isso] ficamos em casa.|por isso/porém
 ex|choose|É caro; [no entanto], vou comprar.|portanto,ou seja
@@ -38,9 +54,17 @@ ex|listen|Ele é simpático; [além disso], é muito esperto.
 @ pt-regencia
 name|en|Verbs that carry their preposition
 name|id|Kata kerja yang membawa preposisinya
+name|es|Verbos con preposición propia
+name|fr|Les verbes et leur préposition
+name|de|Verben mit fester Präposition
+name|pt|Regência verbal
 story|O duque [gosta de] música, [pensa em] sua filha e [precisa de] conselheiros. Ele [assistiu ao] torneio e [chegou a] Lisboa no domingo.
 rule|en|Many verbs need a fixed preposition: gostar de, precisar de, pensar em, lembrar-se de, sonhar com, chegar a, ir a. Writing keeps assistir a (watch) and obedecer a. Speech in Brazil says chegar em; writing prefers chegar a.
 rule|id|Banyak kata kerja butuh preposisi tetap: gostar de, precisar de, pensar em, lembrar-se de, sonhar com, chegar a, ir a. Tulisan cermat juga mempertahankan assistir a (menonton) dan obedecer a. Lisan Brasil berkata chegar em; tulisan memilih chegar a.
+rule|es|Muchos verbos piden una preposición fija: gostar de, precisar de, pensar em, lembrar-se de, sonhar com, chegar a, ir a. La escritura mantiene assistir a (ver) y obedecer a. En Brasil se dice chegar em; por escrito, chegar a.
+rule|fr|Beaucoup de verbes exigent une préposition fixe : gostar de, precisar de, pensar em, lembrar-se de, sonhar com, chegar a, ir a. L’écrit garde assistir a (regarder) et obedecer a. L’oral dit chegar em ; l’écrit, chegar a.
+rule|de|Viele Verben brauchen eine feste Präposition: gostar de, precisar de, pensar em, lembrar-se de, sonhar com, chegar a, ir a. Schriftlich bleibt assistir a (ansehen) und obedecer a. Mündlich chegar em, schriftlich chegar a.
+rule|pt|Muitos verbos pedem preposição fixa: gostar de, precisar de, pensar em, lembrar-se de, sonhar com, chegar a, ir a. A escrita mantém assistir a (ver) e obedecer a. Na fala se diz chegar em; na escrita, chegar a.
 ex|fill|Eu gosto [de] chocolate.|de/em
 ex|fill|Sempre sonho [com] o mar.|com/de
 ex|choose|Você precisa [de] ajuda?|em,com
@@ -55,9 +79,17 @@ ex|listen|Ela chegou [a] Salvador ontem.
 @ pt-crase
 name|en|Crase: à
 name|id|Crase: à
+name|es|La crase: à
+name|fr|La crase : à
+name|de|Die Crase: à
+name|pt|Crase: à
 story|O duque foi [à] feira e depois [à] igreja. Voltou [às] seis horas e deu um presente [à] duquesa, mas não [a] ela.
 rule|en|À = a + a: a word asks for a and the next noun takes a: vou à praia, às duas horas. No crase before masculine words, verbs, most pronouns or cities: a pé, a Paris, a ela.
 rule|id|À = a + a: sebuah kata meminta a dan kata benda berikutnya berartikel a: vou à praia, às duas horas. Tanpa crase sebelum kata maskulin, kata kerja, kebanyakan pronomina, atau kota: a pé, a Paris, a ela.
+rule|es|À = a + a: una palabra pide a y el sustantivo siguiente lleva a: vou à praia, às duas horas. Sin crase ante masculinos, verbos, la mayoría de pronombres o ciudades: a pé, a Paris, a ela.
+rule|fr|À = a + a : un mot veut a et le nom suivant prend l’article a (vou à praia, às duas horas). Pas de crase devant masculin, verbe, pronom ou ville : a pé, a Paris, a ela.
+rule|de|À = a + a: ein Wort verlangt a und das folgende Nomen hat den Artikel a: vou à praia, às duas horas. Keine Crase vor Maskulina, Verben, den meisten Pronomen oder Städten: a pé, a Paris, a ela.
+rule|pt|À = a + a: uma palavra pede a e o substantivo seguinte tem artigo a: vou à praia, às duas horas. Sem crase antes de masculino, verbo, a maioria dos pronomes ou cidades: a pé, a Paris, a ela.
 ex|fill|Vamos [à] praia amanhã?|a/à
 ex|fill|A reunião começa [às] dez horas.|as/às
 ex|choose|Entreguei a carta [à] diretora.|a,há
@@ -72,9 +104,17 @@ ex|listen|Ela voltou [à] cidade natal.
 @ pt-colocacao-pronominal
 name|en|Where the pronoun goes in writing
 name|id|Letak pronomina dalam tulisan
+name|es|Dónde va el pronombre por escrito
+name|fr|La place du pronom à l’écrit
+name|de|Wo das Pronomen in der Schrift steht
+name|pt|Colocação pronominal na escrita
 story|O duque [escreveu-me] uma carta. Nela dizia: “[Não me] esqueça. [Dir-lhe-ei] tudo quando voltar. Quem [me] ama, [me] espera.”
 rule|en|Brazilian speech puts the pronoun first (me escreveu). Careful writing never starts a sentence with it (Escreveu-me) but pulls it before the verb after não, que, quem, já, nunca: Não me esqueça. Very formal style splits the future: dir-lhe-ei.
 rule|id|Lisan Brasil menaruh pronomina sebelum kata kerja (me escreveu). Tulisan cermat menghindari pronomina di awal kalimat (Escreveu-me) dan menariknya ke depan setelah não, que, quem, já, nunca: Não me esqueça. Futur dan kondisional dipecah dalam gaya sangat resmi: dir-lhe-ei.
+rule|es|El habla brasileña pone el pronombre delante (me escreveu). La escritura cuidada nunca empieza frase con él (Escreveu-me) pero lo adelanta tras não, que, quem, já, nunca: Não me esqueça. El estilo muy formal parte el futuro: dir-lhe-ei.
+rule|fr|L’oral brésilien met le pronom devant (me escreveu). L’écrit soigné ne commence jamais par lui (Escreveu-me) mais l’avance après não, que, quem, já, nunca : Não me esqueça. Le style très soutenu coupe le futur.
+rule|de|Brasilianisch gesprochen steht das Pronomen vorn (me escreveu). Gepflegte Schrift beginnt nie damit (Escreveu-me), zieht es aber nach não, que, quem, já, nunca vor: Não me esqueça. Sehr förmlich: dir-lhe-ei.
+rule|pt|A fala brasileira põe o pronome antes (me escreveu). A escrita cuidada não começa frase com ele (Escreveu-me), mas o antecipa depois de não, que, quem, já, nunca: Não me esqueça. O estilo muito formal divide o futuro: dir-lhe-ei.
 ex|fill|Nunca [me] disseram isso.|me/-me
 ex|fill|Entregaram-[me] o prêmio ontem.|me
 ex|choose|Em uma carta formal: [Informo-lhe] que o prazo terminou.|Lhe informo,Informo lhe
@@ -89,9 +129,17 @@ ex|listen|Ninguém [me] avisou.
 @ pt-subjuntivo-relativo
 name|en|Subjunctive in relative clauses
 name|id|Subjuntivo dalam anak kalimat relatif
+name|es|Subjuntivo en oraciones de relativo
+name|fr|Le subjonctif dans les relatives
+name|de|Konjunktiv im Relativsatz
+name|pt|Subjuntivo nas orações relativas
 story|O duque procura um conselheiro que [fale] grego. Tem um que [fala] latim, mas quer outro que [conheça] as leis. Não há ninguém que [saiba] tudo.
 rule|en|If the person or thing is known to exist, use the indicative: tenho um amigo que mora em Roma. If it is wanted, unknown or denied: the subjunctive. Procuro uma casa que tenha jardim. Não há quem cante assim.
 rule|id|Bila orang atau bendanya diketahui ada, pakai indikatif: tenho um amigo que mora em Roma. Bila dicari, belum diketahui, atau disangkal: subjuntivo. Procuro uma casa que tenha jardim. Não há quem cante assim.
+rule|es|Si se sabe que la persona o cosa existe, indicativo: tenho um amigo que mora em Roma. Si se busca, se desconoce o se niega, subjuntivo: Procuro uma casa que tenha jardim. Não há quem cante assim.
+rule|fr|Personne ou chose connue : indicatif (tenho um amigo que mora em Roma). Cherchée, inconnue ou niée : subjonctif (Procuro uma casa que tenha jardim. Não há quem cante assim).
+rule|de|Existiert Person oder Sache bekanntermaßen: Indikativ (tenho um amigo que mora em Roma). Gesucht, unbekannt oder verneint: Konjunktiv (Procuro uma casa que tenha jardim. Não há quem cante assim).
+rule|pt|Se a pessoa ou coisa existe e é conhecida, indicativo: tenho um amigo que mora em Roma. Se é procurada, desconhecida ou negada, subjuntivo: Procuro uma casa que tenha jardim. Não há quem cante assim.
 ex|fill|Procuro um livro que [explique] bem a guerra.|explicar
 ex|fill|Tenho um vizinho que [toca] violino.|tocar
 ex|choose|Não conheço ninguém que [fale] russo.|fala,falará

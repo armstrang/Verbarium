@@ -3,9 +3,17 @@
 @ pt-mesoclise
 name|en|Pronoun inside the verb: far-se-á
 name|id|Pronomina di dalam kata kerja: far-se-á
+name|es|El pronombre dentro del verbo: far-se-á
+name|fr|Le pronom dans le verbe : far-se-á
+name|de|Das Pronomen im Verb: far-se-á
+name|pt|Mesóclise: far-se-á
 story|O decreto dizia: “[Far-se-á] justiça. O rei [dar-lhe-á] terras e [conceder-vos-ia] perdão, se o pedísseis.” O povo, na praça, disse apenas: “Ele vai nos dar terras.”
 rule|en|In very formal writing, an object pronoun cannot follow a future or conditional verb, so it goes inside: dar-lhe-ei, far-se-ia, dir-te-ia. Brazil keeps it for laws, ceremonies and old texts; speech says vou te dar. Recognise it.
 rule|id|Dalam tulisan sangat resmi, pronomina objek tak boleh di belakang kata kerja futur atau kondisional, jadi diselipkan: dar-lhe-ei, far-se-ia, dir-te-ia. Brasil memakainya hanya di undang-undang, upacara, dan teks lama; lisan berkata vou te dar. Kenali saja; jarang perlu ditulis.
+rule|es|En la escritura muy formal, el pronombre no puede ir tras un futuro o condicional, así que va dentro: dar-lhe-ei, far-se-ia, dir-te-ia. Brasil lo guarda para leyes, ceremonias y textos antiguos; al hablar, vou te dar. Basta reconocerlo.
+rule|fr|À l’écrit très soutenu, le pronom ne peut suivre un futur ou un conditionnel : il se glisse dedans (dar-lhe-ei, far-se-ia). Le Brésil le garde pour les lois et vieux textes ; l’oral dit vou te dar. À reconnaître.
+rule|de|In sehr förmlicher Schrift darf das Pronomen nicht nach Futur oder Konditional stehen, also kommt es hinein: dar-lhe-ei, far-se-ia, dir-te-ia. Brasilien nutzt es nur in Gesetzen und alten Texten; gesprochen vou te dar. Nur erkennen.
+rule|pt|Na escrita muito formal, o pronome não pode vir depois de futuro ou condicional, então entra no meio: dar-lhe-ei, far-se-ia, dir-te-ia. O Brasil guarda isso para leis, cerimônias e textos antigos; a fala diz vou te dar. Basta reconhecer.
 ex|fill|[Dir-lhe-ei] a verdade amanhã.|dizer + lhe
 ex|fill|Far-[se]-á o possível.|se
 ex|choose|Em uma lei: [Considerar-se-á] válido o documento assinado.|Considerará-se,Se considerar-á
@@ -20,9 +28,17 @@ ex|listen|[Ver-nos-emos] em breve.
 @ pt-tratamento
 name|en|Register: você, o senhor, a gente
 name|id|Ragam: você, o senhor, a gente
+name|es|Registro: você, o senhor, a gente
+name|fr|Le registre : você, o senhor, a gente
+name|de|Register: você, o senhor, a gente
+name|pt|Tratamento: você, o senhor, a gente
 story|— [O senhor] deseja algo, Majestade? — perguntou o pajem. O rei respondeu aos filhos: “[Vocês] podem entrar.” Na cozinha, o cozinheiro disse: “[A gente] já comeu.”
 rule|en|Você for most people; o senhor/a senhora for elders, customers and formal moments, with the ele verb and seu/sua (o senhor quer?). In speech a gente means nós with a singular verb: a gente vai. Tu is regional.
 rule|id|Você untuk kebanyakan orang; o senhor/a senhora untuk orang tua, pelanggan, dan saat resmi, dengan kata kerja ele dan seu/sua (o senhor quer?). Lisan: a gente berarti nós dengan kata kerja tunggal: a gente vai. Tu hanya regional.
+rule|es|Você para casi todos; o senhor/a senhora para mayores, clientes y momentos formales, con el verbo de ele y seu/sua (o senhor quer?). Al hablar, a gente significa nós con verbo en singular: a gente vai. Tu es regional.
+rule|fr|Você pour presque tous ; o senhor/a senhora pour les aînés, les clients, les moments officiels, avec le verbe de ele et seu/sua (o senhor quer?). À l’oral, a gente = nós, verbe au singulier : a gente vai.
+rule|de|Você für die meisten; o senhor/a senhora für Ältere, Kunden und förmliche Anlässe, mit der ele-Form und seu/sua (o senhor quer?). Gesprochen heißt a gente nós, mit Verb im Singular: a gente vai. Tu ist regional.
+rule|pt|Você para a maioria; o senhor/a senhora para mais velhos, clientes e momentos formais, com o verbo de ele e seu/sua (o senhor quer?). Na fala, a gente significa nós, com verbo no singular: a gente vai. Tu é regional.
 ex|fill|A senhora [quer] um café?|querer
 ex|fill|A gente [vai] ao cinema hoje.|ir
 ex|choose|Senhor, esta é a [sua] mala?|tua,vossa
@@ -38,9 +54,17 @@ ex|listen|Como [vai] a senhora?
 @ pt-ficar
 name|en|Ficar: be, become, stay
 name|id|Ficar: berada, menjadi, tinggal
+name|es|Ficar: estar, volverse, quedarse
+name|fr|Ficar : se trouver, devenir, rester
+name|de|Ficar: liegen, werden, bleiben
+name|pt|Ficar: estar, tornar-se, permanecer
 story|O castelo [fica] no alto da colina. Quando o rei ouviu a notícia, [ficou] pálido. [Fique] tranquilo, disse a rainha, eu [fico] com você.
 rule|en|Ficar has several jobs: location of fixed places (fica no centro), becoming (ficou nervoso, ficou rico), staying (fiquei em casa), keeping (fico com este) and agreeing (fica combinado). Ficar + gerund: keep doing (ficou falando).
 rule|id|Ficar punya banyak tugas: letak tempat tetap (fica no centro), menjadi (ficou nervoso, ficou rico), tinggal (fiquei em casa), mengambil (fico com este), dan sepakat (fica combinado). Ficar + gerúndio: terus melakukan (ficou falando).
+rule|es|Ficar tiene varios oficios: ubicar lugares fijos (fica no centro), volverse (ficou nervoso, ficou rico), quedarse (fiquei em casa), quedarse con algo (fico com este) y acordar (fica combinado). Ficar + gerundio: seguir haciendo (ficou falando).
+rule|fr|Ficar a plusieurs emplois : situer un lieu (fica no centro), devenir (ficou nervoso, ficou rico), rester (fiquei em casa), garder (fico com este), convenir (fica combinado). Ficar + gérondif : continuer (ficou falando).
+rule|de|Ficar hat mehrere Aufgaben: Lage fester Orte (fica no centro), werden (ficou nervoso, ficou rico), bleiben (fiquei em casa), nehmen (fico com este) und vereinbaren (fica combinado). Ficar + Gerundium: weiter tun (ficou falando).
+rule|pt|Ficar tem várias funções: localizar lugares fixos (fica no centro), tornar-se (ficou nervoso, ficou rico), permanecer (fiquei em casa), levar algo (fico com este) e combinar (fica combinado). Ficar + gerúndio: continuar fazendo (ficou falando).
 ex|fill|O banco [fica] na esquina.|ficar
 ex|fill|Ela [ficou] feliz com o presente.|ficar
 ex|choose|Ontem eu [fiquei] em casa o dia todo.|estive ficando,fui
@@ -55,9 +79,17 @@ ex|listen|Não [fique] triste.
 @ pt-porques
 name|en|Por que, porque, por quê, porquê
 name|id|Por que, porque, por quê, porquê
+name|es|Por que, porque, por quê, porquê
+name|fr|Por que, porque, por quê, porquê
+name|de|Por que, porque, por quê, porquê
+name|pt|Os porquês
 story|— [Por que] o rei chora? — [Porque] perdeu a coroa. — Mas chora [por quê]? — Ninguém sabe o [porquê].
 rule|en|Por que asks (Por que você saiu?) and also means pelo qual. Porque answers (because). Por quê at the end of a sentence, stressed. O porquê is a noun: the reason. Brazil is strict about these in writing.
 rule|id|Por que untuk bertanya (Por que você saiu?) dan juga berarti pelo qual. Porque untuk menjawab (karena). Por quê di akhir kalimat, bertekanan. O porquê adalah kata benda: alasannya. Brasil ketat soal ini dalam tulisan.
+rule|es|Por que pregunta (Por que você saiu?) y también equivale a pelo qual. Porque responde. Por quê va al final de la frase, con acento. O porquê es sustantivo: el motivo. En Brasil se cuidan mucho por escrito.
+rule|fr|Por que interroge (Por que você saiu?) et vaut aussi pelo qual. Porque répond (parce que). Por quê en fin de phrase, accentué. O porquê est un nom : la raison. Au Brésil, on y tient à l’écrit.
+rule|de|Por que fragt (Por que você saiu?) und heißt auch pelo qual. Porque antwortet (weil). Por quê steht betont am Satzende. O porquê ist ein Nomen: der Grund. In Brasilien achtet man schriftlich streng darauf.
+rule|pt|Por que pergunta (Por que você saiu?) e também equivale a pelo qual. Porque responde. Por quê vai no fim da frase, com acento. O porquê é substantivo: o motivo. No Brasil a escrita é rigorosa com eles.
 ex|fill|[Por que] você não veio?|por que/porque
 ex|fill|Não vim [porque] estava doente.|por que/porque
 ex|choose|Você saiu cedo [por quê]?|porque,porquê
@@ -72,9 +104,17 @@ ex|listen|Ninguém entendeu o [porquê].
 @ pt-brasil-portugal
 name|en|Brazil and Portugal
 name|id|Brasil dan Portugal
+name|es|Brasil y Portugal
+name|fr|Le Brésil et le Portugal
+name|de|Brasilien und Portugal
+name|pt|Brasil e Portugal
 story|No Rio dizem: “[Estou fazendo] o almoço, [você] quer?” Em Lisboa dizem: “[Estou a fazer] o almoço, [queres]?” No Brasil se pega o [ônibus]; em Portugal, o [autocarro].
 rule|en|Alvamar speaks Brazilian Portuguese. Portugal says estar a + infinitive for estar + gerund, uses tu with its own verb forms, puts pronouns after the verb (diz-me), and has other words and spellings: autocarro (ônibus), comboio (trem), facto (fato).
 rule|id|Alvamar berbahasa Portugis Brasil. Portugal memakai estar a + infinitif untuk estar + gerúndio, memakai tu dengan bentuk kata kerjanya sendiri, menaruh pronomina setelah kata kerja (diz-me), dan punya kata serta ejaan lain: autocarro (ônibus), comboio (trem), facto (fato).
+rule|es|Alvamar habla portugués de Brasil. Portugal dice estar a + infinitivo por estar + gerundio, usa tu con sus formas, pone el pronombre tras el verbo (diz-me) y tiene otras palabras y grafías: autocarro (ônibus), comboio (trem), facto (fato).
+rule|fr|Alvamar parle le portugais du Brésil. Le Portugal dit estar a + infinitif au lieu de estar + gérondif, emploie tu, met le pronom après le verbe (diz-me) et a d’autres mots : autocarro (ônibus), comboio (trem), facto (fato).
+rule|de|Alvamar spricht brasilianisches Portugiesisch. Portugal sagt estar a + Infinitiv statt estar + Gerundium, nutzt tu mit eigenen Formen, setzt Pronomen hinter das Verb (diz-me) und hat andere Wörter: autocarro (ônibus), comboio (trem), facto (fato).
+rule|pt|Alvamar fala português do Brasil. Portugal diz estar a + infinitivo em vez de estar + gerúndio, usa tu com formas próprias, põe o pronome depois do verbo (diz-me) e tem outras palavras: autocarro (ônibus), comboio (trem), facto (fato).
 ex|fill|No Brasil: Estou [lendo] um livro.|ler
 ex|fill|No Brasil: Você me [diz] a hora?|dizer
 ex|choose|No Brasil se diz: [Pegamos o trem].|Apanhámos o comboio,Pegámos o comboio
@@ -89,9 +129,17 @@ ex|listen|Estou [esperando] você.
 @ pt-concordancia-nominal
 name|en|Meio, bastante, anexo, é proibido
 name|id|Meio, bastante, anexo, é proibido
+name|es|Meio, bastante, anexo, é proibido
+name|fr|Meio, bastante, anexo, é proibido
+name|de|Meio, bastante, anexo, é proibido
+name|pt|Concordância nominal: meio, bastante, anexo
 story|A rainha estava [meio] cansada e comeu [meia] maçã. Havia [bastantes] convidados, e as cartas seguiam [anexas]. Na porta: “É [proibida] a entrada.”
 rule|en|Describing a noun, they agree: meia hora, bastantes pessoas, as fotos anexas, obrigada (said by a woman). Modifying an adjective or verb, they stay: meio cansada, bastante caros. With an article, é proibida a entrada.
 rule|id|Kata yang menerangkan kata benda menyesuaikannya: meia hora, bastantes pessoas, as fotos anexas, obrigada (diucapkan perempuan). Bila menerangkan kata sifat atau kata kerja, tidak berubah: meio cansada, bastante caros. É proibido entrada, tetapi é proibida a entrada (dengan artikel).
+rule|es|Si describen un sustantivo, concuerdan: meia hora, bastantes pessoas, as fotos anexas, obrigada (dicho por una mujer). Si modifican un adjetivo o verbo, no cambian: meio cansada, bastante caros. Con artículo: é proibida a entrada.
+rule|fr|Quand ils qualifient un nom, ils s’accordent : meia hora, bastantes pessoas, as fotos anexas, obrigada (dit par une femme). Devant un adjectif ou un verbe, invariables : meio cansada. Avec article : é proibida a entrada.
+rule|de|Beschreiben sie ein Nomen, passen sie sich an: meia hora, bastantes pessoas, as fotos anexas, obrigada (von einer Frau). Vor Adjektiv oder Verb bleiben sie gleich: meio cansada, bastante caros. Mit Artikel: é proibida a entrada.
+rule|pt|Quando se referem a um substantivo, concordam: meia hora, bastantes pessoas, as fotos anexas, obrigada (dito por mulher). Modificando adjetivo ou verbo, não mudam: meio cansada, bastante caros. Com artigo: é proibida a entrada.
 ex|fill|Esperei [meia] hora.|meio
 ex|fill|Ela ficou [meio] nervosa.|meio
 ex|choose|Seguem [anexos] os documentos.|anexo,anexas

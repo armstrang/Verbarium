@@ -3,9 +3,17 @@
 @ pt-irregulares
 name|en|Everyday irregular verbs
 name|id|Kata kerja tak beraturan sehari-hari
+name|es|Verbos irregulares de cada día
+name|fr|Les verbes irréguliers du quotidien
+name|de|Unregelmäßige Verben des Alltags
+name|pt|Verbos irregulares do dia a dia
 story|O escudeiro [vai] ao porto toda manhã. Ele [faz] o café, [traz] as redes e [diz] bom-dia a todos. Eu [quero] ser como ele, mas não [posso] acordar tão cedo.
 rule|en|Learn these whole: ir (vou, vai, vamos, vão), fazer (faço, faz, fazemos, fazem), poder (posso, pode), querer (quero, quer), dizer (digo, diz), trazer (trago, traz), ver (vejo, vê, veem), dar (dou, dá, dão).
 rule|id|Hafalkan utuh: ir (vou, vai, vamos, vão), fazer (faço, faz, fazemos, fazem), poder (posso, pode), querer (quero, quer), dizer (digo, diz), trazer (trago, traz), ver (vejo, vê, veem), dar (dou, dá, dão).
+rule|es|Apréndelos enteros: ir (vou, vai, vamos, vão), fazer (faço, faz, fazemos, fazem), poder (posso, pode), querer (quero, quer), dizer (digo, diz), trazer (trago, traz), ver (vejo, vê, veem), dar (dou, dá, dão).
+rule|fr|À apprendre en entier : ir (vou, vai, vamos, vão), fazer (faço, faz, fazemos, fazem), poder (posso, pode), querer (quero, quer), dizer (digo, diz), trazer (trago, traz), ver (vejo, vê, veem), dar (dou, dá, dão).
+rule|de|Ganz lernen: ir (vou, vai, vamos, vão), fazer (faço, faz, fazemos, fazem), poder (posso, pode), querer (quero, quer), dizer (digo, diz), trazer (trago, traz), ver (vejo, vê, veem), dar (dou, dá, dão).
+rule|pt|Aprenda inteiros: ir (vou, vai, vamos, vão), fazer (faço, faz, fazemos, fazem), poder (posso, pode), querer (quero, quer), dizer (digo, diz), trazer (trago, traz), ver (vejo, vê, veem), dar (dou, dá, dão).
 ex|fill|Eu [vou] ao trabalho de ônibus.|ir
 ex|fill|O que você [faz] no domingo?|fazer
 ex|fill|Eu não [posso] sair hoje.|poder
@@ -20,9 +28,17 @@ ex|listen|Eu [vejo] o mar daqui.
 @ pt-preterito-perfeito
 name|en|Simple past: falei, comi
 name|id|Lampau sederhana: falei, comi
+name|es|Pasado simple: falei, comi
+name|fr|Le passé simple : falei, comi
+name|de|Einfache Vergangenheit: falei, comi
+name|pt|Pretérito perfeito: falei, comi
 story|Ontem o escudeiro [chegou] tarde. Ele [comeu] pouco, [dormiu] na cozinha e [sonhou] com dragões. Eu [ri] muito quando ele [contou].
 rule|en|For finished actions: -ar: falei, falou, falamos, falaram. -er: comi, comeu, comemos, comeram. -ir: abri, abriu, abrimos, abriram. Irregular: fui (ser and ir), fiz, tive, estive, pude, disse, quis.
 rule|id|Untuk tindakan yang selesai: -ar: falei, falou, falamos, falaram. -er: comi, comeu, comemos, comeram. -ir: abri, abriu, abrimos, abriram. Tak beraturan: fui (ser dan ir), fiz, tive, estive, pude, disse, quis.
+rule|es|Para acciones terminadas: -ar: falei, falou, falamos, falaram. -er: comi, comeu, comemos, comeram. -ir: abri, abriu, abrimos, abriram. Irregulares: fui (ser e ir), fiz, tive, estive, pude, disse, quis.
+rule|fr|Pour les actions finies : -ar : falei, falou, falamos, falaram. -er : comi, comeu, comemos, comeram. -ir : abri, abriu, abrimos, abriram. Irréguliers : fui (ser et ir), fiz, tive, estive, pude, disse, quis.
+rule|de|Für abgeschlossene Handlungen: -ar: falei, falou, falamos, falaram. -er: comi, comeu, comemos, comeram. -ir: abri, abriu, abrimos, abriram. Unregelmäßig: fui (ser und ir), fiz, tive, estive, pude, disse, quis.
+rule|pt|Para ações terminadas: -ar: falei, falou, falamos, falaram. -er: comi, comeu, comemos, comeram. -ir: abri, abriu, abrimos, abriram. Irregulares: fui (ser e ir), fiz, tive, estive, pude, disse, quis.
 ex|fill|Ontem eu [trabalhei] até tarde.|trabalhar
 ex|fill|Vocês [viram] o jogo?|ver
 ex|fill|Eu [fiz] um bolo para você.|fazer
@@ -37,9 +53,17 @@ ex|listen|Eu [nasci] em Fortaleza.
 @ pt-ir-infinitivo
 name|en|Future with ir + infinitive
 name|id|Masa depan dengan ir + infinitif
+name|es|Futuro con ir + infinitivo
+name|fr|Le futur avec ir + infinitif
+name|de|Zukunft mit ir + Infinitiv
+name|pt|Futuro com ir + infinitivo
 story|Amanhã o escudeiro [vai partir]. Ele [vai atravessar] o rio, e nós [vamos esperar] notícias. Tenho certeza de que [vai dar] tudo certo.
 rule|en|In Brazil, the usual future is ir in the present + infinitive: vou viajar, vai chover, vamos comer. Negative: não vou viajar. The simple future (viajarei) belongs to writing and formal speech.
 rule|id|Di Brasil, masa depan yang lazim adalah ir kala kini + infinitif: vou viajar, vai chover, vamos comer. Ingkar: não vou viajar. Futur sederhana (viajarei) untuk tulisan dan bicara resmi.
+rule|es|En Brasil el futuro habitual es ir en presente + infinitivo: vou viajar, vai chover, vamos comer. Negación: não vou viajar. El futuro simple (viajarei) es de la escritura y el habla formal.
+rule|fr|Au Brésil, le futur courant est ir au présent + infinitif : vou viajar, vai chover, vamos comer. Négation : não vou viajar. Le futur simple (viajarei) appartient à l’écrit et au discours soutenu.
+rule|de|In Brasilien ist die übliche Zukunft ir im Präsens + Infinitiv: vou viajar, vai chover, vamos comer. Verneinung: não vou viajar. Das einfache Futur (viajarei) gehört zur Schrift und zur förmlichen Rede.
+rule|pt|No Brasil, o futuro comum é ir no presente + infinitivo: vou viajar, vai chover, vamos comer. Negação: não vou viajar. O futuro simples (viajarei) fica para a escrita e a fala formal.
 ex|fill|Eu [vou] estudar à noite.|ir
 ex|fill|Vai [chover] amanhã.|chover
 ex|choose|Nós [vamos] viajar em julho.|vai,vão
@@ -54,9 +78,17 @@ ex|listen|O que você [vai] fazer?
 @ pt-estar-gerundio
 name|en|Estar + gerund: estou falando
 name|id|Estar + gerúndio: estou falando
+name|es|Estar + gerundio: estou falando
+name|fr|Estar + gérondif : estou falando
+name|de|Estar + Gerundium: estou falando
+name|pt|Estar + gerúndio: estou falando
 story|Silêncio! O menestrel [está cantando] e as crianças [estão ouvindo]. O cachorro [está dormindo] debaixo da mesa.
 rule|en|For something going on now, Brazil uses estar + gerund: -ar → -ando, -er → -endo, -ir → -indo (falando, comendo, partindo). Portugal often says estar a + infinitive instead (estou a falar).
 rule|id|Untuk yang sedang terjadi, Brasil memakai estar + gerúndio: -ar → -ando, -er → -endo, -ir → -indo (falando, comendo, partindo). Portugal sering memakai estar a + infinitif (estou a falar).
+rule|es|Para algo que ocurre ahora, Brasil usa estar + gerundio: -ar → -ando, -er → -endo, -ir → -indo (falando, comendo, partindo). Portugal suele decir estar a + infinitivo (estou a falar).
+rule|fr|Pour ce qui se passe maintenant, le Brésil dit estar + gérondif : -ar → -ando, -er → -endo, -ir → -indo (falando, comendo, partindo). Le Portugal dit souvent estar a + infinitif (estou a falar).
+rule|de|Für Laufendes nutzt Brasilien estar + Gerundium: -ar → -ando, -er → -endo, -ir → -indo (falando, comendo, partindo). Portugal sagt oft estar a + Infinitiv (estou a falar).
+rule|pt|Para algo que está acontecendo, o Brasil usa estar + gerúndio: -ar → -ando, -er → -endo, -ir → -indo (falando, comendo, partindo). Portugal costuma dizer estar a + infinitivo (estou a falar).
 ex|fill|O que você está [fazendo]?|fazer
 ex|fill|Minha mãe [está] cozinhando agora.|estar
 ex|choose|Eles estão [assistindo] TV.|assistando,assistir
@@ -71,9 +103,17 @@ ex|listen|Os pássaros estão [cantando].
 @ pt-comparativos
 name|en|Comparing: mais… do que
 name|id|Membandingkan: mais… do que
+name|es|Comparar: mais… do que
+name|fr|Comparer : mais… do que
+name|de|Vergleichen: mais… do que
+name|pt|Comparar: mais… do que
 story|Este barco é [mais rápido do que] o outro, mas o velho navio é [o mais seguro] do porto e [tão antigo quanto] a muralha.
 rule|en|Mais/menos + adjective + (do) que: mais alto do que. Equal: tão + adjective + quanto (or como). Superlative: o/a mais + adjective (+ de). Irregular: melhor, pior, maior, menor (never mais bom).
 rule|id|Mais/menos + kata sifat + (do) que: mais alto do que. Setara: tão + kata sifat + quanto (atau como). Superlatif: o/a mais + kata sifat (+ de). Tak beraturan: melhor, pior, maior, menor (jangan mais bom).
+rule|es|Mais/menos + adjetivo + (do) que: mais alto do que. Igualdad: tão + adjetivo + quanto (o como). Superlativo: o/a mais + adjetivo (+ de). Irregulares: melhor, pior, maior, menor (nunca mais bom).
+rule|fr|Mais/menos + adjectif + (do) que : mais alto do que. Égalité : tão + adjectif + quanto (ou como). Superlatif : o/a mais + adjectif (+ de). Irréguliers : melhor, pior, maior, menor (jamais mais bom).
+rule|de|Mais/menos + Adjektiv + (do) que: mais alto do que. Gleichheit: tão + Adjektiv + quanto (oder como). Superlativ: o/a mais + Adjektiv (+ de). Unregelmäßig: melhor, pior, maior, menor (nie mais bom).
+rule|pt|Mais/menos + adjetivo + (do) que: mais alto do que. Igualdade: tão + adjetivo + quanto (ou como). Superlativo: o/a mais + adjetivo (+ de). Irregulares: melhor, pior, maior, menor (nunca mais bom).
 ex|fill|Meu irmão é [mais] velho do que eu.|mais/menos
 ex|fill|Este suco é [melhor] que aquele.|bom
 ex|choose|Ela é tão inteligente [quanto] a mãe.|do que,de
@@ -88,9 +128,17 @@ ex|listen|É o dia [mais] longo do ano.
 @ pt-contracoes
 name|en|Contractions: no, na, do, da, ao
 name|id|Penggabungan: no, na, do, da, ao
+name|es|Contracciones: no, na, do, da, ao
+name|fr|Les contractions : no, na, do, da, ao
+name|de|Verschmelzungen: no, na, do, da, ao
+name|pt|Contrações: no, na, do, da, ao
 story|O escudeiro mora [na] vila, perto [do] porto. Ele vai [ao] mercado e volta [da] feira com um peixe. Gosta [das] histórias [dos] velhos.
 rule|en|Em, de, a and por merge with the article: no, na, do, da, ao, à, pelo, pela (and plurals: nos, das, aos, pelas). They also merge with ele: dele, nele.
 rule|id|Em, de, a, dan por bergabung dengan artikel: no, na, do, da, ao, à, pelo, pela (dan jamaknya: nos, das, aos, pelas). Juga bergabung dengan ele: dele, nele.
+rule|es|Em, de, a y por se funden con el artículo: no, na, do, da, ao, à, pelo, pela (y plurales: nos, das, aos, pelas). También con ele: dele, nele.
+rule|fr|Em, de, a et por fusionnent avec l’article : no, na, do, da, ao, à, pelo, pela (et pluriels : nos, das, aos, pelas). Aussi avec ele : dele, nele.
+rule|de|Em, de, a und por verschmelzen mit dem Artikel: no, na, do, da, ao, à, pelo, pela (und Plural: nos, das, aos, pelas). Auch mit ele: dele, nele.
+rule|pt|Em, de, a e por se juntam ao artigo: no, na, do, da, ao, à, pelo, pela (e plurais: nos, das, aos, pelas). Também com ele: dele, nele.
 ex|fill|Eu moro [no] Rio de Janeiro.|em + o
 ex|fill|Ele é [da] Bahia.|de + a
 ex|choose|Vamos [à] praia?|a a,na

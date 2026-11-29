@@ -581,6 +581,22 @@ void main() {
     await tester.pump(const Duration(seconds: 1));
   });
 
+  testWidgets('the laws speak the learner’s language: Aldmere’s Hall in Spanish', (tester) async {
+    phone(tester);
+    await learner(tester, rank: 1, lang: 'es');
+    await tester.pumpWidget(
+      MaterialApp(
+        debugShowCheckedModeBanner: false,
+        builder: (c, child) => LookHost(child: child!),
+        home: const LawHall(),
+      ),
+    );
+    await beat(tester, 900);
+    expect(find.text('Presente simple'), findsOneWidget);
+    await shot(tester, '96-hukum-spanyol');
+    await tester.pump(const Duration(seconds: 1));
+  });
+
   testWidgets('three misses lose a sub-boss fight', (tester) async {
     phone(tester);
     final app = await learner(tester, rank: 1, stage: 0, share: 0.3);

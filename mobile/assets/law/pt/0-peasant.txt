@@ -3,9 +3,17 @@
 @ pt-ser-estar
 name|en|Ser or estar
 name|id|Ser atau estar
+name|es|Ser o estar
+name|fr|Ser ou estar
+name|de|Ser oder estar
+name|pt|Ser ou estar
 story|Eu [sou] pescador e [sou] de Alvamar. Hoje [estou] cansado, porque o mar [está] bravo. Minha casa [é] pequena e [está] perto do porto.
 rule|en|Ser for what someone or something is: name, origin, job, character (sou médico, é alto). Estar for states and moods that change (estou cansado, está frio) and for where people are (estou em casa). Fixed places: ficar (fica no centro).
 rule|id|Ser untuk jati diri: nama, asal, pekerjaan, watak (sou médico, é alto). Estar untuk keadaan dan suasana yang berubah (estou cansado, está frio) dan untuk tempat orang (estou em casa). Gedung dan kota bisa memakai ficar: fica no centro.
+rule|es|Ser para lo que alguien o algo es: nombre, origen, oficio, carácter (sou médico, é alto). Estar para estados que cambian (estou cansado, está frio) y dónde está la gente (estou em casa). Lugares fijos: ficar (fica no centro).
+rule|fr|Ser pour ce qu’est une personne ou une chose : nom, origine, métier, caractère (sou médico, é alto). Estar pour les états passagers (estou cansado, está frio) et où l’on est (estou em casa). Lieux fixes : ficar.
+rule|de|Ser für das, was jemand oder etwas ist: Name, Herkunft, Beruf, Charakter (sou médico, é alto). Estar für wechselnde Zustände (estou cansado, está frio) und wo Menschen sind (estou em casa). Feste Orte: ficar (fica no centro).
+rule|pt|Ser para o que alguém ou algo é: nome, origem, profissão, caráter (sou médico, é alto). Estar para estados que mudam (estou cansado, está frio) e onde as pessoas estão (estou em casa). Lugares fixos: ficar (fica no centro).
 ex|fill|Eu [sou] brasileira.|ser
 ex|fill|Você [está] bem?|estar
 ex|fill|Nós [estamos] na praia.|estar
@@ -20,9 +28,17 @@ ex|listen|O céu [está] azul hoje.
 @ pt-artigos
 name|en|Articles: o, a, um, uma
 name|id|Artikel: o, a, um, uma
+name|es|Artículos: o, a, um, uma
+name|fr|Les articles : o, a, um, uma
+name|de|Artikel: o, a, um, uma
+name|pt|Artigos: o, a, um, uma
 story|Na vila tem [uma] igreja e [um] farol. [O] farol é branco e [a] igreja é amarela. [Os] barcos dormem no porto e [as] gaivotas voam.
 rule|en|Nouns are masculine or feminine. The: o, a, os, as. A/some: um, uma, uns, umas. Most -o nouns are masculine (o livro) and most -a nouns feminine (a casa), but not all: o dia, o mapa, a mão.
 rule|id|Kata benda maskulin atau feminin. Tertentu: o, a, os, as. Tak tentu: um, uma, uns, umas. Kebanyakan -o maskulin (o livro) dan -a feminin (a casa), tetapi tidak semua: o dia, o mapa, a mão.
+rule|es|Los sustantivos son masculinos o femeninos. Definidos: o, a, os, as. Indefinidos: um, uma, uns, umas. Casi todos los -o son masculinos (o livro) y los -a femeninos (a casa), pero no todos: o dia, o mapa, a mão.
+rule|fr|Les noms sont masculins ou féminins. Définis : o, a, os, as. Indéfinis : um, uma, uns, umas. Souvent -o masculin (o livro), -a féminin (a casa), avec des exceptions : o dia, o mapa, a mão.
+rule|de|Nomen sind männlich oder weiblich. Bestimmt: o, a, os, as. Unbestimmt: um, uma, uns, umas. Meist sind -o männlich (o livro) und -a weiblich (a casa), aber nicht immer: o dia, o mapa, a mão.
+rule|pt|Substantivos são masculinos ou femininos. Definidos: o, a, os, as. Indefinidos: um, uma, uns, umas. Quase todo -o é masculino (o livro) e -a feminino (a casa), mas nem sempre: o dia, o mapa, a mão.
 ex|fill|[O] carro é novo.|o/a
 ex|fill|Comprei [uma] camisa.|um/uma
 ex|choose|[As] crianças brincam.|Os,A
@@ -37,9 +53,17 @@ ex|listen|Abra [a] janela, por favor.
 @ pt-presente
 name|en|The present: falo, como, abro
 name|id|Kala kini: falo, como, abro
+name|es|Presente: falo, como, abro
+name|fr|Le présent : falo, como, abro
+name|de|Präsens: falo, como, abro
+name|pt|Presente: falo, como, abro
 story|De manhã, eu [pesco] com meu irmão. Minha mãe [vende] peixe na feira, e à noite a gente [come] junto e [conversa] muito.
 rule|en|-ar: falo, fala, falamos, falam. -er: como, come, comemos, comem. -ir: abro, abre, abrimos, abrem. Você and a gente use the ele form (você fala, a gente fala). Tu is regional.
 rule|id|-ar: falo, fala, falamos, falam. -er: como, come, comemos, comem. -ir: abro, abre, abrimos, abrem. Você dan a gente memakai bentuk ele (você fala, a gente fala). Tu hanya di sebagian daerah.
+rule|es|-ar: falo, fala, falamos, falam. -er: como, come, comemos, comem. -ir: abro, abre, abrimos, abrem. Você y a gente usan la forma de ele (você fala, a gente fala). Tu es regional.
+rule|fr|-ar : falo, fala, falamos, falam. -er : como, come, comemos, comem. -ir : abro, abre, abrimos, abrem. Você et a gente prennent la forme de ele (você fala, a gente fala). Tu est régional.
+rule|de|-ar: falo, fala, falamos, falam. -er: como, come, comemos, comem. -ir: abro, abre, abrimos, abrem. Você und a gente nehmen die ele-Form (você fala, a gente fala). Tu ist regional.
+rule|pt|-ar: falo, fala, falamos, falam. -er: como, come, comemos, comem. -ir: abro, abre, abrimos, abrem. Você e a gente usam a forma de ele (você fala, a gente fala). Tu é regional.
 ex|fill|Nós [moramos] em Salvador.|morar
 ex|fill|Você [bebe] café?|beber
 ex|fill|Eles [partem] amanhã.|partir
@@ -54,9 +78,17 @@ ex|listen|Você [mora] aqui?
 @ pt-tem
 name|en|Tem: there is, to have
 name|id|Tem: ada, punya
+name|es|Tem: hay, tener
+name|fr|Tem : il y a, avoir
+name|de|Tem: es gibt, haben
+name|pt|Tem: existir e possuir
 story|Na feira [tem] peixe, fruta e farinha. [Tem] um velho que canta. Mas hoje [não tem] pão. Eu [tenho] uma moeda e meu filho [tem] fome.
 rule|en|Ter means to have: tenho, tem, temos, têm. In Brazil tem also means there is or there are: tem um problema, tem muitas pessoas. Haver (há) does the same in writing. Negative: não tem.
 rule|id|Ter berarti punya: tenho, tem, temos, têm. Di Brasil tem juga berarti ada: tem um problema, tem muitas pessoas. Haver (há) sama maksudnya dalam tulisan. Ingkar: não tem.
+rule|es|Ter significa tener: tenho, tem, temos, têm. En Brasil tem también significa hay: tem um problema, tem muitas pessoas. Haver (há) hace lo mismo por escrito. Negación: não tem.
+rule|fr|Ter veut dire avoir : tenho, tem, temos, têm. Au Brésil, tem veut aussi dire il y a : tem um problema, tem muitas pessoas. Haver (há) fait pareil à l’écrit. Négation : não tem.
+rule|de|Ter heißt haben: tenho, tem, temos, têm. In Brasilien heißt tem auch es gibt: tem um problema, tem muitas pessoas. Haver (há) tut dasselbe in der Schrift. Verneinung: não tem.
+rule|pt|Ter é possuir: tenho, tem, temos, têm. No Brasil tem também quer dizer que algo existe: tem um problema, tem muitas pessoas. Haver (há) faz o mesmo na escrita. Negação: não tem.
 ex|fill|Eu [tenho] dois filhos.|ter
 ex|fill|Aqui [tem] um banco?|ter
 ex|choose|Eles [têm] uma casa na praia.|tem,temos
@@ -71,9 +103,17 @@ ex|listen|Você [tem] irmãos?
 @ pt-possessivos
 name|en|Possessives: meu, seu, nosso
 name|id|Kata milik: meu, seu, nosso
+name|es|Posesivos: meu, seu, nosso
+name|fr|Les possessifs : meu, seu, nosso
+name|de|Possessiva: meu, seu, nosso
+name|pt|Possessivos: meu, seu, nosso
 story|[Meu] barco é azul. [Minha] rede é velha. [Nossa] vila é pequena, e o barco [dele] é o maior do porto.
 rule|en|Meu/minha, seu/sua, nosso/nossa agree with the thing owned: meu livro, minha casa, meus livros. In Brazil seu usually means your (você); for his/her/their use dele, dela, deles after the noun: o carro dela.
 rule|id|Meu/minha, seu/sua, nosso/nossa menyesuaikan benda yang dimiliki: meu livro, minha casa, meus livros. Di Brasil seu biasanya berarti milikmu (você); untuk miliknya/milik mereka pakai dele, dela, deles setelah kata benda: o carro dela.
+rule|es|Meu/minha, seu/sua, nosso/nossa concuerdan con lo poseído: meu livro, minha casa, meus livros. En Brasil seu suele ser tu (você); para de él/ella/ellos se usa dele, dela, deles tras el sustantivo: o carro dela.
+rule|fr|Meu/minha, seu/sua, nosso/nossa s’accordent avec la chose possédée : meu livro, minha casa, meus livros. Au Brésil, seu veut souvent dire ton (você) ; pour son/leur : dele, dela, deles après le nom (o carro dela).
+rule|de|Meu/minha, seu/sua, nosso/nossa richten sich nach dem Besessenen: meu livro, minha casa, meus livros. In Brasilien heißt seu meist dein (você); für sein/ihr: dele, dela, deles nach dem Nomen (o carro dela).
+rule|pt|Meu/minha, seu/sua, nosso/nossa concordam com a coisa possuída: meu livro, minha casa, meus livros. No Brasil seu costuma ser de você; para dele/dela use dele, dela, deles depois do substantivo: o carro dela.
 ex|fill|[Minha] mãe é de Belém.|meu
 ex|fill|[Nossos] amigos chegam hoje.|nosso
 ex|choose|Ana, este é o [seu] livro?|sua,dele
@@ -88,9 +128,17 @@ ex|listen|[Meus] pais moram longe.
 @ pt-negacao-perguntas
 name|en|No and questions
 name|id|Ingkar dan pertanyaan
+name|es|Negación y preguntas
+name|fr|Négation et questions
+name|de|Verneinung und Fragen
+name|pt|Negação e perguntas
 story|— Você [não] vem? — [Não], hoje [não]. — [Onde] você vai? — Ao mercado. — [Quando] volta? — Não sei. — [Por que] não sabe?
 rule|en|Não goes before the verb: não falo. Spoken Brazil often doubles it: não sei não. Questions keep the order and raise the voice: Você vem? Question words go first: onde, quando, quem, como, quanto, por que (why); porque answers.
 rule|id|Não sebelum kata kerja: não falo. Lisan Brasil sering menggandakan: não sei não. Pertanyaan tetap urutannya dengan nada naik: Você vem? Kata tanya di depan: onde, quando, quem, como, quanto, por que (mengapa); porque menjawab.
+rule|es|Não va antes del verbo: não falo. En Brasil se oye doble: não sei não. Las preguntas mantienen el orden y suben la voz: Você vem? Las palabras interrogativas van primero: onde, quando, quem, como, quanto, por que; porque responde.
+rule|fr|Não avant le verbe : não falo, à l’oral souvent doublé (não sei não). La question garde l’ordre, voix montante : Você vem? En tête : onde, quando, quem, como, quanto, por que ; porque répond.
+rule|de|Não steht vor dem Verb: não falo. Mündlich in Brasilien oft doppelt: não sei não. Fragen behalten die Wortstellung, die Stimme steigt: Você vem? Fragewörter vorn: onde, quando, quem, como, quanto, por que; porque antwortet.
+rule|pt|Não vem antes do verbo: não falo. Na fala brasileira, muitas vezes dobrado: não sei não. Perguntas mantêm a ordem e sobem a voz: Você vem? Palavras interrogativas vêm primeiro: onde, quando, quem, como, quanto, por que; porque responde.
 ex|fill|Eu [não] gosto de chuva.|não/nem
 ex|fill|[Onde] fica o hotel?|onde/quem
 ex|choose|[Quanto] custa isso?|Quando,Como
@@ -105,9 +153,17 @@ ex|listen|[Quem] é você?
 @ pt-adjetivos
 name|en|Adjectives agree
 name|id|Kata sifat menyesuaikan
+name|es|Los adjetivos concuerdan
+name|fr|L’accord des adjectifs
+name|de|Adjektive passen sich an
+name|pt|Os adjetivos concordam
 story|O mar está [calmo] e a água está [fria]. Os barcos são [velhos], mas as velas são [novas] e [brancas].
 rule|en|Adjectives follow the noun and agree: -o → -a for feminine (bonito, bonita), + -s for plural. Endings in -e or a consonant keep one form for both genders: grande, feliz, azul. Plurals: azul → azuis, feliz → felizes.
 rule|id|Kata sifat di belakang kata benda dan menyesuaikan: -o → -a untuk feminin (bonito, bonita), + -s untuk jamak. Berakhiran -e atau konsonan satu bentuk untuk kedua gender: grande, feliz, azul. Jamak: azul → azuis, feliz → felizes.
+rule|es|Los adjetivos van detrás y concuerdan: -o → -a en femenino (bonito, bonita), + -s en plural. Los acabados en -e o consonante tienen una forma para ambos géneros: grande, feliz, azul. Plurales: azul → azuis, feliz → felizes.
+rule|fr|Les adjectifs suivent le nom et s’accordent : -o → -a au féminin (bonito, bonita), + -s au pluriel. En -e ou consonne : une forme (grande, feliz, azul). Pluriels : azul → azuis, feliz → felizes.
+rule|de|Adjektive stehen hinter dem Nomen und passen sich an: -o → -a weiblich (bonito, bonita), + -s im Plural. Auf -e oder Konsonant: eine Form für beide Genera (grande, feliz, azul). Plural: azul → azuis, feliz → felizes.
+rule|pt|Os adjetivos vêm depois e concordam: -o → -a no feminino (bonito, bonita), + -s no plural. Terminados em -e ou consoante têm uma forma para os dois gêneros: grande, feliz, azul. Plurais: azul → azuis, feliz → felizes.
 ex|fill|A casa é [bonita].|bonito
 ex|fill|Os meninos estão [felizes].|feliz
 ex|choose|Tenho duas camisas [azuis].|azul,azules

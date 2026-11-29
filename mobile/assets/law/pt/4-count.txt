@@ -3,9 +3,17 @@
 @ pt-subjuntivo-imperfeito
 name|en|Past subjunctive: se eu tivesse
 name|id|Subjuntivo lampau: se eu tivesse
+name|es|Imperfecto de subjuntivo: se eu tivesse
+name|fr|Le subjonctif imparfait : se eu tivesse
+name|de|Konjunktiv Imperfekt: se eu tivesse
+name|pt|Imperfeito do subjuntivo: se eu tivesse
 story|Se o conde [tivesse] um navio, [navegaria] até as ilhas. Ele queria que a filha [aprendesse] latim e pediu que o mestre [viesse] toda manhã.
 rule|en|Take the eles perfeito, drop -ram, add -sse, -sse, -ssemos, -ssem (tiveram → tivesse, falaram → falasse). Use it after a past main verb (queria que viesse) and in unreal conditions: se tivesse, faria.
 rule|id|Ambil perfeito eles, buang -ram, tambah -sse, -sse, -ssemos, -ssem (tiveram → tivesse, falaram → falasse). Dipakai setelah kata kerja utama lampau (queria que viesse) dan kondisi tak nyata: se tivesse, faria.
+rule|es|Toma el perfeito de eles, quita -ram y añade -sse, -sse, -ssemos, -ssem (tiveram → tivesse, falaram → falasse). Va tras un verbo principal en pasado (queria que viesse) y en condiciones irreales: se tivesse, faria.
+rule|fr|Prends le perfeito de eles, ôte -ram, ajoute -sse, -sse, -ssemos, -ssem (tiveram → tivesse, falaram → falasse). Après un verbe principal au passé (queria que viesse) et dans l’irréel : se tivesse, faria.
+rule|de|Perfeito von eles, -ram weg, -sse, -sse, -ssemos, -ssem dazu (tiveram → tivesse, falaram → falasse). Nach einem Hauptverb in der Vergangenheit (queria que viesse) und in irrealen Bedingungen: se tivesse, faria.
+rule|pt|Pegue o perfeito de eles, tire -ram e acrescente -sse, -sse, -ssemos, -ssem (tiveram → tivesse, falaram → falasse). Vem depois de verbo principal no passado (queria que viesse) e em condições irreais: se tivesse, faria.
 ex|fill|Se eu [tivesse] dinheiro, compraria uma casa.|ter
 ex|fill|Meu pai queria que eu [fosse] advogado.|ser
 ex|fill|Ela pediu que nós [trouxéssemos] vinho.|trazer
@@ -21,9 +29,17 @@ ex|listen|Quem me [dera] ter mais tempo!
 @ pt-futuro-subjuntivo
 name|en|Future subjunctive: quando você chegar
 name|id|Subjuntivo masa depan: quando você chegar
+name|es|Futuro de subjuntivo: quando você chegar
+name|fr|Le subjonctif futur : quando você chegar
+name|de|Konjunktiv Futur: quando você chegar
+name|pt|Futuro do subjuntivo: quando você chegar
 story|[Quando] o inverno [chegar], o conde fechará as portas. [Se] os caçadores [voltarem] cedo, haverá festa. [Assim que] você [puder], venha.
 rule|en|For future events after quando, se, assim que, enquanto, quem, o que, Portuguese uses a future subjunctive: quando você chegar, me liga. Form: eles perfeito minus -am (fizeram → fizer, tiveram → tiver). Regular verbs look like the infinitive: chegar.
 rule|id|Untuk peristiwa akan datang setelah quando, se, assim que, enquanto, quem, o que, dipakai subjuntivo masa depan: quando você chegar, me liga. Bentuk: perfeito eles tanpa -am (fizeram → fizer, tiveram → tiver). Kata kerja beraturan mirip infinitif: chegar.
+rule|es|Para hechos futuros tras quando, se, assim que, enquanto, quem, o que, el portugués usa un futuro de subjuntivo: quando você chegar, me liga. Forma: perfeito de eles sin -am (fizeram → fizer, tiveram → tiver). Regulares: como el infinitivo.
+rule|fr|Pour un fait à venir après quando, se, assim que, enquanto, quem, o que, le portugais a un subjonctif futur : quando você chegar, me liga. Forme : perfeito de eles sans -am (fizeram → fizer). Réguliers : comme l’infinitif.
+rule|de|Für Künftiges nach quando, se, assim que, enquanto, quem, o que hat Portugiesisch einen Konjunktiv Futur: quando você chegar, me liga. Bildung: perfeito von eles ohne -am (fizeram → fizer, tiveram → tiver). Regelmäßige gleichen dem Infinitiv.
+rule|pt|Para fatos futuros depois de quando, se, assim que, enquanto, quem, o que, usa-se o futuro do subjuntivo: quando você chegar, me liga. Forma: perfeito de eles sem -am (fizeram → fizer, tiveram → tiver). Regulares parecem o infinitivo.
 ex|fill|Quando você [chegar], me avise.|chegar
 ex|fill|Se [fizer] sol amanhã, vamos à praia.|fazer
 ex|fill|Assim que eu [souber], te conto.|saber
@@ -39,9 +55,17 @@ ex|listen|Se você [quiser], eu vou junto.
 @ pt-infinitivo-pessoal
 name|en|The personal infinitive: para eles saberem
 name|id|Infinitif pribadi: para eles saberem
+name|es|El infinitivo personal: para eles saberem
+name|fr|L’infinitif personnel : para eles saberem
+name|de|Der persönliche Infinitiv: para eles saberem
+name|pt|O infinitivo pessoal: para eles saberem
 story|O conde abriu as portas [para] os camponeses [entrarem]. É importante [sermos] justos, disse ele, e [antes de] vocês [partirem], todos comerão.
 rule|en|Portuguese can give the infinitive its own person: -es, -mos, -em (falarmos, falarem). Use it when the infinitive has a different subject or to make the subject clear: Trouxe o livro para vocês lerem. É melhor sairmos agora.
 rule|id|Bahasa Portugis bisa memberi infinitif personanya sendiri: -es, -mos, -em (falarmos, falarem). Dipakai bila infinitif punya subjek lain atau untuk memperjelas subjek: Trouxe o livro para vocês lerem. É melhor sairmos agora.
+rule|es|El portugués puede dar persona al infinitivo: -es, -mos, -em (falarmos, falarem). Se usa cuando el infinitivo tiene otro sujeto o para aclararlo: Trouxe o livro para vocês lerem. É melhor sairmos agora.
+rule|fr|Le portugais peut conjuguer l’infinitif : -es, -mos, -em (falarmos, falarem). On l’emploie quand l’infinitif a un autre sujet ou pour le préciser : Trouxe o livro para vocês lerem. É melhor sairmos agora.
+rule|de|Portugiesisch kann den Infinitiv beugen: -es, -mos, -em (falarmos, falarem). Man nutzt ihn bei anderem Subjekt oder um es klarzumachen: Trouxe o livro para vocês lerem. É melhor sairmos agora.
+rule|pt|O português pode dar pessoa ao infinitivo: -es, -mos, -em (falarmos, falarem). Use quando o infinitivo tem outro sujeito ou para deixar o sujeito claro: Trouxe o livro para vocês lerem. É melhor sairmos agora.
 ex|fill|Trouxe o mapa para vocês não se [perderem].|perder
 ex|fill|É melhor nós [sairmos] cedo.|sair
 ex|choose|Depois de [terminarmos], vamos jantar.|terminar nós,terminamos
@@ -57,9 +81,17 @@ ex|listen|Ao [chegarem], eles ligaram.
 @ pt-discurso-indireto
 name|en|Reported speech
 name|id|Kalimat tak langsung
+name|es|Estilo indirecto
+name|fr|Le discours rapporté
+name|de|Indirekte Rede
+name|pt|Discurso indireto
 story|O mensageiro disse: “O rei [chega] amanhã.” Depois, todos contavam que o rei [chegaria] no dia seguinte e que [tinha vencido] a batalha.
 rule|en|After a past verb (disse que), tenses move back: presente → imperfeito, perfeito → mais-que-perfeito (tinha feito), futuro → futuro do pretérito, imperativo → imperfeito do subjuntivo. Time words change: amanhã → no dia seguinte, aqui → lá.
 rule|id|Setelah kata kerja lampau (disse que), kala mundur: presente → imperfeito, perfeito → mais-que-perfeito (tinha feito), futuro → futuro do pretérito, perintah → imperfeito do subjuntivo. Kata waktu berubah: amanhã → no dia seguinte, aqui → lá.
+rule|es|Tras un verbo en pasado (disse que), los tiempos retroceden: presente → imperfeito, perfeito → mais-que-perfeito (tinha feito), futuro → futuro do pretérito, imperativo → imperfeito do subjuntivo. Amanhã → no dia seguinte, aqui → lá.
+rule|fr|Après un verbe au passé (disse que), les temps reculent : présent → imperfeito, perfeito → mais-que-perfeito (tinha feito), futur → futuro do pretérito, impératif → imperfeito do subjuntivo. Amanhã → no dia seguinte.
+rule|de|Nach einem Verb in der Vergangenheit (disse que) rücken die Zeiten zurück: Präsens → imperfeito, perfeito → mais-que-perfeito (tinha feito), Futur → futuro do pretérito, Imperativ → imperfeito do subjuntivo. Amanhã → no dia seguinte.
+rule|pt|Depois de verbo no passado (disse que), os tempos recuam: presente → imperfeito, perfeito → mais-que-perfeito (tinha feito), futuro → futuro do pretérito, imperativo → imperfeito do subjuntivo. Amanhã → no dia seguinte, aqui → lá.
 ex|fill|Ana disse que [estava] cansada.|estar
 ex|fill|Ele me contou que [tinha perdido] o ônibus.|perder
 ex|choose|Ela disse que [viria] no dia seguinte.|virá,vem
@@ -75,9 +107,17 @@ ex|listen|Ele perguntou se eu [queria] café.
 @ pt-concessivas
 name|en|Embora, para que, mesmo que
 name|id|Embora, para que, mesmo que
+name|es|Embora, para que, mesmo que
+name|fr|Embora, para que, mesmo que
+name|de|Embora, para que, mesmo que
+name|pt|Embora, para que, mesmo que
 story|[Embora] [chova], o conde sai para caçar. Leva um manto [para que] a filha não se [preocupe], e diz que irá amanhã [mesmo que] o rio [suba].
 rule|en|Some linking words always take the subjunctive: embora, mesmo que (although, even if), para que (so that), caso (in case), sem que, a não ser que. Apesar de takes an infinitive or noun; mas and porém the indicative.
 rule|id|Sebagian kata penghubung selalu subjuntivo: embora, ainda que, mesmo que (walaupun, sekalipun), para que, a fim de que (supaya), caso (seandainya), sem que, a não ser que. Apesar de memakai infinitif atau kata benda; mas dan porém memakai indikatif.
+rule|es|Algunos nexos llevan siempre subjuntivo: embora, mesmo que (aunque, aun si), para que, caso (en caso de que), sem que, a não ser que. Apesar de lleva infinitivo o sustantivo; mas y porém, indicativo.
+rule|fr|Certaines conjonctions veulent toujours le subjonctif : embora, mesmo que (bien que, même si), para que (pour que), caso (au cas où), sem que, a não ser que. Apesar de + infinitif ou nom ; mas et porém : indicatif.
+rule|de|Manche Bindewörter verlangen immer den Konjunktiv: embora, mesmo que (obwohl, selbst wenn), para que (damit), caso (falls), sem que, a não ser que. Apesar de + Infinitiv oder Nomen; mas und porém: Indikativ.
+rule|pt|Algumas conjunções pedem sempre subjuntivo: embora, mesmo que, para que, caso, sem que, a não ser que. Apesar de vem com infinitivo ou substantivo; mas e porém pedem indicativo.
 ex|fill|Embora [esteja] cansado, ele continua.|estar
 ex|fill|Explico de novo para que você [entenda].|entender
 ex|choose|Caso [chova], ficamos em casa.|chove,choverá
@@ -92,9 +132,17 @@ ex|listen|Saí sem que ninguém [visse].
 @ pt-mais-que-perfeito
 name|en|Past perfect: tinha feito
 name|id|Lampau sempurna: tinha feito
+name|es|Pluscuamperfecto: tinha feito
+name|fr|Le plus-que-parfait : tinha feito
+name|de|Plusquamperfekt: tinha feito
+name|pt|Mais-que-perfeito: tinha feito
 story|Quando o conde chegou ao castelo, os ladrões já [tinham fugido]. Ninguém [tinha visto] nada, mas alguém [tinha deixado] a porta aberta.
 rule|en|Ter (or haver in writing) in the imperfeito + participle: tinha falado, tinham saído. An action finished before another past action. Literature also has a one-word form: falara, fizera. Irregular participles: feito, visto, dito, escrito, posto, aberto.
 rule|id|Ter (atau haver dalam tulisan) dalam imperfeito + participle: tinha falado, tinham saído. Tindakan selesai sebelum tindakan lampau lain. Sastra juga punya bentuk satu kata: falara, fizera. Participle tak beraturan: feito, visto, dito, escrito, posto, aberto.
+rule|es|Ter (o haver por escrito) en imperfeito + participio: tinha falado, tinham saído. Una acción terminada antes de otra pasada. La literatura tiene también una forma simple: falara, fizera. Participios irregulares: feito, visto, dito, escrito, posto, aberto.
+rule|fr|Ter (ou haver à l’écrit) à l’imperfeito + participe : tinha falado, tinham saído. Action finie avant une autre action passée. La littérature a aussi une forme simple : falara, fizera. Participes irréguliers : feito, visto, dito.
+rule|de|Ter (schriftlich auch haver) im imperfeito + Partizip: tinha falado, tinham saído. Eine Handlung vor einer anderen vergangenen. Literatur kennt auch eine einfache Form: falara, fizera. Unregelmäßige Partizipien: feito, visto, dito, escrito, posto, aberto.
+rule|pt|Ter (ou haver na escrita) no imperfeito + particípio: tinha falado, tinham saído. Ação terminada antes de outra passada. A literatura tem também a forma simples: falara, fizera. Particípios irregulares: feito, visto, dito, escrito, posto, aberto.
 ex|fill|Quando chegamos, o filme já [tinha começado].|começar
 ex|fill|Eu nunca [tinha visto] o mar antes.|ver
 ex|choose|Ela disse que [tinha perdido] as chaves.|tem perdido,perdia

@@ -135,6 +135,17 @@ void main() {
     }
   });
 
+  test('every Decree is named and explained in all six languages', () {
+    for (final k in ['en', 'de', 'es', 'fr', 'pt']) {
+      for (final d in bookOf(k).decrees) {
+        for (final l in ['id', 'en', 'es', 'fr', 'de', 'pt']) {
+          expect(d.names[l], isNotNull, reason: '$k ${d.id} name $l');
+          expect(d.rules[l], isNotNull, reason: '$k ${d.id} rule $l');
+        }
+      }
+    }
+  });
+
   test('a form is found as whole words, accents included', () {
     expect(hasForm('Ojalá llegue pronto.', 'ojalá'), isTrue);
     expect(hasForm('Amanhã vou à casa da avó.', 'à'), isTrue);
