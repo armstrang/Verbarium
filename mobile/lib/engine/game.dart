@@ -148,7 +148,10 @@ class Reward {
   final int xp, combo;
   final bool crit, levelUp;
   final List<String> news;
-  const Reward(this.xp, this.combo, this.crit, this.levelUp, this.news);
+
+  /// this answer made the word solid for the first time: the harvest of the days in between
+  final bool harvest;
+  const Reward(this.xp, this.combo, this.crit, this.levelUp, this.news, {this.harvest = false});
 }
 
 class Game {
@@ -425,7 +428,15 @@ class Game {
   final Engine e;
   int combo = 0;
 
-  Game(this.store, this.e);
+  Game(this.store, this.e) {
+    // the harvest starts now: words already solid when it began count as harvested, so an update pours out no XP
+    // for old work
+    if (_g['hv'] == null)
+      _g['hv'] = [
+        for (final w in e.deck.words)
+          if (e.solid(w)) w.id,
+      ];
+  }
 
   Map<String, dynamic> get _g => store.map('game');
   int _int(String k) => (_g[k] as num?)?.toInt() ?? 0;
@@ -540,6 +551,27 @@ class Game {
       // the same word again on the same day is practice: the memory has already counted it, so half the experience
       if (repeat) gain = max(1, gain ~/ 2);
     }
+    // the harvest: a word solid for the first time (only time can do that, so cramming never gets here)
+    var harvest = false;
+    if (right && counted && e.solid(w) && !harvested.contains(w.id)) {
+      harvest = true;
+      ((_g['hv'] as List?) ?? (_g['hv'] = <dynamic>[])).add(w.id);
+      final day = Engine.dayKey(e.now());
+      final hd = (_g['hvd'] ??= <String, dynamic>{}) as Map;
+      hd[day] = ((hd[day] as num?) ?? 0) + 1;
+      gain += harvestXp;
+      final word = w.id;
+      news.add(
+        tr(
+          '“$word” kini kukuh. Panen +$harvestXp XP.',
+          '“$word” is solid now. Harvest +$harvestXp XP.',
+          '“$word” ya es firme. Cosecha +$harvestXp XP.',
+          '« $word » est désormais ancré. Récolte +$harvestXp XP.',
+          '„$word“ sitzt jetzt fest. Ernte +$harvestXp XP.',
+          '“$word” agora é firme. Colheita +$harvestXp XP.',
+        ),
+      );
+    }
 
     // the build: what kind of learner this answer shows. Each side is a running mean of how well, not how much
     // (see [side]); the counts below feed the hidden jobs only.
@@ -627,7 +659,39 @@ class Game {
     if (up) news.add(_levelNews);
     news.addAll(_checkFeats());
     store.touch();
-    return Reward(gain, combo, crit, up, news);
+    return Reward(gain, combo, crit, up, news, harvest: harvest);
+  }
+
+  /// experience for a word becoming solid for the first time
+  static const harvestXp = 15;
+
+  /// words that have become solid at least once
+  Set<String> get harvested => {...((_g['hv'] as List?) ?? const []).cast<String>()};
+
+  /// how many more words are held than at the start of this week (the first look of the week is the mark)
+  int vocabWeekGain(int size) {
+    final m = (_g['vw'] ??= <String, dynamic>{}) as Map;
+    final k = _weekKey;
+    if (m[k] == null) {
+      m
+        ..clear()
+        ..[k] = size;
+      store.touch();
+    }
+    return size - (m[k] as num).toInt();
+  }
+
+  /// harvests on a day (yyyymmdd)
+  int harvestOn(String day) => (((_g['hvd'] as Map?)?[day]) as num?)?.toInt() ?? 0;
+
+  /// harvests in the seven days up to and including today
+  int get harvestWeek {
+    var n = 0;
+    final d = DateTime.fromMillisecondsSinceEpoch(e.now());
+    for (var i = 0; i < 7; i++) {
+      n += harvestOn(Engine.dayKey(d.subtract(Duration(days: i)).millisecondsSinceEpoch));
+    }
+    return n;
   }
 
   // ---------------------------------------------------------------- the bounty board and rest

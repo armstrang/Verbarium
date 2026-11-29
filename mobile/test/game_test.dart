@@ -84,6 +84,26 @@ void main() {
     expect(run(false), lessThan(run(true)));
   });
 
+  test('the harvest: a word solid for the first time pays once, and old solid words are not paid again', () {
+    final w = d.words.firstWhere((x) => x.tier == 3);
+    e.answer(w, Grade.clean); // met
+    var harvests = 0, extra = 0;
+    for (var i = 0; i < 12 && harvests == 0; i++) {
+      e.answer(w, Grade.clean);
+      final r = g.onAnswer(w, Quiz.cloze, Grade.clean, 9000, counted: e.lastCounted, repeat: e.lastRepeat);
+      if (r.harvest) {
+        harvests++;
+        extra = r.news.where((n) => n.contains('Panen')).length;
+      }
+      now = e.mem(w)!.due + Engine.day;
+    }
+    expect(harvests, 1);
+    expect(extra, 1);
+    expect(g.harvested, contains(w.id));
+    e.answer(w, Grade.clean);
+    expect(g.onAnswer(w, Quiz.cloze, Grade.clean, 9000, counted: e.lastCounted).harvest, isFalse);
+  });
+
   test('how much of the meaning a gap shows: new words always, then less with each level', () {
     Word at(int tier) => d.words.firstWhere((x) => x.tier == tier);
     expect(Engine.hintLevel(at(4), true, false), 0, reason: 'a new word is introduced with its meaning');

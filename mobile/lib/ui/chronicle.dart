@@ -284,6 +284,7 @@ class VocabSize extends StatelessWidget {
     final pal = Look.of(context).pal;
     final e = App.I.engine;
     final n = e.vocabSize;
+    final week = App.I.game.vocabWeekGain(n);
     final past = [
       for (final ev in e.events.reversed)
         if (ev['k'] == 'crown' && ev['vs'] is num)
@@ -313,6 +314,21 @@ class VocabSize extends StatelessWidget {
               'Palavras que você domina, pela estimativa: $v',
             ),
           ),
+          if (week > 0)
+            Padding(
+              padding: const EdgeInsets.only(top: 2),
+              child: Text(
+                tr(
+                  '+$week minggu ini',
+                  '+$week this week',
+                  '+$week esta semana',
+                  '+$week cette semaine',
+                  '+$week diese Woche',
+                  '+$week esta semana',
+                ),
+                style: T.body(14.5, pal.good, w: FontWeight.w600),
+              ),
+            ),
           const SizedBox(height: 4),
           Text(
             tr(

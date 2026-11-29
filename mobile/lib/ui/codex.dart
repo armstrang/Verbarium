@@ -306,6 +306,7 @@ class _Words extends StatelessWidget {
   Widget build(BuildContext context) {
     final pal = Look.of(context).pal;
     final e = App.I.engine;
+    final harvested = App.I.game.harvested;
     final words = <Word>[
       for (final w in e.deck.words)
         if (e.seen(w) && e.rarity(w) == r) w,
@@ -327,13 +328,29 @@ class _Words extends StatelessWidget {
         children: [
           for (final w in words.take(200))
             Semantics(
-              label: '${w.answer(App.I.british)}, ${(e.recall(w) * 100).round()}%',
+              label:
+                  '${w.answer(App.I.british)}, ${(e.recall(w) * 100).round()}%${harvested.contains(w.id) ? ', ${tr('dipanen', 'harvested', 'cosechada', 'récoltée', 'geerntet', 'colhida')}' : ''}',
               child: ExcludeSemantics(
                 child: GestureDetector(
                   onTap: () => App.I.say(w.answer(App.I.british), force: true),
                   child: Opacity(
                     opacity: (0.35 + 0.65 * e.recall(w)).clamp(0.35, 1.0),
-                    child: Text(w.answer(App.I.british), style: T.body(15.5, pal.ink)),
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Text(w.answer(App.I.british), style: T.body(15.5, pal.ink)),
+                        // a harvested word carries a small gold seal: it has been solid at least once
+                        if (harvested.contains(w.id))
+                          Padding(
+                            padding: const EdgeInsets.only(left: 4),
+                            child: Container(
+                              width: 7,
+                              height: 7,
+                              decoration: BoxDecoration(color: pal.gold, shape: BoxShape.circle),
+                            ),
+                          ),
+                      ],
+                    ),
                   ),
                 ),
               ),

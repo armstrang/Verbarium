@@ -165,7 +165,6 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
   bool _honest = false;
   bool _finished = false;
   bool _passed = false;
-  int _solidBefore = 0;
   Timer? _pause;
   Timer? _blowT;
   Reward? _reward;
@@ -203,6 +202,9 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
   String _crossed = '';
   int _crossN = 0, _crossAt = -1;
 
+  /// words harvested in this sitting (solid for the first time)
+  int _harvestN = 0;
+
   Engine get _e => App.I.engine;
   Game get _g => App.I.game;
   RunKind get _kind => widget.s.kind;
@@ -222,7 +224,6 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
   @override
   void initState() {
     super.initState();
-    _solidBefore = _e.solidTotal;
     _rankBefore = _e.rank;
     _stageBefore = _e.stage;
     _g.combo = 0;
@@ -515,6 +516,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
       );
     }
     _xp += _reward!.xp;
+    if (_reward!.harvest) _harvestN++;
     if (_reward!.news.isNotEmpty) {
       _news.addAll(_reward!.news);
       if (_reward!.levelUp) App.I.sfx('levelup');
@@ -1433,6 +1435,15 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                 'Verzeichnet. Ein neues Wort kommt in deine Chronik.',
                 'Registrado. Uma palavra nova entra na sua crônica.',
               )
+            : _reward?.harvest ?? false
+            ? tr(
+                'Benar. Kata ini kini kukuh: panen.',
+                'Right. This word is solid now: a harvest.',
+                'Correcto. Esta palabra ya es firme: cosecha.',
+                'Juste. Ce mot est désormais ancré : une récolte.',
+                'Richtig. Dieses Wort sitzt jetzt fest: eine Ernte.',
+                'Certo. Esta palavra agora é firme: colheita.',
+              )
             : (_reward?.crit ?? false
                   ? tr(
                       'Benar, dan cepat.',
@@ -1839,7 +1850,6 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     late final String label, title, text;
     switch (_kind) {
       case RunKind.learn:
-        final gained = max(0, e.solidTotal - _solidBefore);
         mark = const Seal(size: 76);
         label = tr(
           'Tercatat hari ini',
@@ -1876,7 +1886,6 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                 'Nenhuma palavra esperando. Volte amanhã.',
               )
             : [
-                '+$_xp XP',
                 if (_freshSeen > 0)
                   tr(
                     '$_freshSeen kata baru',
@@ -1886,23 +1895,17 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                     '$_freshSeen neue Wörter',
                     '$_freshSeen palavras novas',
                   ),
-                if (gained > 0)
+                // the harvest: words that became solid for the first time in this sitting
+                if (_harvestN > 0)
                   tr(
-                    '$gained kata kini kukuh',
-                    '$gained words now solid',
-                    '$gained palabras ya firmes',
-                    '$gained mots désormais ancrés',
-                    '$gained Wörter jetzt gefestigt',
-                    '$gained palavras agora firmes',
+                    'panen $_harvestN kata kukuh',
+                    'harvest: $_harvestN words solid',
+                    'cosecha: $_harvestN palabras firmes',
+                    'récolte : $_harvestN mots ancrés',
+                    'Ernte: $_harvestN Wörter gefestigt',
+                    'colheita: $_harvestN palavras firmes',
                   ),
-                tr(
-                  'combo terbaik ${_g.bestCombo}',
-                  'best combo ${_g.bestCombo}',
-                  'mejor combo ${_g.bestCombo}',
-                  'meilleur combo ${_g.bestCombo}',
-                  'beste Kombo ${_g.bestCombo}',
-                  'melhor combo ${_g.bestCombo}',
-                ),
+                '+$_xp XP',
               ].join(' · ');
       case RunKind.placement:
         mark = Shield(rank, width: 96);
