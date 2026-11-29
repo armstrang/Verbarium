@@ -51,10 +51,10 @@ class _Crowning extends StatefulWidget {
 }
 
 class _CoronationState extends State<_Crowning> with TickerProviderStateMixin {
-  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 5600));
+  late final AnimationController _c = AnimationController(vsync: this, duration: Dur.ceremony);
 
   /// the candle breathing and the rays turning, for as long as the page is open
-  late final AnimationController _air = AnimationController(vsync: this, duration: const Duration(seconds: 12));
+  late final AnimationController _air = AnimationController(vsync: this, duration: Dur.sky);
   bool _horn = false, _crowned = false, _sealed = false, _started = false;
 
   @override

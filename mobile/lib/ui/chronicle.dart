@@ -185,7 +185,7 @@ class ChronicleTab extends StatelessWidget {
         else
           for (final (i, ev) in events.take(40).indexed)
             Rise(
-              delay: Duration(milliseconds: min(i, 8) * 45),
+              delay: Dur.step * min(i, 8),
               child: _EventRow(ev, last: i == min(events.length, 40) - 1),
             ),
       ],
@@ -218,7 +218,7 @@ class _Figure extends StatelessWidget {
               children: [
                 TweenAnimationBuilder<double>(
                   tween: Tween(begin: 0, end: n.toDouble()),
-                  duration: look.calm ? Duration.zero : const Duration(milliseconds: 900),
+                  duration: Dur.of(Dur.settle, look.calm),
                   curve: Curves.easeOutCubic,
                   builder: (context, v, _) => FittedBox(
                     fit: BoxFit.scaleDown,
@@ -506,7 +506,7 @@ class _Calendar extends StatelessWidget {
         for (var i = 0; i < counts.length; i++)
           TweenAnimationBuilder<double>(
             tween: Tween(begin: 0, end: 1),
-            duration: look.calm ? Duration.zero : Duration(milliseconds: 260 + i * 22),
+            duration: Dur.of(Dur.enter + Dur.stepShort * i, look.calm),
             curve: Curves.easeOutBack,
             builder: (context, t, child) => Transform.scale(scale: t.clamp(0.0, 1.2), child: child),
             child: Container(

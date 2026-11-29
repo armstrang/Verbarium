@@ -1191,7 +1191,7 @@ class HeroSprite extends StatefulWidget {
 }
 
 class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateMixin {
-  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(seconds: 1));
+  late final AnimationController _c = AnimationController(vsync: this, duration: Dur.idle);
   bool _calm = false;
 
   @override
@@ -1273,7 +1273,7 @@ class EnemySprite extends StatefulWidget {
 }
 
 class _EnemySpriteState extends State<EnemySprite> with SingleTickerProviderStateMixin {
-  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 1600));
+  late final AnimationController _c = AnimationController(vsync: this, duration: Dur.bob);
   bool _calm = false;
 
   @override
@@ -1302,7 +1302,7 @@ class _EnemySpriteState extends State<EnemySprite> with SingleTickerProviderStat
       child: RepaintBoundary(
         child: AnimatedOpacity(
           opacity: widget.beaten ? 0 : 1,
-          duration: const Duration(milliseconds: 700),
+          duration: Dur.of(Dur.fade, _calm),
           child: AnimatedBuilder(
             animation: _c,
             builder: (context, _) {

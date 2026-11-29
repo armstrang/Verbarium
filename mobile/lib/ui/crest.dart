@@ -21,8 +21,8 @@ Future<void> showCrest(BuildContext context, String code) {
   return Navigator.of(context).push(
     PageRouteBuilder<void>(
       opaque: true,
-      transitionDuration: look.calm ? Duration.zero : const Duration(milliseconds: 220),
-      reverseTransitionDuration: look.calm ? Duration.zero : const Duration(milliseconds: 180),
+      transitionDuration: Dur.of(Dur.pop, look.calm),
+      reverseTransitionDuration: Dur.of(Dur.out, look.calm),
       pageBuilder: (_, _, _) => Look(pal: Pal.night, rank: look.rank, calm: look.calm, child: CrestSplash(code)),
       transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: child),
     ),
@@ -99,7 +99,7 @@ class CrestSplash extends StatefulWidget {
   const CrestSplash(this.code, {super.key});
 
   /// how long the arms play
-  static const length = Duration(milliseconds: 2500);
+  static const length = Dur.crest;
 
   @override
   State<CrestSplash> createState() => _CrestSplashState();
@@ -129,10 +129,10 @@ class _CrestSplashState extends State<CrestSplash> with SingleTickerProviderStat
     App.I.sfx('crest_${widget.code}');
     if (Look.of(context).calm) {
       _c.value = 1;
-      await Future<void>.delayed(const Duration(milliseconds: 1400));
+      await Future<void>.delayed(Dur.crestCalm);
     } else {
       await _c.forward();
-      await Future<void>.delayed(const Duration(milliseconds: 700));
+      await Future<void>.delayed(Dur.crestHold);
     }
     _close();
   }

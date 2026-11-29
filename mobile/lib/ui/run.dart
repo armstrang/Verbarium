@@ -122,16 +122,16 @@ enum _Phase { ask, near, shown, right, miss }
 class _RunState extends State<_Run> with TickerProviderStateMixin {
   final _input = TextEditingController();
   final _focus = FocusNode();
-  late final AnimationController _shake = AnimationController(vsync: this, duration: const Duration(milliseconds: 320));
+  late final AnimationController _shake = AnimationController(vsync: this, duration: Dur.shake);
   late final AnimationController _write = AnimationController(vsync: this, duration: Dur.write);
   late final AnimationController _clock = AnimationController(
     vsync: this,
-    duration: const Duration(seconds: Engine.trialSeconds),
+    duration: const Duration(seconds: Engine.trialSeconds), // a clock, not motion
   );
 
   /// the air of the arena (embers, the boss's fire) and the flash of a blow
-  late final AnimationController _air = AnimationController(vsync: this, duration: const Duration(milliseconds: 3200));
-  late final AnimationController _flash = AnimationController(vsync: this, duration: const Duration(milliseconds: 360));
+  late final AnimationController _air = AnimationController(vsync: this, duration: Dur.air);
+  late final AnimationController _flash = AnimationController(vsync: this, duration: Dur.flash);
   bool _flashBad = false;
 
   /// one mark per word of a fight: true right, false missed
@@ -162,6 +162,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
   bool _passed = false;
   int _solidBefore = 0;
   Timer? _pause;
+  Timer? _blowT;
   Reward? _reward;
   Job? _newJob;
   final List<String> _news = [];
@@ -233,7 +234,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
       case RunKind.sub:
         _q.addAll([for (final w in _e.subWords()) _Item(w, Quiz.cloze, false)]);
         _startFight(Engine.subPass, Engine.subSize - Engine.subPass + 1 + _g.perk('subHp'));
-        _clock.duration = Duration(seconds: _seconds);
+        _clock.duration = Duration(seconds: _seconds); // a clock, not motion
       case RunKind.defence:
         _q.addAll([for (final w in _e.trialWords(widget.s.tier, Engine.defenceSize)) _Item(w, Quiz.cloze, false)]);
     }
@@ -292,6 +293,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
   @override
   void dispose() {
     _pause?.cancel();
+    _blowT?.cancel();
     if (_fight) App.I.setBattle(false);
     _input.dispose();
     _focus.dispose();
@@ -535,7 +537,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         true,
       );
       if (calmBefore && _rage) {
-        _clock.duration = Duration(seconds: _seconds);
+        _clock.duration = Duration(seconds: _seconds); // a clock, not motion
         App.I.sfx('crit');
       }
       App.I.sfx(crit ? 'crit' : 'hit');
@@ -547,7 +549,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     setState(() => _phase = _Phase.right);
     _write.forward(from: 0);
     final quick = _item.quiz == Quiz.choice;
-    _pause = Timer(Duration(milliseconds: quick ? 650 : (Look.of(context).calm ? 650 : 1000)), _advance);
+    _pause = Timer(quick || Look.of(context).calm ? Dur.readQuick : Dur.read, _advance);
   }
 
   void _wrong(String err) {
@@ -574,7 +576,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         _q.insert(min(_i + 4, _q.length), _Item(it.w, Quiz.cloze, false, it.tries + 1));
       }
       setState(() => _phase = _Phase.miss);
-      _pause = Timer(Duration(milliseconds: it.quiz == Quiz.build ? 2600 : 1500), _advance);
+      _pause = Timer(it.quiz == Quiz.build ? Dur.readBuild : Dur.readChoice, _advance);
     } else {
       if (it.tries < 2) _q.insert(min(_i + 4, _q.length), _Item(it.w, Quiz.cloze, false, it.tries + 1));
       _input.clear();
@@ -588,7 +590,9 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     _struck = onEnemy;
     _float = text;
     _floatN++;
-    Timer(const Duration(milliseconds: 520), () {
+    // one blow at a time: a second blow inside the first one's time starts the pose afresh (a stray timer would end it early)
+    _blowT?.cancel();
+    _blowT = Timer(Dur.slow, () {
       if (!mounted) return;
       setState(() {
         _pose = HeroPose.idle;
@@ -1009,7 +1013,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
           clipBehavior: Clip.none,
           children: [
             AnimatedPositioned(
-              duration: const Duration(milliseconds: 140),
+              duration: Dur.of(Dur.out, look.calm),
               curve: Curves.easeOut,
               left: _pose == HeroPose.attack ? 64 : (_pose == HeroPose.hurt ? 4 : 18),
               bottom: 6,
@@ -1025,7 +1029,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
               ),
             ),
             AnimatedPositioned(
-              duration: const Duration(milliseconds: 140),
+              duration: Dur.of(Dur.out, look.calm),
               right: _pose == HeroPose.hurt ? 40 : (big ? 0 : 14),
               bottom: 4,
               child: EnemySprite(sprite: en.sprite, tone: en.tone, size: foe, struck: _struck, beaten: _enemyHp <= 0),
@@ -1036,11 +1040,12 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                   child: TweenAnimationBuilder<double>(
                     key: ValueKey(_floatN),
                     tween: Tween(begin: 0, end: 1),
-                    duration: const Duration(milliseconds: 800),
+                    duration: Dur.float,
+                    // with calm motion the number stays where it appears and only fades
                     builder: (context, t, _) => Align(
                       alignment: Alignment(
                         _struck || _enemyHp <= 0 && _pose != HeroPose.hurt ? 0.5 : -0.6,
-                        0.1 - t * 0.9,
+                        look.calm ? -0.35 : 0.1 - t * 0.9,
                       ),
                       child: Opacity(
                         opacity: (1 - t * t).clamp(0.0, 1.0),
@@ -1399,11 +1404,11 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
           ),
         AnimatedScale(
           scale: _phase == _Phase.right ? 1 : 1.7,
-          duration: look.calm ? Duration.zero : const Duration(milliseconds: 220),
+          duration: Dur.of(Dur.pop, look.calm),
           curve: Curves.easeOutBack,
           child: AnimatedOpacity(
             opacity: _phase == _Phase.right ? 1 : 0,
-            duration: const Duration(milliseconds: 90),
+            duration: Dur.of(Dur.blink, look.calm),
             child: const Seal(size: 30),
           ),
         ),
@@ -1865,23 +1870,23 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
           Rise(child: Center(child: mark)),
           const SizedBox(height: 26),
           Rise(
-            delay: const Duration(milliseconds: 80),
+            delay: Dur.step * 2,
             child: Center(child: Label(label)),
           ),
           const SizedBox(height: 10),
           Rise(
-            delay: const Duration(milliseconds: 140),
+            delay: Dur.step * 3,
             child: Text(title, textAlign: TextAlign.center, style: T.display(36, pal.ink)),
           ),
           const SizedBox(height: 12),
           Rise(
-            delay: const Duration(milliseconds: 200),
+            delay: Dur.step * 4,
             child: Text(text, textAlign: TextAlign.center, style: T.body(17, pal.muted, height: 1.45)),
           ),
           if (_news.isNotEmpty) ...[
             const SizedBox(height: 16),
             Rise(
-              delay: const Duration(milliseconds: 280),
+              delay: Dur.step * 6,
               child: Container(
                 padding: const EdgeInsets.all(12),
                 decoration: BoxDecoration(
@@ -2324,7 +2329,7 @@ class _BossCard extends StatelessWidget {
     final pal = look.pal;
     return TweenAnimationBuilder<double>(
       tween: Tween(begin: look.calm ? 1 : 0, end: 1),
-      duration: const Duration(milliseconds: 900),
+      duration: Dur.of(Dur.settle, look.calm),
       curve: Curves.easeOutCubic,
       builder: (context, t, child) => Opacity(
         opacity: t.clamp(0.0, 1.0),

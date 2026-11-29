@@ -502,7 +502,7 @@ class Leaf extends StatelessWidget {
       child: Paper(
         // the keyboard pushes the page up instead of covering it
         child: AnimatedPadding(
-          duration: const Duration(milliseconds: 120),
+          duration: Dur.beat,
           padding: EdgeInsets.only(bottom: MediaQuery.viewInsetsOf(context).bottom),
           child: SafeArea(
             child: Center(

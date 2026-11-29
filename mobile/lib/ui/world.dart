@@ -80,7 +80,7 @@ class RealmWorld extends StatefulWidget {
 }
 
 class _RealmWorldState extends State<RealmWorld> with TickerProviderStateMixin {
-  late final AnimationController _zoom = AnimationController(vsync: this, duration: const Duration(milliseconds: 1000));
+  late final AnimationController _zoom = AnimationController(vsync: this, duration: Dur.zoom);
   String _target = 'en';
   bool _flying = false;
 
@@ -226,8 +226,8 @@ class _RealmWorldState extends State<RealmWorld> with TickerProviderStateMixin {
 
 /// a page that comes in through a wall of cloud
 Route<void> _cloudRoute(Widget page, bool calm) => PageRouteBuilder<void>(
-  transitionDuration: calm ? Dur.enter : const Duration(milliseconds: 950),
-  reverseTransitionDuration: calm ? Dur.out : const Duration(milliseconds: 520),
+  transitionDuration: calm ? Dur.enter : Dur.travelIn,
+  reverseTransitionDuration: calm ? Dur.out : Dur.slow,
   pageBuilder: (_, _, _) => page,
   transitionsBuilder: (context, a, _, child) {
     if (calm) return FadeTransition(opacity: a, child: child);
@@ -614,7 +614,7 @@ class WorldMap extends StatefulWidget {
 }
 
 class _WorldMapState extends State<WorldMap> with SingleTickerProviderStateMixin {
-  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(seconds: 40));
+  late final AnimationController _c = AnimationController(vsync: this, duration: Dur.clouds);
 
   @override
   void didChangeDependencies() {
@@ -1156,7 +1156,7 @@ class KingdomScreen extends StatelessWidget {
                 const SizedBox(height: 14),
                 for (var i = 0; i <= Engine.maxRank; i++)
                   Rise(
-                    delay: Duration(milliseconds: 40 * i),
+                    delay: Dur.step * i,
                     child: _PlaceRow(i, rank, places[i]),
                   ),
                 const SizedBox(height: 16),
@@ -1342,8 +1342,8 @@ class KingdomRoad extends StatefulWidget {
 }
 
 class _KingdomRoadState extends State<KingdomRoad> with TickerProviderStateMixin {
-  late final AnimationController _draw = AnimationController(vsync: this, duration: const Duration(milliseconds: 1600));
-  late final AnimationController _life = AnimationController(vsync: this, duration: const Duration(seconds: 30));
+  late final AnimationController _draw = AnimationController(vsync: this, duration: Dur.draw);
+  late final AnimationController _life = AnimationController(vsync: this, duration: Dur.life);
 
   static const pts = [
     Offset(60, 322),
@@ -1362,7 +1362,7 @@ class _KingdomRoadState extends State<KingdomRoad> with TickerProviderStateMixin
       _draw.value = 1;
       _life.stop();
     } else {
-      if (_draw.value == 0) Future.delayed(const Duration(milliseconds: 500), () => mounted ? _draw.forward() : null);
+      if (_draw.value == 0) Future.delayed(Dur.slow, () => mounted ? _draw.forward() : null);
       if (!_life.isAnimating) _life.repeat();
     }
   }
@@ -1412,6 +1412,8 @@ class _KingdomRoadState extends State<KingdomRoad> with TickerProviderStateMixin
             if (widget.code == App.I.realm && App.I.engine.dueCount > 20)
               Positioned.fill(
                 child: IgnorePointer(
+                  // its own layer: the drifting fog repaints every frame, the road under it does not
+                  child: RepaintBoundary(
                   child: AnimatedBuilder(
                     animation: _life,
                     builder: (context, _) => CustomPaint(
@@ -1421,6 +1423,7 @@ class _KingdomRoadState extends State<KingdomRoad> with TickerProviderStateMixin
                         pal.bg,
                       ),
                     ),
+                  ),
                   ),
                 ),
               ),
@@ -1872,7 +1875,7 @@ class LadderPage extends StatelessWidget {
                 const SizedBox(height: 12),
                 for (var r = Engine.maxRank; r >= 0; r--)
                   Rise(
-                    delay: Duration(milliseconds: 50 * (Engine.maxRank - r)),
+                    delay: Dur.step * (Engine.maxRank - r),
                     child: _LadderRung(r, rank, english ? app.banner : ''),
                   ),
                 const SizedBox(height: 12),

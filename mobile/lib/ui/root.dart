@@ -151,7 +151,7 @@ class Splash extends StatefulWidget {
 }
 
 class _SplashState extends State<Splash> with SingleTickerProviderStateMixin {
-  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 1900));
+  late final AnimationController _c = AnimationController(vsync: this, duration: Dur.opening);
   bool _sealed = false;
   bool _done = false;
 
@@ -165,7 +165,7 @@ class _SplashState extends State<Splash> with SingleTickerProviderStateMixin {
         App.I.haptic(strong: true);
       }
     });
-    _c.forward().whenComplete(() => Future.delayed(const Duration(milliseconds: 350), _finish));
+    _c.forward().whenComplete(() => Future.delayed(Dur.openingHold, _finish));
   }
 
   void _finish() {
@@ -1206,7 +1206,7 @@ class FightCard extends StatelessWidget {
     final open = g.fightOpen;
     final cooling = g.enemyIsBoss ? e.cooling : e.subCooldown > e.now();
     return Rise(
-      delay: const Duration(milliseconds: 120),
+      delay: Dur.beat,
       child: Container(
         padding: const EdgeInsets.all(14),
         decoration: BoxDecoration(
@@ -1618,7 +1618,7 @@ class Today extends StatelessWidget {
         Text(rankGreeting(rank), style: T.display(18.5, pal.muted, italic: true)),
         const SizedBox(height: 14),
         Rise(
-          delay: const Duration(milliseconds: 60),
+          delay: Dur.step,
           child: Row(
             children: [
               _Tile(
@@ -1697,7 +1697,7 @@ class Today extends StatelessWidget {
         if (rank < Engine.maxRank) ...[
           const SizedBox(height: 14),
           Rise(
-            delay: const Duration(milliseconds: 120),
+            delay: Dur.beat,
             child: Container(
               padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
               decoration: BoxDecoration(
@@ -1762,7 +1762,7 @@ class Today extends StatelessWidget {
         const SizedBox(height: 4),
         for (final (i, q) in quests.indexed)
           Rise(
-            delay: Duration(milliseconds: 160 + 50 * i),
+            delay: Dur.beat + Dur.step * (i + 1),
             child: QuestRow(q),
           ),
         if (advice.isNotEmpty) ...[
@@ -1858,7 +1858,7 @@ class _Tile extends StatelessWidget {
                 Text(what, style: T.body(13, pal.muted), maxLines: 1, overflow: TextOverflow.ellipsis),
                 TweenAnimationBuilder<double>(
                   tween: Tween(begin: 0, end: n.toDouble()),
-                  duration: look.calm ? Duration.zero : const Duration(milliseconds: 900),
+                  duration: Dur.of(Dur.settle, look.calm),
                   curve: Curves.easeOutCubic,
                   builder: (context, v, _) => FittedBox(
                     fit: BoxFit.scaleDown,
@@ -1974,7 +1974,7 @@ class Notice extends StatelessWidget {
   Widget build(BuildContext context) {
     final pal = Look.of(context).pal;
     return Rise(
-      delay: const Duration(milliseconds: 120),
+      delay: Dur.beat,
       child: Container(
         padding: const EdgeInsets.all(16),
         decoration: BoxDecoration(

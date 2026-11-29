@@ -149,13 +149,65 @@ class T {
   );
 }
 
-/// shared timings: leaving is quicker than arriving
+/// Every timing of the app lives here (motion_test refuses a Duration written anywhere else in lib/ui/).
+/// Leaving is quicker than arriving; with calm motion, [of] makes a movement instant.
 class Dur {
+  // small changes
+  static const blink = Duration(milliseconds: 90); // a seal fading in
   static const tap = Duration(milliseconds: 110);
+  static const beat = Duration(milliseconds: 120); // the keyboard pushing the page, a short wait before something comes in
   static const out = Duration(milliseconds: 140);
+  static const pop = Duration(milliseconds: 220); // a seal pressed, the arms' page opening
   static const enter = Duration(milliseconds: 260);
   static const write = Duration(milliseconds: 380);
   static const slow = Duration(milliseconds: 520);
+
+  // one after another in a list
+  static const step = Duration(milliseconds: 45);
+  static const stepShort = Duration(milliseconds: 22);
+
+  // larger movements
+  static const shake = Duration(milliseconds: 320);
+  static const flash = Duration(milliseconds: 360);
+  static const fade = Duration(milliseconds: 700); // a beaten foe fading out
+  static const float = Duration(milliseconds: 800); // a number rising over the arena
+  static const settle = Duration(milliseconds: 900); // a figure counting up, a card settling
+  static const travelIn = Duration(milliseconds: 950);
+  static const zoom = Duration(milliseconds: 1000);
+  static const draw = Duration(milliseconds: 1600); // the road drawn on the map
+  static const opening = Duration(milliseconds: 1900);
+  static const openingHold = Duration(milliseconds: 350);
+
+  // ceremonies
+  static const crest = Duration(milliseconds: 2500);
+  static const crestHold = Duration(milliseconds: 700);
+  static const crestCalm = Duration(milliseconds: 1400);
+  static const ceremony = Duration(milliseconds: 5600);
+
+  // pauses after an answer, so it can be read
+  static const read = Duration(milliseconds: 1000);
+  static const readQuick = Duration(milliseconds: 650);
+  static const readChoice = Duration(milliseconds: 1500);
+  static const readBuild = Duration(milliseconds: 2600);
+
+  // loops that keep a picture alive
+  static const idle = Duration(milliseconds: 1000); // the hero breathing
+  static const bob = Duration(milliseconds: 1600); // a foe bobbing
+  static const air = Duration(milliseconds: 3200); // the arena sky
+  static const sky = Duration(milliseconds: 12000); // the coronation sky
+  static const life = Duration(milliseconds: 30000); // fog and life on a road
+  static const clouds = Duration(milliseconds: 40000);
+
+  /// a movement, or nothing when motion is calmed
+  static Duration of(Duration d, bool calm) => calm ? Duration.zero : d;
+}
+
+/// shared curves: paper does not bounce; only a seal pressed down and a crown set on a shield overshoot
+class Ease {
+  static const enter = Curves.easeOutCubic;
+  static const out = Curves.easeInCubic;
+  static const ink = Cubic(0.2, 0, 0, 1); // ink running along a line
+  static const seal = Curves.easeOutBack;
 }
 
 /// the titles are English in every language
