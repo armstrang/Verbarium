@@ -1,0 +1,120 @@
+# Grauwacht · Peasant (A1). Self-written. Deutsch.
+
+@ de-sein-haben
+name|en|Sein and haben
+name|id|Sein dan haben
+story|Ich [bin] Hans, der Holzfäller. Ich [habe] eine Axt und zwei Ziegen. Meine Frau [ist] Bäckerin. Wir [sind] nicht reich, aber wir [haben] ein warmes Haus.
+rule|en|Sein (to be): ich bin, du bist, er ist, wir sind, ihr seid, sie sind. Haben (to have): ich habe, du hast, er hat, wir haben, ihr habt, sie haben. Sie (polite you) takes the sie forms.
+rule|id|Sein (adalah): ich bin, du bist, er ist, wir sind, ihr seid, sie sind. Haben (punya): ich habe, du hast, er hat, wir haben, ihr habt, sie haben. Sie (Anda) memakai bentuk sie.
+ex|fill|Wir [sind] müde.|sein
+ex|fill|Du [hast] einen Bruder.|haben
+ex|fill|Ihr [seid] aus Wien.|sein
+ex|choose|Er [hat] ein Pferd.|ist,habt
+ex|choose|Sie [sind] Lehrerin, Frau Bauer?|seid,ist
+ex|fix|Ich {habe} zwanzig Jahre alt.|bin
+ex|fix|Meine Eltern {ist} freundlich.|sind
+ex|table|sein|ich=bin;du=bist;er=ist;wir=sind;ihr=seid
+ex|match|ich=habe;du=hast;er=hat;ihr=habt
+ex|listen|Die Katze [ist] im Garten.
+
+@ de-artikel
+name|en|Der, die, das
+name|id|Der, die, das
+story|Im Dorf steht [die] Mühle. [Der] Müller mahlt [das] Korn, und [ein] Junge trägt [eine] Kiste. [Die] Kinder spielen am Bach.
+rule|en|German nouns have three genders: der (masculine), die (feminine), das (neuter). Plural is always die. Indefinite: ein, eine, ein. Nouns always start with a capital. Learn every noun with its article.
+rule|id|Kata benda Jerman punya tiga gender: der (maskulin), die (feminin), das (netral). Jamak selalu die. Tak tentu: ein, eine, ein. Kata benda selalu berhuruf besar. Hafalkan setiap kata benda dengan artikelnya.
+ex|fill|[Die] Sonne scheint.|der/die/das
+ex|fill|[Das] Kind schläft.|der/die/das
+ex|choose|[Der] Tisch ist alt.|Die,Das
+ex|choose|Das ist [eine] Blume.|ein,einen
+ex|fix|{Der} Mädchen singt schön.|Das
+ex|fix|{Das} Bäume sind grün.|Die
+ex|sort|der,die,das|Mann,Hund,Baum;Frau,Katze,Tür;Haus,Buch,Brot
+ex|match|der Apfel=ein Apfel;die Birne=eine Birne;das Ei=ein Ei
+ex|pair|Ich sehe das Haus.|Ich sehe das haus.
+ex|listen|[Der] Wald ist dunkel.
+
+@ de-praesens
+name|en|The present tense
+name|id|Kala kini
+story|Am Morgen [arbeitet] Hans im Wald. Seine Frau [backt] Brot, die Kinder [spielen] und abends [essen] wir zusammen.
+rule|en|Drop -en, add -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen. Some swap a vowel for du and er: fahren → du fährst, essen → er isst, lesen → liest.
+rule|id|Buang -en, tambah -e, -st, -t, -en, -t, -en: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen. Sebagian mengubah vokal untuk du dan er: fahren → du fährst, essen → er isst, lesen → er liest.
+ex|fill|Wir [wohnen] in Berlin.|wohnen
+ex|fill|Du [kommst] aus Polen.|kommen
+ex|fill|Er [liest] die Zeitung.|lesen
+ex|choose|Ihr [lernt] Deutsch.|lernen,lernst
+ex|choose|Sie [fährt] mit dem Bus.|fahrt,fahren
+ex|fix|Ich {spielt} Fußball.|spiele
+ex|fix|Das Kind {esst} einen Apfel.|isst
+ex|table|machen|ich=mache;du=machst;er=macht;wir=machen;ihr=macht
+ex|build|Wir trinken am Abend Tee.
+ex|listen|Ihr [arbeitet] viel.
+
+@ de-verbzweit
+name|en|The verb comes second
+name|id|Kata kerja di posisi kedua
+story|Heute [geht] Hans zum Markt. Dort [kauft] er Käse. Am Abend [kommt] er nach Hause und [erzählt] alles.
+rule|en|In a statement the conjugated verb is always the second element. If something else comes first (heute, im Winter, dort), the subject moves after the verb: Heute gehe ich. Yes/no questions start with the verb: Gehst du?
+rule|id|Dalam pernyataan, kata kerja berkonjugasi selalu unsur kedua. Bila hal lain di depan (heute, im Winter, dort), subjek pindah ke belakang kata kerja: Heute gehe ich. Pertanyaan ya/tidak dimulai kata kerja: Gehst du?
+ex|fill|Morgen [fahre] ich nach Hamburg.|fahren
+ex|fill|Am Sonntag [schlafen] wir lange.|schlafen
+ex|choose|Heute [bin ich] müde.|ich bin,ich müde bin
+ex|choose|[Kommst du] mit?|Du kommst,Kommen du
+ex|pair|Im Sommer fahren wir ans Meer.|Im Sommer wir fahren ans Meer.
+ex|pair|Jetzt lerne ich Deutsch.|Jetzt ich lerne Deutsch.
+ex|build|Am Abend trinkt mein Vater Bier.
+ex|change|Du hast Zeit.|question|Hast du Zeit?
+ex|pair|Dann essen wir.|Dann wir essen.
+ex|listen|Hier [wohnt] meine Oma.
+
+@ de-akkusativ
+name|en|Accusative: den, einen
+name|id|Akusatif: den, einen
+story|Hans sieht [den] Wolf. Er nimmt [einen] Stock und ruft [den] Hund. Der Wolf frisst [kein] Schaf, er läuft weg.
+rule|en|The direct object takes the accusative. Only the masculine changes: der → den, ein → einen, kein → keinen. Feminine, neuter and plural stay the same. Verbs like haben, sehen, kaufen, brauchen, es gibt take the accusative.
+rule|id|Objek langsung memakai akusatif. Hanya maskulin yang berubah: der → den, ein → einen, kein → keinen. Feminin, netral, dan jamak tetap. Kata kerja seperti haben, sehen, kaufen, brauchen, es gibt memakai akusatif.
+ex|fill|Ich kaufe [einen] Apfel.|ein
+ex|fill|Siehst du [den] Mann?|der
+ex|fill|Wir haben [eine] Katze.|ein
+ex|choose|Es gibt [einen] Park hier.|ein,einem
+ex|choose|Ich brauche [das] Buch.|den,dem
+ex|fix|Ich habe {ein} Bruder.|einen
+ex|fix|Er trinkt {der} Kaffee.|den
+ex|table|Akkusativ|der Hund=den Hund;die Katze=die Katze;das Pferd=das Pferd;ein Tisch=einen Tisch
+ex|sort|Nominativ,Akkusativ|der Hund schläft,ein Mann kommt;ich sehe den Hund,ich rufe einen Mann
+ex|listen|Ich suche [den] Schlüssel.
+
+@ de-nicht-kein
+name|en|Nicht or kein
+name|id|Nicht atau kein
+story|Hans hat [kein] Pferd und [keine] Kuh. Er ist [nicht] traurig. Er braucht [kein] Geld, er arbeitet [nicht] für den Grafen.
+rule|en|Kein replaces ein or no article before a noun: Ich habe kein Auto, keine Zeit, keine Kinder. Nicht negates everything else (verbs, adjectives, names, the): Ich komme nicht. Das ist nicht mein Hund.
+rule|id|Kein menggantikan ein atau tanpa artikel sebelum kata benda: Ich habe kein Auto, keine Zeit, keine Kinder. Nicht mengingkar yang lain (kata kerja, kata sifat, nama, artikel tertentu): Ich komme nicht. Das ist nicht mein Hund.
+ex|fill|Ich habe [keine] Zeit.|kein
+ex|fill|Das Wetter ist [nicht] gut.|nicht/kein
+ex|choose|Er trinkt [keinen] Alkohol.|nicht,kein
+ex|choose|Wir kommen heute [nicht].|kein,keine
+ex|fix|Ich habe {nicht} Hunger.|keinen
+ex|fix|Das ist {kein} meine Tasche.|nicht
+ex|sort|nicht,kein|schön,heute,der Lehrer;ein Auto,Zeit,Kinder
+ex|change|Ich habe einen Hund.|negative|Ich habe keinen Hund.
+ex|change|Sie singt.|negative|Sie singt nicht.
+ex|listen|Das ist [kein] Problem.
+
+@ de-w-fragen
+name|en|Questions: wer, was, wo
+name|id|Pertanyaan: wer, was, wo
+story|— [Wer] klopft da? — Ein Wanderer. — [Woher] kommst du? — Aus dem Norden. — Und [wohin] gehst du? — Zur Burg. — [Warum]? — Das sage ich nicht.
+rule|en|Question word first, verb second, then the subject: Wo wohnst du? Wer (who), was (what), wo (where), woher (from where), wohin (where to), wann (when), wie (how), warum (why), wie viel (how much).
+rule|id|Kata tanya di depan, kata kerja kedua, lalu subjek: Wo wohnst du? Wer (siapa), was (apa), wo (di mana), woher (dari mana), wohin (ke mana), wann (kapan), wie (bagaimana), warum (mengapa), wie viel (berapa).
+ex|fill|[Wo] wohnst du?|wo/wer
+ex|fill|[Wie] heißt du?|wie/was
+ex|choose|[Woher] kommen Sie?|Wohin,Wo
+ex|choose|[Wann] beginnt der Film?|Wer,Wie viel
+ex|fix|{Wo} gehst du jetzt? In die Schule.|Wohin
+ex|fix|{Wer} kostet das Brot? Zwei Euro.|Was
+ex|match|wer=eine Person;wann=eine Zeit;wo=ein Ort;wie viel=eine Menge
+ex|build|Warum lernst du Deutsch?
+ex|pair|Was trinkst du?|Was du trinkst?
+ex|listen|[Wer] ist das?

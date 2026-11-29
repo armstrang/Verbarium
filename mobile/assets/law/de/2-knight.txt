@@ -1,0 +1,105 @@
+# Grauwacht · Knight (B1). Self-written. Deutsch.
+
+@ de-nebensatz
+name|en|Weil, dass, wenn: verb at the end
+name|id|Weil, dass, wenn: kata kerja di akhir
+story|Die Ritterin bleibt im Lager, [weil] ihr Pferd lahm [ist]. Sie weiß, [dass] der Feind morgen [kommt]. [Wenn] es [regnet], greift er nicht an.
+rule|en|After weil (because), dass (that), wenn (if, whenever), ob (whether), als (when, once in the past), obwohl (although) the verb goes to the end. If the clause comes first, the main verb follows it: Wenn es regnet, bleibe ich.
+rule|id|Setelah weil (karena), dass (bahwa), wenn (jika, setiap kali), ob (apakah), als (ketika, sekali di masa lalu), obwohl (walaupun), kata kerja berkonjugasi ke paling akhir. Bila anak kalimat di depan, kata kerja utama menyusul: Wenn es regnet, bleibe ich.
+ex|fill|Ich bleibe zu Hause, weil ich krank [bin].|sein
+ex|fill|Er sagt, dass er keine Zeit [hat].|haben
+ex|choose|Ich weiß nicht, [ob] er kommt.|wenn,weil
+ex|choose|Als ich klein [war], wohnten wir in Graz.|bin,war ich
+ex|pair|Ich lerne Deutsch, weil ich in Wien arbeiten will.|Ich lerne Deutsch, weil ich will in Wien arbeiten.
+ex|fix|Ich weiß nicht, {dass} er morgen kommt oder nicht.|ob
+ex|pair|Obwohl es kalt ist, schwimmen wir.|Obwohl es ist kalt, schwimmen wir.
+ex|change|Es regnet. Ich nehme den Schirm.|conditional|Wenn es regnet, nehme ich den Schirm.
+ex|write|weil|Ich trinke Tee, weil ich keinen Kaffee mag.
+ex|listen|Ich hoffe, dass du bald [kommst].
+
+@ de-praeteritum
+name|en|Präteritum: war, hatte, konnte
+name|id|Präteritum: war, hatte, konnte
+story|Es [war] einmal eine Ritterin. Sie [hatte] ein graues Pferd und [wollte] die Welt sehen. Sie [konnte] lesen, aber sie [musste] oft allein reisen.
+rule|en|For sein, haben and the modals, German prefers the Präteritum even in speech: war, hatte, konnte, musste, wollte, durfte, sollte. Ich and er share one form: ich war, er war. Stories use it for all verbs: sie ging, er sagte.
+rule|id|Untuk sein, haben, dan modal, bahasa Jerman lebih memilih Präteritum walau lisan: war, hatte, konnte, musste, wollte, durfte, sollte. Ich dan er sama: ich war, er war. Cerita memakainya untuk semua kata kerja: sie ging, er sagte.
+ex|fill|Gestern [war] ich krank.|sein
+ex|fill|Wir [hatten] keine Zeit.|haben
+ex|fill|Als Kind [konnte] ich nicht schwimmen.|können
+ex|choose|Ihr [wart] gestern im Kino.|seid,waren
+ex|choose|Er [musste] früh aufstehen.|müsste,mussten
+ex|fix|Ich {hattest} großen Hunger.|hatte
+ex|fix|Sie {wollen} gestern nicht kommen.|wollte
+ex|table|sein|ich=war;du=warst;er=war;wir=waren;ihr=wart
+ex|change|Ich habe einen Hund gehabt.|past|Ich hatte einen Hund.
+ex|write|war|Im Sommer war ich bei meiner Tante.
+ex|listen|Das [durfte] man nicht.
+
+@ de-wechselpraep
+name|en|In, an, auf: where or where to
+name|id|In, an, auf: di mana atau ke mana
+story|Die Ritterin legt das Schwert [auf den] Tisch. Jetzt liegt es [auf dem] Tisch. Sie hängt den Helm [an die] Wand, und er hängt [an der] Wand.
+rule|en|In, an, auf, über, unter, vor, hinter, neben, zwischen take the accusative for movement towards (wohin? Ich gehe in die Stadt) and the dative for a place (wo? Ich bin in der Stadt). Legen, stellen, hängen → liegen, stehen, hängen.
+rule|id|In, an, auf, über, unter, vor, hinter, neben, zwischen memakai akusatif untuk gerak menuju (wohin? Ich gehe in die Stadt) dan datif untuk tempat (wo? Ich bin in der Stadt). Legen, stellen, hängen → liegen, stehen, hängen.
+ex|fill|Ich gehe in [die] Küche.|die
+ex|fill|Das Buch liegt auf [dem] Tisch.|der
+ex|choose|Wir sitzen [im] Garten.|in den,ins
+ex|choose|Er stellt die Flasche [in den] Kühlschrank.|im,in dem
+ex|fix|Die Katze schläft unter {das} Bett.|dem
+ex|fix|Ich lege das Handy auf {dem} Sofa.|das
+ex|sort|wohin (Akk.),wo (Dat.)|ins Kino gehen,auf den Tisch legen;im Kino sein,auf dem Tisch liegen
+ex|why|Das Bild hängt an der Wand.
+ex|match|in dem=im;in das=ins;an dem=am;an das=ans
+ex|listen|Wir fahren [ans] Meer.
+
+@ de-adjektiv
+name|en|Adjective endings
+name|id|Akhiran kata sifat
+story|Die [junge] Ritterin reitet ein [weißes] Pferd. Sie trägt einen [schweren] Helm und einen [roten] Mantel mit [goldenen] Knöpfen.
+rule|en|Before a noun: after der/die/das, -e in the nominative singular, otherwise mostly -en (der alte Mann, den alten Mann). After ein: it shows the gender (ein alter Mann, ein altes Haus). Without article: like der (kalter Kaffee).
+rule|id|Sebelum kata benda, kata sifat berakhiran. Setelah der/die/das: -e di nominatif tunggal, selebihnya kebanyakan -en (der alte Mann, den alten Mann). Setelah ein: akhiran menunjukkan gender (ein alter Mann, ein altes Haus). Tanpa artikel: seperti der (kalter Kaffee).
+ex|fill|Das ist ein [schönes] Haus.|schön
+ex|fill|Ich sehe den [großen] Hund.|groß
+ex|fill|Sie trinkt [heißen] Tee.|heiß
+ex|choose|Der [kleine] Junge lacht.|kleiner,kleinen
+ex|choose|Wir haben eine [neue] Wohnung.|neuen,neuer
+ex|fix|Er hat einen {alte} Freund besucht.|alten
+ex|fix|Das ist ein {gutes} Mann.|guter
+ex|table|ein + Adjektiv|der Hund=ein großer Hund;die Katze=eine große Katze;das Haus=ein großes Haus
+ex|pair|Ich mag frisches Brot.|Ich mag frischen Brot.
+ex|build|Der alte Mann trägt einen grünen Hut.
+ex|listen|Das ist eine [gute] Idee.
+
+@ de-komparativ
+name|en|Comparing: größer als, am größten
+name|id|Membandingkan: größer als, am größten
+story|Der Turm ist [höher als] die Mauer. Das Schwert der Ritterin ist [schärfer als] meins, aber ihr Pferd ist [am schnellsten]. Sie ist [so mutig wie] ein Löwe.
+rule|en|Comparative: adjective + -er + als (schneller als). Equal: so + adjective + wie. Superlative: am + adjective + -sten (am schnellsten), or der/die/das -ste. Often an umlaut: alt → älter. Irregular: gut, besser, am besten; viel, mehr; gern, lieber.
+rule|id|Komparatif: + -er + als (schneller als). Setara: so … wie. Superlatif: am + -sten (am schnellsten) atau der/die/das -ste. Sering diberi umlaut: alt → älter. Tak beraturan: gut, besser, am besten; viel, mehr; gern, lieber.
+ex|fill|Mein Bruder ist [älter] als ich.|alt
+ex|fill|Ich trinke [lieber] Tee als Kaffee.|gern
+ex|choose|Berlin ist größer [als] München.|wie,dann
+ex|choose|Sie singt [am besten].|am gutesten,besser als
+ex|fix|Mein Auto ist so schnell {als} deins.|wie
+ex|fix|Dieser Weg ist {gutter} als der andere.|besser
+ex|table|Komparativ|groß=größer;jung=jünger;gut=besser;viel=mehr;hoch=höher
+ex|build|Im Winter sind die Nächte länger als die Tage.
+ex|write|am liebsten|Am liebsten esse ich Kartoffelsuppe.
+ex|listen|Heute ist es [wärmer] als gestern.
+
+@ de-reflexiv
+name|en|Reflexive verbs: sich freuen
+name|id|Kata kerja refleksif: sich freuen
+story|Die Ritterin [wäscht sich] am Brunnen und [zieht sich] an. Sie [freut sich] auf das Turnier. Ihr Knappe [beeilt sich], denn er [interessiert sich] für die Pferde.
+rule|en|The pronoun matches the subject: mich, dich, sich, uns, euch, sich. It follows the verb, or the subject when inverted: Ich freue mich. Heute freue ich mich. Some take fixed prepositions: sich freuen auf, sich interessieren für.
+rule|id|Pronominanya sesuai subjek: mich, dich, sich, uns, euch, sich. Letaknya tepat setelah kata kerja, atau setelah subjek bila dibalik: Ich freue mich. Heute freue ich mich. Sebagian berpreposisi tetap: sich freuen auf, sich interessieren für.
+ex|fill|Ich freue [mich] auf die Ferien.|mich/sich
+ex|fill|Interessierst du [dich] für Musik?|dich/sich
+ex|choose|Wir treffen [uns] um acht.|sich,euch
+ex|choose|Die Kinder waschen [sich] die Hände.|ihnen,ihr
+ex|fix|Ihr müsst {sich} beeilen.|euch
+ex|fix|Er ärgert {ihn} über das Wetter.|sich
+ex|table|sich freuen|ich=freue mich;du=freust dich;er=freut sich;wir=freuen uns;ihr=freut euch
+ex|pair|Morgen ziehe ich mich warm an.|Morgen ziehe mich ich warm an.
+ex|write|freue mich auf|Ich freue mich auf den Sommer am See.
+ex|listen|Setz [dich] bitte.

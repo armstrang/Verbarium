@@ -1,0 +1,105 @@
+# Grauwacht · Squire (A2). Self-written. Deutsch.
+
+@ de-perfekt
+name|en|Perfekt: ich habe gemacht
+name|id|Perfekt: ich habe gemacht
+story|Gestern [hat] der Knappe das Schwert [geputzt]. Dann [ist] er in die Stadt [gegangen] und [hat] ein Brot [gekauft]. Wir [haben] lange [gelacht].
+rule|en|Spoken past: haben or sein in second place + participle at the end. Regular: ge- + stem + -t (gemacht). Irregular: ge- + -en (gegangen, gesehen). Sein for movement and change: gehen, fahren, kommen, bleiben, werden.
+rule|id|Lampau lisan: haben atau sein di posisi kedua + participle di akhir. Beraturan: ge- + akar + -t (gemacht). Tak beraturan: ge- + -en (gegangen, gesehen). Sein untuk gerak dan perubahan: gehen, fahren, kommen, bleiben, werden.
+ex|fill|Ich habe einen Film [gesehen].|sehen
+ex|fill|Wir [sind] nach Rom gefahren.|sein/haben
+ex|fill|Hast du Pizza [gegessen]?|essen
+ex|choose|Er ist zu Hause [geblieben].|gebleibt,bleibt
+ex|choose|Ihr [habt] viel gearbeitet.|seid,hat
+ex|fix|Ich {habe} gestern spät aufgestanden.|bin
+ex|fix|Sie hat einen Brief {geschreibt}.|geschrieben
+ex|sort|haben,sein|essen,kaufen,schlafen;gehen,fahren,kommen
+ex|change|Ich spiele Tennis.|past|Ich habe Tennis gespielt.
+ex|table|Partizip|machen=gemacht;gehen=gegangen;trinken=getrunken;kommen=gekommen;lesen=gelesen
+ex|listen|Wir haben gut [geschlafen].
+
+@ de-modalverben
+name|en|Modal verbs: können, müssen, wollen
+name|id|Kata kerja modal: können, müssen, wollen
+story|Der Knappe [will] Ritter werden. Er [muss] jeden Tag üben. Er [kann] schon reiten, aber er [darf] noch kein Schwert tragen.
+rule|en|Können (can), müssen (must), wollen (want), dürfen (may), sollen (should), möchten (would like). The modal is second, the infinitive goes to the end: Ich kann schwimmen. Ich, er have no ending: ich kann, er muss.
+rule|id|Können (bisa), müssen (harus), wollen (mau), dürfen (boleh), sollen (sebaiknya), möchten (ingin). Modal di posisi kedua, infinitif ke akhir: Ich kann schwimmen. Ich dan er tanpa akhiran: ich kann, er muss.
+ex|fill|Ich [kann] gut kochen.|können
+ex|fill|Du [musst] jetzt schlafen.|müssen
+ex|fill|Wir [möchten] einen Kaffee.|möchten
+ex|choose|Hier [darf] man nicht rauchen.|darft,dürfen
+ex|choose|Er [will] Arzt werden.|wollt,willt
+ex|fix|Ich muss heute {arbeite}.|arbeiten
+ex|fix|Er {kannt} sehr schnell laufen.|kann
+ex|table|können|ich=kann;du=kannst;er=kann;wir=können;ihr=könnt
+ex|pair|Kannst du mir helfen?|Kannst du helfen mir?
+ex|build|Am Wochenende will ich lange schlafen.
+ex|listen|Ihr [sollt] leise sein.
+
+@ de-trennbar
+name|en|Separable verbs: aufstehen
+name|id|Kata kerja terpisah: aufstehen
+story|Der Knappe [steht] um fünf Uhr [auf]. Er [zieht] die Stiefel [an], [macht] das Tor [auf] und [kommt] erst am Abend [zurück].
+rule|en|Prefixes like auf-, an-, aus-, ein-, mit-, zu-, zurück- split off and go to the end: aufstehen → Ich stehe um sieben auf. With a modal they stay together: Ich muss aufstehen. Perfekt: aufgestanden.
+rule|id|Awalan seperti auf-, an-, aus-, ein-, mit-, zu-, zurück- terpisah dan ke akhir: aufstehen → Ich stehe um sieben auf. Dengan modal tetap bersatu: Ich muss aufstehen. Perfekt: aufgestanden.
+ex|fill|Wann [rufst] du mich an?|anrufen
+ex|fill|Der Zug kommt um acht [an].|ankommen
+ex|choose|Ich [kaufe] im Supermarkt ein.|einkaufe,kaufen
+ex|choose|Kommst du heute [mit]?|zurück auf,mitkommen
+ex|fix|Ich {aufmache} das Fenster.|mache
+ex|fix|Ich rufe dich morgen {auf}.|an
+ex|pair|Er sieht heute fern.|Er fernsieht heute.
+ex|change|Ich stehe früh auf.|past|Ich bin früh aufgestanden.
+ex|build|Der Film fängt um neun Uhr an.
+ex|listen|Mach bitte das Licht [aus].
+
+@ de-dativ
+name|en|Dative: dem, der, den…n
+name|id|Datif: dem, der, den…n
+story|Der Knappe gibt [dem] Ritter das Schwert. Er hilft [der] Köchin und bringt [den] Kindern Äpfel. Mit [einem] Lächeln dankt er [ihnen].
+rule|en|The receiver (to whom) takes the dative: der → dem, die → der, das → dem, plural die → den + -n. Ein → einem/einer. Always with: helfen, danken, gehören, gefallen. Pronouns: mir, dir, ihm, ihr, uns, euch, ihnen.
+rule|id|Penerima (kepada siapa) memakai datif: der → dem, die → der, das → dem, jamak die → den + -n. Ein → einem/einer. Sebagian kata kerja selalu datif: helfen, danken, gehören, gefallen. Pronomina: mir, dir, ihm, ihr, uns, euch, ihnen.
+ex|fill|Ich schenke [der] Mutter Blumen.|die
+ex|fill|Bitte antworte [mir] schnell.|ich
+ex|fill|Das Buch gehört [dem] Lehrer.|der
+ex|choose|Wir danken [euch] für alles.|ihr,euer
+ex|choose|Er gibt [den] Kindern Schokolade.|die,dem
+ex|fix|Ich helfe {meinen} Vater im Garten.|meinem
+ex|fix|Gefällt {dich} die Musik?|dir
+ex|table|Dativ|der Mann=dem Mann;die Frau=der Frau;das Kind=dem Kind;die Leute=den Leuten
+ex|sort|Akkusativ,Dativ|sehen,kaufen,haben;helfen,danken,gehören
+ex|listen|Ich gebe [ihm] das Geld.
+
+@ de-praepositionen
+name|en|Prepositions with dative or accusative
+name|id|Preposisi dengan datif atau akusatif
+story|Der Knappe reitet [mit dem] Ritter [durch den] Wald, [zu der] Burg. [Seit einem] Jahr dient er ihm, [für den] König.
+rule|en|Always dative: aus, bei, mit, nach, seit, von, zu (zum = zu dem, zur = zu der, vom, beim). Always accusative: durch, für, gegen, ohne, um. Learn the preposition and the case together.
+rule|id|Selalu datif: aus, bei, mit, nach, seit, von, zu (zum = zu dem, zur = zu der, vom, beim). Selalu akusatif: durch, für, gegen, ohne, um. Hafalkan preposisi bersama kasusnya.
+ex|fill|Ich fahre mit [dem] Bus.|der
+ex|fill|Das Geschenk ist für [den] Vater.|der
+ex|fill|Wir gehen [zur] Schule.|zu + die
+ex|choose|Er kommt aus [der] Türkei.|die,den
+ex|choose|Das Geschenk ist für [dich].|dir,du
+ex|fix|Ich wohne seit {ein} Jahr hier.|einem
+ex|fix|Wir laufen durch {dem} Park.|den
+ex|sort|Dativ,Akkusativ|mit,bei,seit,von;durch,für,ohne,gegen
+ex|match|zu dem=zum;zu der=zur;von dem=vom;bei dem=beim
+ex|listen|Ich gehe [zum] Arzt.
+
+@ de-possessiv
+name|en|Possessives: mein, dein, sein, ihr
+name|id|Kata milik: mein, dein, sein, ihr
+story|Das ist [mein] Pferd, und das ist [meine] Lanze. [Sein] Helm glänzt, [ihre] Fahne weht, und [unser] Dorf liegt dort unten.
+rule|en|Mein, dein, sein (his/its), ihr (her/their), unser, euer, Ihr (your, polite). They take the endings of ein: mein Hund, meine Katze, meinen Hund (accusative), meinem Hund (dative). Euer drops an e: eure.
+rule|id|Mein, dein, sein (miliknya, laki-laki/netral), ihr (miliknya, perempuan/mereka), unser, euer, Ihr (milik Anda). Akhirannya seperti ein: mein Hund, meine Katze, meinen Hund (akusatif), meinem Hund (datif). Euer kehilangan e: eure.
+ex|fill|Das ist [meine] Schwester.|mein
+ex|fill|Anna sucht [ihren] Schlüssel.|ihr
+ex|choose|Peter liebt [seine] Frau.|ihre,seinen
+ex|choose|Wo ist [euer] Auto?|eure,euren
+ex|fix|Ich besuche {mein} Bruder.|meinen
+ex|fix|Wie ist {Ihre} Name, bitte?|Ihr
+ex|match|ich=mein;du=dein;er=sein;sie=ihr
+ex|table|mein|der Hund=mein Hund;die Katze=meine Katze;das Haus=mein Haus;die Kinder=meine Kinder
+ex|pair|Das ist unsere Lehrerin.|Das ist unser Lehrerin.
+ex|listen|[Deine] Eltern sind nett.
