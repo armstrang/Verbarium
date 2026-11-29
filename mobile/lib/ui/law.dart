@@ -981,7 +981,14 @@ String changeName(String c) => switch (c) {
     'in einen Bedingungssatz',
     'em uma condicional',
   ),
-  'wish' => tr('menjadi keinginan (wish)', 'into a wish', 'en un deseo', 'en un souhait', 'in einen Wunsch', 'em um desejo'),
+  'wish' => tr(
+    'menjadi keinginan (wish)',
+    'into a wish',
+    'en un deseo',
+    'en un souhait',
+    'in einen Wunsch',
+    'em um desejo',
+  ),
   'indirect' => tr(
     'menjadi pertanyaan tidak langsung',
     'into an indirect question',
@@ -990,7 +997,14 @@ String changeName(String c) => switch (c) {
     'in eine indirekte Frage',
     'em pergunta indireta',
   ),
-  'infinitive' => tr('memakai bentuk infinitif', 'using an infinitive', 'con infinitivo', 'avec un infinitif', 'mit Infinitiv', 'com infinitivo'),
+  'infinitive' => tr(
+    'memakai bentuk infinitif',
+    'using an infinitive',
+    'con infinitivo',
+    'avec un infinitif',
+    'mit Infinitiv',
+    'com infinitivo',
+  ),
   'pronoun' => tr(
     'dengan kata ganti objek',
     'with object pronouns',
@@ -1003,9 +1017,13 @@ String changeName(String c) => switch (c) {
 };
 
 /// what two answers have to agree on: case, outer punctuation and spaces aside, contractions written out
+/// whether [text] holds [form] as whole words, accents counted as letters (é, ß, ã…)
+bool hasForm(String text, String form) =>
+    RegExp('(?<![\\p{L}\\p{N}])${RegExp.escape(norm(form))}(?![\\p{L}\\p{N}])', unicode: true).hasMatch(norm(text));
+
 String norm(String s) {
   var t = s.trim().toLowerCase().replaceAll('’', "'").replaceAll(RegExp(r'\s+'), ' ');
-  t = t.replaceAll(RegExp(r'[.!?¡¿,;:«»“”"]'), '').trim();
+  t = t.replaceAll(RegExp(r'[.!?¡¿,;:«»“”„‟‹›"]'), '').trim();
   const pairs = {
     "can't": 'cannot',
     "won't": 'will not',
@@ -1033,6 +1051,7 @@ class ExerciseView extends StatefulWidget {
 class _ExerciseViewState extends State<ExerciseView> {
   final _field = TextEditingController();
   final List<TextEditingController> _cells = [];
+  int _active = 0; // the table cell the letter keys type into
   late final Random _r = Random(widget.ex.f.join().hashCode);
   bool? _verdict;
   String _shown = '';
@@ -1170,9 +1189,12 @@ class _ExerciseViewState extends State<ExerciseView> {
         _judge(norm(_field.text) == norm(e.f[2]));
       case ExKind.fix:
         if (_tapped == null || _field.text.trim().isEmpty) return;
-        final wrong = RegExp(r'\{(.+?)\}').firstMatch(e.f[0])!.group(1)!;
-        final right = _tokens[_tapped!].replaceAll(RegExp(r'[{}.,!?]'), '') == wrong.replaceAll(RegExp(r'[.,!?]'), '');
-        _judge(right && norm(_field.text) == norm(e.f[1]));
+        // the word with the braces is the one to tap, even when it is glued to another (n’{y}, Donne-{me});
+        // the answer may be the right word alone or the whole tapped word mended
+        final token = _tokens[_tapped!];
+        final mended = token.replaceAll(RegExp(r'\{.+?\}'), e.f[1]).replaceAll(RegExp(r'[.,!?;:]+$'), '');
+        final typed = norm(_field.text);
+        _judge(token.contains('{') && (typed == norm(e.f[1]) || typed == norm(mended)));
       case ExKind.build:
         if (_placed.length < _pool.length) return;
         _judge(norm([for (final i in _placed) _pool[i]].join(' ')) == norm(e.f[0]));
@@ -1258,7 +1280,25 @@ class _ExerciseViewState extends State<ExerciseView> {
     );
   }
 
-  Widget _input({String? hint}) {
+  /// the letters of the kingdom's language under a field, typed where its cursor is
+  Widget _keys(TextEditingController field) {
+    if (_verdict != null || App.I.kingdom.letters.isEmpty) return const SizedBox.shrink();
+    return Padding(
+      padding: const EdgeInsets.only(top: 10),
+      child: LetterKeys(App.I.kingdom.letters, onTap: (c) => setState(() => typeInto(field, c))),
+    );
+  }
+
+  Widget _input({String? hint}) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    mainAxisSize: MainAxisSize.min,
+    children: [
+      _field1(hint: hint),
+      _keys(_field),
+    ],
+  );
+
+  Widget _field1({String? hint}) {
     final pal = Look.of(context).pal;
     return TextField(
       controller: _field,
@@ -1634,6 +1674,8 @@ class _ExerciseViewState extends State<ExerciseView> {
                 child: TextField(
                   controller: _cells[i],
                   autofocus: i == 0,
+                  onTap: () => _active = i,
+                  onChanged: (_) => _active = i,
                   enabled: _verdict == null,
                   autocorrect: false,
                   enableSuggestions: false,
@@ -1651,6 +1693,7 @@ class _ExerciseViewState extends State<ExerciseView> {
               ),
             ],
           ),
+        if (_cells.isNotEmpty) _keys(_cells[_active.clamp(0, _cells.length - 1)]),
       ],
     );
   }
@@ -1658,7 +1701,7 @@ class _ExerciseViewState extends State<ExerciseView> {
   Widget _writeTask(BuildContext context) {
     final pal = Look.of(context).pal;
     final need = widget.ex.f[0];
-    final has = RegExp('\\b${RegExp.escape(need.toLowerCase())}\\b').hasMatch(_field.text.toLowerCase());
+    final has = hasForm(_field.text, need);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -1688,6 +1731,7 @@ class _ExerciseViewState extends State<ExerciseView> {
             hintText: tr('Kalimatmu…', 'Your sentence…', 'Tu frase…', 'Ta phrase…', 'Dein Satz…', 'Sua frase…'),
           ),
         ),
+        if (!_wrote) _keys(_field),
         const SizedBox(height: 12),
         if (!_wrote)
           InkButton(

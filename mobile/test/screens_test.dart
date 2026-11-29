@@ -14,6 +14,7 @@ import 'package:verbarium/engine/engine.dart';
 import 'package:verbarium/engine/jobs.dart';
 import 'package:verbarium/ui/coronation.dart';
 import 'package:verbarium/ui/hikayat.dart';
+import 'package:verbarium/data/law.dart';
 import 'package:verbarium/ui/law.dart';
 import 'package:verbarium/ui/crest.dart';
 import 'package:verbarium/ui/lore.dart';
@@ -538,6 +539,45 @@ void main() {
     await beat(tester);
     expect(find.textContaining('1 / '), findsOneWidget);
     await shot(tester, '93-latihan');
+    await tester.pump(const Duration(seconds: 1));
+  });
+
+  testWidgets('Valdoro’s Hall of Laws: Spanish Decrees, and the letters to type them with', (tester) async {
+    phone(tester);
+    final app = await learner(tester, rank: 0, share: 0, history: false);
+    await tester.runAsync(() => app.chooseRealm('es'));
+    await tester.pumpWidget(
+      MaterialApp(
+        debugShowCheckedModeBanner: false,
+        builder: (c, child) => LookHost(child: child!),
+        home: const LawHall(),
+      ),
+    );
+    await beat(tester, 900);
+    expect(find.textContaining('Valdoro'), findsWidgets);
+    await shot(tester, '94-hukum-valdoro');
+    // a typed exercise of a kingdom of another language shows its letters; tapping one writes it
+    final book = await tester.runAsync(() => LawBook.load('es'));
+    final decree = book!.byId('es-irregulares-raiz')!;
+    final ex = decree.exs.firstWhere((e) => e.kind == ExKind.fill);
+    await tester.pumpWidget(
+      MaterialApp(
+        debugShowCheckedModeBanner: false,
+        builder: (c, child) => LookHost(child: child!),
+        home: Scaffold(
+          body: Padding(
+            padding: const EdgeInsets.all(20),
+            child: ExerciseView(book: book, decree: decree, ex: ex, onDone: (_, {firstTry = true}) {}),
+          ),
+        ),
+      ),
+    );
+    await beat(tester);
+    expect(find.text('ñ'), findsOneWidget);
+    await tester.tap(find.text('ñ'));
+    await beat(tester);
+    expect(find.text('ñ'), findsNWidgets(2));
+    await shot(tester, '95-latihan-valdoro');
     await tester.pump(const Duration(seconds: 1));
   });
 

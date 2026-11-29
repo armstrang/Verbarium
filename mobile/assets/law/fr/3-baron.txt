@@ -87,3 +87,20 @@ ex|sort|passé fini,encore vrai|il y a un an,pendant un mois;depuis un an,depuis
 ex|why|Elle travaille ici depuis six mois.
 ex|write|depuis|Je connais Paul depuis l’école primaire.
 ex|listen|On se connaît [depuis] longtemps.
+
+@ fr-demonstratifs
+name|en|Celui, celle, ce qui, ce que
+name|id|Celui, celle, ce qui, ce que
+story|De ces deux épées, le baron préfère [celle] de son père. [Celui] qui la portera sera son fils. [Ce qui] l’inquiète, c’est la guerre ; [ce qu’]il veut, c’est la paix.
+rule|en|Celui, celle, ceux, celles replace a noun already named: mon livre et celui de Paul; -ci is this one, -là that one. Ce qui (subject) and ce que (object) mean what: ce qui arrive, ce que tu veux.
+rule|id|Celui, celle, ceux, celles menggantikan kata benda yang sudah disebut: mon livre et celui de Paul; -ci yang ini, -là yang itu. Ce qui (subjek) dan ce que (objek) berarti apa yang: ce qui arrive, ce que tu veux.
+ex|fill|Ma voiture est rouge, [celle] de Marc est bleue.|celui/celle
+ex|fill|Je ne comprends pas [ce que] tu dis.|ce qui/ce que
+ex|choose|[Ce qui] me plaît, c’est la musique.|Ce que,Celui
+ex|choose|Ces gâteaux-ci sont bons, mais [ceux]-là sont meilleurs.|celles,celui
+ex|fix|Prends {celle} qui est sur la table : le livre bleu.|celui
+ex|pair|Dis-moi ce que tu penses.|Dis-moi ce qui tu penses.
+ex|match|un livre=celui;une table=celle;des livres=ceux;des tables=celles
+ex|sort|ce qui,ce que|ce qui arrive,ce qui plaît;ce que je veux,ce que tu dis
+ex|write|ce que|Fais ce que tu veux, mais fais-le bien.
+ex|listen|Je prends [celui]-ci.

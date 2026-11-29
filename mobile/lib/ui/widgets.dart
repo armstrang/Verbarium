@@ -604,7 +604,6 @@ Future<void> notice(BuildContext context, {required String title, required Strin
   );
 }
 
-
 /// A line that opens with an illuminated initial: the first letter set large in the title's tincture, inside a small
 /// gilt square. Read by screen readers as the plain sentence.
 class Illuminated extends StatelessWidget {
@@ -635,7 +634,10 @@ class Illuminated extends StatelessWidget {
                     border: Border.all(color: look.pal.gold, width: 1.2),
                     color: look.pal.field,
                   ),
-                  child: Text(first, style: style.copyWith(fontSize: size * 1.45, color: look.accent, height: 1.1)),
+                  child: Text(
+                    first,
+                    style: style.copyWith(fontSize: size * 1.45, color: look.accent, height: 1.1),
+                  ),
                 ),
               ),
               TextSpan(text: rest),
@@ -645,4 +647,54 @@ class Illuminated extends StatelessWidget {
       ),
     );
   }
+}
+
+/// a letter a phone keyboard may not offer at once (é, ß, ñ…), as a key under the field
+class LetterKey extends StatelessWidget {
+  final String letter;
+  final VoidCallback onTap;
+  const LetterKey(this.letter, {super.key, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    final pal = Look.of(context).pal;
+    return Press(
+      onTap: onTap,
+      label: letter,
+      child: Container(
+        width: 48,
+        height: 48,
+        alignment: Alignment.center,
+        decoration: BoxDecoration(
+          color: pal.deep,
+          border: Border.all(color: pal.line),
+          borderRadius: BorderRadius.circular(6),
+        ),
+        child: Text(letter, style: T.body(19, pal.ink)),
+      ),
+    );
+  }
+}
+
+/// the kingdom's letters as a row of keys; nothing when it has none (English)
+class LetterKeys extends StatelessWidget {
+  final List<String> letters;
+  final void Function(String) onTap;
+  const LetterKeys(this.letters, {super.key, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    if (letters.isEmpty) return const SizedBox.shrink();
+    return Wrap(spacing: 6, runSpacing: 6, children: [for (final c in letters) LetterKey(c, onTap: () => onTap(c))]);
+  }
+}
+
+/// puts [c] where the cursor of [field] is, replacing a selection
+void typeInto(TextEditingController field, String c) {
+  final v = field.value;
+  final sel = v.selection.isValid ? v.selection : TextSelection.collapsed(offset: v.text.length);
+  field.value = TextEditingValue(
+    text: v.text.replaceRange(sel.start, sel.end, c),
+    selection: TextSelection.collapsed(offset: sel.start + c.length),
+  );
 }

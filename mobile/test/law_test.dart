@@ -7,6 +7,7 @@ import 'package:verbarium/data/law.dart';
 import 'package:verbarium/data/store.dart';
 import 'package:verbarium/engine/engine.dart';
 import 'package:verbarium/engine/law_engine.dart';
+import 'package:verbarium/ui/law.dart';
 
 LawBook bookOf(String kingdom) {
   final decrees = <Decree>[];
@@ -98,13 +99,47 @@ void main() {
     expect(book.forSlip('plural'), isNotNull);
   });
 
-  test('every kingdom with laws has them in all seven tiers once written', () {
+  test('every kingdom has laws in all seven tiers', () {
     for (final k in ['en', 'de', 'es', 'fr', 'pt']) {
       final b = bookOf(k);
-      if (b.decrees.isEmpty) continue;
+      expect(b.decrees, isNotEmpty, reason: k);
       for (var t = 0; t <= Engine.maxRank; t++) {
         expect(b.tier(t).length, greaterThanOrEqualTo(6), reason: '$k tier $t');
       }
     }
-  }, skip: 'enabled once every tier is written');
+  });
+
+  test('every answer can be given on the screen it is asked on', () {
+    for (final k in ['en', 'de', 'es', 'fr', 'pt']) {
+      for (final d in bookOf(k).decrees) {
+        for (final e in d.exs) {
+          final w = '$k ${d.id} ${e.kind.name} ${e.f.first}';
+          switch (e.kind) {
+            // the form asked for is found in the model, accents and all
+            case ExKind.write:
+              expect(hasForm(e.f[1], e.f[0]), isTrue, reason: w);
+            // the gap of a typed sentence is not empty and the sentence around it reads
+            case ExKind.fill || ExKind.listen:
+              expect(e.gap.$2.trim(), isNotEmpty, reason: w);
+            // the wrong word is one word, and it can be found in the sentence to tap
+            case ExKind.fix:
+              final wrong = RegExp(r'\{(.+?)\}').firstMatch(e.f[0])!.group(1)!;
+              expect(wrong.contains(' '), isFalse, reason: w);
+            // a pair is two different sentences
+            case ExKind.pair:
+              expect(e.f[0].trim() == e.f[1].trim(), isFalse, reason: w);
+            default:
+          }
+        }
+      }
+    }
+  });
+
+  test('a form is found as whole words, accents included', () {
+    expect(hasForm('Ojalá llegue pronto.', 'ojalá'), isTrue);
+    expect(hasForm('Amanhã vou à casa da avó.', 'à'), isTrue);
+    expect(hasForm('Il a été vu.', 'a été'), isTrue);
+    expect(hasForm('Ich hatte Hunger.', 'hat'), isFalse);
+    expect(hasForm('I’ve been here.', "I have been"), isTrue);
+  });
 }

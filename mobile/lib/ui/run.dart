@@ -1556,11 +1556,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         ],
         if (typing && App.I.kingdom.letters.isNotEmpty) ...[
           const SizedBox(height: 12),
-          Wrap(
-            spacing: 6,
-            runSpacing: 6,
-            children: [for (final c in App.I.kingdom.letters) _LetterKey(c, onTap: () => _typeLetter(c))],
-          ),
+          LetterKeys(App.I.kingdom.letters, onTap: _typeLetter),
         ],
         const SizedBox(height: 12),
         _noteLine(note),
@@ -2355,32 +2351,6 @@ class _Hp extends StatelessWidget {
 }
 
 /// a letter the keyboard may hide (ä, ñ, ç …), pressed into the gap
-class _LetterKey extends StatelessWidget {
-  final String letter;
-  final VoidCallback onTap;
-  const _LetterKey(this.letter, {required this.onTap});
-
-  @override
-  Widget build(BuildContext context) {
-    final pal = Look.of(context).pal;
-    return Press(
-      onTap: onTap,
-      label: letter,
-      child: Container(
-        width: 48,
-        height: 48,
-        alignment: Alignment.center,
-        decoration: BoxDecoration(
-          color: pal.deep,
-          border: Border.all(color: pal.line),
-          borderRadius: BorderRadius.circular(6),
-        ),
-        child: Text(letter, style: T.body(19, pal.ink)),
-      ),
-    );
-  }
-}
-
 /// the time left, as a ring
 class _RingPainter extends CustomPainter {
   final double left;
