@@ -45,6 +45,45 @@ void main() {
     expect(g.bonus(0).xp, 0);
   });
 
+  test('the same word again on the same day pays half; an honest "I don’t know" holds the combo, a wrong guess breaks it', () {
+    final w = d.words.firstWhere((x) => x.tier == 3);
+    expect(g.onAnswer(w, Quiz.cloze, Grade.clean, 9000).xp, 10);
+    g.combo = 0;
+    expect(g.onAnswer(w, Quiz.cloze, Grade.clean, 9000, repeat: true).xp, 5);
+    g.combo = 5;
+    g.onAnswer(w, Quiz.cloze, Grade.wrong, 9000, err: 'm', honest: true);
+    expect(g.combo, 5);
+    g.onAnswer(w, Quiz.cloze, Grade.wrong, 9000, err: 'm');
+    expect(g.combo, 0);
+  });
+
+  test('cramming pays less than spacing: five answers in one day earn less than one a day for five days', () {
+    final words = d.words.where((x) => x.tier == 3).take(5).toList();
+    int run(bool spaced) {
+      final st = Store(MemoryBackend());
+      var t = DateTime(2026, 11, 2, 9).millisecondsSinceEpoch;
+      final en = Engine(st, d, clock: () => t);
+      final ga = Game(st, en);
+      for (final w in words) {
+        en.answer(w, Grade.clean); // met
+        en.answer(w, Grade.clean); // first gap
+      }
+      t += Engine.day;
+      final before = ga.xp;
+      for (var round = 0; round < 5; round++) {
+        for (final w in words) {
+          en.answer(w, Grade.clean);
+          ga.combo = 0;
+          ga.onAnswer(w, Quiz.cloze, Grade.clean, 9000, counted: en.lastCounted, repeat: en.lastRepeat);
+        }
+        t += spaced ? Engine.day : 60000;
+      }
+      return ga.xp - before;
+    }
+
+    expect(run(false), lessThan(run(true)));
+  });
+
   test('how much of the meaning a gap shows: new words always, then less with each level', () {
     Word at(int tier) => d.words.firstWhere((x) => x.tier == tier);
     expect(Engine.hintLevel(at(4), true, false), 0, reason: 'a new word is introduced with its meaning');

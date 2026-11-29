@@ -187,6 +187,35 @@ void main() {
     expect(e.streak, 0);
   });
 
+  test('a spare candle forgives one missed day a week, after four days of study; a second in the week does not', () {
+    void study() => e.answer(e.freshWords(1).single, Grade.clean);
+    for (var i = 0; i < 5; i++) {
+      study();
+      days(1);
+    }
+    // a day off, then today
+    days(1);
+    expect(e.streak, 5, reason: 'yesterday forgiven, today not yet studied');
+    expect(e.restedYesterday, isTrue);
+    study();
+    expect(e.streak, 6, reason: 'a forgiven day keeps the streak but does not add to it');
+    // a second day off within the same week: only one of the two is forgiven, so the streak starts again after the
+    // earlier one
+    days(2);
+    expect(e.streak, 1);
+  });
+
+  test('a spare candle is earned: one missed day after only three days of study breaks the streak', () {
+    void study() => e.answer(e.freshWords(1).single, Grade.clean);
+    for (var i = 0; i < 3; i++) {
+      study();
+      days(1);
+    }
+    days(1);
+    expect(e.streak, 0);
+    expect(e.restedYesterday, isFalse);
+  });
+
   test('one streak is kept across the kingdoms: a day in Grauwacht carries Aldmere’s streak on', () {
     e.answer(e.freshWords(1).single, Grade.clean);
     days(1);

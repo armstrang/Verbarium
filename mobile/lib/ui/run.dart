@@ -508,6 +508,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         hinted: hinted,
         recall: recall,
         counted: _e.lastCounted,
+        repeat: _e.lastRepeat,
         honest: _honest,
         firstKey: _firstKey,
         edits: _edits,

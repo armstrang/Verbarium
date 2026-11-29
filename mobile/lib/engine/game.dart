@@ -479,6 +479,7 @@ class Game {
     bool hinted = false,
     double recall = -1,
     bool counted = false,
+    bool repeat = false,
     bool honest = false,
     int firstKey = 0,
     int edits = 0,
@@ -512,7 +513,8 @@ class Game {
       er[w.id] = err;
     }
 
-    combo = right ? combo + 1 : 0;
+    // an honest "I don't know" holds the combo where it was; only a wrong answer breaks it
+    combo = right ? combo + 1 : (honest ? combo : 0);
     if (combo > _int('bc')) _g['bc'] = combo;
     final crit = right && quiz == Quiz.cloze && g == Grade.clean && ms > 0 && ms < critMs + 1000 * perk('critWin');
     if (crit) _g['cr'] = _int('cr') + 1;
@@ -535,6 +537,8 @@ class Game {
       if (night) gain += perk('nightXp');
       if (firstToday) gain += perk('dayXp');
       gain += perk('xpAll');
+      // the same word again on the same day is practice: the memory has already counted it, so half the experience
+      if (repeat) gain = max(1, gain ~/ 2);
     }
 
     // the build: what kind of learner this answer shows. Each side is a running mean of how well, not how much

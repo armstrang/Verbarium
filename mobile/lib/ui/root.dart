@@ -1431,6 +1431,15 @@ class TodayStatus extends StatelessWidget {
           'Weltboss: deine Prüfung ist in $days Tagen. Keine Wiederholung liegt nach diesem Tag.',
           'Chefão mundial: sua prova é em $days dias. Nenhuma revisão passa desse dia.',
         ),
+      if (e.restedYesterday && e.dayLog(Engine.dayKey(e.now())).every((v) => v == 0))
+        tr(
+          'Kemarin kamu istirahat. Lilin cadanganmu terpakai, apimu tetap menyala.',
+          'You rested yesterday. Your spare candle was used; your flame is still lit.',
+          'Ayer descansaste. Se usó tu vela de reserva; tu llama sigue encendida.',
+          'Hier, tu t’es reposé. Ta bougie de réserve a servi ; ta flamme brûle toujours.',
+          'Gestern hast du pausiert. Deine Reservekerze wurde gebraucht; deine Flamme brennt weiter.',
+          'Ontem você descansou. Sua vela reserva foi usada; sua chama continua acesa.',
+        ),
       if (g.rested > 0)
         tr(
           'Selamat kembali. ${g.rested} XP berikutnya dihitung dua kali.',

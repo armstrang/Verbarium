@@ -274,11 +274,15 @@ class Engine {
   /// whether the last call of [answer] moved the memory (false: practice, or a word only met)
   bool lastCounted = false;
 
+  /// whether the last call of [answer] was the same word again on the same study day (practice: half the XP)
+  bool lastRepeat = false;
+
   /// Records one answer. [count] = false keeps it out of the daily log (placement). [ms] is the time taken.
   void answer(Word w, Grade g, {bool count = true, Quiz quiz = Quiz.cloze, int ms = 0}) {
     final t = now();
     final old = _mem[w.id];
     lastCounted = false;
+    lastRepeat = false;
     if (old == null) {
       // a word met for the first time (its meaning is chosen): not rated yet, its gap comes later
       _put(w, Mem(0, t, 0, 0, t, false, 5));
@@ -289,6 +293,7 @@ class Engine {
     final first = m.reps == 0;
     // the same study day again: practice, the memory stays as it was
     if (!first && studyDay(m.last) == studyDay(t)) {
+      lastRepeat = true;
       if (count) _log(false, g != Grade.wrong);
       return;
     }
@@ -417,10 +422,17 @@ class Engine {
   static const widgetStreak = 10;
 
   /// days in a row with at least one answer in any kingdom, counting today or yesterday as the latest: one streak
-  /// for the whole realm, whichever language was learned that day
-  int get streak {
-    var n = 0;
-    var d = DateTime.fromMillisecondsSinceEpoch(now());
+  /// for the whole realm, whichever language was learned that day. One missed day a week is forgiven (a spare
+  /// candle) when at least four of the seven days before it were studied: earned, never bought, never stored up.
+  /// A forgiven day keeps the streak alive but does not add to it.
+  int get streak => _streak().$1;
+
+  /// yesterday was forgiven by the spare candle (said once on Today)
+  bool get restedYesterday => _streak().$2.contains(
+    dayKey(DateTime.fromMillisecondsSinceEpoch(now()).subtract(const Duration(days: 1)).millisecondsSinceEpoch),
+  );
+
+  (int, Set<String>) _streak() {
     final logs = store.allLogs();
     final widget = store.widgetDays();
     bool active(DateTime x) {
@@ -434,12 +446,33 @@ class Engine {
       return false;
     }
 
-    if (!active(d)) d = d.subtract(const Duration(days: 1));
-    while (active(d)) {
-      n++;
-      d = d.subtract(const Duration(days: 1));
+    const one = Duration(days: 1);
+    var d = DateTime.fromMillisecondsSinceEpoch(now());
+    if (!active(d)) d = d.subtract(one);
+    var n = 0, walked = 0;
+    int? lastRest;
+    final rests = <String>{};
+    while (walked < 4000) {
+      if (active(d)) {
+        n++;
+      } else {
+        // a single day missed, with study on the day before it
+        if (!active(d.subtract(one))) break;
+        // one a week
+        if (lastRest != null && walked - lastRest < 7) break;
+        // earned: four of the seven days before it studied
+        var studied = 0;
+        for (var i = 1; i <= 7; i++) {
+          if (active(d.subtract(one * i))) studied++;
+        }
+        if (studied < 4) break;
+        rests.add(dayKey(d.millisecondsSinceEpoch));
+        lastRest = walked;
+      }
+      d = d.subtract(one);
+      walked++;
     }
-    return n;
+    return (n, rests);
   }
 
   // ---------------------------------------------------------------- settings the engine needs
