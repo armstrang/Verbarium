@@ -208,7 +208,8 @@ class _B {
 // ---------------------------------------------------------------------------- figures (hero and the people you fight)
 
 /// windup and strike are the two halves of one blow in the arena: the weapon drawn back, then swung through
-enum HeroPose { idle, walk, attack, hurt, cheer, windup, strike }
+/// read: the day's work done, the hero stands reading an open book (Today)
+enum HeroPose { idle, walk, attack, hurt, cheer, windup, strike, read }
 
 /// width and height of a figure's grid; the body stands in the left 35 columns, the rest is room for a swing
 const figW = 40, figH = 43;
@@ -343,7 +344,7 @@ void _figure(_B b, _Fig f, HeroPose pose, int frame) {
     _ => 0,
   };
   final hurt = pose == HeroPose.hurt;
-  final breathe = pose == HeroPose.idle && frame.isOdd;
+  final breathe = (pose == HeroPose.idle || pose == HeroPose.read) && frame.isOdd;
   final ux = hurt ? -1.0 : (wp == 2 ? 1.0 : 0.0);
   final uy = breathe || hurt ? 1.0 : (pose == HeroPose.walk && frame.isOdd ? -1.0 : 0.0);
   final sleeve = f.heavy ? 'metal' : 'coat';
@@ -597,8 +598,11 @@ void _figure(_B b, _Fig f, HeroPose pose, int frame) {
   if (f.mask) b.rows(10, 13, ['############', '.##########.'], 'mask');
   if (f.beard) b.rows(11, 13, ['##########', '##########', '.########.', '..######..', '...####...'], 'beard');
 
-  // ---- the right arm and what it carries
-  if (f.arm == 3) {
+  // ---- the right arm and what it carries (reading, both hands hold the book and the weapon is put away)
+  if (pose == HeroPose.read) {
+    b.line(22, 18, 22, 21, sleeve, width: 3);
+    b.ell(22.6, 18, 2.6, 2.2, sleeve);
+  } else if (f.arm == 3) {
     // a bow is held out in front, at the height of the chest
     b.line(22, 18, 25, 15, sleeve, width: 3);
     b.rect(25, 14, 27, 16, hand);
@@ -671,6 +675,23 @@ void _figure(_B b, _Fig f, HeroPose pose, int frame) {
   }
   if (f.arm == 3 || f.arm == 7) b.ell(22.6, 18, 2.6, 2.2, sleeve);
   if (f.heavy) b.rect(22, 20, 24, 20, 'trim');
+
+  // ---- an open book held at the chest, read with both hands
+  if (pose == HeroPose.read) {
+    b.n++;
+    b.rect(10, 19, 21, 24, 'leather');
+    b.n++;
+    b.rect(11, 19, 15, 23, 'page');
+    b.rect(16, 19, 20, 23, 'page');
+    b.n++;
+    for (final y in const [20, 22]) {
+      b.span(y, 12, 14, 'string');
+      b.span(y, 17, 19, 'string');
+    }
+    b.rect(9, 21, 10, 22, hand);
+    b.rect(21, 21, 22, 22, hand);
+    b.n++;
+  }
 
   // ---- the shield, in front of the left arm
   if (f.shield) {

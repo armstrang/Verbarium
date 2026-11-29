@@ -125,6 +125,8 @@ class HeroTab extends StatelessWidget {
             ),
           ],
         ),
+        // every fifth level adds to the rule under the name: a line, a double line, a lozenge, its ends, a row of dots
+        if (g.level >= 5) Padding(padding: const EdgeInsets.only(top: 2, bottom: 4), child: LevelOrnament(g.level)),
         Text(job.hint, style: T.display(16.5, pal.ink, italic: true)),
         if (g.title.isNotEmpty) Text(g.title, style: T.display(16, pal.muted, italic: true)),
         const SizedBox(height: 8),
@@ -1065,4 +1067,62 @@ class _Land extends CustomPainter {
 
   @override
   bool shouldRepaint(_Land old) => old.code != code || old.night != night;
+}
+
+/// The rule under the hero's name, richer every five levels. Drawn by code, in the gold of the page.
+class LevelOrnament extends StatelessWidget {
+  final int level;
+  const LevelOrnament(this.level, {super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final pal = Look.of(context).pal;
+    return ExcludeSemantics(
+      child: SizedBox(
+        height: 14,
+        width: double.infinity,
+        child: CustomPaint(painter: _OrnamentPainter((level ~/ 5).clamp(1, 5), pal.gold)),
+      ),
+    );
+  }
+}
+
+class _OrnamentPainter extends CustomPainter {
+  final int tier;
+  final Color gold;
+  const _OrnamentPainter(this.tier, this.gold);
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final p = Paint()
+      ..color = gold
+      ..strokeWidth = 1.2;
+    final y = size.height / 2, w = size.width * 0.62, x0 = 0.0, x1 = w;
+    canvas.drawLine(Offset(x0, y), Offset(x1, y), p);
+    if (tier >= 2) canvas.drawLine(Offset(x0 + 6, y + 3), Offset(x1 - 6, y + 3), p..strokeWidth = 0.7);
+    void lozenge(double cx, double r) {
+      final path = Path()
+        ..moveTo(cx, y - r)
+        ..lineTo(cx + r, y)
+        ..lineTo(cx, y + r)
+        ..lineTo(cx - r, y)
+        ..close();
+      canvas.drawPath(path, Paint()..color = gold);
+    }
+
+    if (tier >= 3) lozenge(w / 2, 4.5);
+    if (tier >= 4) {
+      lozenge(x0 + 3, 3);
+      lozenge(x1 - 3, 3);
+    }
+    if (tier >= 5) {
+      for (var i = 1; i < 6; i++) {
+        canvas.drawCircle(Offset(w / 2 + i * 10, y - 4), 0.9, Paint()..color = gold);
+        canvas.drawCircle(Offset(w / 2 - i * 10, y - 4), 0.9, Paint()..color = gold);
+      }
+    }
+  }
+
+  @override
+  bool shouldRepaint(_OrnamentPainter o) => o.tier != tier || o.gold != gold;
 }

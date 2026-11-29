@@ -144,6 +144,13 @@ class Quest {
 }
 
 /// what one answer earned, for the screen to show
+/// a week in figures, for the ledger on Monday
+class Ledger {
+  final int fresh, reviews, accuracy, days, harvest;
+  final String? weak;
+  const Ledger(this.fresh, this.reviews, this.accuracy, this.days, this.harvest, this.weak);
+}
+
 class Reward {
   final int xp, combo;
   final bool crit, levelUp;
@@ -431,11 +438,10 @@ class Game {
   Game(this.store, this.e) {
     // the harvest starts now: words already solid when it began count as harvested, so an update pours out no XP
     // for old work
-    if (_g['hv'] == null)
-      _g['hv'] = [
-        for (final w in e.deck.words)
-          if (e.solid(w)) w.id,
-      ];
+    _g['hv'] ??= [
+      for (final w in e.deck.words)
+        if (e.solid(w)) w.id,
+    ];
   }
 
   Map<String, dynamic> get _g => store.map('game');
@@ -460,6 +466,10 @@ class Game {
     final before = level;
     _g['xp'] = xp + n;
     store.touch();
+    // every tenth level earns a stanza in the Chronicle
+    for (var l = before + 1; l <= level; l++) {
+      if (l % 10 == 0) e.note('level', e.rank, extra: {'l': l});
+    }
     return level > before;
   }
 
@@ -1242,6 +1252,33 @@ class Game {
   // ---------------------------------------------------------------- quests
 
   List<Quest>? _daily, _weekly;
+
+  /// Last week's ledger, shown once on Today until it is closed: what was done, not what was missed.
+  /// Null when it has been closed this week, or when nothing was studied last week.
+  Ledger? get ledger {
+    final key = _weekKey;
+    if (_g['lg'] == key) return null;
+    final monday = DateTime.fromMillisecondsSinceEpoch(e.now())
+        .subtract(Duration(days: DateTime.fromMillisecondsSinceEpoch(e.now()).weekday - 1));
+    var fresh = 0, reviews = 0, right = 0, answers = 0, days = 0, harvest = 0;
+    for (var i = 1; i <= 7; i++) {
+      final day = Engine.dayKey(monday.subtract(Duration(days: i)).millisecondsSinceEpoch);
+      final l = e.dayLog(day);
+      fresh += l[0];
+      reviews += l[1];
+      right += l[2];
+      answers += l[2] + l[3];
+      if (l[0] + l[1] > 0) days++;
+      harvest += harvestOn(day);
+    }
+    if (days == 0) return null;
+    return Ledger(fresh, reviews, answers == 0 ? 0 : (100 * right / answers).round(), days, harvest, weakFamily);
+  }
+
+  void closeLedger() {
+    _g['lg'] = _weekKey;
+    store.touch();
+  }
 
   String get _weekKey {
     final d = DateTime.fromMillisecondsSinceEpoch(e.now());

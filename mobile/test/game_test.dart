@@ -104,6 +104,25 @@ void main() {
     expect(g.onAnswer(w, Quiz.cloze, Grade.clean, 9000, counted: e.lastCounted).harvest, isFalse);
   });
 
+  test('last week’s ledger shows once in a new week, and only after a week with study', () {
+    // 10 Nov 2026 is a Tuesday: nothing was studied the week before
+    expect(g.ledger, isNull);
+    e.answer(e.freshWords(1).single, Grade.clean);
+    now += 7 * Engine.day;
+    final l = g.ledger;
+    expect(l, isNotNull);
+    expect(l!.fresh, 1);
+    expect(l.days, 1);
+    g.closeLedger();
+    expect(g.ledger, isNull);
+  });
+
+  test('every tenth level is written in the Chronicle', () {
+    final before = e.events.where((ev) => ev['k'] == 'level').length;
+    g.bonus(Game.xpFor(10));
+    expect(e.events.where((ev) => ev['k'] == 'level').length, before + 1);
+  });
+
   test('how much of the meaning a gap shows: new words always, then less with each level', () {
     Word at(int tier) => d.words.firstWhere((x) => x.tier == tier);
     expect(Engine.hintLevel(at(4), true, false), 0, reason: 'a new word is introduced with its meaning');

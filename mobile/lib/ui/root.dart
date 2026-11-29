@@ -1569,6 +1569,8 @@ class Today extends StatelessWidget {
                   shield: g.tone('shield'),
                   cloak: g.tone('cloak'),
                   livery: App.I.livery,
+                  // the day's work done: nothing waiting, no new word left for today
+                  pose: e.dueCount == 0 && e.plan().fresh == 0 ? HeroPose.read : HeroPose.idle,
                   size: 64,
                 ),
                 const SizedBox(width: 12),
@@ -1657,6 +1659,7 @@ class Today extends StatelessWidget {
             ],
           ),
         ),
+        if (g.ledger != null) LedgerCard(g.ledger!),
         const TodayStatus(),
         const SizedBox(height: 14),
         if (!plan.empty)
@@ -1782,11 +1785,7 @@ class Today extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 4),
-        for (final (i, q) in quests.indexed)
-          Rise(
-            delay: Dur.beat + Dur.step * (i + 1),
-            child: QuestRow(q),
-          ),
+        for (final (i, q) in quests.indexed) Rise(delay: Dur.beat + Dur.step * (i + 1), child: QuestRow(q)),
         if (advice.isNotEmpty) ...[
           const SizedBox(height: 16),
           Container(
@@ -2016,6 +2015,103 @@ class Notice extends StatelessWidget {
             const SizedBox(height: 6),
             Text(text, style: T.body(16, pal.muted)),
             if (action != null) ...[const SizedBox(height: 14), InkButton(action!, outline: true, onTap: onTap)],
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// The ledger of last week, on the first look of a new week: four figures and one line from the Chronicler about
+/// one real thing. Closed with one tap; not shown again that week.
+class LedgerCard extends StatelessWidget {
+  final Ledger l;
+  const LedgerCard(this.l, {super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final pal = Look.of(context).pal;
+    Widget figure(int n, String label) => Expanded(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Odometer(n, from: 0, style: T.display(26, pal.ink)),
+          Text(label, style: T.body(13.5, pal.muted)),
+        ],
+      ),
+    );
+    final line = l.weak != null
+        ? tr(
+            'Penulis Kronik mencatat: bentuk ${familyName(l.weak!)} paling sering tergelincir. Minggu ini, perhatikan itu.',
+            'The Chronicler notes: ${familyName(l.weak!)} slipped most often. This week, watch for it.',
+            'El Cronista anota: ${familyName(l.weak!)} fue lo que más falló. Esta semana, vigílalo.',
+            'Le Chroniqueur note : ${familyName(l.weak!)} a le plus souvent glissé. Cette semaine, surveille-le.',
+            'Der Chronist vermerkt: ${familyName(l.weak!)} ist am häufigsten verrutscht. Achte diese Woche darauf.',
+            'O Cronista anota: ${familyName(l.weak!)} foi o que mais escorregou. Nesta semana, preste atenção.',
+          )
+        : tr(
+            'Penulis Kronik mencatat ${l.days} hari belajar dengan ketepatan ${l.accuracy}%.',
+            'The Chronicler records ${l.days} days of study at ${l.accuracy}% accuracy.',
+            'El Cronista registra ${l.days} días de estudio con un ${l.accuracy} % de acierto.',
+            'Le Chroniqueur consigne ${l.days} jours d’étude à ${l.accuracy} % de justesse.',
+            'Der Chronist verzeichnet ${l.days} Lerntage bei ${l.accuracy} % Treffsicherheit.',
+            'O Cronista registra ${l.days} dias de estudo com ${l.accuracy}% de acerto.',
+          );
+    return Padding(
+      padding: const EdgeInsets.only(top: 12),
+      child: Container(
+        padding: const EdgeInsets.fromLTRB(14, 12, 6, 6),
+        decoration: BoxDecoration(
+          color: pal.field,
+          border: Border.all(color: pal.gold, width: 1.2),
+          borderRadius: BorderRadius.circular(12),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              tr(
+                'Buku besar minggu lalu',
+                'Last week’s ledger',
+                'El libro de la semana pasada',
+                'Le registre de la semaine passée',
+                'Das Buch der letzten Woche',
+                'O livro da semana passada',
+              ),
+              style: T.label(pal.muted),
+            ),
+            const SizedBox(height: 8),
+            Row(
+              children: [
+                figure(
+                  l.fresh,
+                  tr('kata baru', 'new words', 'palabras nuevas', 'nouveaux mots', 'neue Wörter', 'palavras novas'),
+                ),
+                figure(l.harvest, tr('dipanen', 'harvested', 'cosechadas', 'récoltés', 'geerntet', 'colhidas')),
+                figure(
+                  l.days,
+                  tr('hari belajar', 'days studied', 'días de estudio', 'jours d’étude', 'Lerntage', 'dias de estudo'),
+                ),
+              ],
+            ),
+            const SizedBox(height: 8),
+            Padding(
+              padding: const EdgeInsets.only(right: 8),
+              child: Text(line, style: T.display(16, pal.ink, italic: true)),
+            ),
+            Align(
+              alignment: Alignment.centerRight,
+              child: TextButton(
+                onPressed: () {
+                  App.I.game.closeLedger();
+                  App.I.changed();
+                },
+                child: Text(
+                  tr('Tutup', 'Close', 'Cerrar', 'Fermer', 'Schließen', 'Fechar'),
+                  style: T.body(15, pal.ink, w: FontWeight.w600),
+                ),
+              ),
+            ),
           ],
         ),
       ),

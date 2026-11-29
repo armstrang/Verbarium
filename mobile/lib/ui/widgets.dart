@@ -603,3 +603,46 @@ Future<void> notice(BuildContext context, {required String title, required Strin
     ),
   );
 }
+
+
+/// A line that opens with an illuminated initial: the first letter set large in the title's tincture, inside a small
+/// gilt square. Read by screen readers as the plain sentence.
+class Illuminated extends StatelessWidget {
+  final String text;
+  final TextStyle style;
+  const Illuminated(this.text, {super.key, required this.style});
+
+  @override
+  Widget build(BuildContext context) {
+    if (text.isEmpty) return const SizedBox.shrink();
+    final look = Look.of(context);
+    final size = style.fontSize ?? 24;
+    final first = String.fromCharCode(text.runes.first);
+    final rest = text.substring(first.length);
+    return Semantics(
+      label: text,
+      child: ExcludeSemantics(
+        child: Text.rich(
+          TextSpan(
+            style: style,
+            children: [
+              WidgetSpan(
+                alignment: PlaceholderAlignment.middle,
+                child: Container(
+                  margin: const EdgeInsets.only(right: 4),
+                  padding: const EdgeInsets.symmetric(horizontal: 5),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: look.pal.gold, width: 1.2),
+                    color: look.pal.field,
+                  ),
+                  child: Text(first, style: style.copyWith(fontSize: size * 1.45, color: look.accent, height: 1.1)),
+                ),
+              ),
+              TextSpan(text: rest),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

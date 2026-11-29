@@ -53,7 +53,8 @@ class ChronicleTab extends StatelessWidget {
       children: [
         Label(tr('Kronik', 'Chronicle', 'Crónica', 'Chronique', 'Chronik', 'Crônica')),
         const SizedBox(height: 6),
-        Text(
+        // the day's line opens with an illuminated initial, like a page of a chronicle
+        Illuminated(
           today[0] + today[1] == 0
               ? tr(
                   'Hari ini belum ada catatan.',
@@ -239,6 +240,42 @@ class _Figure extends StatelessWidget {
 }
 
 /// the Chronicler's note at the start of a week: what the answers showed, and what the week will train
+/// a stanza for every tenth level, in the Chronicler's voice; four turns of it, in order
+String levelStanza(int level) => switch ((level ~/ 10 - 1) % 4) {
+  0 => tr(
+    'Tercatat: level $level. Tinta pertamamu sudah kering, dan halaman berikutnya menunggu.',
+    'Recorded: level $level. Your first ink has dried, and the next page waits.',
+    'Consta: nivel $level. Tu primera tinta se ha secado y la página siguiente espera.',
+    'Il est consigné : niveau $level. Ta première encre a séché, la page suivante attend.',
+    'Verzeichnet: Stufe $level. Deine erste Tinte ist trocken, die nächste Seite wartet.',
+    'Registrado: nível $level. Sua primeira tinta secou, e a página seguinte espera.',
+  ),
+  1 => tr(
+    'Tercatat: level $level. Kata-katamu kini berjalan sendiri di jalan kerajaan.',
+    'Recorded: level $level. Your words now walk the kingdom’s roads on their own.',
+    'Consta: nivel $level. Tus palabras ya recorren solas los caminos del reino.',
+    'Il est consigné : niveau $level. Tes mots parcourent seuls les routes du royaume.',
+    'Verzeichnet: Stufe $level. Deine Wörter gehen jetzt allein die Straßen des Reiches.',
+    'Registrado: nível $level. Suas palavras já andam sozinhas pelas estradas do reino.',
+  ),
+  2 => tr(
+    'Tercatat: level $level. Juru tulis menyalin namamu dengan tinta yang lebih gelap.',
+    'Recorded: level $level. The scribe copies your name in a darker ink.',
+    'Consta: nivel $level. El escriba copia tu nombre con una tinta más oscura.',
+    'Il est consigné : niveau $level. Le scribe recopie ton nom d’une encre plus sombre.',
+    'Verzeichnet: Stufe $level. Der Schreiber schreibt deinen Namen mit dunklerer Tinte ab.',
+    'Registrado: nível $level. O escriba copia seu nome com uma tinta mais escura.',
+  ),
+  _ => tr(
+    'Tercatat: level $level. Lilin di menara menyala lebih lama demi halamanmu.',
+    'Recorded: level $level. The tower’s candle burns longer for your page.',
+    'Consta: nivel $level. La vela de la torre arde más tiempo por tu página.',
+    'Il est consigné : niveau $level. La bougie de la tour brûle plus longtemps pour ta page.',
+    'Verzeichnet: Stufe $level. Die Kerze im Turm brennt länger für deine Seite.',
+    'Registrado: nível $level. A vela da torre arde mais tempo pela sua página.',
+  ),
+};
+
 String weekLine(Map<String, dynamic> ev) {
   final f = '${ev['f'] ?? ''}';
   final fam = '${ev['fam'] ?? ''}';
@@ -377,6 +414,7 @@ class _EventRow extends StatelessWidget {
     final job = Jobs.byId(ev['j'] as String?);
     final text = switch (kind) {
       'week' => weekLine(ev),
+      'level' => levelStanza((ev['l'] as num?)?.toInt() ?? 10),
       'nemesis' => tr(
         'Nemesis "${ev['w']}" dikalahkan dan diturunkan dari Papan Buronan.',
         'The Nemesis "${ev['w']}" was beaten and taken down from the bounty board.',
