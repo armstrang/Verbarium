@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- the widget's halo at xxxhdpi: about 2 dp of blur (see values/styles.xml) -->
+<!-- the widget's halo at xxxhdpi: about 1 dp of blur at 55 % (see values/styles.xml) -->
 <resources>
     <style name="WidgetHaloDark">
-        <item name="android:shadowColor">#FF000000</item>
+        <item name="android:shadowColor">#8C000000</item>
         <item name="android:shadowDx">0</item>
         <item name="android:shadowDy">0</item>
-        <item name="android:shadowRadius">8</item>
+        <item name="android:shadowRadius">4</item>
     </style>
     <style name="WidgetHaloLight">
-        <item name="android:shadowColor">#FFFFFFFF</item>
+        <item name="android:shadowColor">#8CFFFFFF</item>
         <item name="android:shadowDx">0</item>
         <item name="android:shadowDy">0</item>
-        <item name="android:shadowRadius">8</item>
+        <item name="android:shadowRadius">4</item>
     </style>
 </resources>

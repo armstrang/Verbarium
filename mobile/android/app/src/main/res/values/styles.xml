@@ -14,17 +14,17 @@
         <item name="android:navigationBarColor">@android:color/transparent</item>
     </style>
     <!-- The halo under every word on glass (practice_widget_dark.xml, _light.xml; WidgetGlass.halo in the app):
-         about 2 dp of blur at full strength. shadowRadius is in pixels, so each density has its own (values-*dpi). -->
+         about 1 dp of blur at 55 %, thin enough that the words seem part of the glass. shadowRadius is in pixels, so each density has its own (values-*dpi). -->
     <style name="WidgetHaloDark">
-        <item name="android:shadowColor">#FF000000</item>
+        <item name="android:shadowColor">#8C000000</item>
         <item name="android:shadowDx">0</item>
         <item name="android:shadowDy">0</item>
-        <item name="android:shadowRadius">6</item>
+        <item name="android:shadowRadius">3</item>
     </style>
     <style name="WidgetHaloLight">
-        <item name="android:shadowColor">#FFFFFFFF</item>
+        <item name="android:shadowColor">#8CFFFFFF</item>
         <item name="android:shadowDx">0</item>
         <item name="android:shadowDy">0</item>
-        <item name="android:shadowRadius">6</item>
+        <item name="android:shadowRadius">3</item>
     </style>
 </resources>

@@ -372,7 +372,9 @@ class _MiniWidget extends StatelessWidget {
     final light = l?.light ?? true;
     final edge = light ? const Color(0xFF1C1B19).withValues(alpha: 0.15) : Colors.white.withValues(alpha: 0.22);
     // the halo every word on glass carries in the widget (practice_widget_dark.xml, _light.xml)
-    final halo = l == null ? null : [Shadow(color: light ? Colors.white : Colors.black, blurRadius: 2)];
+    final halo = l == null
+        ? null
+        : [Shadow(color: (light ? Colors.white : Colors.black).withValues(alpha: 0.55), blurRadius: 1)];
     TextStyle h(TextStyle s) => halo == null ? s : s.copyWith(shadows: halo);
     final glassy = l != null;
     final radius = BorderRadius.circular(glassy ? 15 : 10);

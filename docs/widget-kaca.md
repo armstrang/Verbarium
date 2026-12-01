@@ -15,9 +15,10 @@ rasio kontras WCAG, minimal 4,5:1, untuk tulisan utama dan tulisan kedua, di ata
 pilihan (putih 10 % di kaca gelap, 40 % di kaca terang). Kilau di dalam kaca dihitung sebagai selubung 10 % warna
 yang melawan tulisan (putih di belakang tulisan terang, hitam di belakang tulisan gelap).
 
-**Halo.** Di kaca, tiap huruf punya bayangan sekitar 2 dp tanpa geser: hitam di bawah tulisan terang, putih di bawah
-tulisan gelap. Dalam rumus, halo dihitung sebagai selubung 35 % warna bayangan yang menutup latar tepat di samping
-huruf (`WidgetGlass.halo`). Ini model, bukan pengukuran: perkiraan yang ditinggalkan blur 2 dp Android di tepi
+**Halo.** Di kaca, tiap huruf punya bayangan tipis, blur sekitar 1 dp dengan kekuatan 55 %, tanpa geser: hitam di
+bawah tulisan terang, putih di bawah tulisan gelap. Sengaja tipis supaya tulisan terasa menyatu dengan kaca (pilihan
+Josh, 1 Des 2026). Dalam rumus, halo dihitung sebagai selubung 20 % warna bayangan yang menutup latar tepat di samping
+huruf (`WidgetGlass.halo`). Ini model, bukan pengukuran: perkiraan yang ditinggalkan blur 1 dp Android di tepi
 goresan huruf 13–18 sp. Bayangan teks hanya bisa dipasang lewat XML, jadi kaca gelap dan kaca terang punya layout
 sendiri (`practice_widget_dark.xml`, `practice_widget_light.xml`), dibuat oleh `content/tools/make_widget_layouts.py`
 dari `practice_widget.xml`; `widget_layout_test` menolak bila keduanya tertinggal. Kapsul pilihan yang dipilih
@@ -37,18 +38,19 @@ saat aplikasi dibuka.
 
 | Gaya | Warna kaca | Tulisan / tulisan kedua | Tanpa info wallpaper | Awal |
 |---|---|---|---|---|
-| Kaca Asap | #14120E | #FFFFFF / #ECE6D8 | 50 % | 40 % |
-| Kaca Susu | #F5F2EA | #1C1B19 / #36322B | 46 % | 40 % |
-| Kaca Lilin | #1E1A14 | #F6ECD2 / #EADFC4 | 56 % | 40 % |
-| Kaca Lambang | warna gelar, digelapkan 45 % ke hitam | #FFFFFF / #F4EFE4 | 52 % | 40 % |
-| Kaca Adaptif | Susu atau Asap, mana yang lebih bening | — | 50 % | 40 % |
+| Kaca Asap | #14120E | #FFFFFF / #ECE6D8 | 66 % | 40 % |
+| Kaca Susu | #F5F2EA | #1C1B19 / #36322B | 59 % | 40 % |
+| Kaca Lilin | #1E1A14 | #F6ECD2 / #EADFC4 | 71 % | 40 % |
+| Kaca Lambang | warna gelar, digelapkan 45 % ke hitam | #FFFFFF / #F4EFE4 | 71 % | 40 % |
+| Kaca Adaptif | Susu atau Asap, mana yang lebih bening | — | 66 % | 40 % |
 
 Penggeser kepekatan turun sampai 30 % (`WidgetGlass.least`); di bawah itu bukan kaca lagi, hanya tulisan di atas
 wallpaper. Bila pilihannya di bawah angka "tanpa info wallpaper", halaman menulis bahwa kaca akan menebal sendiri di
 wallpaper terang. Di wallpaper gelap, kaca asap tetap 30 %. Teks kontras tinggi Android memaksa kaca ke 95 %.
 
-Sebelumnya (tanpa halo, tanpa membaca wallpaper) angkanya 66–72 %. Kilau dan kapsul gaya iOS menambah 4–11 poin
-ke angka tanpa-info itu; di wallpaper gelap kaca tetap bisa 30 %.
+Sebelumnya (tanpa halo, tanpa membaca wallpaper) angkanya 66–72 %. Dengan kilau dan kapsul gaya iOS serta halo yang
+dibuat tipis, angka tanpa-info naik ke 59–71 %; di wallpaper gelap kaca tetap bisa 30 %, dan Kaca Adaptif memilih
+kaca susu di wallpaper terang sehingga tetap bening di sana.
 
 ## Kenapa tulisan di kaca satu warna
 
