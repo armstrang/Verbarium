@@ -1,10 +1,46 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- The practice widget: a sentence with a gap and four words. Filled by PracticeWidget.kt -->
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/w_frame"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- the ground: paper, or a pane of glass tinted and made translucent by PracticeWidget.kt (WidgetGlass in the app) -->
+    <ImageView
+        android:id="@+id/w_glass"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/w_card" />
+
+    <!-- the edge of the glass and the light along its top -->
+    <ImageView
+        android:id="@+id/w_edge"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/w_glass_edge"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/w_shine"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_gravity="top"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="1dp"
+        android:layout_marginEnd="24dp"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/w_glass_shine"
+        android:visibility="gone" />
+
+<LinearLayout
     android:id="@+id/w_root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/w_card"
     android:orientation="vertical"
     android:padding="14dp">
 
@@ -59,7 +95,7 @@
     <LinearLayout
         android:id="@+id/w_row1"
         android:layout_width="match_parent"
-        android:layout_height="40dp"
+        android:layout_height="44dp"
         android:orientation="horizontal">
         <TextView
             android:id="@+id/w_o0"
@@ -98,7 +134,7 @@
     <LinearLayout
         android:id="@+id/w_row2"
         android:layout_width="match_parent"
-        android:layout_height="40dp"
+        android:layout_height="44dp"
         android:layout_marginTop="8dp"
         android:orientation="horizontal">
         <TextView
@@ -135,3 +171,4 @@
             android:textStyle="bold" />
     </LinearLayout>
 </LinearLayout>
+</FrameLayout>

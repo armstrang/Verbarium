@@ -1,7 +1,8 @@
 /// The practice widget on the phone's home screen (Android, `PracticeWidget.kt`): a sentence with a gap and four
 /// words to choose from, no typing. The app and the widget share two files in the app's own files folder:
 ///
-///   widget/deck.json     written here: today's questions for the kingdom being played (12, repeated all day)
+///   widget/deck.json     written here: today's questions for the kingdom being played (12, repeated all day) and
+///                        the widget's look (`glass`, see widget_glass.dart)
 ///   widget/answers.jsonl written by the widget, one line per answer: {"k":code,"id":word,"ok":bool,"t":ms}
 ///
 /// When the app opens (and before it changes kingdom) the answers are read back and then cleared: each counts for
@@ -174,7 +175,7 @@ class HomeWidget {
       }
     }
     final day = Engine.dayKey(app.engine.now());
-    final deck = deckFor(app.engine, app.deck, app.kingdom, day, british: app.british);
+    final deck = deckFor(app.engine, app.deck, app.kingdom, day, british: app.british)..['glass'] = app.glassForWidget;
     final tmp = File('${folder.path}/deck.tmp');
     await tmp.writeAsString(json.encode(deck), flush: true);
     await tmp.rename('${folder.path}/deck.json');

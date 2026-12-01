@@ -147,6 +147,10 @@ class PracticeWidget : AppWidgetProvider() {
             val deck = deck(context)
             val items = deck?.optJSONArray("items")
             if (deck == null || items == null || items.length() == 0) {
+                Glass.of(context, deck)?.let { g ->
+                    Glass.paint(v, g)
+                    for (t in intArrayOf(R.id.w_kingdom, R.id.w_sentence)) v.setTextColor(t, g.ink)
+                }
                 v.setTextViewText(R.id.w_kingdom, "Verbarium")
                 v.setTextViewText(R.id.w_count, "")
                 v.setTextViewText(R.id.w_sentence, deck?.optJSONObject("say")?.optString("empty")
@@ -164,11 +168,16 @@ class PracticeWidget : AppWidgetProvider() {
             v.setTextViewText(R.id.w_kingdom, deck.optString("name"))
             v.setTextViewText(R.id.w_count, "${minOf(n, STREAK)}/$STREAK ${say.optString("today")}")
 
-            val ink = context.getColor(R.color.w_ink)
-            val good = context.getColor(R.color.w_good)
-            val bad = context.getColor(R.color.w_bad)
-            val on = context.getColor(R.color.w_on)
-            val muted = context.getColor(R.color.w_muted)
+            val glass = Glass.of(context, deck)
+            Glass.paint(v, glass)
+            val ink = glass?.ink ?: context.getColor(R.color.w_ink)
+            // on glass, right and wrong are told by marks and words in the glass's own ink, never by colour alone
+            val good = glass?.ink ?: context.getColor(R.color.w_good)
+            val bad = glass?.ink ?: context.getColor(R.color.w_bad)
+            val on = glass?.on ?: context.getColor(R.color.w_on)
+            val muted = glass?.muted ?: context.getColor(R.color.w_muted)
+            v.setTextColor(R.id.w_kingdom, ink)
+            v.setTextColor(R.id.w_count, glass?.ink ?: context.getColor(R.color.w_gold))
 
             // the sentence: the gap as one long line, or the word written in once answered
             val s = SpannableStringBuilder(item.optString("a"))
@@ -181,12 +190,14 @@ class PracticeWidget : AppWidgetProvider() {
                 s.append(ans)
                 s.setSpan(StyleSpan(Typeface.BOLD), at, s.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
                 s.setSpan(ForegroundColorSpan(good), at, s.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+                if (glass != null) s.setSpan(UnderlineSpan(), at, s.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
             }
             val after = item.optString("b")
             if (after.isNotEmpty() && !after.startsWith(".") && !after.startsWith(",") && !after.startsWith("?") &&
                 !after.startsWith("!") && !after.startsWith(";") && !after.startsWith(":")) s.append(' ')
             s.append(after)
             v.setTextViewText(R.id.w_sentence, s)
+            v.setTextColor(R.id.w_sentence, ink)
 
             // below: the meaning from the start under B1, only the kind of word above; after answering, the meaning
             val mean = item.optString("mean")
@@ -194,8 +205,8 @@ class PracticeWidget : AppWidgetProvider() {
             val note = when {
                 shown == null -> if (item.optBoolean("show")) "$mean · $pos" else pos
                 shown.reached -> say.optString("done")
-                shown.ok -> "${say.optString("right")} · $mean"
-                else -> "${say.optString("wrong")} $ans · $mean"
+                shown.ok -> "✓ ${say.optString("right")} · $mean"
+                else -> "✗ ${say.optString("wrong")} $ans · $mean"
             }
             v.setTextViewText(R.id.w_note, note)
             v.setTextColor(R.id.w_note, when {
@@ -209,13 +220,19 @@ class PracticeWidget : AppWidgetProvider() {
                 val word = opts.optString(i)
                 v.setViewVisibility(id, android.view.View.VISIBLE)
                 v.setTextViewText(id, word)
-                var bg = R.drawable.w_opt
+                var bg = glass?.opt ?: R.drawable.w_opt
                 var fg = ink
+                var text = word
                 if (shown != null) {
-                    if (word == ans && i == shown.pick) { bg = R.drawable.w_opt_right; fg = on }
-                    else if (word == ans) { bg = R.drawable.w_opt_answer; fg = good }
-                    else if (i == shown.pick) { bg = R.drawable.w_opt_wrong; fg = bad }
+                    if (word == ans && i == shown.pick) {
+                        bg = glass?.optOn ?: R.drawable.w_opt_right; fg = on; text = "✓ $word"
+                    } else if (word == ans) {
+                        bg = glass?.optMark ?: R.drawable.w_opt_answer; fg = good; text = "✓ $word"
+                    } else if (i == shown.pick) {
+                        bg = glass?.opt ?: R.drawable.w_opt_wrong; fg = bad; text = "✗ $word"
+                    }
                 }
+                v.setTextViewText(id, text)
                 v.setInt(id, "setBackgroundResource", bg)
                 v.setTextColor(id, fg)
                 val tap = PendingIntent.getBroadcast(

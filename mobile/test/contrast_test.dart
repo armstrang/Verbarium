@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:verbarium/app/widget_glass.dart';
 import 'package:verbarium/ui/theme.dart';
 
 double _lin(double c) => c <= 0.03928 ? c / 12.92 : pow((c + 0.055) / 1.055, 2.4).toDouble();
@@ -44,4 +45,38 @@ void main() {
       expect(low, isEmpty);
     });
   }
+
+  test('widget glass: at its lowest density every look reads 4.5:1 on a white and on a black wallpaper', () {
+    final looks = <String, GlassLook>{
+      'smoke': WidgetGlass.smoke,
+      'milk': WidgetGlass.milk,
+      'candle': WidgetGlass.candle,
+      for (var r = 0; r < Pal.day.tinctures.length; r++) 'tincture $r': WidgetGlass.tincture(Pal.day.tincture(r)),
+    };
+    for (final e in looks.entries) {
+      final l = e.value;
+      expect(WidgetGlass.contrast(l, l.min), greaterThanOrEqualTo(4.5), reason: '${e.key} at ${l.min}%');
+      expect(WidgetGlass.contrast(l, l.start), greaterThanOrEqualTo(4.5), reason: '${e.key} at ${l.start}%');
+      expect(l.start, greaterThanOrEqualTo(l.min));
+    }
+    // and the rule is the one this file checks the app with
+    expect(
+      WidgetGlass.ratio(const Color(0xFF1C1B19), const Color(0xFFF5F2EA)),
+      closeTo(ratio(Pal.day.ink, Pal.day.bg), 0.05),
+    );
+  });
+
+  test('widget glass: a density below what reads is lifted, above the top is held, paper is opaque', () {
+    final t = Pal.day.tincture(1);
+    expect(WidgetGlass.density(Glass.smoke, t, 10), WidgetGlass.smoke.min);
+    expect(WidgetGlass.density(Glass.smoke, t, 200), WidgetGlass.maxDensity);
+    expect(WidgetGlass.density(Glass.milk, t, null), WidgetGlass.milk.start);
+    expect(WidgetGlass.density(Glass.paper, t, 40), 100);
+    expect(WidgetGlass.density(Glass.auto, t, 50), greaterThanOrEqualTo(WidgetGlass.milk.min));
+    expect(WidgetGlass.parse('nonsense'), Glass.paper);
+    final w = WidgetGlass.forWidget(Glass.auto, t, 70);
+    expect(w['style'], 'auto');
+    expect((w['light'] as Map)['ink'], '#1C1B19');
+    expect((w['dark'] as Map)['alpha'], greaterThanOrEqualTo(WidgetGlass.smoke.min));
+  });
 }

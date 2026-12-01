@@ -12,8 +12,10 @@ import '../data/store.dart';
 import '../engine/engine.dart';
 import '../engine/game.dart';
 import 'lang.dart' as lang;
+import '../ui/theme.dart' show Pal;
 import 'home_widget.dart';
 import 'native.dart';
+import 'widget_glass.dart';
 
 /// how strongly the phone buzzes
 enum Buzz { tap, light, medium, heavy }
@@ -61,6 +63,8 @@ class App extends ChangeNotifier {
       final p = phoneLanguage();
       _set['lang'] = const ['id', 'en', 'es', 'fr', 'de', 'pt'].contains(p) ? p : 'en';
     }
+    // the widget's look: a newcomer starts on glass that follows the wallpaper, a learner from before keeps paper
+    _set['wg'] ??= onboarded ? 'paper' : 'auto';
     lang.code = langCode;
     lang.via = via;
     final k = realm;
@@ -187,9 +191,16 @@ class App extends ChangeNotifier {
     if (n > 0) put('dn', donations + n);
   }
 
+  /// the home-screen widget's look and the density of its glass (WidgetGlass)
+  Glass get glass => WidgetGlass.parse(_set['wg']);
+  int get glassDensity => WidgetGlass.density(glass, glassTincture, _set['wo']);
+  ui.Color get glassTincture => Pal.day.tincture(engine.rank);
+  Map<String, Object> get glassForWidget => WidgetGlass.forWidget(glass, glassTincture, _set['wo']);
+
   void put(String key, Object value) {
     _set[key] = value;
     root.touch();
+    if (key == 'wg' || key == 'wo') syncWidget();
     if (key == 'music' || key == 'musicVol') syncMusic();
     if (key == 'lang' || key == 'via') {
       lang.code = langCode;

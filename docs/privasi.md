@@ -1,6 +1,6 @@
 # Kebijakan privasi Verbarium
 
-Berlaku untuk aplikasi Android **Verbarium** (`com.armstrang.verbarium`) oleh Armstrang. Terakhir diperbarui 18 November 2026. Isinya sama dengan halaman Pengaturan → Privasi di aplikasi.
+Berlaku untuk aplikasi Android **Verbarium** (`com.armstrang.verbarium`) oleh Armstrang. Terakhir diperbarui 1 Desember 2026. Isinya sama dengan halaman Pengaturan → Privasi di aplikasi.
 
 ## Yang disimpan
 
@@ -9,6 +9,10 @@ Kemajuanmu (kata yang sudah dipelajari, gelar, kronik, pengaturan) dan watak bel
 ## Yang dikirim
 
 Tidak ada. Verbarium tidak memakai iklan, analitik, laporan kerusakan, atau pelacak apa pun, dan tidak mengirim data ke server mana pun. Semua kata, musik, dan suara sudah ada di dalam aplikasi. Lafal kata memakai mesin suara bawaan ponselmu; Verbarium hanya memberinya kata yang diucapkan.
+
+## Widget
+
+Kaca Adaptif pada widget layar utama menanyakan kepada Android apakah wallpapermu terang atau gelap, lalu memilih kaca yang cocok. Hanya ringkasan warnanya yang dibaca, bukan gambarnya; tidak disimpan dan tidak dikirim ke mana pun.
 
 ## Cadangan
 
@@ -38,10 +42,11 @@ Pertanyaan tentang privasi: lewat halaman isu repositori github.com/armstrang/Ve
 
 # Verbarium privacy policy (English)
 
-Applies to the Android app **Verbarium** (`com.armstrang.verbarium`) by Armstrang. Last updated 13 November 2026.
+Applies to the Android app **Verbarium** (`com.armstrang.verbarium`) by Armstrang. Last updated 1 December 2026.
 
 - **What is kept:** your progress (words, title, chronicle, settings) in one file in the app's internal storage, on this phone only. No account, no name, no email.
 - **What is sent:** nothing. No ads, no analytics, no crash reports, no trackers; no data goes to any server.
+- **Widget:** the home-screen widget's Adaptive Glass asks Android whether your wallpaper is light or dark and picks the glass to match. Only a summary of its colours is read, never the picture; it is neither kept nor sent anywhere.
 - **Backups:** Settings → Backup → Save a backup writes one file to a place you choose through Android's file picker; Verbarium sends it nowhere. Android's own backup, when it is on in your phone, keeps the progress file in your own Google account; that is done by Android, not by Verbarium, and can be turned off in the phone's settings.
 - **Internet permission:** requested only because Google Play needs it for donations. The connection is opened only while the Support Verbarium page is open, only to Google Play, and closed when the page is left. Verbarium itself sends and collects nothing.
 - **Support:** the Play Store version offers a way to support Verbarium; the payment is handled entirely by Google Play Billing. Verbarium never sees your payment details, and support unlocks nothing.

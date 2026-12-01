@@ -1,6 +1,20 @@
 # Changelog
 
-## v0.8 (in progress, branch v0.8)
+## v0.9 (in progress, branch v0.9)
+
+### Glass for the widget
+
+- **Six looks for the home-screen widget** (Settings → Home-screen widget): Paper as before, and five glasses:
+  Smoked, Frosted, Candle, Heraldic (the colour of the title held, changing as you rise) and Adaptive, which asks
+  Android whether the wallpaper is light or dark and takes the frosted or the smoked pane to match.
+- **Glass that always reads.** A widget cannot blur the wallpaper behind it, so each glass is just dense enough for its
+  words to keep 4.5:1 on any wallpaper, pure white or pure black; the density slider stops at that edge and says so.
+  Android's high-contrast text makes the glass nearly opaque. On glass, right and wrong are shown by ✓ and ✗ and by
+  words, not by colour; a faint edge and a line of light along the top make the pane.
+- **Who gets what:** a newcomer starts on Adaptive Glass; a learner from before keeps Paper until they choose.
+- Each look is previewed on three wallpapers drawn by the app: bright, dark and busy.
+
+## v0.8 (released as v0.8-alpha-1)
 
 ### Hukum Negeri: the laws of the five kingdoms
 

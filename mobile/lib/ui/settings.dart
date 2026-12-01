@@ -13,6 +13,7 @@ import '../data/deck.dart';
 import '../data/store.dart';
 import 'realm.dart';
 import 'motion.dart';
+import 'widget_style.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -306,6 +307,22 @@ class SettingsPage extends StatelessWidget {
                         ),
                       ),
                     ]),
+                    _Group(
+                      tr(
+                        'Widget layar utama',
+                        'Home-screen widget',
+                        'Widget de la pantalla de inicio',
+                        'Widget de l’écran d’accueil',
+                        'Widget auf dem Startbildschirm',
+                        'Widget da tela inicial',
+                      ),
+                      [
+                        _Link(
+                          '${tr('Gaya', 'Look', 'Estilo', 'Style', 'Stil', 'Estilo')}: ${glassName(app.glass)}',
+                          () => Navigator.of(context).push(paperRoute<void>(context, const WidgetStylePage())),
+                        ),
+                      ],
+                    ),
                     _Group(tr('Tentang', 'About', 'Acerca de', 'À propos', 'Über', 'Sobre'), [
                       _Link(
                         tr(
@@ -339,7 +356,7 @@ class SettingsPage extends StatelessWidget {
                           'Licenças de software',
                         ),
                         () =>
-                            showLicensePage(context: context, applicationName: 'Verbarium', applicationVersion: '0.8'),
+                            showLicensePage(context: context, applicationName: 'Verbarium', applicationVersion: '0.9'),
                       ),
                       const _SupportLink(),
                       _Link(
@@ -349,12 +366,12 @@ class SettingsPage extends StatelessWidget {
                       const SizedBox(height: 8),
                       Text(
                         tr(
-                          'Verbarium 0.8 (uji coba) · oleh Armstrang\nBekerja tanpa internet. Kemajuanmu hanya ada di ponsel ini.\nMusik dimainkan dengan sampel instrumen CC0 dari VSCO 2 CE dan VCSL (Versilian Studios).',
-                          'Verbarium 0.8 (test build) · by Armstrang\nWorks without internet. Your progress lives only on this phone.\nThe music is played on CC0 instrument samples from VSCO 2 CE and VCSL (Versilian Studios).',
-                          'Verbarium 0.8 (versión de prueba) · por Armstrang\nFunciona sin internet. Tu progreso vive solo en este teléfono.\nLa música se toca con muestras de instrumentos CC0 de VSCO 2 CE y VCSL (Versilian Studios).',
-                          'Verbarium 0.8 (version de test) · par Armstrang\nFonctionne sans internet. Ta progression ne vit que sur ce téléphone.\nLa musique est jouée avec des échantillons d’instruments CC0 de VSCO 2 CE et VCSL (Versilian Studios).',
-                          'Verbarium 0.8 (Testversion) · von Armstrang\nFunktioniert ohne Internet. Dein Fortschritt liegt nur auf diesem Handy.\nDie Musik wird mit CC0-Instrumentensamples aus VSCO 2 CE und VCSL (Versilian Studios) gespielt.',
-                          'Verbarium 0.8 (versão de teste) · por Armstrang\nFunciona sem internet. Seu progresso fica só neste celular.\nA música é tocada com amostras de instrumentos CC0 do VSCO 2 CE e do VCSL (Versilian Studios).',
+                          'Verbarium 0.9 (uji coba) · oleh Armstrang\nBekerja tanpa internet. Kemajuanmu hanya ada di ponsel ini.\nMusik dimainkan dengan sampel instrumen CC0 dari VSCO 2 CE dan VCSL (Versilian Studios).',
+                          'Verbarium 0.9 (test build) · by Armstrang\nWorks without internet. Your progress lives only on this phone.\nThe music is played on CC0 instrument samples from VSCO 2 CE and VCSL (Versilian Studios).',
+                          'Verbarium 0.9 (versión de prueba) · por Armstrang\nFunciona sin internet. Tu progreso vive solo en este teléfono.\nLa música se toca con muestras de instrumentos CC0 de VSCO 2 CE y VCSL (Versilian Studios).',
+                          'Verbarium 0.9 (version de test) · par Armstrang\nFonctionne sans internet. Ta progression ne vit que sur ce téléphone.\nLa musique est jouée avec des échantillons d’instruments CC0 de VSCO 2 CE et VCSL (Versilian Studios).',
+                          'Verbarium 0.9 (Testversion) · von Armstrang\nFunktioniert ohne Internet. Dein Fortschritt liegt nur auf diesem Handy.\nDie Musik wird mit CC0-Instrumentensamples aus VSCO 2 CE und VCSL (Versilian Studios) gespielt.',
+                          'Verbarium 0.9 (versão de teste) · por Armstrang\nFunciona sem internet. Seu progresso fica só neste celular.\nA música é tocada com amostras de instrumentos CC0 do VSCO 2 CE e do VCSL (Versilian Studios).',
                         ),
                         style: T.body(15, pal.muted, height: 1.5),
                       ),
@@ -823,6 +840,17 @@ class PrivacyPage extends StatelessWidget {
         'Rien. Verbarium n’a ni publicité, ni statistiques, ni traceurs, et n’envoie rien à aucun serveur. Les mots sont prononcés par le moteur vocal de ton téléphone ; Verbarium ne lui donne que le mot à dire.',
         'Nichts. Verbarium hat keine Werbung, keine Analyse und keine Tracker und sendet nichts an einen Server. Wörter spricht die Sprachausgabe deines Handys; Verbarium gibt ihr nur das Wort.',
         'Nada. O Verbarium não tem anúncios, análises nem rastreadores, e não envia nada para nenhum servidor. As palavras são ditas pelo mecanismo de voz do seu celular; o Verbarium só passa a palavra.',
+      ),
+    ),
+    (
+      tr('Widget', 'Widget', 'Widget', 'Widget', 'Widget', 'Widget'),
+      tr(
+        'Kaca Adaptif pada widget menanyakan kepada Android apakah wallpapermu terang atau gelap, lalu memilih kaca yang cocok. Hanya ringkasan warnanya yang dibaca, bukan gambarnya; tidak disimpan dan tidak dikirim ke mana pun.',
+        'The widget\'s Adaptive Glass asks Android whether your wallpaper is light or dark, then picks the glass to match. Only a summary of its colours is read, never the picture; it is neither kept nor sent anywhere.',
+        'El Vidrio adaptable del widget pregunta a Android si tu fondo de pantalla es claro u oscuro y elige el vidrio que le va. Solo se lee un resumen de sus colores, nunca la imagen; no se guarda ni se envía a ningún sitio.',
+        'Le Verre adaptatif du widget demande à Android si ton fond d’écran est clair ou sombre, puis choisit le verre qui va avec. Seul un résumé de ses couleurs est lu, jamais l’image ; rien n’est gardé ni envoyé.',
+        'Das Anpassungsglas des Widgets fragt Android, ob dein Hintergrund hell oder dunkel ist, und wählt das passende Glas. Gelesen wird nur eine Zusammenfassung der Farben, nie das Bild; nichts davon wird gespeichert oder gesendet.',
+        'O Vidro adaptável do widget pergunta ao Android se o seu papel de parede é claro ou escuro e escolhe o vidro que combina. Só um resumo das cores é lido, nunca a imagem; nada é guardado nem enviado.',
       ),
     ),
     (

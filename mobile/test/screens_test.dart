@@ -14,7 +14,9 @@ import 'package:verbarium/engine/engine.dart';
 import 'package:verbarium/engine/jobs.dart';
 import 'package:verbarium/ui/coronation.dart';
 import 'package:verbarium/ui/hikayat.dart';
+import 'package:verbarium/app/widget_glass.dart';
 import 'package:verbarium/data/law.dart';
+import 'package:verbarium/ui/widget_style.dart';
 import 'package:verbarium/engine/law_engine.dart';
 import 'package:verbarium/ui/law.dart';
 import 'package:verbarium/ui/crest.dart';
@@ -602,6 +604,42 @@ void main() {
     await beat(tester, 900);
     expect(find.text('Presente simple'), findsOneWidget);
     await shot(tester, '96-hukum-spanyol');
+    await tester.pump(const Duration(seconds: 1));
+  });
+
+  testWidgets('a newcomer starts the widget on adaptive glass', (tester) async {
+    final app = (await tester.runAsync(() => App.boot(backend: MemoryBackend())))!;
+    expect(app.glass, Glass.auto);
+    final w = app.glassForWidget;
+    expect(w.keys, containsAll(['style', 'light', 'dark']));
+  });
+
+  testWidgets('the widget’s look: glass that stays readable, chosen in Settings', (tester) async {
+    phone(tester);
+    final app = await learner(tester, rank: 2);
+    // a learner from before keeps paper; glass is a choice
+    expect(app.glass, Glass.paper);
+    await tester.pumpWidget(
+      MaterialApp(
+        debugShowCheckedModeBanner: false,
+        builder: (c, child) => LookHost(child: child!),
+        home: const WidgetStylePage(),
+      ),
+    );
+    await beat(tester, 700);
+    await shot(tester, '97-widget-kaca');
+    await tester.tap(find.text('Kaca Asap'));
+    await beat(tester);
+    expect(app.glass, Glass.smoke);
+    expect(app.glassForWidget['look'], isNotNull);
+    // the density cannot go below what reads
+    app.put('wo', 10);
+    await beat(tester);
+    expect(app.glassDensity, WidgetGlass.smoke.min);
+    await tester.drag(find.byType(ListView), const Offset(0, -2400));
+    await beat(tester);
+    expect(find.textContaining('batas terbaca'), findsOneWidget);
+    await shot(tester, '97b-widget-kaca-bawah');
     await tester.pump(const Duration(seconds: 1));
   });
 
