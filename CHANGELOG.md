@@ -5,11 +5,15 @@
 ### Glass for the widget
 
 - **Six looks for the home-screen widget** (Settings → Home-screen widget): Paper as before, and five glasses:
-  Smoked, Frosted, Candle, Heraldic (the colour of the title held, changing as you rise) and Adaptive, which asks
-  Android whether the wallpaper is light or dark and takes the frosted or the smoked pane to match.
-- **Glass that always reads.** A widget cannot blur the wallpaper behind it, so each glass is just dense enough for its
-  words to keep 4.5:1 on any wallpaper, pure white or pure black; the density slider stops at that edge and says so.
-  Android's high-contrast text makes the glass nearly opaque. On glass, right and wrong are shown by ✓ and ✗ and by
+  Smoked, Frosted, Candle, Heraldic (the colour of the title held, changing as you rise) and Adaptive, which takes
+  the frosted or the smoked pane, whichever can stay clearer on the wallpaper.
+- **Glass that always reads, and is clear where it can be.** A widget cannot blur the wallpaper behind it, so every
+  word on glass carries a soft halo (black under light words, white under dark ones), and the widget reads the
+  wallpaper's three main colours (Android 8.1+) and makes the glass only as dense as they need for 4.5:1, each colour
+  pushed 25 % towards the worst case first. The density can be set down to 30 %; on a dark wallpaper smoked glass
+  stays there, on a light one it thickens by itself (to 41–45 % on pure white). Without the wallpaper's colours the
+  glass keeps the density that reads on pure white and pure black. A wallpaper change shows at the widget's next
+  answer or when the app is opened. Android's high-contrast text makes the glass nearly opaque. On glass, right and wrong are shown by ✓ and ✗ and by
   words, not by colour; a faint edge and a line of light along the top make the pane.
 - **Who gets what:** a newcomer starts on Adaptive Glass; a learner from before keeps Paper until they choose.
 - Each look is previewed on three wallpapers drawn by the app: bright, dark and busy.

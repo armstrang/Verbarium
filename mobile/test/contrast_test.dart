@@ -46,18 +46,23 @@ void main() {
     });
   }
 
-  test('widget glass: at its lowest density every look reads 4.5:1 on a white and on a black wallpaper', () {
-    final looks = <String, GlassLook>{
-      'smoke': WidgetGlass.smoke,
-      'milk': WidgetGlass.milk,
-      'candle': WidgetGlass.candle,
-      for (var r = 0; r < Pal.day.tinctures.length; r++) 'tincture $r': WidgetGlass.tincture(Pal.day.tincture(r)),
-    };
+  final looks = <String, GlassLook>{
+    'smoke': WidgetGlass.smoke,
+    'milk': WidgetGlass.milk,
+    'candle': WidgetGlass.candle,
+    for (var r = 0; r < Pal.day.tinctures.length; r++) 'tincture $r': WidgetGlass.tincture(Pal.day.tincture(r)),
+  };
+
+  test('widget glass: with no wallpaper known, every look reads 4.5:1 on white and on black, and no clearer would', () {
     for (final e in looks.entries) {
       final l = e.value;
       expect(WidgetGlass.contrast(l, l.min), greaterThanOrEqualTo(4.5), reason: '${e.key} at ${l.min}%');
-      expect(WidgetGlass.contrast(l, l.start), greaterThanOrEqualTo(4.5), reason: '${e.key} at ${l.start}%');
-      expect(l.start, greaterThanOrEqualTo(l.min));
+      // the floor is honest: a point clearer and some wallpaper would drop below (tight for the plain glasses)
+      if (!e.key.startsWith('tincture')) {
+        expect(WidgetGlass.contrast(l, l.min - 1), lessThan(4.5), reason: '${e.key} at ${l.min - 1}%');
+      }
+      expect(l.start, greaterThanOrEqualTo(WidgetGlass.least));
+      expect(WidgetGlass.need(l, null), l.min);
     }
     // and the rule is the one this file checks the app with
     expect(
@@ -66,17 +71,44 @@ void main() {
     );
   });
 
-  test('widget glass: a density below what reads is lifted, above the top is held, paper is opaque', () {
+  test('widget glass: over a known wallpaper the glass is as clear as its colours allow, and still reads', () {
+    final rnd = Random(7);
+    Color any() => Color.fromARGB(255, rnd.nextInt(256), rnd.nextInt(256), rnd.nextInt(256));
+    for (var i = 0; i < 400; i++) {
+      final walls = [any(), any(), any()];
+      for (final e in looks.entries) {
+        final l = e.value;
+        final a = WidgetGlass.need(l, walls);
+        expect(a, inInclusiveRange(WidgetGlass.least, l.min), reason: e.key);
+        for (final w in WidgetGlass.guard(l, walls)) {
+          expect(WidgetGlass.contrastOn(l, a, w), greaterThanOrEqualTo(4.5), reason: '${e.key} at $a% over $w');
+        }
+      }
+    }
+    // a night wallpaper lets smoked glass go down to the clearest; a white one keeps it at its floor
+    const night = [Color(0xFF07080C), Color(0xFF2B3550), Color(0xFF15192A)];
+    expect(WidgetGlass.need(WidgetGlass.smoke, night), WidgetGlass.least);
+    expect(WidgetGlass.need(WidgetGlass.smoke, const [Color(0xFFFFFFFF)]), WidgetGlass.smoke.min);
+    // and Adaptive Glass picks the one that can stay clearer
+    expect(WidgetGlass.adapt(30, night, lightHint: true), WidgetGlass.smoke);
+    const beach = [Color(0xFFFFF6DE), Color(0xFFBFE3F7), Color(0xFFF4DDB2)];
+    expect(WidgetGlass.adapt(30, beach, lightHint: false), WidgetGlass.milk);
+  });
+
+  test('widget glass: the chosen density stays between the clearest and the top, paper is opaque', () {
     final t = Pal.day.tincture(1);
-    expect(WidgetGlass.density(Glass.smoke, t, 10), WidgetGlass.smoke.min);
+    expect(WidgetGlass.density(Glass.smoke, t, 10), WidgetGlass.least);
     expect(WidgetGlass.density(Glass.smoke, t, 200), WidgetGlass.maxDensity);
     expect(WidgetGlass.density(Glass.milk, t, null), WidgetGlass.milk.start);
     expect(WidgetGlass.density(Glass.paper, t, 40), 100);
-    expect(WidgetGlass.density(Glass.auto, t, 50), greaterThanOrEqualTo(WidgetGlass.milk.min));
+    expect(WidgetGlass.shown(WidgetGlass.smoke, 30, null), WidgetGlass.smoke.min);
+    expect(WidgetGlass.shown(WidgetGlass.smoke, 80, const [Color(0xFF000000)]), 80);
     expect(WidgetGlass.parse('nonsense'), Glass.paper);
     final w = WidgetGlass.forWidget(Glass.auto, t, 70);
     expect(w['style'], 'auto');
+    expect(w['halo'], WidgetGlass.halo);
     expect((w['light'] as Map)['ink'], '#1C1B19');
-    expect((w['dark'] as Map)['alpha'], greaterThanOrEqualTo(WidgetGlass.smoke.min));
+    expect((w['dark'] as Map)['alpha'], 70);
+    expect((w['dark'] as Map)['floor'], WidgetGlass.smoke.min);
   });
 }

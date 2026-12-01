@@ -1,6 +1,7 @@
 /// Settings → Home-screen widget: the look of the practice widget, paper or one of the glasses (WidgetGlass), and how
 /// dense the glass is. Each look is shown as the widget would sit on three wallpapers drawn here: a bright one, a dark
-/// one and a busy one. A glass cannot be made thinner than the density at which its words still read.
+/// one and a busy one, each at the density the widget would use there: the one chosen, lifted where that wallpaper
+/// needs more for the words to read (WidgetGlass.shown).
 library;
 
 import 'package:flutter/material.dart';
@@ -83,12 +84,12 @@ String _glassAbout(Glass g) => switch (g) {
     'Vidro na cor do seu título; muda quando você sobe.',
   ),
   Glass.auto => tr(
-    'Membaca wallpaper: kaca susu di wallpaper terang, kaca asap di yang gelap.',
-    'Reads your wallpaper: frosted on a light one, smoked on a dark one.',
-    'Lee tu fondo: esmerilado si es claro, ahumado si es oscuro.',
-    'Lit ton fond d’écran : dépoli s’il est clair, fumé s’il est sombre.',
-    'Liest deinen Hintergrund: Milchglas auf hellem, Rauchglas auf dunklem.',
-    'Lê seu papel de parede: fosco se for claro, fumê se for escuro.',
+    'Membaca wallpaper: kaca susu atau kaca asap, mana yang bisa paling bening di sana.',
+    'Reads your wallpaper: frosted or smoked, whichever can stay clearest there.',
+    'Lee tu fondo: esmerilado o ahumado, el que pueda quedar más claro ahí.',
+    'Lit ton fond d’écran : dépoli ou fumé, celui qui peut rester le plus clair.',
+    'Liest deinen Hintergrund: Milch- oder Rauchglas, je nachdem, was dort klarer bleiben kann.',
+    'Lê seu papel de parede: fosco ou fumê, o que puder ficar mais claro ali.',
   ),
 };
 
@@ -104,7 +105,8 @@ class WidgetStylePage extends StatelessWidget {
         final app = App.I;
         final g = app.glass;
         final tinct = app.glassTincture;
-        final min = WidgetGlass.minFor(g, tinct);
+        const min = WidgetGlass.least;
+        final floor = WidgetGlass.minFor(g, tinct);
         final d = app.glassDensity;
         return Leaf(
           padding: const EdgeInsets.fromLTRB(16, 6, 16, 0),
@@ -139,12 +141,12 @@ class WidgetStylePage extends StatelessWidget {
                   children: [
                     Text(
                       tr(
-                        'Widget tidak bisa memburamkan wallpaper di belakangnya, jadi kaca di sini dibuat cukup pekat agar tulisannya selalu terbaca, di wallpaper seterang atau segelap apa pun.',
-                        'A widget cannot blur the wallpaper behind it, so these glasses are just dense enough for their words to read on any wallpaper, however light or dark.',
-                        'Un widget no puede desenfocar el fondo que tiene detrás, así que estos vidrios son lo bastante densos para leerse sobre cualquier fondo, claro u oscuro.',
-                        'Un widget ne peut pas flouter le fond d’écran derrière lui : ces verres sont donc juste assez denses pour se lire sur n’importe quel fond, clair ou sombre.',
-                        'Ein Widget kann den Hintergrund nicht verwischen. Diese Gläser sind darum gerade dicht genug, um auf jedem Hintergrund lesbar zu bleiben, ob hell oder dunkel.',
-                        'Um widget não consegue desfocar o papel de parede atrás dele, então estes vidros são densos o bastante para serem lidos em qualquer fundo, claro ou escuro.',
+                        'Widget tidak bisa memburamkan wallpaper di belakangnya. Jadi tiap huruf diberi bayangan halus, dan widget membaca warna wallpapermu: di wallpaper gelap kacanya bening, di wallpaper terang kacanya menebal sendiri secukupnya agar tulisan tetap terbaca.',
+                        'A widget cannot blur the wallpaper behind it. So every letter has a soft shadow, and the widget reads your wallpaper’s colours: on a dark one the glass stays clear, on a light one it thickens just enough for the words to read.',
+                        'Un widget no puede desenfocar el fondo que tiene detrás. Por eso cada letra lleva una sombra suave y el widget lee los colores de tu fondo: sobre uno oscuro el vidrio queda claro, sobre uno claro se espesa lo justo para que se lea.',
+                        'Un widget ne peut pas flouter le fond d’écran derrière lui. Chaque lettre a donc une ombre douce, et le widget lit les couleurs de ton fond : sur un fond sombre, le verre reste clair ; sur un fond clair, il s’épaissit juste assez pour qu’on lise.',
+                        'Ein Widget kann den Hintergrund nicht verwischen. Darum hat jeder Buchstabe einen weichen Schatten, und das Widget liest die Farben deines Hintergrunds: Auf dunklem bleibt das Glas klar, auf hellem wird es gerade so dicht, dass die Schrift lesbar bleibt.',
+                        'Um widget não consegue desfocar o papel de parede atrás dele. Por isso cada letra tem uma sombra suave, e o widget lê as cores do seu fundo: num fundo escuro o vidro fica claro, num claro ele engrossa só o bastante para a leitura.',
                       ),
                       style: T.body(15.5, pal.muted, height: 1.45),
                     ),
@@ -190,14 +192,14 @@ class WidgetStylePage extends StatelessWidget {
                         ),
                       ),
                       Text(
-                        d <= min
+                        d < floor
                             ? tr(
-                                '$d % · batas terbaca: lebih bening lagi, tulisannya bisa hilang di wallpaper terang',
-                                '$d % · the edge of reading: any clearer and the words could vanish on a light wallpaper',
-                                '$d % · límite de lectura: más claro y las letras podrían perderse en un fondo claro',
-                                '$d % · limite de lecture : plus clair, les mots pourraient disparaître sur un fond clair',
-                                '$d % · Grenze der Lesbarkeit: noch klarer, und die Schrift könnte auf hellem Grund verschwinden',
-                                '$d % · limite de leitura: mais claro e as letras poderiam sumir num fundo claro',
+                                '$d % · di wallpaper terang kaca menebal sendiri sampai $floor % agar tetap terbaca',
+                                '$d % · on a light wallpaper the glass thickens by itself, up to $floor %, to stay readable',
+                                '$d % · sobre un fondo claro el vidrio se espesa solo, hasta $floor %, para leerse',
+                                '$d % · sur un fond clair, le verre s’épaissit seul jusqu’à $floor % pour rester lisible',
+                                '$d % · auf hellem Hintergrund wird das Glas von selbst dichter, bis $floor %, damit es lesbar bleibt',
+                                '$d % · num fundo claro o vidro engrossa sozinho, até $floor %, para continuar legível',
                               )
                             : '$d %',
                         style: T.body(14.5, pal.muted),
@@ -293,6 +295,13 @@ enum _Wall { bright, dark, busy }
 
 extension on _Wall {
   bool get light => this == _Wall.bright;
+
+  /// the main colours Android would report for this wallpaper
+  List<Color> get colours => switch (this) {
+    _Wall.bright => const [Color(0xFFFFF6DE), Color(0xFFBFE3F7), Color(0xFFF4DDB2)],
+    _Wall.dark => const [Color(0xFF07080C), Color(0xFF2B3550), Color(0xFF15192A)],
+    _Wall.busy => const [Color(0xFF1B4965), Color(0xFFF2C14E), Color(0xFFFFFFFF)],
+  };
 }
 
 class _WallPainter extends CustomPainter {
@@ -354,13 +363,17 @@ class _MiniWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l = glass == Glass.auto
-        ? (wall.light ? WidgetGlass.milk : WidgetGlass.smoke)
+        ? WidgetGlass.adapt(density, wall.colours, lightHint: wall.light)
         : WidgetGlass.look(glass, tinct);
-    final ground = l == null ? Pal.day.field : l.base.withValues(alpha: density / 100);
+    final a = l == null ? 100 : WidgetGlass.shown(l, density, wall.colours);
+    final ground = l == null ? Pal.day.field : l.base.withValues(alpha: a / 100);
     final ink = l?.ink ?? Pal.day.ink;
     final muted = l?.muted ?? Pal.day.muted;
     final light = l?.light ?? true;
     final edge = light ? const Color(0xFF1C1B19).withValues(alpha: 0.15) : Colors.white.withValues(alpha: 0.22);
+    // the halo every word on glass carries in the widget (practice_widget_dark.xml, _light.xml)
+    final halo = l == null ? null : [Shadow(color: light ? Colors.white : Colors.black, blurRadius: 2)];
+    TextStyle h(TextStyle s) => halo == null ? s : s.copyWith(shadows: halo);
     return Container(
       padding: const EdgeInsets.all(7),
       decoration: BoxDecoration(
@@ -371,10 +384,10 @@ class _MiniWidget extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text('Aldmere', style: T.body(9.5, ink, w: FontWeight.w700)),
+          Text('Aldmere', style: h(T.body(9.5, ink, w: FontWeight.w700))),
           const Spacer(),
-          Text('The bridge was ___.', style: T.display(12, ink), maxLines: 2),
-          Text('adj.', style: T.body(9, muted)),
+          Text('The bridge was ___.', style: h(T.display(12, ink)), maxLines: 2),
+          Text('adj.', style: h(T.body(9, muted))),
           const Spacer(),
           Row(
             children: [
@@ -389,7 +402,7 @@ class _MiniWidget extends StatelessWidget {
                       border: Border.all(color: light ? ink.withValues(alpha: 0.35) : ink.withValues(alpha: 0.55)),
                       borderRadius: BorderRadius.circular(5),
                     ),
-                    child: Text(w, style: T.body(9, ink, w: FontWeight.w700), maxLines: 1),
+                    child: Text(w, style: h(T.body(9, ink, w: FontWeight.w700)), maxLines: 1),
                   ),
                 ),
               ],

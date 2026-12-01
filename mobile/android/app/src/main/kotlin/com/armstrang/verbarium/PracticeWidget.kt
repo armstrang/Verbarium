@@ -136,7 +136,10 @@ class PracticeWidget : AppWidgetProvider() {
         }
 
         private fun views(context: Context, shown: Shown?): RemoteViews {
-            val v = RemoteViews(context.packageName, R.layout.practice_widget)
+            val deck = deck(context)
+            // on glass the words carry a halo, which only a layout can give: one for dark glass, one for light
+            val glass = Glass.of(context, deck)
+            val v = RemoteViews(context.packageName, glass?.layout ?: R.layout.practice_widget)
             val open = PendingIntent.getActivity(
                 context, 0,
                 Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
@@ -144,10 +147,9 @@ class PracticeWidget : AppWidgetProvider() {
             )
             v.setOnClickPendingIntent(R.id.w_head, open)
             v.setOnClickPendingIntent(R.id.w_sentence, open)
-            val deck = deck(context)
             val items = deck?.optJSONArray("items")
             if (deck == null || items == null || items.length() == 0) {
-                Glass.of(context, deck)?.let { g ->
+                glass?.let { g ->
                     Glass.paint(v, g)
                     for (t in intArrayOf(R.id.w_kingdom, R.id.w_sentence)) v.setTextColor(t, g.ink)
                 }
@@ -168,7 +170,6 @@ class PracticeWidget : AppWidgetProvider() {
             v.setTextViewText(R.id.w_kingdom, deck.optString("name"))
             v.setTextViewText(R.id.w_count, "${minOf(n, STREAK)}/$STREAK ${say.optString("today")}")
 
-            val glass = Glass.of(context, deck)
             Glass.paint(v, glass)
             val ink = glass?.ink ?: context.getColor(R.color.w_ink)
             // on glass, right and wrong are told by marks and words in the glass's own ink, never by colour alone

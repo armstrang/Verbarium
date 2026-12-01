@@ -632,13 +632,13 @@ void main() {
     await beat(tester);
     expect(app.glass, Glass.smoke);
     expect(app.glassForWidget['look'], isNotNull);
-    // the density cannot go below what reads
+    // the density goes no clearer than glass; below the floor the widget thickens where the wallpaper is light
     app.put('wo', 10);
     await beat(tester);
-    expect(app.glassDensity, WidgetGlass.smoke.min);
+    expect(app.glassDensity, WidgetGlass.least);
     await tester.drag(find.byType(ListView), const Offset(0, -2400));
     await beat(tester);
-    expect(find.textContaining('batas terbaca'), findsOneWidget);
+    expect(find.textContaining('menebal sendiri sampai ${WidgetGlass.smoke.min} %'), findsOneWidget);
     await shot(tester, '97b-widget-kaca-bawah');
     await tester.pump(const Duration(seconds: 1));
   });

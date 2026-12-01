@@ -12,9 +12,10 @@ import org.json.JSONObject
 
 /**
  * The practice widget as a pane of glass. A widget cannot blur the wallpaper behind it, so the glass is a tinted
- * layer dense enough that its words read on any wallpaper. The colours and the density come from the app
- * (deck.json `glass`, written by lib/app/widget_glass.dart, where the contrast is tested); this side only paints
- * them, and for the adaptive style picks the light or dark pane from the wallpaper. Null means paper (as before).
+ * layer just dense enough for its words, which carry a halo (practice_widget_dark.xml, _light.xml). The colours,
+ * the density chosen and the numbers of the reading rule come from the app (deck.json `glass`, written by
+ * lib/app/widget_glass.dart, where they are tested); this side reads the wallpaper's three main colours and lifts
+ * the density only as far as they need, in the same steps as WidgetGlass.need. Null means paper (as before).
  */
 class Glass(
     val base: Int,
@@ -23,39 +24,118 @@ class Glass(
     val muted: Int,
     val alpha: Int,
 ) {
-    /** the text on a chosen option: the pane's base on dark glass's light option, paper on light glass's ink one */
-    val on: Int get() = if (light) Color.parseColor("#FCFBF7") else base
+    /** the text on a chosen option: the glass's own ink (the option is solid, edged in that ink) */
+    val on: Int get() = ink
 
     val opt: Int get() = if (light) R.drawable.w_opt_gl else R.drawable.w_opt_gd
     val optOn: Int get() = if (light) R.drawable.w_opt_on_gl else R.drawable.w_opt_on_gd
     val optMark: Int get() = if (light) R.drawable.w_opt_mark_gl else R.drawable.w_opt_mark_gd
 
+    /** the layout whose words carry the halo for this glass */
+    val layout: Int get() = if (light) R.layout.practice_widget_light else R.layout.practice_widget_dark
+
+    /** one look as the app sent it, before the wallpaper is read */
+    private class Look(
+        val base: Int, val light: Boolean, val ink: Int, val muted: Int, val chosen: Int, val floor: Int,
+    )
+
+    /** the reading rule's numbers, from the app */
+    private class Rule(val least: Int, val top: Int, val halo: Double, val margin: Double, val fill: Double)
+
     companion object {
-        private fun read(o: JSONObject?, forceDense: Boolean): Glass? {
+        private fun look(o: JSONObject?): Look? {
             if (o == null) return null
             return try {
-                val a = o.getInt("alpha").coerceIn(0, 100)
-                Glass(
+                Look(
                     Color.parseColor(o.getString("base")),
                     o.optBoolean("light"),
                     Color.parseColor(o.getString("ink")),
                     Color.parseColor(o.getString("muted")),
-                    if (forceDense) maxOf(a, 95) else a,
+                    o.getInt("alpha").coerceIn(0, 100),
+                    o.optInt("floor", 95).coerceIn(0, 100),
                 )
             } catch (e: Exception) {
                 null
             }
         }
 
-        /** the glass the app asked for, or null for paper */
+        /** the glass the app asked for, as dense as this wallpaper needs, or null for paper */
         fun of(context: Context, deck: JSONObject?): Glass? {
             val g = deck?.optJSONObject("glass") ?: return null
-            val dense = highContrast(context)
-            return when (g.optString("style")) {
-                "smoke", "milk", "candle", "tincture" -> read(g.optJSONObject("look"), dense)
-                "auto" -> read(g.optJSONObject(if (wallpaperLight(context)) "light" else "dark"), dense)
-                else -> null
+            val rule = Rule(
+                g.optInt("least", 30),
+                g.optInt("top", 95),
+                g.optDouble("halo", 0.0),
+                g.optDouble("margin", 0.25),
+                g.optInt("fill", 40) / 100.0,
+            )
+            val walls = wallpaperColors(context)
+            val pick: Pair<Look, Int> = when (g.optString("style")) {
+                "smoke", "milk", "candle", "tincture" -> {
+                    val l = look(g.optJSONObject("look")) ?: return null
+                    l to shown(l, walls, rule)
+                }
+                "auto" -> {
+                    val lt = look(g.optJSONObject("light")) ?: return null
+                    val dk = look(g.optJSONObject("dark")) ?: return null
+                    val a = shown(lt, walls, rule)
+                    val b = shown(dk, walls, rule)
+                    // the one that can stay clearer; a tie goes by the wallpaper's own lightness
+                    when {
+                        a < b -> lt to a
+                        b < a -> dk to b
+                        wallpaperLight(context) -> lt to a
+                        else -> dk to b
+                    }
+                }
+                else -> return null
             }
+            val (l, a) = pick
+            val alpha = if (highContrast(context)) maxOf(a, 95) else a
+            return Glass(l.base, l.light, l.ink, l.muted, alpha)
+        }
+
+        /** the density chosen, lifted to what the wallpaper needs (WidgetGlass.shown) */
+        private fun shown(l: Look, walls: List<Int>?, r: Rule): Int = maxOf(l.chosen, need(l, walls, r))
+
+        /** the clearest density whose words read 4.5:1 over every guarded wall colour (WidgetGlass.need) */
+        private fun need(l: Look, walls: List<Int>?, r: Rule): Int {
+            if (walls.isNullOrEmpty()) return l.floor
+            val worst = if (l.light) Color.BLACK else Color.WHITE
+            val guarded = walls.flatMap { listOf(rgb(it), mix(rgb(it), rgb(worst), r.margin)) }
+            for (a in r.least until r.top) {
+                if (guarded.all { contrastOn(l, a, it, r) >= 4.5 }) return a
+            }
+            return r.top
+        }
+
+        /** the worst contrast of the words at [percent] over [wall], on the glass and on an option, under the halo */
+        private fun contrastOn(l: Look, percent: Int, wall: DoubleArray, r: Rule): Double {
+            val white = rgb(Color.WHITE)
+            val shade = if (l.light) white else rgb(Color.BLACK)
+            val g = mix(wall, rgb(l.base), percent / 100.0)
+            val grounds = if (l.light) listOf(g, mix(g, white, r.fill)) else listOf(g)
+            var worst = Double.MAX_VALUE
+            for (t in listOf(rgb(l.ink), rgb(l.muted))) {
+                for (b in grounds) worst = minOf(worst, ratio(t, mix(b, shade, r.halo)))
+            }
+            return worst
+        }
+
+        /** a colour as three channels from 0 to 1 */
+        private fun rgb(c: Int) = doubleArrayOf(Color.red(c) / 255.0, Color.green(c) / 255.0, Color.blue(c) / 255.0)
+
+        private fun mix(a: DoubleArray, b: DoubleArray, t: Double) =
+            DoubleArray(3) { a[it] + (b[it] - a[it]) * t }
+
+        private fun lin(v: Double): Double = if (v <= 0.04045) v / 12.92 else Math.pow((v + 0.055) / 1.055, 2.4)
+
+        private fun luminance(c: DoubleArray): Double = 0.2126 * lin(c[0]) + 0.7152 * lin(c[1]) + 0.0722 * lin(c[2])
+
+        private fun ratio(a: DoubleArray, b: DoubleArray): Double {
+            val x = luminance(a)
+            val y = luminance(b)
+            return (maxOf(x, y) + 0.05) / (minOf(x, y) + 0.05)
         }
 
         /** Android's high-contrast text: the glass becomes nearly opaque */
@@ -63,6 +143,18 @@ class Glass(
             Settings.Secure.getInt(context.contentResolver, "high_text_contrast_enabled", 0) == 1
         } catch (e: Exception) {
             false
+        }
+
+        /** the wallpaper's main colours (Android 8.1+, no permission needed), or null when it does not tell */
+        private fun wallpaperColors(context: Context): List<Int>? {
+            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O_MR1) return null
+            return try {
+                val c: WallpaperColors = WallpaperManager.getInstance(context)
+                    .getWallpaperColors(WallpaperManager.FLAG_SYSTEM) ?: return null
+                listOfNotNull(c.primaryColor, c.secondaryColor, c.tertiaryColor).map { it.toArgb() }
+            } catch (e: Exception) {
+                null
+            }
         }
 
         /** whether the wallpaper is light enough for dark words: the system's hint from Android 12, its main colour before */
@@ -74,20 +166,12 @@ class Glass(
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
                     (colors.colorHints and WallpaperColors.HINT_SUPPORTS_DARK_TEXT) != 0
                 } else {
-                    luminance(colors.primaryColor.toArgb()) > 0.5
+                    luminance(rgb(colors.primaryColor.toArgb())) > 0.5
                 }
             } catch (e: Exception) {
                 false
             }
         }
-
-        private fun lin(c: Int): Double {
-            val v = c / 255.0
-            return if (v <= 0.04045) v / 12.92 else Math.pow((v + 0.055) / 1.055, 2.4)
-        }
-
-        private fun luminance(c: Int): Double =
-            0.2126 * lin(Color.red(c)) + 0.7152 * lin(Color.green(c)) + 0.0722 * lin(Color.blue(c))
 
         /** paints the ground of the widget: the glass with its edge and light, or paper when [g] is null */
         fun paint(v: RemoteViews, g: Glass?) {

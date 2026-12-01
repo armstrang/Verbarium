@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- the chosen option on light glass: solid paper with a heavy ink edge, so the words' white halo stays unseen -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
-    <solid android:color="#FF1C1B19" />
+    <solid android:color="#FFFCFBF7" />
+    <stroke android:width="3dp" android:color="#FF1C1B19" />
     <corners android:radius="12dp" />
 </shape>
