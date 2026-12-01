@@ -179,6 +179,8 @@ class PracticeWidget : AppWidgetProvider() {
             val muted = glass?.muted ?: context.getColor(R.color.w_muted)
             v.setTextColor(R.id.w_kingdom, ink)
             v.setTextColor(R.id.w_count, glass?.ink ?: context.getColor(R.color.w_gold))
+            // on glass the count sits in a small capsule of the same glass as the options
+            v.setInt(R.id.w_count, "setBackgroundResource", glass?.count ?: 0)
 
             // the sentence: the gap as one long line, or the word written in once answered
             val s = SpannableStringBuilder(item.optString("a"))
@@ -187,6 +189,8 @@ class PracticeWidget : AppWidgetProvider() {
             if (shown == null) {
                 s.append("     ")
                 s.setSpan(UnderlineSpan(), at, s.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+                // the gap's line in the muted ink: lighter, so it reads as a thin line to write on
+                s.setSpan(ForegroundColorSpan(muted), at, s.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
             } else {
                 s.append(ans)
                 s.setSpan(StyleSpan(Typeface.BOLD), at, s.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)

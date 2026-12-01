@@ -52,6 +52,13 @@ Sebelumnya (tanpa halo, tanpa membaca wallpaper) angkanya 66–72 %. Dengan kila
 dibuat tipis, angka tanpa-info naik ke 59–71 %; di wallpaper gelap kaca tetap bisa 30 %, dan Kaca Adaptif memilih
 kaca susu di wallpaper terang sehingga tetap bening di sana.
 
+## Pratinjau di wallpapermu
+
+Halaman Widget di Pengaturan juga menanyakan tiga warna utama wallpaper ke Android (`wallpaperColors` di kanal
+native, tanpa izin, tidak disimpan) dan menampilkan widget di atasnya dengan kepekatan yang benar-benar dipakai.
+Bila kaca pilihan harus lebih pekat dari 65 % di sana, satu baris menawarkan gaya yang bisa paling bening (minimal
+8 poin lebih bening), cukup diketuk.
+
 ## Kenapa tulisan di kaca satu warna
 
 Warna hijau "benar" dan merah "salah" butuh kaca jauh lebih pekat untuk tetap 4,5:1 di atas wallpaper putih. Karena

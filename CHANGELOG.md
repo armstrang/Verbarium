@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.9 (in progress, branch v0.9)
+## v0.9 (released as v0.9-alpha-1)
 
 ### Glass for the widget
 
@@ -21,7 +21,12 @@
   thinner glass; a chosen option is solid. The sheen and the capsules are counted in the contrast rule, so without
   the wallpaper's colours the glass now keeps 59–71 %; with them, a dark wallpaper still lets it go down to 30 %.
 - **Who gets what:** a newcomer starts on Adaptive Glass; a learner from before keeps Paper until they choose.
-- Each look is previewed on three wallpapers drawn by the app: bright, dark and busy.
+- Each look is previewed on three wallpapers drawn by the app: bright, dark and busy, and above them **on your own
+  wallpaper**: the page asks Android for its three main colours (never stored) and shows the widget there at the
+  density it will really use. When the chosen glass has to thicken past 65 % there, one line offers the look that
+  can stay clearer, a tap away.
+- **Finer details:** the kingdom's name in small spaced capitals, today's count in a small capsule of glass, the gap
+  as a thinner line in the muted ink, and a soft ripple under the finger on the options (Android 12+).
 
 ## v0.8 (released as v0.8-alpha-1)
 

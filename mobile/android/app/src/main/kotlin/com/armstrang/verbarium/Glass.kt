@@ -30,6 +30,7 @@ class Glass(
     val opt: Int get() = if (light) R.drawable.w_opt_gl else R.drawable.w_opt_gd
     val optOn: Int get() = if (light) R.drawable.w_opt_on_gl else R.drawable.w_opt_on_gd
     val optMark: Int get() = if (light) R.drawable.w_opt_mark_gl else R.drawable.w_opt_mark_gd
+    val count: Int get() = if (light) R.drawable.w_count_gl else R.drawable.w_count_gd
 
     /** the layout whose words carry the halo for this glass */
     val layout: Int get() = if (light) R.layout.practice_widget_light else R.layout.practice_widget_dark
@@ -151,8 +152,11 @@ class Glass(
             false
         }
 
-        /** the wallpaper's main colours (Android 8.1+, no permission needed), or null when it does not tell */
-        private fun wallpaperColors(context: Context): List<Int>? {
+        /**
+         * the wallpaper's main colours (Android 8.1+, no permission needed), or null when it does not tell; also asked
+         * by the app for its preview (MainActivity, `wallpaperColors`), never kept
+         */
+        fun wallpaperColors(context: Context): List<Int>? {
             if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O_MR1) return null
             return try {
                 val c: WallpaperColors = WallpaperManager.getInstance(context)

@@ -197,6 +197,15 @@ class App extends ChangeNotifier {
   ui.Color get glassTincture => Pal.day.tincture(engine.rank);
   Map<String, Object> get glassForWidget => WidgetGlass.forWidget(glass, glassTincture, _set['wo']);
 
+  /// the wallpaper's main colours, asked of Android when the widget's page opens (never stored); null when unknown
+  List<ui.Color>? wallColours;
+  Future<void> readWallpaper() async {
+    final c = await Native.wallpaperColors();
+    if (c == null || c.isEmpty) return;
+    wallColours = [for (final v in c) ui.Color(v)];
+    notifyListeners();
+  }
+
   void put(String key, Object value) {
     _set[key] = value;
     root.touch();

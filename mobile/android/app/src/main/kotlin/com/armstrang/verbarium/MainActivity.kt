@@ -183,6 +183,8 @@ class MainActivity : FlutterActivity() {
                     result.success(null)
                 }
                 "fromPlay" -> result.success(fromPlay())
+                // the wallpaper's three main colours for the widget's preview in Settings (WidgetStylePage)
+                "wallpaperColors" -> result.success(Glass.wallpaperColors(this))
                 "speak" -> result.success(say(call.argument<String>("text") ?: "", call.argument<String>("lang") ?: "en-US"))
                 "widgetRefresh" -> {
                     PracticeWidget.refresh(this)

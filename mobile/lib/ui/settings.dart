@@ -845,12 +845,12 @@ class PrivacyPage extends StatelessWidget {
     (
       tr('Widget', 'Widget', 'Widget', 'Widget', 'Widget', 'Widget'),
       tr(
-        'Kaca pada widget menanyakan kepada Android tiga warna utama wallpapermu, untuk menentukan seberapa pekat kacanya agar tulisan tetap terbaca. Hanya ringkasan warnanya yang dibaca, bukan gambarnya; tidak disimpan dan tidak dikirim ke mana pun.',
-        'The widget\'s glass asks Android for your wallpaper\'s three main colours, to decide how dense the glass must be for the words to read. Only a summary of its colours is read, never the picture; it is neither kept nor sent anywhere.',
-        'El vidrio del widget pide a Android los tres colores principales de tu fondo de pantalla para decidir cuán denso debe ser y que se lea. Solo se lee un resumen de sus colores, nunca la imagen; no se guarda ni se envía a ningún sitio.',
-        'Le verre du widget demande à Android les trois couleurs principales de ton fond d’écran, pour savoir quelle densité garde les mots lisibles. Seul un résumé de ses couleurs est lu, jamais l’image ; rien n’est gardé ni envoyé.',
-        'Das Glas des Widgets fragt Android nach den drei Hauptfarben deines Hintergrunds, um zu bestimmen, wie dicht es sein muss, damit die Schrift lesbar bleibt. Gelesen wird nur eine Zusammenfassung der Farben, nie das Bild; nichts davon wird gespeichert oder gesendet.',
-        'O vidro do widget pede ao Android as três cores principais do seu papel de parede, para decidir quão denso deve ser para a leitura. Só um resumo das cores é lido, nunca a imagem; nada é guardado nem enviado.',
+        'Kaca pada widget menanyakan kepada Android tiga warna utama wallpapermu, untuk menentukan seberapa pekat kacanya agar tulisan tetap terbaca; halaman Widget di Pengaturan menanyakannya juga untuk pratinjau. Hanya ringkasan warnanya yang dibaca, bukan gambarnya; tidak disimpan dan tidak dikirim ke mana pun.',
+        'The widget\'s glass asks Android for your wallpaper\'s three main colours, to decide how dense the glass must be for the words to read; the Widget page in Settings asks too, for its preview. Only a summary of its colours is read, never the picture; it is neither kept nor sent anywhere.',
+        'El vidrio del widget pide a Android los tres colores principales de tu fondo de pantalla para decidir cuán denso debe ser y que se lea; la página Widget de Ajustes también los pide para su vista previa. Solo se lee un resumen de sus colores, nunca la imagen; no se guarda ni se envía a ningún sitio.',
+        'Le verre du widget demande à Android les trois couleurs principales de ton fond d’écran, pour savoir quelle densité garde les mots lisibles ; la page Widget des Réglages les demande aussi pour son aperçu. Seul un résumé de ses couleurs est lu, jamais l’image ; rien n’est gardé ni envoyé.',
+        'Das Glas des Widgets fragt Android nach den drei Hauptfarben deines Hintergrunds, um zu bestimmen, wie dicht es sein muss, damit die Schrift lesbar bleibt; die Widget-Seite in den Einstellungen fragt auch, für ihre Vorschau. Gelesen wird nur eine Zusammenfassung der Farben, nie das Bild; nichts davon wird gespeichert oder gesendet.',
+        'O vidro do widget pede ao Android as três cores principais do seu papel de parede, para decidir quão denso deve ser para a leitura; a página Widget nas Configurações também pede, para a prévia. Só um resumo das cores é lido, nunca a imagem; nada é guardado nem enviado.',
       ),
     ),
     (

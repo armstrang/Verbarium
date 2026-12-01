@@ -632,6 +632,18 @@ void main() {
     await beat(tester);
     expect(app.glass, Glass.smoke);
     expect(app.glassForWidget['look'], isNotNull);
+    // on the learner's own wallpaper (here a pale one): the density really used, and a clearer look offered
+    app.wallColours = const [Color(0xFFFFFFFF), Color(0xFFF4F1EA), Color(0xFFDDE7F0)];
+    app.put('wo', 40);
+    await beat(tester);
+    expect(find.text('Di wallpapermu'), findsOneWidget);
+    expect(find.textContaining('Kaca Susu bisa'), findsOneWidget);
+    await shot(tester, '97c-widget-wallpapermu');
+    await tester.tap(find.textContaining('Kaca Susu bisa'));
+    await beat(tester);
+    expect(app.glass, Glass.milk);
+    await tester.tap(find.text('Kaca Asap'));
+    await beat(tester);
     // the density goes no clearer than glass; below the floor the widget thickens where the wallpaper is light
     app.put('wo', 10);
     await beat(tester);

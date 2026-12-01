@@ -68,6 +68,13 @@ class Native {
   /// asks the practice widget on the home screen to read widget/deck.json again
   static Future<void> widgetRefresh() => _call<void>('widgetRefresh');
 
+  /// the wallpaper's main colours as Android tells them (8.1+, no permission), for the widget's preview; null when it
+  /// does not tell. Never kept.
+  static Future<List<int>?> wallpaperColors() async {
+    final v = await _call<List<Object?>>('wallpaperColors');
+    return v?.whereType<int>().map((c) => c & 0xFFFFFFFF).toList();
+  }
+
   /// says [text] aloud with the phone's own voice for [lang] (a BCP-47 tag such as en-GB): 'ok', 'starting' (the
   /// engine wakes up and speaks a moment later), 'nolang' (no voice for it installed), null outside Android
   static Future<String?> speak(String text, String lang) => _call<String>('speak', {'text': text, 'lang': lang});
