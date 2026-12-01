@@ -22,10 +22,23 @@ void main() {
     final src = File('$dir/practice_widget.xml').readAsStringSync();
     final words = RegExp('<TextView').allMatches(src).length;
     expect(words, greaterThanOrEqualTo(8));
-    for (final (name, style) in [('dark', 'W.Halo.Dark'), ('light', 'W.Halo.Light')]) {
+    for (final (name, style) in [('dark', 'WidgetHaloDark'), ('light', 'WidgetHaloLight')]) {
       final got = File('$dir/practice_widget_$name.xml').readAsStringSync();
       expect(got, withHalo(src, style), reason: 'run content/tools/make_widget_layouts.py');
       expect(RegExp('@style/$style').allMatches(got).length, words);
+    }
+  });
+
+  test('the glass rim is the nine-patch drawn by content/tools/make_widget_glass.py', () {
+    final f = File('android/app/src/main/res/drawable-xxhdpi/w_glass_rim.9.png');
+    expect(f.existsSync(), isTrue);
+    final b = f.readAsBytesSync();
+    expect(b.sublist(1, 4), 'PNG'.codeUnits);
+    // width and height from the header: two corners of 26 dp at xxhdpi, the stretch, and the nine-patch border
+    final w = b.buffer.asByteData().getUint32(16), h = b.buffer.asByteData().getUint32(20);
+    expect([w, h], [166, 166]);
+    for (final layout in ['practice_widget', 'practice_widget_dark', 'practice_widget_light']) {
+      expect(File('$dir/$layout.xml').readAsStringSync(), contains('@drawable/w_glass_rim'));
     }
   });
 }

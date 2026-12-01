@@ -14,7 +14,17 @@
         android:scaleType="fitXY"
         android:src="@drawable/w_card" />
 
-    <!-- the edge of the glass and the light along its top -->
+    <!-- the light falling into the glass, its hairline edge, and the rim that catches the light at the upper left
+         (w_glass_rim.9.png, drawn by content/tools/make_widget_glass.py) -->
+    <ImageView
+        android:id="@+id/w_sheen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/w_glass_sheen"
+        android:visibility="gone" />
+
     <ImageView
         android:id="@+id/w_edge"
         android:layout_width="match_parent"
@@ -25,16 +35,12 @@
         android:visibility="gone" />
 
     <ImageView
-        android:id="@+id/w_shine"
+        android:id="@+id/w_rim"
         android:layout_width="match_parent"
-        android:layout_height="1dp"
-        android:layout_gravity="top"
-        android:layout_marginStart="24dp"
-        android:layout_marginTop="1dp"
-        android:layout_marginEnd="24dp"
+        android:layout_height="match_parent"
         android:importantForAccessibility="no"
         android:scaleType="fitXY"
-        android:src="@drawable/w_glass_shine"
+        android:src="@drawable/w_glass_rim"
         android:visibility="gone" />
 
 <LinearLayout

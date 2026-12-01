@@ -39,19 +39,26 @@ class WidgetGlass {
   /// the halo's veil beside a letter: Android's 2 dp shadow at full strength leaves about this much at a stroke's edge
   static const halo = 0.35;
 
+  /// the sheen inside the glass (w_glass_sheen.xml): white at the top, black at the foot, each this strong; counted
+  /// as a veil of the colour that works against the words (white behind light words, black behind dark ones)
+  static const sheen = 0.10;
+
   /// how far each of the wallpaper's main colours is pushed towards the worst case before it is trusted
   static const margin = 0.25;
 
-  static const smoke = GlassLook(Color(0xFF14120E), false, Color(0xFFFFFFFF), Color(0xFFECE6D8), 41, 40);
-  static const milk = GlassLook(Color(0xFFF5F2EA), true, Color(0xFF1C1B19), Color(0xFF36322B), 41, 40);
-  static const candle = GlassLook(Color(0xFF1E1A14), false, Color(0xFFF6ECD2), Color(0xFFEADFC4), 45, 40);
+  static const smoke = GlassLook(Color(0xFF14120E), false, Color(0xFFFFFFFF), Color(0xFFECE6D8), 50, 40);
+  static const milk = GlassLook(Color(0xFFF5F2EA), true, Color(0xFF1C1B19), Color(0xFF36322B), 46, 40);
+  static const candle = GlassLook(Color(0xFF1E1A14), false, Color(0xFFF6ECD2), Color(0xFFEADFC4), 56, 40);
 
-  /// the white of a light option's fill on milk glass (%), counted in [contrast]
-  static const optionFill = 40;
+  /// the white of an option's fill (%), counted in [contrast]: a thin capsule of glass on dark glass, a milkier one
+  /// on light glass
+  static const optionFill = 40, optionFillDark = 10;
+
+  static int fill(GlassLook l) => l.light ? optionFill : optionFillDark;
 
   /// heraldic glass: the tincture of the title held, darkened towards ink so white words keep their contrast
   static GlassLook tincture(Color t) =>
-      GlassLook(mix(t, const Color(0xFF000000), 0.45), false, const Color(0xFFFFFFFF), const Color(0xFFF4EFE4), 42, 40);
+      GlassLook(mix(t, const Color(0xFF000000), 0.45), false, const Color(0xFFFFFFFF), const Color(0xFFF4EFE4), 52, 40);
 
   static Glass parse(Object? v) => Glass.values.firstWhere((g) => g.name == v, orElse: () => Glass.paper);
 
@@ -115,6 +122,7 @@ class WidgetGlass {
       'muted': hex(l.muted),
       'alpha': a,
       'floor': l.min,
+      'fill': fill(l),
     };
     return {
       'style': g.name,
@@ -122,7 +130,7 @@ class WidgetGlass {
       'top': maxDensity,
       'halo': halo,
       'margin': margin,
-      'fill': optionFill,
+      'sheen': sheen,
       if (look(g, tinct) case final l?) 'look': one(l),
       if (g == Glass.auto) ...{'light': one(milk), 'dark': one(smoke)},
     };
@@ -147,8 +155,8 @@ class WidgetGlass {
   /// veiled by the halo beside the letter
   static double contrastOn(GlassLook l, int percent, Color wall) {
     final shade = l.light ? const Color(0xFFFFFFFF) : const Color(0xFF000000);
-    final g = over(l, percent, wall);
-    final grounds = [g, if (l.light) mix(g, const Color(0xFFFFFFFF), optionFill / 100)];
+    final g = mix(over(l, percent, wall), l.light ? const Color(0xFF000000) : const Color(0xFFFFFFFF), sheen);
+    final grounds = [g, mix(g, const Color(0xFFFFFFFF), fill(l) / 100)];
     var worst = double.infinity;
     for (final t in [l.ink, l.muted]) {
       for (final b in grounds) {

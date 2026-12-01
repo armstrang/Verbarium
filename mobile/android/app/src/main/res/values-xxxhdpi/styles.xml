@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- the widget's halo at xxxhdpi: about 2 dp of blur (see values/styles.xml) -->
 <resources>
-    <style name="W.Halo.Dark">
+    <style name="WidgetHaloDark">
         <item name="android:shadowColor">#FF000000</item>
         <item name="android:shadowDx">0</item>
         <item name="android:shadowDy">0</item>
         <item name="android:shadowRadius">8</item>
     </style>
-    <style name="W.Halo.Light">
+    <style name="WidgetHaloLight">
         <item name="android:shadowColor">#FFFFFFFF</item>
         <item name="android:shadowDx">0</item>
         <item name="android:shadowDy">0</item>

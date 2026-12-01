@@ -374,42 +374,86 @@ class _MiniWidget extends StatelessWidget {
     // the halo every word on glass carries in the widget (practice_widget_dark.xml, _light.xml)
     final halo = l == null ? null : [Shadow(color: light ? Colors.white : Colors.black, blurRadius: 2)];
     TextStyle h(TextStyle s) => halo == null ? s : s.copyWith(shadows: halo);
-    return Container(
-      padding: const EdgeInsets.all(7),
-      decoration: BoxDecoration(
-        color: ground,
-        border: Border.all(color: l == null ? Pal.day.line : edge),
-        borderRadius: BorderRadius.circular(10),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text('Aldmere', style: h(T.body(9.5, ink, w: FontWeight.w700))),
-          const Spacer(),
-          Text('The bridge was ___.', style: h(T.display(12, ink)), maxLines: 2),
-          Text('adj.', style: h(T.body(9, muted))),
-          const Spacer(),
-          Row(
-            children: [
-              for (final (i, w) in const ['ancient', 'sudden'].indexed) ...[
-                if (i > 0) const SizedBox(width: 4),
-                Expanded(
-                  child: Container(
-                    height: 18,
-                    alignment: Alignment.center,
-                    decoration: BoxDecoration(
-                      color: light && l != null ? Colors.white.withValues(alpha: 0.4) : null,
-                      border: Border.all(color: light ? ink.withValues(alpha: 0.35) : ink.withValues(alpha: 0.55)),
-                      borderRadius: BorderRadius.circular(5),
+    final glassy = l != null;
+    final radius = BorderRadius.circular(glassy ? 15 : 10);
+    return CustomPaint(
+      // the rim that catches the light at the upper left (w_glass_rim.9.png in the widget)
+      foregroundPainter: glassy ? _RimPainter(radius) : null,
+      child: Container(
+        padding: const EdgeInsets.all(7),
+        decoration: BoxDecoration(
+          color: glassy ? null : ground,
+          // the sheen inside the glass: white at the top, black at the foot (WidgetGlass.sheen)
+          gradient: glassy
+              ? LinearGradient(
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                  stops: const [0, 0.42, 1],
+                  colors: [
+                    Color.alphaBlend(Colors.white.withValues(alpha: WidgetGlass.sheen), ground),
+                    ground,
+                    Color.alphaBlend(Colors.black.withValues(alpha: WidgetGlass.sheen), ground),
+                  ],
+                )
+              : null,
+          border: Border.all(color: l == null ? Pal.day.line : edge),
+          borderRadius: radius,
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text('Aldmere', style: h(T.body(9.5, ink, w: FontWeight.w700))),
+            const Spacer(),
+            Text('The bridge was ___.', style: h(T.display(12, ink)), maxLines: 2),
+            Text('adj.', style: h(T.body(9, muted))),
+            const Spacer(),
+            Row(
+              children: [
+                for (final (i, w) in const ['ancient', 'sudden'].indexed) ...[
+                  if (i > 0) const SizedBox(width: 4),
+                  Expanded(
+                    child: Container(
+                      height: 18,
+                      alignment: Alignment.center,
+                      decoration: BoxDecoration(
+                        color: glassy ? Colors.white.withValues(alpha: WidgetGlass.fill(l) / 100) : null,
+                        border: Border.all(color: light ? ink.withValues(alpha: 0.35) : ink.withValues(alpha: 0.55)),
+                        borderRadius: BorderRadius.circular(glassy ? 9 : 5),
+                      ),
+                      child: Text(w, style: h(T.body(9, ink, w: FontWeight.w700)), maxLines: 1),
                     ),
-                    child: Text(w, style: h(T.body(9, ink, w: FontWeight.w700)), maxLines: 1),
                   ),
-                ),
+                ],
               ],
-            ],
-          ),
-        ],
+            ),
+          ],
+        ),
       ),
     );
   }
+}
+
+/// the rim of the glass in small: a line brightest at the upper left, fading round to the lower right
+class _RimPainter extends CustomPainter {
+  final BorderRadius radius;
+  const _RimPainter(this.radius);
+
+  @override
+  void paint(Canvas c, Size s) {
+    final r = Offset.zero & s;
+    c.drawRRect(
+      radius.toRRect(r).deflate(0.6),
+      Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 1.2
+        ..shader = LinearGradient(
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+          colors: [Colors.white.withValues(alpha: 0.85), Colors.white.withValues(alpha: 0.14)],
+        ).createShader(r),
+    );
+  }
+
+  @override
+  bool shouldRepaint(_RimPainter o) => o.radius != radius;
 }

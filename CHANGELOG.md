@@ -11,10 +11,15 @@
   word on glass carries a soft halo (black under light words, white under dark ones), and the widget reads the
   wallpaper's three main colours (Android 8.1+) and makes the glass only as dense as they need for 4.5:1, each colour
   pushed 25 % towards the worst case first. The density can be set down to 30 %; on a dark wallpaper smoked glass
-  stays there, on a light one it thickens by itself (to 41–45 % on pure white). Without the wallpaper's colours the
+  stays there, on a light one it thickens by itself (to 46–56 % on pure white). Without the wallpaper's colours the
   glass keeps the density that reads on pure white and pure black. A wallpaper change shows at the widget's next
   answer or when the app is opened. Android's high-contrast text makes the glass nearly opaque. On glass, right and wrong are shown by ✓ and ✗ and by
   words, not by colour; a faint edge and a line of light along the top make the pane.
+- **Glass in the manner of iOS 27's Liquid Glass**, as far as a widget can go without blur: corners of 26 dp, a sheen
+  inside (lighter at the top, a little shade at the foot), a rim that catches the light at the upper left and fades
+  round to the lower right (a nine-patch drawn by `content/tools/make_widget_glass.py`), and options as capsules of
+  thinner glass; a chosen option is solid. The sheen and the capsules are counted in the contrast rule, so without
+  the wallpaper's colours the glass now keeps 46–56 %; with them, a dark wallpaper still lets it go down to 30 %.
 - **Who gets what:** a newcomer starts on Adaptive Glass; a learner from before keeps Paper until they choose.
 - Each look is previewed on three wallpapers drawn by the app: bright, dark and busy.
 

@@ -37,10 +37,11 @@ class Glass(
     /** one look as the app sent it, before the wallpaper is read */
     private class Look(
         val base: Int, val light: Boolean, val ink: Int, val muted: Int, val chosen: Int, val floor: Int,
+        val fill: Double,
     )
 
     /** the reading rule's numbers, from the app */
-    private class Rule(val least: Int, val top: Int, val halo: Double, val margin: Double, val fill: Double)
+    private class Rule(val least: Int, val top: Int, val halo: Double, val sheen: Double, val margin: Double)
 
     companion object {
         private fun look(o: JSONObject?): Look? {
@@ -53,6 +54,7 @@ class Glass(
                     Color.parseColor(o.getString("muted")),
                     o.getInt("alpha").coerceIn(0, 100),
                     o.optInt("floor", 95).coerceIn(0, 100),
+                    o.optInt("fill", if (o.optBoolean("light")) 40 else 10) / 100.0,
                 )
             } catch (e: Exception) {
                 null
@@ -66,8 +68,8 @@ class Glass(
                 g.optInt("least", 30),
                 g.optInt("top", 95),
                 g.optDouble("halo", 0.0),
+                g.optDouble("sheen", 0.1),
                 g.optDouble("margin", 0.25),
-                g.optInt("fill", 40) / 100.0,
             )
             val walls = wallpaperColors(context)
             val pick: Pair<Look, Int> = when (g.optString("style")) {
@@ -109,12 +111,16 @@ class Glass(
             return r.top
         }
 
-        /** the worst contrast of the words at [percent] over [wall], on the glass and on an option, under the halo */
+        /**
+         * the worst contrast of the words at [percent] over [wall], on the glass and on an option, with the sheen
+         * against them and the halo for them (WidgetGlass.contrastOn)
+         */
         private fun contrastOn(l: Look, percent: Int, wall: DoubleArray, r: Rule): Double {
             val white = rgb(Color.WHITE)
-            val shade = if (l.light) white else rgb(Color.BLACK)
-            val g = mix(wall, rgb(l.base), percent / 100.0)
-            val grounds = if (l.light) listOf(g, mix(g, white, r.fill)) else listOf(g)
+            val black = rgb(Color.BLACK)
+            val shade = if (l.light) white else black
+            val g = mix(mix(wall, rgb(l.base), percent / 100.0), if (l.light) black else white, r.sheen)
+            val grounds = listOf(g, mix(g, white, l.fill))
             var worst = Double.MAX_VALUE
             for (t in listOf(rgb(l.ink), rgb(l.muted))) {
                 for (b in grounds) worst = minOf(worst, ratio(t, mix(b, shade, r.halo)))
@@ -173,14 +179,13 @@ class Glass(
             }
         }
 
-        /** paints the ground of the widget: the glass with its edge and light, or paper when [g] is null */
+        /** paints the ground of the widget: the glass with its sheen, edge and rim, or paper when [g] is null */
         fun paint(v: RemoteViews, g: Glass?) {
             if (g == null) {
                 v.setImageViewResource(R.id.w_glass, R.drawable.w_card)
                 v.setInt(R.id.w_glass, "setColorFilter", 0)
                 v.setInt(R.id.w_glass, "setImageAlpha", 255)
-                v.setViewVisibility(R.id.w_edge, View.GONE)
-                v.setViewVisibility(R.id.w_shine, View.GONE)
+                for (id in intArrayOf(R.id.w_sheen, R.id.w_edge, R.id.w_rim)) v.setViewVisibility(id, View.GONE)
                 return
             }
             v.setImageViewResource(R.id.w_glass, R.drawable.w_glass_fill)
@@ -190,8 +195,10 @@ class Glass(
             v.setViewVisibility(R.id.w_edge, View.VISIBLE)
             v.setInt(R.id.w_edge, "setColorFilter", if (g.light) Color.parseColor("#1C1B19") else Color.WHITE)
             v.setInt(R.id.w_edge, "setImageAlpha", if (g.light) 38 else 56)
-            v.setViewVisibility(R.id.w_shine, View.VISIBLE)
-            v.setInt(R.id.w_shine, "setImageAlpha", if (g.light) 200 else 90)
+            // the light falling in, and the rim catching it at the upper left (w_glass_rim.9.png)
+            v.setViewVisibility(R.id.w_sheen, View.VISIBLE)
+            v.setViewVisibility(R.id.w_rim, View.VISIBLE)
+            v.setInt(R.id.w_rim, "setImageAlpha", if (g.light) 255 else 220)
         }
     }
 }

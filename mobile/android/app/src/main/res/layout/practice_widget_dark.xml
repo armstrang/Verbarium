@@ -15,7 +15,17 @@
         android:scaleType="fitXY"
         android:src="@drawable/w_card" />
 
-    <!-- the edge of the glass and the light along its top -->
+    <!-- the light falling into the glass, its hairline edge, and the rim that catches the light at the upper left
+         (w_glass_rim.9.png, drawn by content/tools/make_widget_glass.py) -->
+    <ImageView
+        android:id="@+id/w_sheen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/w_glass_sheen"
+        android:visibility="gone" />
+
     <ImageView
         android:id="@+id/w_edge"
         android:layout_width="match_parent"
@@ -26,16 +36,12 @@
         android:visibility="gone" />
 
     <ImageView
-        android:id="@+id/w_shine"
+        android:id="@+id/w_rim"
         android:layout_width="match_parent"
-        android:layout_height="1dp"
-        android:layout_gravity="top"
-        android:layout_marginStart="24dp"
-        android:layout_marginTop="1dp"
-        android:layout_marginEnd="24dp"
+        android:layout_height="match_parent"
         android:importantForAccessibility="no"
         android:scaleType="fitXY"
-        android:src="@drawable/w_glass_shine"
+        android:src="@drawable/w_glass_rim"
         android:visibility="gone" />
 
 <LinearLayout
@@ -52,7 +58,7 @@
         android:gravity="center_vertical"
         android:orientation="horizontal">
         <TextView
-            style="@style/W.Halo.Dark"
+            style="@style/WidgetHaloDark"
             android:id="@+id/w_kingdom"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -62,7 +68,7 @@
             android:textSize="13sp"
             android:textStyle="bold" />
         <TextView
-            style="@style/W.Halo.Dark"
+            style="@style/WidgetHaloDark"
             android:id="@+id/w_count"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -72,7 +78,7 @@
     </LinearLayout>
 
     <TextView
-        style="@style/W.Halo.Dark"
+        style="@style/WidgetHaloDark"
         android:id="@+id/w_sentence"
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -86,7 +92,7 @@
         android:textSize="18sp" />
 
     <TextView
-        style="@style/W.Halo.Dark"
+        style="@style/WidgetHaloDark"
         android:id="@+id/w_note"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -103,7 +109,7 @@
         android:layout_height="44dp"
         android:orientation="horizontal">
         <TextView
-            style="@style/W.Halo.Dark"
+            style="@style/WidgetHaloDark"
             android:id="@+id/w_o0"
             android:layout_width="0dp"
             android:layout_height="match_parent"
@@ -120,7 +126,7 @@
             android:textSize="15sp"
             android:textStyle="bold" />
         <TextView
-            style="@style/W.Halo.Dark"
+            style="@style/WidgetHaloDark"
             android:id="@+id/w_o1"
             android:layout_width="0dp"
             android:layout_height="match_parent"
@@ -145,7 +151,7 @@
         android:layout_marginTop="8dp"
         android:orientation="horizontal">
         <TextView
-            style="@style/W.Halo.Dark"
+            style="@style/WidgetHaloDark"
             android:id="@+id/w_o2"
             android:layout_width="0dp"
             android:layout_height="match_parent"
@@ -162,7 +168,7 @@
             android:textSize="15sp"
             android:textStyle="bold" />
         <TextView
-            style="@style/W.Halo.Dark"
+            style="@style/WidgetHaloDark"
             android:id="@+id/w_o3"
             android:layout_width="0dp"
             android:layout_height="match_parent"

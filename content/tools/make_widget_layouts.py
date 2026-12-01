@@ -24,7 +24,7 @@ def with_halo(src: str, style: str) -> str:
 
 def main() -> None:
     src = (LAYOUT / 'practice_widget.xml').read_text()
-    for name, style in (('dark', 'W.Halo.Dark'), ('light', 'W.Halo.Light')):
+    for name, style in (('dark', 'WidgetHaloDark'), ('light', 'WidgetHaloLight')):
         (LAYOUT / f'practice_widget_{name}.xml').write_text(with_halo(src, style))
         print(f'practice_widget_{name}.xml')
 
