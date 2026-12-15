@@ -1,0 +1,147 @@
+# Guild write · pt · 1-squire
+
+@ pt-wrt-pacote-1
+banner|both
+kind|structured
+title|id|Menanyakan paket buku yang terlambat
+title|en|Asking about a delayed book parcel
+title|es|Consultar un paquete retrasado
+title|fr|Suivre un colis de livres
+title|de|Verzögertes Paket anfragen
+title|pt|Consultar pacote atrasado
+prompt|id|Tulis 25–60 kata kepada toko buku menanyakan pesanan yang tertunda memakai 'encomendei' dan 'porque'.
+prompt|en|Write 25–60 words asking a bookshop about a late order using 'encomendei' and 'porque'.
+prompt|es|Escribe 25–60 palabras sobre un pedido retrasado con 'encomendei' y 'porque'.
+prompt|fr|Écris 25 à 60 mots à une librairie avec « encomendei » et « porque ».
+prompt|de|Schreibe 25–60 Wörter wegen einer Bestellung mit „encomendei“ und „porque“.
+prompt|pt|Escreva 25–60 palavras à livraria com 'encomendei' e 'porque'.
+must|min=22|max=70|kw=encomendei|kw=porque
+model|Bom dia, escrevo para saber sobre o dicionário que encomendei na terça passada. A caixa ainda não chegou porque choveu muito e interditaram nossa rua. Vocês poderiam confirmar a nova data de entrega por favor?
+rubric|id|Menyebut barang dan waktu pesanan;Memakai 'encomendei' dan 'porque';Pertanyaan penutup santun
+rubric|en|Specifies book and timing;Uses 'encomendei' and 'porque';Courteous closing question
+rubric|es|Detalla artículo y fecha;Usa 'encomendei' y 'porque';Petición cortés
+rubric|fr|Précise livre et date ;Utilise « encomendei » et « porque » ;Question polie
+rubric|de|Nennt Buch und Datum;Nutzt „encomendei“ und „porque“;Höfliche Frage
+rubric|pt|Especifica livro e data;Usa 'encomendei' e 'porque';Pergunta educada
+
+@ pt-wrt-porto-1
+banner|both
+kind|structured
+title|id|Cerita hari Minggu di pantai pelabuhan
+title|en|Sunday walk by the harbor
+title|es|Domingo por el paseo marítimo
+title|fr|Dimanche le long du port
+title|de|Sonntag am Hafen
+title|pt|Passeio de domingo no porto
+prompt|id|Tulis 25–60 kata dalam bentuk lampau memakai 'caminhamos' dan 'até'.
+prompt|en|Write 25–60 words about a harbor walk in past tense using 'caminhamos' and 'até'.
+prompt|es|Escribe 25–60 palabras en pasado usando 'caminhamos' y 'até'.
+prompt|fr|Écris 25 à 60 mots au passé avec « caminhamos » et « até ».
+prompt|de|Schreibe 25–60 Wörter im Präteritum mit „caminhamos“ und „até“.
+prompt|pt|Escreva 25–60 palavras no passado usando 'caminhamos' e 'até'.
+must|min=22|max=70|kw=caminhamos|kw=até,ate
+model|No domingo passado meu primo e eu pegamos o primeiro trem para o porto. Caminhamos devagar pela orla calma e vimos barquinhos voltarem do mar até o entardecer pintar a água de laranja.
+rubric|id|Kata kerja lampau sempurna konsisten;Memakai 'caminhamos' dan 'até';Akhiran kalimat bernuansa suasana senja
+rubric|en|Consistent past verbs;Uses 'caminhamos' and 'até';Vivid sunset closure
+rubric|es|Pretéritos coherentes;Usa 'caminhamos' y 'até';Cierre visual
+rubric|fr|Passés cohérents ;Utilise « caminhamos » et « até » ;Fin visuelle
+rubric|de|Präteritum schlüssig;Nutzt „caminhamos“ und „até“;Klares Schlussbild
+rubric|pt|Pretéritos coerentes;Usa 'caminhamos' e 'até';Fechamento vivo
+
+@ pt-wrt-turno-1
+banner|both
+kind|structured
+title|id|Memohon pindah jam kelas praktikum
+title|en|Switching a lab class section
+title|es|Solicitar cambio de grupo práctico
+title|fr|Changer de créneau de TP
+title|de|Labortermin wechseln
+title|pt|Pedir troca de horário prático
+prompt|id|Tulis 25–60 kata kepada asisten dosen meminta tukar jadwal karena kerja paruh waktu memakai 'horário' dan 'se'.
+prompt|en|Write 25–60 words asking to change lab time due to work using 'horário' and 'se'.
+prompt|es|Escribe 25–60 palabras pidiendo cambio de grupo con 'horário' y 'se'.
+prompt|fr|Écris 25 à 60 mots pour changer de groupe avec « horário » et « se ».
+prompt|de|Schreibe 25–60 Wörter wegen Terminwechsels mit „horário“ und „se“.
+prompt|pt|Escreva 25–60 palavras pedindo troca de horário com 'horário' e 'se'.
+must|min=22|max=70|kw=horário,horario|kw=se
+model|Prezada professora, meu trabalho na biblioteca coincide toda terça com meu horário de laboratório. A senhora poderia verificar se existe alguma vaga aberta na turma da quinta de manhã? Muito obrigado pela atenção.
+rubric|id|Alasan bentrok disampaikan jelas;Memakai 'horário' dan 'se';Ucapan terima kasih formal lengkap
+rubric|en|Explains time overlap politely;Uses 'horário' and 'se';Courteous closing thanks
+rubric|es|Explica el choque de horas;Usa 'horário' y 'se';Despedida formal
+rubric|fr|Explique le chevauchement ;Utilise « horário » et « se » ;Formule polie
+rubric|de|Erklärt Terminkollision;Nutzt „horário“ und „se“;Höflicher Dank
+rubric|pt|Explica conflito com educação;Usa 'horário' e 'se';Agradecimento polido
+
+@ pt-wrt-bus1-1
+banner|both
+kind|structured
+title|id|Menilai layanan bus lokal pagi dan malam
+title|en|Reviewing local bus transit
+title|es|Opinar sobre el autobús local
+title|fr|Avis sur le bus communal
+title|de|Bewertung des Ortsbusses
+title|pt|Avaliar o ônibus do bairro
+prompt|id|Tulis 25–60 kata mengenai kelebihan dan kekurangan bus lingkungan memakai 'acessível' dan 'contudo'.
+prompt|en|Write 25–60 words reviewing village buses using 'acessível' and 'contudo'.
+prompt|es|Escribe 25–60 palabras valorando el autobús con 'acessível' y 'contudo'.
+prompt|fr|Écris 25 à 60 mots sur le bus local avec « acessível » et « contudo ».
+prompt|de|Schreibe 25–60 Wörter über den Bus mit „acessível“ und „contudo“.
+prompt|pt|Escreva 25–60 palavras sobre o ônibus local com 'acessível' e 'contudo'.
+must|min=22|max=70|kw=acessível,acessivel|kw=contudo
+model|O ônibus matinal ajuda muitas famílias a irem ao mercado sem tirar carro da garagem. O bilhete tem valor acessível e os bancos são limpos; contudo, o último horário sai às dezenove horas e dificulta retornos tardios.
+rubric|id|Menyebut manfaat dan keterbatasan rute;Memakai 'acessível' dan 'contudo';Tanda baca titik koma tepat
+rubric|en|Balances benefit and limit;Uses 'acessível' and 'contudo';Clean semicolon punctuation
+rubric|es|Equilibra mérito y límite;Usa 'acessível' y 'contudo';Puntuación precisa
+rubric|fr|Équilibre atout et limite ;Utilise « acessível » et « contudo » ;Ponctuation propre
+rubric|de|Wägt Vorteil und Mangel ab;Nutzt „acessível“ und „contudo“;Saubere Zeichensetzung
+rubric|pt|Equilibra mérito e limite;Usa 'acessível' e 'contudo';Pontuação correta
+
+
+@ pt-wrt-trip-w-v2-1
+banner|both
+kind|structured
+title|id|Cerita perjalanan singkat
+title|en|Short weekend trip story
+title|es|Breve relato de viaje
+title|fr|Court récit de voyage
+title|de|Kurzer Reisebericht
+title|pt|Breve relato de viagem
+prompt|id|Escreva 25–60 palavras sobre um passeio de trem usando 'estação' e 'vista'.
+prompt|en|Escreva 25–60 palavras sobre um passeio de trem usando 'estação' e 'vista'.
+prompt|es|Escreva 25–60 palavras sobre um passeio de trem usando 'estação' e 'vista'.
+prompt|fr|Escreva 25–60 palavras sobre um passeio de trem usando ’estação’ e ’vista’.
+prompt|de|Escreva 25–60 palavras sobre um passeio de trem usando 'estação' e 'vista'.
+prompt|pt|Escreva 25–60 palavras sobre um passeio de trem usando 'estação' e 'vista'.
+must|min=22|max=70|kw=estacao,estação|kw=vista
+model|No sábado passado peguei um trem cedo na antiga estação de pedra. Ao longo do rio, a vista das montanhas estava clara e serena, então fiz anotações no meu caderno de viagem.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ pt-wrt-hobby-w-v2-1
+banner|both
+kind|structured
+title|id|Hobi sore yang menenangkan
+title|en|A calming evening hobby
+title|es|Una afición tranquila
+title|fr|Un loisir apaisant
+title|de|Ein ruhiges Hobby
+title|pt|Um passatempo calmo
+prompt|id|Escreva 25–60 palavras sobre um passatempo relaxante usando 'prática' e 'calmo'.
+prompt|en|Escreva 25–60 palavras sobre um passatempo relaxante usando 'prática' e 'calmo'.
+prompt|es|Escreva 25–60 palavras sobre um passatempo relaxante usando 'prática' e 'calmo'.
+prompt|fr|Escreva 25–60 palavras sobre um passatempo relaxante usando ’prática’ e ’calmo’.
+prompt|de|Escreva 25–60 palavras sobre um passatempo relaxante usando 'prática' e 'calmo'.
+prompt|pt|Escreva 25–60 palavras sobre um passatempo relaxante usando 'prática' e 'calmo'.
+must|min=22|max=70|kw=pratica,prática|kw=calmo,calma
+model|Depois de dias corridos, gosto de desenhar árvores num caderno pequeno. Vinte minutos de prática silenciosa mantêm meu ritmo calmo e me ajudam a reparar nos detalhes da vizinhança.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

@@ -10,11 +10,13 @@ import '../engine/engine.dart';
 import '../engine/game.dart';
 import '../engine/jobs.dart';
 import 'codex.dart';
+import 'icons.dart';
 import 'pixel.dart';
 import 'root.dart';
 import 'lore.dart';
 import 'run.dart' show runRoute, stageName;
 import 'motion.dart';
+import 'surfaces.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -47,61 +49,67 @@ class HeroTab extends StatelessWidget {
               'Geschichte des ${job.name}',
               'História de ${job.name}',
             ),
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(12),
-              child: SizedBox(
-                height: 236,
-                child: Stack(
-                  alignment: Alignment.bottomCenter,
-                  children: [
-                    Positioned.fill(child: CustomPaint(painter: _Land(App.I.realm, pal.dark))),
-                    Positioned(
-                      bottom: 22,
-                      child: Container(
-                        width: 110,
-                        height: 12,
-                        decoration: BoxDecoration(
-                          color: const Color(0x33000000),
-                          borderRadius: BorderRadius.all(Radius.elliptical(55, 6)),
-                        ),
-                      ),
-                    ),
-                    Padding(
-                      padding: const EdgeInsets.only(bottom: 26),
-                      child: HeroSprite(
-                        garb: job.garb,
-                        tier: job.tier,
-                        weapon: g.tone('weapon'),
-                        shield: g.tone('shield'),
-                        cloak: g.tone('cloak'),
-                        livery: App.I.livery,
-                        size: 150,
-                      ),
-                    ),
-                    Positioned(
-                      right: 10,
-                      top: 10,
-                      child: Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                        decoration: BoxDecoration(
-                          color: const Color(0xFFFCFBF7),
-                          border: Border.all(color: const Color(0xFFCFC9BA)),
-                          borderRadius: BorderRadius.circular(999),
-                        ),
-                        child: Text(
-                          tr(
-                            'Ketuk sosok untuk kisahnya',
-                            'Tap the figure for its story',
-                            'Toca la figura para su historia',
-                            'Touche le personnage pour son histoire',
-                            'Tippe auf die Figur für ihre Geschichte',
-                            'Toque na figura para ver sua história',
+            child: Container(
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(Rad.frame),
+                border: Border.all(color: pal.borderStrong),
+              ),
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(Rad.frame - 1),
+                child: SizedBox(
+                  height: 236,
+                  child: Stack(
+                    alignment: Alignment.bottomCenter,
+                    children: [
+                      Positioned.fill(child: CustomPaint(painter: _Land(App.I.realm, pal.dark))),
+                      Positioned(
+                        bottom: 22,
+                        child: Container(
+                          width: 110,
+                          height: 12,
+                          decoration: BoxDecoration(
+                            color: const Color(0x33000000),
+                            borderRadius: BorderRadius.all(Radius.elliptical(55, 6)),
                           ),
-                          style: T.body(13, const Color(0xFF1C1B19)),
                         ),
                       ),
-                    ),
-                  ],
+                      Padding(
+                        padding: const EdgeInsets.only(bottom: 26),
+                        child: HeroSprite(
+                          garb: job.garb,
+                          tier: job.tier,
+                          weapon: g.tone('weapon'),
+                          shield: g.tone('shield'),
+                          cloak: g.tone('cloak'),
+                          livery: App.I.livery,
+                          size: 150,
+                        ),
+                      ),
+                      Positioned(
+                        right: 10,
+                        top: 10,
+                        child: Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                          decoration: BoxDecoration(
+                            color: pal.elevated,
+                            border: Border.all(color: pal.borderStrong),
+                            borderRadius: BorderRadius.circular(Rad.pill),
+                          ),
+                          child: Text(
+                            tr(
+                              'Ketuk sosok untuk kisahnya',
+                              'Tap the figure for its story',
+                              'Toca la figura para su historia',
+                              'Touche le personnage pour son histoire',
+                              'Tippe auf die Figur für ihre Geschichte',
+                              'Toque na figura para ver sua história',
+                            ),
+                            style: T.body(13, pal.ink),
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
               ),
             ),
@@ -167,7 +175,7 @@ class HeroTab extends StatelessWidget {
                 decoration: BoxDecoration(
                   color: j == job ? look.accent : pal.field,
                   border: Border.all(color: j == job ? look.accent : pal.line),
-                  borderRadius: BorderRadius.circular(999),
+                  borderRadius: BorderRadius.circular(Rad.pill),
                 ),
                 child: Text(j.name, style: T.body(14.5, j == job ? pal.onAccent : pal.ink, w: FontWeight.w500)),
               ),
@@ -178,7 +186,7 @@ class HeroTab extends StatelessWidget {
                 padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 5),
                 decoration: BoxDecoration(
                   border: Border.all(color: pal.muted),
-                  borderRadius: BorderRadius.circular(999),
+                  borderRadius: BorderRadius.circular(Rad.pill),
                 ),
                 child: Text('?', style: T.body(14.5, pal.muted)),
               ),
@@ -186,13 +194,8 @@ class HeroTab extends StatelessWidget {
           ],
         ),
         const SizedBox(height: 12),
-        Container(
+        FolioCard(
           padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
-          decoration: BoxDecoration(
-            color: pal.field,
-            border: Border.all(color: pal.line),
-            borderRadius: BorderRadius.circular(12),
-          ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -338,12 +341,12 @@ class HeroTab extends StatelessWidget {
                   child: Semantics(
                     selected: g.titleFeat?.id == f?.id,
                     child: Container(
-                      constraints: const BoxConstraints(minHeight: 44),
+                      constraints: const BoxConstraints(minHeight: 48),
                       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
                       decoration: BoxDecoration(
                         color: g.titleFeat?.id == f?.id ? pal.ink : Colors.transparent,
                         border: Border.all(color: pal.ink, width: 1.5),
-                        borderRadius: BorderRadius.circular(3),
+                        borderRadius: BorderRadius.circular(Rad.folio),
                       ),
                       child: Text(
                         f == null
@@ -377,9 +380,9 @@ class HeroTab extends StatelessWidget {
             ),
             child: Row(
               children: [
-                Icon(
-                  earned.contains(f.id) ? Icons.check_circle_outline : Icons.circle_outlined,
-                  size: 22,
+                CodexIcon(
+                  earned.contains(f.id) ? Glyph.waxCheck : Glyph.ringOpen,
+                  size: 20,
                   color: earned.contains(f.id) ? pal.good : pal.muted,
                 ),
                 const SizedBox(width: 12),
@@ -706,7 +709,7 @@ class _PathRow extends StatelessWidget {
       decoration: BoxDecoration(
         color: pointed ? pal.field : Colors.transparent,
         border: Border.all(color: pointed ? pal.ink : pal.line, width: 1.5),
-        borderRadius: BorderRadius.circular(3),
+        borderRadius: BorderRadius.circular(Rad.folio),
       ),
       child: Row(
         children: [
@@ -764,7 +767,11 @@ class JobMapPage extends StatelessWidget {
               Press(
                 onTap: () => Navigator.of(context).pop(),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
+                child: SizedBox(
+                  width: 48,
+                  height: 48,
+                  child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
+                ),
               ),
               Expanded(
                 child: Text(
@@ -876,7 +883,7 @@ class _JobTile extends StatelessWidget {
           decoration: BoxDecoration(
             color: mine ? pal.field : Colors.transparent,
             border: Border.all(color: mine ? pal.ink : pal.line, width: 1.5),
-            borderRadius: BorderRadius.circular(3),
+            borderRadius: BorderRadius.circular(Rad.folio),
           ),
           child: Column(
             children: [
@@ -1007,7 +1014,7 @@ class _Slot extends StatelessWidget {
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
                   border: Border.all(color: pal.ink, width: 1.5),
-                  borderRadius: BorderRadius.circular(3),
+                  borderRadius: BorderRadius.circular(Rad.folio),
                 ),
                 child: Text(
                   tr('Ganti', 'Change', 'Cambiar', 'Changer', 'Wechseln', 'Trocar'),

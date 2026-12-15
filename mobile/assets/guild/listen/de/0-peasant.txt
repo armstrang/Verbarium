@@ -1,0 +1,117 @@
+# Guild listen · de · 0-peasant
+
+@ de-lis-kauf-0
+banner|both
+rate|0.85|1.0
+title|id|Belanja buah di pasar pagi
+title|en|Buying apples at morning market
+title|es|Comprar fruta por la mañana
+title|fr|Acheter des pommes le matin
+title|de|Einkauf auf dem Morgenmarkt
+title|pt|Compras no mercado da manhã
+audio|Guten Tag, ich hätte gern drei rote Äpfel und ein kleines Brot, bitte.
+ex|fill|Der Kunde möchte drei rote [Äpfel].|Obst
+ex|choose|Was kauft der Kunde noch?|Ein kleines Brot.|Eine große Torte.,Zwei Flaschen Saft.,Einen blauen Korb.
+note|id|Simak jumlah 'drei' dan bentuk jamak berumlaut 'Äpfel'.
+note|en|Catch the number 'drei' and umlaut plural 'Äpfel'.
+note|es|Fíjate en 'drei' y en el plural 'Äpfel'.
+note|fr|Repère « drei » et le pluriel « Äpfel ».
+note|de|Beachte die Zahl „drei“ und den Plural „Äpfel“.
+note|pt|Note o número 'drei' e o plural 'Äpfel'.
+
+@ de-lis-zug-0
+banner|both
+rate|0.85|1.0
+title|id|Pengumuman kereta ke Hamburg
+title|en|Train announcement to Hamburg
+title|es|Aviso del tren a Hamburgo
+title|fr|Annonce du train pour Hambourg
+title|de|Zugdurchsage nach Hamburg
+title|pt|Aviso do trem para Hamburgo
+audio|Achtung auf Gleis zwei: Der schnelle Zug nach Hamburg fährt um acht Uhr zehn ab.
+ex|fill|Der Zug fährt auf Gleis [zwei].|Nummer
+ex|choose|Wann fährt der Zug nach Hamburg ab?|Um acht Uhr zehn.|Um neun Uhr dreißig.,Um sechs Uhr fünf.,Um elf Uhr zwanzig.
+note|id|Kata kerja 'abfahren' terpisah: 'fährt ... ab' di akhir kalimat.
+note|en|Notice separable verb 'fährt ... ab'.
+note|es|Observa el verbo separable 'fährt ... ab'.
+note|fr|Repère le verbe séparable « fährt … ab ».
+note|de|Beachte das trennbare Verb „fährt … ab“.
+note|pt|Note o verbo separável 'fährt ... ab'.
+
+@ de-lis-schule-0
+banner|both
+rate|0.85|1.0
+title|id|Pesan kelas bahasa hari Selasa
+title|en|Tuesday class room note
+title|es|Aviso de aula del martes
+title|fr|Note de cours du mardi
+title|de|Raumhinweis für Dienstag
+title|pt|Aviso de sala na terça
+audio|Unser Deutschkurs am Dienstag beginnt um neun Uhr im ersten Stock, Zimmer vier.
+ex|fill|Der Kurs findet in Zimmer [vier] statt.|Raumnummer
+ex|choose|Wann beginnt der Deutschkurs?|Um neun Uhr.|Um sieben Uhr.,Um zwölf Uhr.,Um sechzehn Uhr.
+note|id|Angka urut 'im ersten Stock' berarti lantai satu (setingkat atas lantai dasar).
+note|en|'Im ersten Stock' means one level above ground floor.
+note|es|'Im ersten Stock' es la primera planta.
+note|fr|« Im ersten Stock » désigne le premier étage.
+note|de|„Im ersten Stock“ liegt eine Etage über dem Erdgeschoss.
+note|pt|'Im ersten Stock' é o primeiro andar.
+
+@ de-lis-wetter-0
+banner|both
+rate|0.85|1.0
+title|id|Ramalan cuaca akhir pekan
+title|en|Weekend weather forecast
+title|es|El tiempo para el fin de semana
+title|fr|La météo du week-end
+title|de|Wochenendwetter
+title|pt|Previsão do tempo
+audio|Am Samstag scheint die Sonne den ganzen Tag, aber am Sonntag bringt der Wind Regen.
+ex|fill|Am Sonntag bringt der Wind [Regen].|Wetter
+ex|choose|Wie ist das Wetter am Samstag?|Sonnig den ganzen Tag.|Kalt mit starkem Schnee.,Stürmisch am Nachmittag.,Neblig bis Mittag.
+note|id|Kata sambung 'aber' membalikkan kondisi dari cerah ke hujan.
+note|en|'Aber' contrasts sunny Saturday with rainy Sunday.
+note|es|'Aber' opone el sábado al domingo.
+note|fr|« Aber » oppose le samedi ensoleillé au dimanche.
+note|de|„Aber“ trennt Samstag und Sonntag deutlich.
+note|pt|'Aber' contrasta sábado e domingo.
+
+
+@ de-lis-bakery-v2-0
+banner|both
+rate|0.85|1.0
+title|id|Pesanan roti pagi
+title|en|Morning bakery order
+title|es|Pedido en panadería
+title|fr|Commande à la boulangerie
+title|de|Bäckereibestellung
+title|pt|Pedido na padaria
+audio|Guten Morgen, Ihre drei warmen Brötchen und ein Apfelkuchen liegen an Schalter zwei bereit.
+ex|fill|Die Bestellung liegt an Schalter [zwei] bereit.|Zahl
+ex|choose|Was ist neben den Brötchen dabei?|Ein Apfelkuchen.|Zwei Zitronenkuchen.,Eine Suppe.,Frische Erdbeeren.
+note|id|Achte auf das Gebäck und die Schalternummer.
+note|en|Achte auf das Gebäck und die Schalternummer.
+note|es|Achte auf das Gebäck und die Schalternummer.
+note|fr|Achte auf das Gebäck und die Schalternummer.
+note|de|Achte auf das Gebäck und die Schalternummer.
+note|pt|Achte auf das Gebäck und die Schalternummer.
+
+
+@ de-lis-library-v2-0
+banner|both
+rate|0.85|1.0
+title|id|Jam tutup perpustakaan
+title|en|Library closing notice
+title|es|Aviso de cierre de biblioteca
+title|fr|Fermeture de la bibliothèque
+title|de|Schließzeit der Bibliothek
+title|pt|Aviso de fechamento da biblioteca
+audio|Achtung Besucher, der Lesesaal schließt in fünfzehn Minuten; bitte geben Sie ausgeliehene Bücher am Empfang ab.
+ex|fill|Der Lesesaal schließt in [fünfzehn] Minuten.|Zeit
+ex|choose|Wo sollen Bücher abgegeben werden?|Am Empfang.|Am Gartentor.,Im dritten Stock.,Im Keller.
+note|id|Höre auf die verbleibende Zeit und den Abgabeort.
+note|en|Höre auf die verbleibende Zeit und den Abgabeort.
+note|es|Höre auf die verbleibende Zeit und den Abgabeort.
+note|fr|Höre auf die verbleibende Zeit und den Abgabeort.
+note|de|Höre auf die verbleibende Zeit und den Abgabeort.
+note|pt|Höre auf die verbleibende Zeit und den Abgabeort.

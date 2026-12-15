@@ -1,0 +1,146 @@
+# Guild speak · en · 0-peasant
+
+@ en-spk-greet-0
+banner|both
+mode|read_aloud
+title|id|Salam pagi di toko roti
+title|en|Morning greeting at the bakery
+title|es|Saludo en la panadería
+title|fr|Salutation à la boulangerie
+title|de|Morgengruß in der Bäckerei
+title|pt|Saudação na padaria
+prompt|id|Baca keras dengan lafal jelas untuk memesan roti.
+prompt|en|Read aloud clearly to order morning bread.
+prompt|es|Lee en voz alta para pedir el pan.
+prompt|fr|Lis à haute voix pour commander du pain.
+prompt|de|Lies laut vor, um Brot zu bestellen.
+prompt|pt|Leia em voz alta para pedir pão.
+say|Good morning, could I have two warm loaves please?
+accept|good morning could i have two warm loaves please|good morning can i get two warm loaves please
+tip|id|Naikkan intonasi sedikit pada kata 'please'.
+tip|en|Raise your pitch gently on 'please'.
+tip|es|Sube suavemente el tono en 'please'.
+tip|fr|Monte légèrement la voix sur « please ».
+tip|de|Hebe die Stimme leicht bei „please“.
+tip|pt|Eleve suavemente o tom em 'please'.
+
+@ en-spk-name-0
+banner|both
+mode|respond
+title|id|Memperkenalkan nama dan asal
+title|en|Introducing name and hometown
+title|es|Presentar nombre y ciudad
+title|fr|Présenter son nom et sa ville
+title|de|Name und Herkunft vorstellen
+title|pt|Apresentar nome e cidade
+prompt|id|Seseorang bertanya asalmu. Sebutkan nama dan kotamu.
+prompt|en|Someone asks where you are from. State your name and town.
+prompt|es|Alguien pregunta de dónde eres. Di tu nombre y ciudad.
+prompt|fr|Quelqu’un demande d’où tu viens. Donne ton nom et ta ville.
+prompt|de|Jemand fragt nach deiner Herkunft. Nenne Namen und Stadt.
+prompt|pt|Alguém pergunta de onde você é. Diga seu nome e cidade.
+say|Hello, my name is Tari and I come from Bandung.
+accept|hello my name is tari and i come from bandung|hi i am tari from bandung
+tip|id|Pisahkan 'my name is' dengan jeda pendek yang tenang.
+tip|en|Keep a calm short pause after 'hello'.
+tip|es|Haz una breve pausa tras 'hello'.
+tip|fr|Fais une courte pause après « hello ».
+tip|de|Mach nach „hello“ eine kurze Pause.
+tip|pt|Faça uma breve pausa após 'hello'.
+
+@ en-spk-campus-0
+banner|toefl
+mode|read_aloud
+title|id|Menanyakan letak perpustakaan kampus
+title|en|Asking for the campus library
+title|es|Preguntar por la biblioteca
+title|fr|Demander où est la bibliothèque
+title|de|Nach der Bibliothek fragen
+title|pt|Perguntar pela biblioteca
+prompt|id|Ucapkan pertanyaan sopan memakai ragam kampus Amerika.
+prompt|en|Speak politely using American campus phrasing.
+prompt|es|Pregunta con cortesía en el campus.
+prompt|fr|Pose la question poliment sur le campus.
+prompt|de|Frage höflich auf dem Campus nach.
+prompt|pt|Pergunte com educação no campus.
+say|Excuse me, is the main library across the quad?
+accept|excuse me is the main library across the quad|excuse me where is the main library
+tip|id|Bunyi 'r' di 'library' dan 'across' terdengar jelas dalam TOEFL.
+tip|en|Pronounce the 'r' in 'library' clearly for US English.
+tip|es|Pronuncia clara la 'r' en 'library'.
+tip|fr|Prononce bien le « r » de « library ».
+tip|de|Sprich das „r“ in „library“ deutlich aus.
+tip|pt|Pronuncie o 'r' em 'library' com clareza.
+
+@ en-spk-tube-0
+banner|ielts
+mode|respond
+title|id|Menanyakan arah stasiun bawah tanah
+title|en|Asking the way to the station
+title|es|Preguntar por la estación
+title|fr|Demander le chemin du métro
+title|de|Nach dem Bahnhof fragen
+title|pt|Perguntar o caminho da estação
+prompt|id|Tanyakan cara paling dekat ke stasiun dalam ragam Inggris.
+prompt|en|Ask the shortest way to the station using British phrasing.
+prompt|es|Pregunta la ruta más corta a la estación.
+prompt|fr|Demande le chemin le plus court vers la gare.
+prompt|de|Frage auf Britisch nach dem kürzesten Weg.
+prompt|pt|Pergunte o menor caminho à estação.
+say|Pardon me, which platform goes to the city centre?
+accept|pardon me which platform goes to the city centre|excuse me which platform goes to city center
+tip|id|Gunakan ungkapan sopan 'Pardon me' dan ejaan UK 'centre'.
+tip|en|Use polite 'Pardon me' with British cadence.
+tip|es|Usa 'Pardon me' con entonación amable.
+tip|fr|Utilise « Pardon me » avec un ton poli.
+tip|de|Nutze höfliches „Pardon me“.
+tip|pt|Use 'Pardon me' com polidez.
+
+
+@ en-spk-clinic-v2-0
+banner|both
+mode|read_aloud
+title|id|Bertanya di apotek
+title|en|Asking at the pharmacy
+title|es|Preguntar en la farmacia
+title|fr|Demander à la pharmacie
+title|de|In der Apotheke fragen
+title|pt|Perguntar na farmácia
+prompt|id|Baca dengan jelas untuk meminta obat batuk.
+prompt|en|Read clearly to ask for cough syrup.
+prompt|es|Lee claro para pedir jarabe.
+prompt|fr|Lis clairement pour demander un sirop.
+prompt|de|Lies klar, um Hustensaft zu erbitten.
+prompt|pt|Leia claro para pedir xarope.
+say|Excuse me, do you have warm tea or honey for a sore throat?
+accept|excuse me do you have warm tea or honey for a sore throat|excuse me do you have honey for a sore throat
+tip|id|Tekankan 'sore throat' dengan jelas.
+tip|en|Stress 'sore throat' cleanly.
+tip|es|Marca claro 'sore throat'.
+tip|fr|Articule bien « sore throat ».
+tip|de|Betone „sore throat“ deutlich.
+tip|pt|Articule bem 'sore throat'.
+
+@ en-spk-weather-v2-0
+banner|ielts
+mode|respond
+title|id|Menanyakan cuaca sore
+title|en|Asking about afternoon weather
+title|es|Preguntar por el clima
+title|fr|Demander la météo
+title|de|Nach dem Wetter fragen
+title|pt|Perguntar sobre o clima
+prompt|id|Temanmu bertanya apakah perlu payung hari ini.
+prompt|en|A friend asks if you need an umbrella today.
+prompt|es|Un amigo pregunta si necesitas paraguas.
+prompt|fr|Un ami demande s’il faut un parapluie.
+prompt|de|Ein Freund fragt nach einem Regenschirm.
+prompt|pt|Um amigo pergunta se precisa de guarda-chuva.
+say|Yes, please bring a light umbrella because dark clouds are coming.
+accept|yes please bring a light umbrella because dark clouds are coming|yes bring an umbrella because clouds are coming
+tip|id|Sambungkan 'light umbrella' dengan lancar.
+tip|en|Link 'light umbrella' smoothly.
+tip|es|Enlaza 'light umbrella' con fluidez.
+tip|fr|Enchaîne « light umbrella » sans coupure.
+tip|de|Verbinde „light umbrella“ flüssig.
+tip|pt|Ligue 'light umbrella' sem pausa.

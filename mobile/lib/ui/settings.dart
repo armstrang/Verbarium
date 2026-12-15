@@ -12,7 +12,9 @@ import '../app/native.dart';
 import '../data/deck.dart';
 import '../data/store.dart';
 import 'realm.dart';
+import 'icons.dart';
 import 'motion.dart';
+import 'surfaces.dart';
 import 'widget_style.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -38,7 +40,11 @@ class SettingsPage extends StatelessWidget {
                   Press(
                     onTap: () => Navigator.of(context).pop(),
                     label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                    child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
+                    child: SizedBox(
+                      width: 48,
+                      height: 48,
+                      child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
+                    ),
                   ),
                   Expanded(
                     child: Text(
@@ -126,7 +132,7 @@ class SettingsPage extends StatelessWidget {
                         Row(
                           children: [
                             _Step(
-                              Icons.remove,
+                              Glyph.minus,
                               tr('Kurangi', 'Fewer', 'Menos', 'Moins', 'Weniger', 'Menos'),
                               app.perDay > 5 ? () => app.put('perDay', app.perDay - 5) : null,
                             ),
@@ -134,7 +140,7 @@ class SettingsPage extends StatelessWidget {
                               child: Center(child: Text('${app.perDay}', style: T.display(34, pal.ink))),
                             ),
                             _Step(
-                              Icons.add,
+                              Glyph.plus,
                               tr('Tambah', 'More', 'Más', 'Plus', 'Mehr', 'Mais'),
                               app.perDay < 40 ? () => app.put('perDay', app.perDay + 5) : null,
                             ),
@@ -550,7 +556,6 @@ class _Group extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final pal = Look.of(context).pal;
     return Rise(
       child: Padding(
         padding: const EdgeInsets.only(top: 18),
@@ -558,13 +563,8 @@ class _Group extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Padding(padding: const EdgeInsets.only(left: 4, bottom: 8), child: Label(title)),
-            Container(
+            FolioCard(
               padding: const EdgeInsets.fromLTRB(14, 10, 14, 12),
-              decoration: BoxDecoration(
-                color: pal.field,
-                border: Border.all(color: pal.line),
-                borderRadius: BorderRadius.circular(12),
-              ),
               child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: children),
             ),
           ],
@@ -607,7 +607,7 @@ class _Choice extends StatelessWidget {
     return Container(
       decoration: BoxDecoration(
         border: Border.all(color: pal.ink, width: 1.5),
-        borderRadius: BorderRadius.circular(3),
+        borderRadius: BorderRadius.circular(Rad.folio),
       ),
       child: Column(
         children: [
@@ -658,10 +658,10 @@ class _Choice extends StatelessWidget {
 }
 
 class _Step extends StatelessWidget {
-  final IconData icon;
+  final Glyph glyph;
   final String label;
   final VoidCallback? onTap;
-  const _Step(this.icon, this.label, this.onTap);
+  const _Step(this.glyph, this.label, this.onTap);
 
   @override
   Widget build(BuildContext context) {
@@ -674,9 +674,9 @@ class _Step extends StatelessWidget {
         height: 48,
         decoration: BoxDecoration(
           border: Border.all(color: onTap == null ? pal.line : pal.ink, width: 1.5),
-          borderRadius: BorderRadius.circular(3),
+          borderRadius: BorderRadius.circular(Rad.folio),
         ),
-        child: Icon(icon, color: onTap == null ? pal.muted : pal.ink),
+        child: Center(child: CodexIcon(glyph, size: 20, color: onTap == null ? pal.muted : pal.ink)),
       ),
     );
   }
@@ -710,7 +710,7 @@ class _Toggle extends StatelessWidget {
                 decoration: BoxDecoration(
                   color: value ? pal.ink : Colors.transparent,
                   border: Border.all(color: pal.ink, width: 1.5),
-                  borderRadius: BorderRadius.circular(3),
+                  borderRadius: BorderRadius.circular(Rad.folio),
                 ),
                 child: Container(width: 20, height: 20, color: value ? pal.bg : pal.ink),
               ),
@@ -752,7 +752,7 @@ class _Link extends StatelessWidget {
         child: Row(
           children: [
             Expanded(child: Text(text, style: T.body(17.5, pal.ink))),
-            Icon(Icons.chevron_right, color: pal.muted),
+            CodexIcon(Glyph.arrowQuill, flipX: true, size: 18, color: pal.muted),
           ],
         ),
       ),
@@ -776,7 +776,11 @@ class LicencesPage extends StatelessWidget {
               Press(
                 onTap: () => Navigator.of(context).pop(),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
+                child: SizedBox(
+                  width: 48,
+                  height: 48,
+                  child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
+                ),
               ),
               Expanded(
                 child: Text(
@@ -919,7 +923,11 @@ class PrivacyPage extends StatelessWidget {
               Press(
                 onTap: () => Navigator.of(context).pop(),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
+                child: SizedBox(
+                  width: 48,
+                  height: 48,
+                  child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
+                ),
               ),
               Expanded(
                 child: Text(
@@ -1070,7 +1078,11 @@ class _SupportPageState extends State<SupportPage> {
               Press(
                 onTap: () => Navigator.of(context).pop(),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
+                child: SizedBox(
+                  width: 48,
+                  height: 48,
+                  child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
+                ),
               ),
               Expanded(
                 child: Text(
@@ -1220,7 +1232,11 @@ class DonateButton extends StatelessWidget {
     return Press(
       onTap: () => _open(context),
       label: label,
-      child: SizedBox(width: 44, height: 48, child: Icon(Icons.monetization_on_outlined, color: pal.gold, size: 24)),
+      child: SizedBox(
+        width: 48,
+        height: 48,
+        child: Center(child: CodexIcon(Glyph.coin, color: pal.goldInk, size: 22)),
+      ),
     );
   }
 }
@@ -1283,7 +1299,7 @@ class ExamGroup extends StatelessWidget {
               'Datum wählen',
               'Escolher data',
             ),
-            child: SizedBox(width: 48, height: 48, child: Icon(Icons.event, color: pal.ink)),
+            child: SizedBox(width: 48, height: 48, child: Center(child: CodexIcon(Glyph.calendar, size: 22, color: pal.ink))),
           ),
           if (days != null)
             Press(
@@ -1296,7 +1312,7 @@ class ExamGroup extends StatelessWidget {
                 'Datum löschen',
                 'Apagar data',
               ),
-              child: SizedBox(width: 48, height: 48, child: Icon(Icons.close, color: pal.ink)),
+              child: SizedBox(width: 48, height: 48, child: Center(child: CodexIcon(Glyph.crossMark, size: 20, color: pal.ink))),
             ),
         ],
       ),

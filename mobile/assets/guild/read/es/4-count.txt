@@ -1,0 +1,93 @@
+# Guild read · es · 4-count
+
+@ es-read-plaza-4
+banner|both
+title|id|Debat pelestarian alun-alun tua dan pembatasan mobil
+title|en|Preserving historic arcades from traffic
+title|es|Debate sobre conservar la plaza antigua
+title|fr|Débat sur la vieille place
+title|de|Erhalt eines historischen Platzes
+title|pt|Debate sobre preservar a praça antiga
+passage|Durante décadas, la plaza central [albergó] mercados semanales bajo sus pórticos de piedra. Sin embargo, el [aumento] constante del tráfico ha obligado al ayuntamiento a [replantear] el acceso de vehículos particulares para evitar el deterioro de las columnas históricas.
+gloss|albergó|id=menampung|en=housed|es=albergó|fr=abrita|de=beherbergte|pt=abrigou
+gloss|aumento|id=peningkatan|en=increase|es=aumento|fr=augmentation|de=Zunahme|pt=aumento
+gloss|replantear|id=meninjau ulang|en=rethink|es=replantear|fr=repenser|de=überdenken|pt=repensar
+q|id|Mengapa pemerintah kota meninjau ulang akses mobil pribadi?|en|Why is the council rethinking private car entry?|es|¿Por qué replantea el acceso de coches?|fr|Pourquoi la mairie repense-t-elle l’accès ?|de|Warum überdenkt die Stadt die Zufahrt?|pt|Por que a prefeitura revê o acesso de carros?|Para proteger las columnas históricas del deterioro.|Para construir un nuevo mercado de acero.,Para duplicar plazas de pago.,Porque cerraron las tiendas.
+q|id|Apa fungsi lama alun-alun ini di bawah serambi batu?|en|What traditionally took place under the arcades?|es|¿Qué acogían los pórticos durante décadas?|fr|Qu’abritaient les arcades jadis ?|de|Was fand Jahrzehnte unter den Bögen statt?|pt|O que ocorria sob os pórticos?|Mercados semanales.|Estaciones ferroviarias.,Talleres navales.,Aparcamientos subterráneos.
+
+@ es-read-glaciar-4
+banner|both
+title|id|Jejak iklim ratusan tahun di inti es gunung tinggi
+title|en|Alpine ice cores recording droughts
+title|es|Núcleos de hielo y memoria climática
+title|fr|Carottes glaciaires et climat
+title|de|Alpeneis als Klimachronik
+title|pt|Núcleos de gelo como arquivo
+passage|Los glaciares de alta cumbre [preservan] nevadas anuales prensadas en láminas vítreas que atrapan ceniza volcánica y polen distante. Al perforar milímetro a milímetro hacia el fondo, el equipo reconstruye sequías remotas con una [nitidez] inalcanzable para [crónicas] dispersas.
+gloss|preservan|id=mengawetkan|en=preserve|es=preservan|fr=préservent|de=konservieren|pt=preservam
+gloss|nitidez|id=ketajaman presisi|en=precision|es=nitidez|fr=netteté|de=Schärfe|pt=nitidez
+gloss|crónicas|id=catatan sejarah|en=chronicles|es=crónicas|fr=chroniques|de=Chroniken|pt=crônicas
+q|id|Jejak fisik apa yang terperangkap di lapisan es?|en|What physical traces get sealed in alpine ice?|es|¿Qué huellas atrapa el hielo?|fr|Quelles traces garde la glace ?|de|Was wird im Eis eingeschlossen?|pt|Que vestígios ficam presos no gelo?|Ceniza volcánica y polen distante.|Monedas de bronce y hierro.,Conchas marinas saladas.,Hojas verdes frescas.
+q|id|Mengapa sampel inti es melampaui naskah lama?|en|Why do ice cores beat old chronicles in precision?|es|¿Por qué superan a viejos manuscritos?|fr|Pourquoi complètent-elles les écrits ?|de|Warum übertreffen Eisbohrkerne Chroniken?|pt|Por que superam crônicas antigas?|Ofrecen capas anuales continuas sin lagunas.|El hielo se derrite antes de medir.,Las fechas vienen impresas en rojo.,Los cronistas evitaban invierno.
+
+@ es-read-pieza-4
+banner|both
+title|id|Kemitraan kurasi dan peminjaman artefak bersejarah
+title|en|Shared restitution partnerships
+title|es|Restitución compartida de acervos
+title|fr|Restitution et prêts partagés
+title|de|Geteilte Pflege bei Kulturgütern
+title|pt|Curadoria compartilhada de acervos
+passage|La discusión sobre piezas reclamadas supera hoy la falsa disyuntiva entre vitrinas vacías o almacenes ocultos. Nuevos acuerdos [circulan] piezas maestras en préstamos largos con copias digitales, [permitiendo] que las comunidades de origen guíen la conservación mientras [sostienen] el estudio internacional.
+gloss|circulan|id=mengedarkan|en=circulate|es=circulan|fr=font circuler|de=verleihen|pt=circulam
+gloss|permitiendo|id=memungkinkan|en=enabling|es=permitiendo|fr=permettant|de=ermöglichend|pt=permitindo
+gloss|sostienen|id=menopang keberlanjutan|en=sustain|es=sostienen|fr=soutiennent|de=tragen|pt=sustentam
+q|id|Siapa yang mengarahkan pelestarian dalam kesepakatan baru?|en|Who guides preservation under these accords?|es|¿Quién dirige la conservación aquí?|fr|Qui guide la conservation ici ?|de|Wer lenkt die Konservierung?|pt|Quem conduz a conservação?|Las propias comunidades de origen.|Bancos aseguradores privados.,Empresas aéreas.,Hoteles locales.
+q|id|Kebuntuan lama apa yang ingin dilampaui?|en|What rigid binary do partnerships move past?|es|¿Qué falsa disyuntiva superan?|fr|Quelle fausse alternative dépassent-ils ?|de|Welches Dilemma überwinden sie?|pt|Que falso dilema superam?|Vitrinas vacías o depósitos cerrados.|Libros de papel o tinta verde.,Música clásica o pintura mural.,Puertas de hierro o vidrio.
+
+@ es-read-granja-4
+banner|both
+title|id|Kebersihan kandang menggantikan antibiotik pencegahan
+title|en|Hygiene replacing preventive barn antibiotics
+title|es|Higiene frente a antibióticos preventivos
+title|fr|Hygiène d’étable et antibiorésistance
+title|de|Hygiene statt Routine-Antibiotika
+title|pt|Higiene em vez de antibióticos de rotina
+passage|La dosificación preventiva pareció un seguro barato en granjas saturadas hasta que bacterias resistentes saltaron a hospitales urbanos. Quienes restringieron [recetas] veterinarias junto a mejor ventilación probaron que la [producción] estable persiste cuando la limpieza sustituye atajos [químicos].
+gloss|recetas|id=resep medis|en=prescriptions|es=recetas|fr=ordonnances|de=Rezepte|pt=receitas
+gloss|producción|id=hasil produksi|en=output|es=producción|fr=production|de=Produktion|pt=produção
+gloss|químicos|id=kimiawi|en=chemical|es=químicos|fr=chimiques|de=chemische|pt=químicos
+q|id|Masalah kesehatan apa yang muncul akibat dosis rutin?|en|What public health threat triggered change?|es|¿Qué riesgo sanitario disparó la reforma?|fr|Quel risque de santé a tout changé ?|de|Welche Gefahr löste das Umdenken aus?|pt|Que risco de saúde motivou a mudança?|Bacterias resistentes llegaron a hospitales.|La leche se congelaba en agosto.,Los graneros perdieron sus techos.,El maíz creció dos metros más.
+q|id|Apa bukti peternakan dengan ventilasi dan higiene lebih baik?|en|What did cleaner-barn farms prove?|es|¿Qué demostraron las granjas limpias?|fr|Qu’ont montré les fermes assainies ?|de|Was bewiesen saubere Betriebe?|pt|O que provaram granjas mais limpas?|La producción siguió siendo estable.|Todas las granjas cerraron.,Los animales bebieron agua salada.,Los costes eléctricos subieron diez veces.
+
+
+@ es-read-aquifer-v2-4
+banner|both
+title|id|Pengisian ulang akuifer bawah tanah
+title|en|Recharging underground aquifers
+title|es|Recarga de acuíferos
+title|fr|Recharge des nappes phréatiques
+title|de|Grundwasser-Anreicherung
+title|pt|Recarga de aquíferos
+passage|En lugar de verter la lluvia invernal en desagües de hormigón, varias regiones áridas desvían el agua hacia [cuencas] permeables. Filtrada por grava, recarga [acuíferos] vitales ante [sequías] estivales.
+gloss|cuencas|id=cekungan resapan|en=basins|es=cuencas|fr=bassins|de=Becken|pt=bacias
+gloss|acuíferos|id=akuifer|en=aquifers|es=acuíferos|fr=nappes|de=Grundwasserleiter|pt=aquíferos
+gloss|sequías|id=kekeringan|en=droughts|es=sequías|fr=sécheresses|de=Dürren|pt=secas
+q|id|¿Dónde se desvía ahora la lluvia?|en|¿Dónde se desvía ahora la lluvia?|es|¿Dónde se desvía ahora la lluvia?|fr|¿Dónde se desvía ahora la lluvia?|de|¿Dónde se desvía ahora la lluvia?|pt|¿Dónde se desvía ahora la lluvia?|Hacia cuencas permeables de grava.|Hacia el mar.,A tanques calientes.,A canales cerrados.
+q|id|¿Cuándo resulta vital esa reserva?|en|¿Cuándo resulta vital esa reserva?|es|¿Cuándo resulta vital esa reserva?|fr|¿Cuándo resulta vital esa reserva?|de|¿Cuándo resulta vital esa reserva?|pt|¿Cuándo resulta vital esa reserva?|Ante sequías estivales.|En nevadas.,En tormentas.,En inundaciones.
+
+
+@ es-read-bilingual-v2-4
+banner|both
+title|id|Fleksibilitas kognitif dwibahasa
+title|en|Cognitive flexibility in bilinguals
+title|es|Flexibilidad cognitiva bilingüe
+title|fr|Souplesse cognitive bilingue
+title|de|Kognitive Flexibilität
+title|pt|Flexibilidade cognitiva bilíngue
+passage|Manejar dos lenguas entrena al cerebro para inhibir [señales] irrelevantes al cambiar de contexto. Los investigadores señalan que la [recuperación] activa, y no la exposición pasiva, impulsa esta [agilidad].
+gloss|señales|id=isyarat|en=cues|es=señales|fr=indices|de=Reize|pt=sinais
+gloss|recuperación|id=penarikan memori|en=retrieval|es=recuperación|fr=rappel|de=Abruf|pt=recuperação
+gloss|agilidad|id=kelincahan|en=agility|es=agilidad|fr=agilité|de=Flexibilität|pt=agilidade
+q|id|¿Qué impulsa más esta agilidad?|en|¿Qué impulsa más esta agilidad?|es|¿Qué impulsa más esta agilidad?|fr|¿Qué impulsa más esta agilidad?|de|¿Qué impulsa más esta agilidad?|pt|¿Qué impulsa más esta agilidad?|La recuperación activa.|La exposición pasiva.,Evitar gramática.,Contar páginas.
+q|id|¿Qué entrena el cerebro bilingüe?|en|¿Qué entrena el cerebro bilingüe?|es|¿Qué entrena el cerebro bilingüe?|fr|¿Qué entrena el cerebro bilingüe?|de|¿Qué entrena el cerebro bilingüe?|pt|¿Qué entrena el cerebro bilingüe?|Inhibir señales irrelevantes.|Hablar más fuerte.,Leer menos.,Dormir menos.

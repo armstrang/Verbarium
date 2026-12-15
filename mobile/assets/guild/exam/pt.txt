@@ -1,0 +1,58 @@
+# Guild exam blueprints · pt
+
+@ pt-exam-celpe-quick
+mode|quick
+banner|all
+minutes|10
+name|id|Uji Cepat Celpe-Bras / CAPLE
+name|en|Celpe-Bras / CAPLE Quick Check
+name|es|Prueba rápida Celpe-Bras / CAPLE
+name|fr|Test rapide Celpe-Bras / CAPLE
+name|de|Celpe-Bras / CAPLE Kurzcheck
+name|pt|Teste rápido Celpe-Bras / CAPLE
+desc|id|16 butir kilat standar Portugis Brasil: membaca, menyimak audio, tata bahasa Hukum, kosakata celah, dan tutur singkat.
+desc|en|16 quick Celpe-Bras/CAPLE items across reading, listening, Law grammar, lexical cloze, and speaking.
+desc|es|16 ítems rápidos estilo Celpe-Bras/CAPLE: lectura, audición, gramática, léxico y habla.
+desc|fr|16 épreuves rapides Celpe-Bras/CAPLE : lecture, écoute, structures, lexique et oral.
+desc|de|16 Celpe-Bras/CAPLE-Aufgaben: Lesen, Hören, Grammatik, Wortschatz und Sprechen.
+desc|pt|16 itens rápidos Celpe-Bras/CAPLE: leitura, escuta, gramática, léxico e fala.
+disclaimer|id|Indikator kesiapan latihan Verbarium (setara QCER/CEFR gelar aktif), bukan sertifikat resmi Celpe-Bras atau CAPLE.
+disclaimer|en|Verbarium practice readiness indicator (CEFR-aligned), not an official Celpe-Bras or CAPLE certificate.
+disclaimer|es|Indicador orientativo de práctica (MCER), no certificado oficial Celpe-Bras ni CAPLE.
+disclaimer|fr|Indicateur d’entraînement (CECR), non un diplôme officiel Celpe-Bras ou CAPLE.
+disclaimer|de|Übungsindikator (GER), kein offizielles Celpe-Bras/CAPLE-Zertifikat.
+disclaimer|pt|Indicador de prontidão de treino (QCER), não certificado oficial Celpe-Bras ou CAPLE.
+section|vocab|5|Léxico em contexto
+section|law|4|Gramática e Uso
+section|read|3|Leitura
+section|listen|3|Compreensão oral
+section|speak|1|Produção oral
+
+@ pt-exam-celpe-full
+mode|full
+banner|all
+minutes|25
+name|id|Simulasi Penuh Celpe-Bras / CAPLE
+name|en|Celpe-Bras / CAPLE Full Simulation
+name|es|Simulacro completo Celpe-Bras / CAPLE
+name|fr|Simulation complète Celpe-Bras / CAPLE
+name|de|Celpe-Bras / CAPLE Gesamtsimulation
+name|pt|Simulado completo Celpe-Bras / CAPLE
+desc|id|Latihan lengkap 5 komponen Portugis: Leitura, Compreensão oral, Estruturas Hukum, Produção escrita, dan Interação oral.
+desc|en|Full 5-part Portuguese proficiency simulation across Reading, Listening, Law structures, Writing, and Speaking.
+desc|es|Simulacro integral de 5 secciones en portugués: lectura, audición, estructura, escritura y habla.
+desc|fr|Simulation complète en 5 épreuves : lecture, écoute, structures, rédaction et oral.
+desc|de|Vollständige 5-Teile-Simulation: Lesen, Hören, Grammatik, Schreiben, Sprechen.
+desc|pt|Simulação completa em 5 etapas: leitura, escuta, estruturas, redação e interação oral.
+disclaimer|id|Indikator kesiapan latihan Verbarium (setara QCER/CEFR gelar aktif), bukan sertifikat resmi Celpe-Bras atau CAPLE.
+disclaimer|en|Verbarium practice readiness indicator (CEFR-aligned), not an official Celpe-Bras or CAPLE certificate.
+disclaimer|es|Indicador orientativo de práctica (MCER), no certificado oficial Celpe-Bras ni CAPLE.
+disclaimer|fr|Indicateur d’entraînement (CECR), non un diplôme officiel Celpe-Bras ou CAPLE.
+disclaimer|de|Übungsindikator (GER), kein offizielles Celpe-Bras/CAPLE-Zertifikat.
+disclaimer|pt|Indicador de prontidão de treino (QCER), não certificado oficial Celpe-Bras ou CAPLE.
+section|read|6|Leitura e interpretação
+section|listen|4|Compreensão oral
+section|vocab|6|Uso do vocabulário
+section|law|4|Estruturas gramaticais
+section|write|1|Produção escrita
+section|speak|1|Interação oral

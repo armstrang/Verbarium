@@ -1,0 +1,117 @@
+# Guild listen · en · 1-squire
+
+@ en-lis-rain-1
+banner|both
+rate|0.85|1.0
+title|id|Perubahan tempat piknik sekolah
+title|en|School picnic venue change
+title|es|Cambio de lugar del pícnic
+title|fr|Changement de lieu du pique-nique
+title|de|Verlegung des Picknicks
+title|pt|Mudança do piquenique
+audio|Since light rain is expected this afternoon, we are moving the lunch from the hill to the wooden hall.
+ex|fill|Lunch was moved to the wooden [hall].|building
+ex|choose|Why did the group move indoors?|Because light rain is expected.|Because the bus broke down.,Because it is a holiday.,Because the hill is closed.
+note|id|'Since' di awal kalimat di sini berarti 'karena'.
+note|en|Note how 'Since' introduces the reason right at the start.
+note|es|'Since' introduce aquí la causa.
+note|fr|« Since » exprime ici la cause dès le début.
+note|de|„Since“ leitet hier den Grund ein.
+note|pt|Repare como 'Since' indica o motivo logo no início.
+
+@ en-lis-lost-1
+banner|both
+rate|0.85|1.0
+title|id|Laporan payung tertinggal
+title|en|Lost umbrella report
+title|es|Aviso de paraguas olvidado
+title|fr|Parapluie oublié
+title|de|Gefundener Regenschirm
+title|pt|Aviso de guarda-chuva
+audio|A green umbrella with a bamboo handle was found near the library stairs after the evening talk.
+ex|fill|The umbrella has a [bamboo] handle.|material
+ex|choose|Where was the umbrella found?|Near the library stairs.|Inside the dining room.,Behind the sports field.,Outside the post office.
+note|id|Tangkap ciri benda: warna ('green') + bahan ('bamboo').
+note|en|Catch stacked noun details: 'green' + 'bamboo handle'.
+note|es|Capta los detalles: 'green' y 'bamboo handle'.
+note|fr|Relève les détails : « green » et « bamboo handle ».
+note|de|Merke die Merkmale „green“ und „bamboo“.
+note|pt|Capte os detalhes: 'green' e 'bamboo handle'.
+
+@ en-lis-lab-1
+banner|toefl
+rate|0.85|1.0
+title|id|Aturan keselamatan ruang praktikum
+title|en|Safety rule in the lab
+title|es|Norma de seguridad en el laboratorio
+title|fr|Règle de sécurité au laboratoire
+title|de|Sicherheitsregel im Labor
+title|pt|Regra de segurança no laboratório
+audio|All students must lock their backpacks inside the hallway lockers before entering the biology lab.
+ex|fill|Lock backpacks in the hallway [lockers].|storage
+ex|choose|Which room are students entering?|The biology lab.|The music hall.,The bookstore.,The cafeteria.
+note|id|Verbal keharusan 'must' menandai aturan wajib praktikum.
+note|en|'Must' highlights a strict lab requirement.
+note|es|'Must' señala una norma obligatoria.
+note|fr|« Must » souligne une obligation stricte.
+note|de|„Must“ markiert eine Pflichtregel.
+note|pt|'Must' destaca uma regra obrigatória.
+
+@ en-lis-tour-1
+banner|ielts
+rate|0.85|1.0
+title|id|Tur perahu di kanal kota
+title|en|City canal boat tour
+title|es|Paseo en barco por el canal
+title|fr|Croisière sur le canal
+title|de|Kanal-Bootstour
+title|pt|Passeio de barco no canal
+audio|Please keep your yellow ticket ready; the wooden boat stops at three bridges along the canal.
+ex|fill|The boat stops at three [bridges].|crossings
+ex|choose|What colour is the ticket mentioned?|Yellow.|Silver.,Orange.,Purple.
+note|id|IELTS sering menguji detail warna dan jumlah secara berurutan.
+note|en|IELTS Section 1 often checks color and number pairs.
+note|es|IELTS suele evaluar pares de color y cantidad.
+note|fr|L’IELTS teste souvent couleur et quantité.
+note|de|IELTS prüft gern Farben und Zahlen.
+note|pt|O IELTS cobra detalhes de cor e quantidade.
+
+
+@ en-lis-ferry-v2-1
+banner|both
+rate|0.85|1.0
+title|id|Pengumuman feri pelabuhan
+title|en|Harbor ferry announcement
+title|es|Anuncio del ferri
+title|fr|Annonce du ferry
+title|de|Fährdurchsage im Hafen
+title|pt|Aviso da balsa no porto
+audio|Passengers for Green Island, boarding begins at pier six because high wind delayed pier three.
+ex|fill|Boarding begins at pier [six].|gate
+ex|choose|Why did the pier change?|Because of high wind.|Because of heavy snow.,Because of a parade.,Because of roadwork.
+note|id|Notice the cause introduced by because.
+note|en|Notice the cause introduced by because.
+note|es|Notice the cause introduced by because.
+note|fr|Notice the cause introduced by because.
+note|de|Notice the cause introduced by because.
+note|pt|Notice the cause introduced by because.
+
+
+@ en-lis-museum-v2-1
+banner|toefl
+rate|0.85|1.0
+title|id|Tur berpemandu museum
+title|en|Museum guided tour
+title|es|Visita guiada al museo
+title|fr|Visite guidée du musée
+title|de|Museumsführung
+title|pt|Visita guiada ao museu
+audio|Our free afternoon tour starts beside the bronze fountain at two thirty and lasts forty minutes.
+ex|fill|The tour meets beside the [bronze] fountain.|landmark
+ex|choose|How long does the tour last?|Forty minutes.|Ten minutes.,Two hours.,All evening.
+note|id|Track both the meeting landmark and duration.
+note|en|Track both the meeting landmark and duration.
+note|es|Track both the meeting landmark and duration.
+note|fr|Track both the meeting landmark and duration.
+note|de|Track both the meeting landmark and duration.
+note|pt|Track both the meeting landmark and duration.

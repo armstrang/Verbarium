@@ -1,0 +1,117 @@
+# Guild listen · es · 2-knight
+
+@ es-lis-sala-2
+banner|both
+rate|0.85|1.0
+title|id|Jam malam ruang baca saat musim ujian
+title|en|Exam-season reading room hours
+title|es|Horario de sala en exámenes
+title|fr|Horaires de salle en période d’examen
+title|de|Lesesaalzeiten vor Prüfungen
+title|pt|Horário da sala em provas
+audio|Durante las semanas de exámenes de junio, la sala de estudio abrirá hasta medianoche, aunque no se permitirá entrar comida caliente.
+ex|fill|La sala abrirá hasta [medianoche] en junio.|hora
+ex|choose|¿Qué está prohibido llevar dentro?|Comida caliente.|Lápices de madera.,Abrigos de invierno.,Botellas de vidrio vacío.
+note|id|Kata 'aunque' memisahkan kelonggaran jam malam dengan larangan makanan panas.
+note|en|'Aunque' introduces the strict cafeteria rule exception.
+note|es|'Aunque' introduce la restricción alimentaria.
+note|fr|« Aunque » signale la restriction alimentaire.
+note|de|„Aunque“ trennt Öffnung von dem Verbot.
+note|pt|'Aunque' apresenta a restrição da sala.
+
+@ es-lis-riego-2
+banner|both
+rate|0.85|1.0
+title|id|Cara menyiram tanaman herba di musim panas
+title|en|Watering balcony herbs in summer
+title|es|Cómo regar hierbas en verano
+title|fr|Arroser ses herbes en été
+title|de|Kräuter im Sommer richtig gießen
+title|pt|Como regar ervas no verão
+audio|Riegue la albahaca al amanecer antes de que caliente el sol, para que la tierra húmeda alcance a alimentar las raíces profundas.
+ex|fill|Riegue la albahaca al [amanecer].|momento
+ex|choose|¿Qué logra el riego temprano?|La humedad llega a las raíces.|Las hojas cambian de color.,El viento seca el balcón.,Las flores crecen en invierno.
+note|id|Subjungtif sesudah 'para que' ('alcance') wajib dipakai ketika subjeknya berbeda.
+note|en|'Para que' triggers subjunctive 'alcance' with a new subject.
+note|es|'Para que' exige subjuntivo ('alcance').
+note|fr|« Para que » impose le subjonctif « alcance ».
+note|de|Nach „para que“ steht Konjunktiv „alcance“.
+note|pt|'Para que' pede subjuntivo ('alcance').
+
+@ es-lis-mud-2
+banner|both
+rate|0.85|1.0
+title|id|Saran mengepak buku berat saat pindahan
+title|en|Packing tips for heavy books
+title|es|Consejo al embalar libros pesados
+title|fr|Conseil pour emballer des livres
+title|de|Tipps beim Bücherpacken
+title|pt|Dica ao embalar livros pesados
+audio|Guarda los diccionarios grandes en cajas pequeñas, porque de lo contrario se romperá el fondo al bajar la escalera estrecha.
+ex|fill|Usa cajas [pequeñas] para libros grandes.|tamaño
+ex|choose|¿Qué riesgo hay en la escalera estrecha?|Que se rompa el fondo de la caja.|Que llueva dentro del portal.,Que falte luz en la cocina.,Que cierre el banco temprano.
+note|id|Ungkapan 'de lo contrario' berarti 'jika tidak maka'.
+note|en|'De lo contrario' warns cleanly ('otherwise').
+note|es|'De lo contrario' equivale a 'si no'.
+note|fr|« De lo contrario » signifie « sinon ».
+note|de|„De lo contrario“ heißt „andernfalls“.
+note|pt|'De lo contrario' significa 'caso contrário'.
+
+@ es-lis-taller-2
+banner|both
+rate|0.85|1.0
+title|id|Kafe perbaikan sukarela warga lingkungan
+title|en|Neighborhood repair volunteer hub
+title|es|Taller vecinal de reparaciones
+title|fr|Atelier citoyen de réparation
+title|de|Freiwillige Nachbarschaftswerkstatt
+title|pt|Oficina comunitária de reparos
+audio|Cada tercer sábado, mecánicos jubilados reparan lámparas y tostadoras en el centro cívico sin cobrar honorarios, pidiendo solo paciencia.
+ex|fill|Piden a los vecinos solo un poco de [paciencia].|actitud
+ex|choose|¿Quién repara los aparatos?|Mecánicos jubilados voluntarios.|Vendedores ambulantes.,Conductores de tranvía.,Estudiantes de música.
+note|id|'Sin cobrar honorarios' menyatakan layanan nirlaba tanpa biaya jasa.
+note|en|'Sin cobrar honorarios' clarifies the service is free.
+note|es|'Sin cobrar honorarios' confirma que es gratuito.
+note|fr|« Sin cobrar » confirme la gratuité.
+note|de|„Sin cobrar“ bedeutet kostenlos.
+note|pt|'Sin cobrar honorarios' indica serviço gratuito.
+
+
+@ es-lis-workshop-v2-2
+banner|both
+rate|0.85|1.0
+title|id|Ringkasan jadwal lokakarya
+title|en|Workshop schedule update
+title|es|Cambio de taller
+title|fr|Programme de l’atelier
+title|de|Workshop-Programm
+title|pt|Mudança na oficina
+audio|Como el proyector de la sala B está en reparación, el taller de diseño pasará al estudio de vidrio tras el almuerzo.
+ex|fill|El taller pasa al estudio de [vidrio].|sala
+ex|choose|¿Por qué cambia la sala?|El proyector está en reparación.|Llueve dentro.,Falta el ponente.,La puerta se cerró.
+note|id|Escucha la causa al inicio de la frase.
+note|en|Escucha la causa al inicio de la frase.
+note|es|Escucha la causa al inicio de la frase.
+note|fr|Escucha la causa al inicio de la frase.
+note|de|Escucha la causa al inicio de la frase.
+note|pt|Escucha la causa al inicio de la frase.
+
+
+@ es-lis-volunteer-v2-2
+banner|both
+rate|0.85|1.0
+title|id|Koordinasi relawan taman
+title|en|Park volunteer briefing
+title|es|Reunión de voluntarios
+title|fr|Briefing des bénévoles
+title|de|Freiwilligen-Briefing
+title|pt|Orientação de voluntários
+audio|Los voluntarios que planten robles deben recoger guantes junto al cobertizo antes de formar grupos de cuatro.
+ex|fill|Deben recoger [guantes] junto al cobertizo.|equipo
+ex|choose|¿Cuántas personas forman cada grupo?|Cuatro personas.|Dos personas.,Ocho personas.,Diez personas.
+note|id|Sigue el orden marcado por antes de.
+note|en|Sigue el orden marcado por antes de.
+note|es|Sigue el orden marcado por antes de.
+note|fr|Sigue el orden marcado por antes de.
+note|de|Sigue el orden marcado por antes de.
+note|pt|Sigue el orden marcado por antes de.

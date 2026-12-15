@@ -1,0 +1,93 @@
+# Guild read · es · 5-duke
+
+@ es-read-aprendiz-5
+banner|both
+title|id|Otomasi tugas awal dan kosongnya kader ahli
+title|en|Automation hollowing early training
+title|es|Automatización y vacío formativo
+title|fr|Automatisation et perte d’apprentissage
+title|de|Automation gefährdet Einstiegslernen
+title|pt|Automação e lacuna na formação júnior
+passage|Cuando el software redacta borradores rutinarios al instante, muchos celebran el ahorro sin notar que desaparece el primer peldaño profesional. El criterio sénior solía [madurar] revisando errores iniciales tediosos; suprimir ese [aprendizaje] arriesga formar directivos incapaces de percibir fallas [sutiles].
+gloss|madurar|id=matang|en=mature|es=madurar|fr=mûrir|de=reifen|pt=amadurecer
+gloss|aprendizaje|id=masa magang / pembelajaran|en=apprenticeship|es=aprendizaje|fr=apprentissage|de=Lehrzeit|pt=aprendizado
+gloss|sutiles|id=halus tersembunyi|en=subtle|es=sutiles|fr=subtiles|de=subtile|pt=sutis
+q|id|Risiko tersembunyi apa yang luput dari sorotan kecepatan?|en|What hidden danger escapes immediate praise for speed?|es|¿Qué riesgo oculta el elogio a la rapidez?|fr|Quel risque cache l’éloge de la vitesse ?|de|Welches Risiko wird übersehen?|pt|Que risco oculto a pressa esconde?|Falta de criterio profundo en futuros mandos.|Escasez de papel blanco en oficinas.,Lento envío de correo físico.,Sillas poco cómodas en juntas.
+q|id|Bagaimana keahlian senior selama ini terbentuk?|en|How did senior judgment traditionally develop?|es|¿Cómo maduraba el criterio sénior?|fr|Comment mûrissait le jugement sénior ?|de|Woraus entstand frühere Urteilskraft?|pt|Como crescia o critério sênior?|Corrigiendo borradores iniciales paso a paso.|Memorizando folletos breves.,Evitando tareas rutinarias.,Leyendo titulares rápidos.
+
+@ es-read-proceso-5
+banner|both
+title|id|Kejelasan prosedur sebagai jangkar kepercayaan publik
+title|en|Procedural fairness sustaining civic faith
+title|es|Claridad procesal y fe pública
+title|fr|Clarté des règles et confiance publique
+title|de|Klare Verfahren sichern Vertrauen
+title|pt|Clareza de processo e confiança pública
+passage|El cinismo cívico rara vez brota solo por desacuerdos puntuales; la fe se quiebra cuando las reglas cambian [opacamente] a mitad de camino. Criterios transparentes no garantizan aplauso unánime, pero un [recurso] visible convence al escéptico de que manda el principio y no la [improvisación].
+gloss|opacamente|id=secara tertutup buram|en=opaquely|es=opacamente|fr=opacément|de=undurchsichtig|pt=opacamente
+gloss|recurso|id=jalur keberatan sah|en=appeal / recourse|es=recurso|fr=recours|de=Einspruch|pt=recurso
+gloss|improvisación|id=improvisasi sewenang-wenang|en=improvisation|es=improvisación|fr=improvisation|de=Willkür|pt=improvisação
+q|id|Kapan skeptis tetap menghargai keputusan walau tidak setuju?|en|When do skeptics still trust decisions they dislike?|es|¿Cuándo confía incluso el escéptico?|fr|Quand garde-t-on confiance malgré le désaccord ?|de|Wann vertrauen selbst Kritiker?|pt|Quando céticos ainda confiam?|Cuando existen criterios claros y recurso visible.|Cuando cambian reglas en secreto.,Cuando prohíben preguntas escritas.,Cuando responden con eslóganes.
+q|id|Apa pemicu utama hancurnya kepercayaan menurut teks?|en|What primarily breaks public faith here?|es|¿Qué quiebra sobre todo la confianza?|fr|Qu’est-ce qui brise la confiance ?|de|Was zerstört Vertrauen meist?|pt|O que quebra a confiança?|Cambiar reglas de modo opaco a mitad del proceso.|Tener archivos bien ordenados.,Publicar encuestas anuales.,Renovar bibliotecas municipales.
+
+@ es-read-aves-5
+banner|both
+title|id|Langit gelap bagi kawanan burung bermigrasi
+title|en|Dark sky corridors for migrating birds
+title|es|Cielos apagados para aves migratorias
+title|fr|Ciels éteints pour oiseaux migrateurs
+title|de|Dunkle Nachtkorridore für Zugvögel
+title|pt|Céus escuros para aves migratórias
+passage|Las aves canoras nocturnas cruzan continentes guiadas por estrellas y campos magnéticos, pero los rascacielos iluminados [desorientan] bandadas cansadas hasta agotarlas frente al vidrio. Apagar pisos altos durante semanas pico de paso redujo choques mortales drásticamente sin [comprometer] la [seguridad] de las aceras.
+gloss|desorientan|id=membingungkan arah|en=disorient|es=desorientan|fr=désorientent|de=verwirren|pt=desorientam
+gloss|comprometer|id=mengorbankan|en=compromise|es=comprometer|fr=compromettre|de=gefährden|pt=comprometer
+gloss|seguridad|id=keamanan jalan|en=safety|es=seguridad|fr=sécurité|de=Sicherheit|pt=segurança
+q|id|Apakah memadamkan lampu lantai atas membahayakan pejalan kaki?|en|Did turning off upper tower lights risk pedestrian safety?|es|¿Afectó apagar pisos altos a la calle?|fr|Éteindre les étages hauts a-t-il nui à la rue ?|de|Schadete das Ausschalten den Gehwegen?|pt|Apagar andares altos afetou a segurança das ruas?|No, la seguridad en las aceras siguió intacta.|Sí, cerraron todos los cruces.,Sí, los trenes pararon de noche.,Sí, cayó nieve en verano.
+q|id|Apa penyebab benturan mematikan burung ke gedung?|en|Why do migrating flocks collide with towers?|es|¿Por qué chocan las aves de noche?|fr|Pourquoi heurtent-elles les façades ?|de|Warum prallen Zugvögel gegen Glas?|pt|Por que aves batem nos edifícios?|Las luces intensas las desorientan frente al vidrio.|Los tejados pierden calor.,Los árboles pierden semillas.,Los ríos cambian de curso.
+
+@ es-read-habla-5
+banner|both
+title|id|Keseragaman ejaan cetak dan suara daerah
+title|en|Print literacy and vanishing local idioms
+title|es|Norma impresa y matices regionales
+title|fr|Norme écrite et parlers locaux
+title|de|Drucknorm und regionale Redensarten
+title|pt|Escrita padrão e falares locais
+passage|La imprenta escolar forjó debates ciudadanos comunes entre comarcas lejanas, pero los diccionarios únicos tacharon giros locales como faltas rústicas. Por ello los archiveros valoran viejas cartas parroquiales como [testigos] vivos del humor hablado antes de que los manuales [allanaran] la [variedad] cotidiana.
+gloss|testigos|id=saksi otentik|en=witnesses|es=testigos|fr=témoins|de=Zeugen|pt=testemunhas
+gloss|allanaran|id=meratakan seragam|en=leveled|es=allanaran|fr=nivelèrent|de=einebneten|pt=nivelaram
+gloss|variedad|id=keragaman ragam tutur|en=variety|es=variedad|fr=variété|de=Vielfalt|pt=variedade
+q|id|Apa dampak ganda penyebaran bacaan baku nasional?|en|What twofold outcome came from standard print literacy?|es|¿Qué doble efecto produjo la norma única?|fr|Quel double effet eut l’écrit unifié ?|de|Welche Doppelwirkung hatte die Norm?|pt|Que efeito duplo trouxe a escrita única?|Debate compartido junto a pérdida de giros locales.|Menos escuelas rurales y papel azul.,Barcos más lentos y puentes altos.,Más lluvia invernal y menos tinta.
+q|id|Mengapa surat jemaat abad lampau bernilai bagi arsip?|en|Why are old parish letters cherished by archivists?|es|¿Por qué aprecian esas cartas antiguas?|fr|Pourquoi chérir ces vieilles lettres ?|de|Warum schätzen Archivare alte Briefe?|pt|Por que arquivistas guardam essas cartas?|Conservan el tono vivo y humor cotidiano anterior.|Llevan sellos de plata pura.,Enumeran horarios ferroviarios.,Están cosidas en oro.
+
+
+@ es-read-metrics-v2-5
+banner|both
+title|id|Hukum Goodhart dalam metrik
+title|en|Goodhart's law in institutions
+title|es|La ley de Goodhart
+title|fr|La loi de Goodhart
+title|de|Goodharts Gesetz
+title|pt|A lei de Goodhart
+passage|Cuando un solo [indicador] numérico se vuelve la única meta de financiación, las instituciones optimizan la cifra en lugar de su [misión]. Por ello, el buen gobierno combina cifras con [auditorías] cualitativas.
+gloss|indicador|id=ukuran wakil|en=proxy|es=indicador|fr=indicateur|de=Kennzahl|pt=indicador
+gloss|misión|id=misi inti|en=mission|es=misión|fr=mission|de=Auftrag|pt=missão
+gloss|auditorías|id=audit mendalam|en=audits|es=auditorías|fr=audits|de=Prüfungen|pt=auditorias
+q|id|¿Qué ocurre si una cifra es la única meta?|en|¿Qué ocurre si una cifra es la única meta?|es|¿Qué ocurre si una cifra es la única meta?|fr|¿Qué ocurre si una cifra es la única meta?|de|¿Qué ocurre si una cifra es la única meta?|pt|¿Qué ocurre si una cifra es la única meta?|Se optimiza el número en vez de la misión.|Los fondos se duplican.,Se deja de medir.,La calidad sube sola.
+q|id|¿Cómo corrige esto el buen gobierno?|en|¿Cómo corrige esto el buen gobierno?|es|¿Cómo corrige esto el buen gobierno?|fr|¿Cómo corrige esto el buen gobierno?|de|¿Cómo corrige esto el buen gobierno?|pt|¿Cómo corrige esto el buen gobierno?|Combinando cifras con auditorías cualitativas.|Ocultando datos.,Cortando presupuestos.,Borrando informes.
+
+
+@ es-read-architecture-v2-5
+banner|both
+title|id|Arsitektur adaptif iklim
+title|en|Passive climate architecture
+title|es|Arquitectura climática pasiva
+title|fr|Architecture climatique passive
+title|de|Passive Klimaarchitektur
+title|pt|Arquitetura climática passiva
+passage|Las casas tradicionales con patio lograban [confort] térmico mediante ventilación cruzada, muros de cal y [contraventanas]. Hoy los arquitectos retoman esos [principios] para reducir el aire acondicionado.
+gloss|confort|id=kenyamanan|en=comfort|es=confort|fr=confort|de=Komfort|pt=conforto
+gloss|contraventanas|id=daun jendela|en=shutters|es=contraventanas|fr=volets|de=Läden|pt=venezianas
+gloss|principios|id=prinsip|en=principles|es=principios|fr=principes|de=Prinzipien|pt=princípios
+q|id|¿Cómo mantenían fresco el interior?|en|¿Cómo mantenían fresco el interior?|es|¿Cómo mantenían fresco el interior?|fr|¿Cómo mantenían fresco el interior?|de|¿Cómo mantenían fresco el interior?|pt|¿Cómo mantenían fresco el interior?|Con ventilación cruzada, muros y contraventanas.|Con motores diésel.,Con torres de vidrio.,Con ascensores.
+q|id|¿Por qué los arquitectos retoman estos principios?|en|¿Por qué los arquitectos retoman estos principios?|es|¿Por qué los arquitectos retoman estos principios?|fr|¿Por qué los arquitectos retoman estos principios?|de|¿Por qué los arquitectos retoman estos principios?|pt|¿Por qué los arquitectos retoman estos principios?|Para reducir el enfriamiento mecánico.|Para quitar ventanas.,Para prohibir piedra.,Para construir rascacielos.

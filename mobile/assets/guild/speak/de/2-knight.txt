@@ -1,0 +1,146 @@
+# Guild speak · de · 2-knight
+
+@ de-spk-work-2
+banner|both
+mode|respond
+title|id|Meminta ringkasan rapat lewat surel
+title|en|Asking for meeting minutes
+title|es|Pedir el acta de la reunión
+title|fr|Demander le compte rendu de réunion
+title|de|Um das Protokoll bitten
+title|pt|Pedir a ata da reunião
+prompt|id|Minta rekan kerja mengirim catatan hasil diskusi pagi.
+prompt|en|Ask a colleague to email the morning notes.
+prompt|es|Pide a un colega las notas de la mañana.
+prompt|fr|Demande à un collègue d’envoyer le relevé du matin.
+prompt|de|Bitte einen Kollegen um die Notizen vom Morgen.
+prompt|pt|Peça a um colega os apontamentos da manhã.
+say|Könntest du mir bitte das Protokoll von heute Morgen schicken?
+accept|könntest du mir bitte das protokoll von heute morgen schicken|kannst du mir das protokoll schicken
+tip|id|Akhiri pertanyaan ya/tidak dengan nada naik di 'schicken'.
+tip|en|Lift your voice gently on 'schicken'.
+tip|es|Sube el tono en 'schicken'.
+tip|fr|Monte légèrement le ton sur « schicken ».
+tip|de|Hebe die Stimme leicht bei „schicken“.
+tip|pt|Eleve a voz em 'schicken'.
+
+@ de-spk-bike-2
+banner|both
+mode|read_aloud
+title|id|Mengapa bersepeda di kota lebih sehat
+title|en|Benefits of urban cycling
+title|es|Ventajas de la bici urbana
+title|fr|Bienfaits du vélo en ville
+title|de|Vorteile des Stadtradelns
+title|pt|Vantagens da bicicleta urbana
+prompt|id|Bacakan kalimat 'weil' dengan kata kerja diletakkan di akhir.
+prompt|en|Read cleanly keeping the 'weil' verb at the end.
+prompt|es|Lee manteniendo el verbo final de 'weil'.
+prompt|fr|Lis en plaçant bien le verbe final après « weil ».
+prompt|de|Lies den Nebensatz mit Endstellung sauber vor.
+prompt|pt|Leia mantendo o verbo final em 'weil'.
+say|Ich fahre täglich mit dem Rad, weil ich Bewegung an der Luft brauche.
+accept|ich fahre täglich mit dem rad weil ich bewegung an der luft brauche
+tip|id|Beri jeda tipis tepat pada tanda koma sebelum 'weil'.
+tip|en|Pause lightly at the comma before 'weil'.
+tip|es|Haz pausa breve antes de 'weil'.
+tip|fr|Fais une pause légère avant « weil ».
+tip|de|Halte vor „weil“ kurz inne.
+tip|pt|Pausa leve antes de 'weil'.
+
+@ de-spk-cafe-2
+banner|both
+mode|respond
+title|id|Memilih antara belajar rumah dan perpustakaan
+title|en|Comparing home vs library study
+title|es|Comparar estudio en casa o biblioteca
+title|fr|Comparer maison et bibliothèque
+title|de|Zuhause oder Bibliothek vergleichen
+title|pt|Comparar casa e biblioteca
+prompt|id|Bandingkan ketenangan perpustakaan dengan kenyamanan rumah.
+prompt|en|Contrast library focus against home comfort.
+prompt|es|Contrasta la calma de la biblioteca con casa.
+prompt|fr|Compare le calme de la bibliothèque au confort.
+prompt|de|Vergleiche Konzentration in der Bibliothek mit Zuhause.
+prompt|pt|Compare concentração na biblioteca e conforto em casa.
+say|In der Bibliothek arbeite ich ruhiger, obwohl der Weg etwas weiter ist.
+accept|in der bibliothek arbeite ich ruhiger obwohl der weg etwas weiter ist
+tip|id|'Obwohl' meletakkan 'ist' ke akhir kalimat bawahan.
+tip|en|'Obwohl' sends 'ist' to the clause end.
+tip|es|'Obwohl' manda 'ist' al final.
+tip|fr|« Obwohl » rejette « ist » en fin de proposition.
+tip|de|„Obwohl“ schiebt „ist“ ans Satzende.
+tip|pt|'Obwohl' leva 'ist' para o final.
+
+@ de-spk-cook-2
+banner|both
+mode|read_aloud
+title|id|Menggambarkan kebiasaan memasak akhir pekan
+title|en|Weekend cooking rhythm
+title|es|Ritmo de cocina en fin de semana
+title|fr|Habitudes de cuisine du week-end
+title|de|Wochenend-Kochroutine
+title|pt|Hábito de cozinhar no fim de semana
+prompt|id|Ucapkan konsonan 'g' pada 'gem-' dan 'ü' pada Gemüse dengan mantap.
+prompt|en|Enunciate 'gemeinsam' and 'Gemüse' clearly.
+prompt|es|Pronuncia claros 'gemeinsam' y 'Gemüse'.
+prompt|fr|Articule clairement « gemeinsam » et « Gemüse ».
+prompt|de|Sprich „gemeinsam“ und „Gemüse“ klar aus.
+prompt|pt|Articule 'gemeinsam' e 'Gemüse' com clareza.
+say|Am Samstag kochen wir gemeinsam frische Suppe aus regionalem Gemüse.
+accept|am samstag kochen wir gemeinsam frische suppe aus regionalem gemüse
+tip|id|Akhiran datif '-em' pada 'regionalem' mengikuti 'aus'.
+tip|en|Keep the '-em' dative ending clear after 'aus'.
+tip|es|Marca el dativo '-em' tras 'aus'.
+tip|fr|Fais entendre la finale « -em » après « aus ».
+tip|de|Betone die Dativendung „-em“ nach „aus“.
+tip|pt|Marque bem o final '-em' após 'aus'.
+
+
+@ de-spk-termin-v2-2
+banner|both
+mode|respond
+title|id|Menggeser jadwal rapat
+title|en|Rescheduling a meeting
+title|es|Cambiar una cita
+title|fr|Reporter une réunion
+title|de|Termin verschieben
+title|pt|Remarcar reunião
+prompt|id|Usulkan waktu rapat baru dengan sopan.
+prompt|en|Suggest a new meeting time politely.
+prompt|es|Propón una nueva hora.
+prompt|fr|Propose un nouvel horaire.
+prompt|de|Schlage eine neue Zeit vor.
+prompt|pt|Proponha novo horário.
+say|Könnten wir unsere Besprechung auf Donnerstagmorgen verschieben, damit sich alle gut vorbereiten können?
+accept|konnten wir unsere besprechung auf donnerstagmorgen verschieben damit sich alle gut vorbereiten konnen
+tip|id|Ucapkan 'Könnten wir' dengan nada ramah.
+tip|en|Use a courteous rising tone on 'Könnten wir'.
+tip|es|Usa tono cortés en 'Könnten wir'.
+tip|fr|Garde un ton poli sur « Könnten wir ».
+tip|de|Freundlicher Ton bei „Könnten wir“.
+tip|pt|Tom cortês em 'Könnten wir'.
+
+@ de-spk-rueckmeldung-v2-2
+banner|both
+mode|read_aloud
+title|id|Memberi masukan kursus
+title|en|Course feedback
+title|es|Opinión del curso
+title|fr|Retour sur le cours
+title|de|Rückmeldung zum Kurs
+title|pt|Retorno sobre o curso
+prompt|id|Sampaikan pujian dan saran singkat.
+prompt|en|Combine praise with a helpful suggestion.
+prompt|es|Combina elogio y sugerencia.
+prompt|fr|Allie éloge et suggestion.
+prompt|de|Verbinde Lob und Vorschlag.
+prompt|pt|Combine elogio e sugestão.
+say|Der Kurs war sehr hilfreich, obwohl gedruckte Notizen den Anfängern noch besser helfen würden.
+accept|der kurs war sehr hilfreich obwohl gedruckte notizen den anfangern noch besser helfen wurden
+tip|id|Letakkan kata kerja di akhir klausa 'obwohl'.
+tip|en|Hold steady cadence to the final verb after 'obwohl'.
+tip|es|Mantén ritmo hasta el verbo final.
+tip|fr|Tiens le rythme jusqu’au verbe final.
+tip|de|Ruhiger Fluss bis zum Verb am Ende.
+tip|pt|Mantenha ritmo até o verbo final.

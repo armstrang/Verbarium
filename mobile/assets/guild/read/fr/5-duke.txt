@@ -1,0 +1,93 @@
+# Guild read · fr · 5-duke
+
+@ fr-read-apprenti5-5
+banner|both
+title|id|Otomasi pekerjaan dasar dan hilangnya masa tempaan
+title|en|Automation hollowing junior training
+title|es|Automatización y crisis del aprendizaje
+title|fr|Automatisation et perte d’apprentissage
+title|de|Automation gefährdet Einstiegslernen
+title|pt|Automação e lacuna formativa
+passage|Lorsque le logiciel rédige d’emblée chaque brouillon courant, on célèbre la vitesse sans voir se vider les premiers échelons du métier. Or la sûreté de jugement [mûrissait] jadis en corrigeant d’ingrats premiers jets ; supprimer cet [apprentissage] risque de laisser les futurs cadres désarmés face aux défauts [subtils].
+gloss|mûrissait|id=matang bertumbuh|en=matured|es=maduraba|fr=mûrissait|de=reifte|pt=amadurecia
+gloss|apprentissage|id=masa tempaan / magang|en=apprenticeship|es=aprendizaje|fr=apprentissage|de=Lehrzeit|pt=aprendizado
+gloss|subtils|id=halus tersembunyi|en=subtle|es=sutiles|fr=subtils|de=subtil|pt=sutis
+q|id|Risiko tersembunyi apa yang luput ketika perusahaan mengejar cepat?|en|What hidden cost hides behind instant drafts?|es|¿Qué riesgo esconde la rapidez?|fr|Quel risque cache la vitesse ?|de|Welches Langzeitrisiko bleibt oft unsichtbar?|pt|Que risco a pressa esconde?|De futurs cadres manquant de jugement critique.|Un manque de papier blanc.,Des chaises cassées au bureau.,Une hausse du café.
+q|id|Bagaimana ketajaman senior dulunya dibentuk?|en|How did senior mastery ripen historically?|es|¿Cómo maduraba antes el criterio?|fr|Comment mûrissait le jugement ?|de|Woraus wuchs früher Urteilskraft?|pt|Como crescia o critério?|En corrigeant patiemment d’ingrats premiers jets.|En récitant des brochures.,En évitant les débutants.,En lisant des titres brefs.
+
+@ fr-read-confiance5-5
+banner|both
+title|id|Kejelasan prosedur mengalahkan janji sepihak
+title|en|Procedural predictability and civic trust
+title|es|Claridad procesal y fe pública
+title|fr|Clarté des règles et confiance publique
+title|de|Klare Verfahren sichern Vertrauen
+title|pt|Clareza processual e confiança pública
+passage|Le cynisme citoyen naît rarement d’un seul verdict défavorable ; on cesse surtout de croire quand les critères basculent [opacément] en cours de route. Des règles publiques ne créent jamais l’accord parfait, mais un [recours] clair atteste au sceptique que la décision repose sur un principe stable et non sur l’[improvisation].
+gloss|opacément|id=secara tertutup buram|en=opaquely|es=opacamente|fr=opacément|de=undurchsichtig|pt=opacamente
+gloss|recours|id=jalur keberatan sah|en=appeal / recourse|es=recurso|fr=recours|de=Rechtsmittel|pt=recurso
+gloss|improvisation|id=improvisasi sewenang-wenang|en=improvisation|es=improvisación|fr=improvisation|de=Willkür|pt=improvisação
+q|id|Apa pemicu utama rapuhnya kepercayaan warga?|en|What primarily breaks civic faith?|es|¿Qué quiebra sobre todo la fe pública?|fr|Qu’est-ce qui brise la confiance ?|de|Was untergräbt Vertrauen zuerst?|pt|O que quebra a confiança?|Des règles qui basculent opacément en cours de route.|Des bibliothèques ouvertes le samedi.,Des archives bien reliées.,Des cartes colorées.
+q|id|Apa bukti nyata dari jalur banding yang terbuka?|en|What does visible recourse reassure skeptics of?|es|¿Qué garantiza un recurso visible?|fr|Que prouve un recours visible ?|de|Was beweist ein offenes Rechtsmittel?|pt|O que prova um recurso claro?|Que la décision suit un principe stable.|Que personne n’est jamais sanctionné.,Que les lettres restent secrètes.,Que les taxes disparaissent.
+
+@ fr-read-oiseaux5-5
+banner|both
+title|id|Langit gelap bagi burung penyanyi nokturnal
+title|en|Dark sky corridors saving migrating birds
+title|es|Cielos oscuros para aves nocturnas
+title|fr|Corridors nocturnes pour oiseaux migrateurs
+title|de|Dunkle Zugkorridore für Nachtvögel
+title|pt|Céus apagados na migração de aves
+passage|Les passereaux nocturnes traversent les continents guidés par les étoiles et les pôles magnétiques, mais les tours vitrées allumées [désorientent] leurs vols jusqu’à l’épuisement contre les façades. Éteindre les étages supérieurs durant les semaines de passage réduit nettement les pertes sans jamais [compromettre] la [sécurité] des trottoirs.
+gloss|désorientent|id=membingungkan arah|en=disorient|es=desorientan|fr=désorientent|de=verwirren|pt=desorientam
+gloss|compromettre|id=mengorbankan|en=compromise|es=comprometer|fr=compromettre|de=gefährden|pt=comprometer
+gloss|sécurité|id=keamanan jalan|en=safety|es=seguridad|fr=sécurité|de=Sicherheit|pt=segurança
+q|id|Apakah pemadaman cahaya atas mengganggu keamanan jalan raya?|en|Did dimming upper tower lights reduce street safety?|es|¿Perjudicó apagar pisos altos a las aceras?|fr|Éteindre le haut des tours a-t-il nui à la rue ?|de|Schadete das Abschalten der Straßensicherheit?|pt|Apagar andares altos afetou a rua?|Non, la sécurité des trottoirs demeure intacte.|Oui, les feux rouges se sont éteints.,Oui, les bus ont cessé de rouler.,Oui, la neige a bloqué les gares.
+q|id|Mengapa burung menabrak dinding kaca menara?|en|Why do tired flocks circle lit towers?|es|¿Por qué chocan contra las fachadas?|fr|Pourquoi heurtent-elles les façades ?|de|Warum prallen Vögel an Glaswände?|pt|Por que aves batem nas fachadas?|L’éclat lumineux désoriente leur navigation céleste.|Les toits chauffent trop l’air.,Les arbres perdent leurs feuilles.,Les fleuves changent de sens.
+
+@ fr-read-parler5-5
+banner|both
+title|id|Standar cetak nasional dan hilangnya dialek
+title|en|Standard spelling vs local spoken color
+title|es|Norma escrita y hablas regionales
+title|fr|Langue imprimée et nuances locales
+title|de|Schriftsprache und Mundartverlust
+title|pt|Escrita padrão e falares regionais
+passage|L’école imprimée a forgé un débat public commun d’une province à l’autre, tout en reléguant maintes tournures paysannes au rang d’erreurs fautives. Les historiens chérissent ainsi les vieilles lettres de paroisse comme de précieux [témoins] d’une verve orale antérieure au temps où les manuels [nivelèrent] la [variété] parlée.
+gloss|témoins|id=saksi otentik|en=witnesses|es=testigos|fr=témoins|de=Zeugen|pt=testemunhas
+gloss|nivelèrent|id=meratakan seragam|en=leveled|es=allanaron|fr=nivelèrent|de=einebneten|pt=nivelaram
+gloss|variété|id=keragaman tutur|en=variety|es=variedad|fr=variété|de=Vielfalt|pt=variedade
+q|id|Dua akibat apa yang dihasilkan bahasa cetak seragam?|en|What dual legacy did uniform print leave?|es|¿Qué doble legado dejó la norma impresa?|fr|Quel double effet eut l’écrit uniforme ?|de|Welche Doppelwirkung hatte einheitlicher Druck?|pt|Que duplo efeito teve a norma impressa?|Un débat commun accompagné d’une perte de variété locale.|Moins de papier blanc et plus d’or.,Des ponts plus longs et des trains lents.,Des hivers courts et des vergers.
+q|id|Mengapa surat jemaat lama sangat disukai ahli arsip?|en|Why do archivists value parish letters?|es|¿Por qué valoran las cartas antiguas?|fr|Pourquoi chérir ces vieilles lettres ?|de|Warum schätzen Archivare alte Briefe?|pt|Por que arquivistas prezam cartas antigas?|Elles gardent une verve orale disparue.|Elles portent des timbres d’argent.,Elles fixent le prix du blé.,Elles sont reliées de cuivre.
+
+
+@ fr-read-metrics-v2-5
+banner|both
+title|id|Hukum Goodhart dalam metrik
+title|en|Goodhart’s law in institutions
+title|es|La ley de Goodhart
+title|fr|La loi de Goodhart
+title|de|Goodharts Gesetz
+title|pt|A lei de Goodhart
+passage|Dès qu’un seul [indicateur] chiffré devient l’unique objectif budgétaire, les institutions optimisent le score au détriment de leur [mission]. Une gouvernance lucide associe donc chiffres et [audits] qualitatifs.
+gloss|indicateur|id=ukuran wakil|en=proxy|es=indicador|fr=indicateur|de=Kennzahl|pt=indicador
+gloss|mission|id=misi inti|en=mission|es=misión|fr=mission|de=Auftrag|pt=missão
+gloss|audits|id=audit mendalam|en=audits|es=auditorías|fr=audits|de=Prüfungen|pt=auditorias
+q|id|Que se passe-t-il avec un score unique ?|en|Que se passe-t-il avec un score unique ?|es|Que se passe-t-il avec un score unique ?|fr|Que se passe-t-il avec un score unique ?|de|Que se passe-t-il avec un score unique ?|pt|Que se passe-t-il avec un score unique ?|On optimise le score au détriment de la mission.|Le budget double.,On cesse de mesurer.,Tout s’améliore.
+q|id|Comment la gouvernance corrige-t-elle ce biais ?|en|Comment la gouvernance corrige-t-elle ce biais ?|es|Comment la gouvernance corrige-t-elle ce biais ?|fr|Comment la gouvernance corrige-t-elle ce biais ?|de|Comment la gouvernance corrige-t-elle ce biais ?|pt|Comment la gouvernance corrige-t-elle ce biais ?|En croisant chiffres et audits qualitatifs.|En cachant les scores.,En coupant les fonds.,En réduisant les rapports.
+
+
+@ fr-read-architecture-v2-5
+banner|both
+title|id|Arsitektur adaptif iklim
+title|en|Passive climate architecture
+title|es|Arquitectura climática pasiva
+title|fr|Architecture climatique passive
+title|de|Passive Klimaarchitektur
+title|pt|Arquitetura climática passiva
+passage|Les maisons traditionnelles à patio offraient un [confort] thermique grâce à la ventilation croisée, aux murs épais et aux [volets]. Les architectes reprennent ces [principes] pour réduire la climatisation.
+gloss|confort|id=kenyamanan|en=comfort|es=confort|fr=confort|de=Komfort|pt=conforto
+gloss|volets|id=daun jendela|en=shutters|es=contraventanas|fr=volets|de=Läden|pt=venezianas
+gloss|principes|id=prinsip|en=principles|es=principios|fr=principes|de=Prinzipien|pt=princípios
+q|id|Comment ces maisons restaient-elles fraîches ?|en|Comment ces maisons restaient-elles fraîches ?|es|Comment ces maisons restaient-elles fraîches ?|fr|Comment ces maisons restaient-elles fraîches ?|de|Comment ces maisons restaient-elles fraîches ?|pt|Comment ces maisons restaient-elles fraîches ?|Ventilation croisée, murs épais et volets.|Générateurs.,Tours de verre.,Ascenseurs.
+q|id|Pourquoi reprend-on ces principes ?|en|Pourquoi reprend-on ces principes ?|es|Pourquoi reprend-on ces principes ?|fr|Pourquoi reprend-on ces principes ?|de|Pourquoi reprend-on ces principes ?|pt|Pourquoi reprend-on ces principes ?|Pour réduire la climatisation mécanique.|Pour supprimer les fenêtres.,Pour bannir la pierre.,Pour accélérer les tours.

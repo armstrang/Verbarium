@@ -1,0 +1,117 @@
+# Guild listen · es · 0-peasant
+
+@ es-lis-pan-0
+banner|both
+rate|0.85|1.0
+title|id|Pesanan pagi di toko roti
+title|en|Morning bakery order
+title|es|Pedido matinal en la panadería
+title|fr|Commande matinale à la boulangerie
+title|de|Einkauf in der Bäckerei
+title|pt|Pedido na padaria
+audio|Buenos días, quisiera cuatro naranjas dulces y un paquete pequeño de galletas de avena.
+ex|fill|El cliente pide cuatro [naranjas] dulces.|fruta
+ex|choose|¿Qué más compra el cliente?|Galletas de avena.|Dos botellas de leche.,Un melón grande.,Tres periódicos.
+note|id|'Quisiera...' adalah cara paling sopan untuk memesan sesuatu dalam bahasa Spanyol.
+note|en|'Quisiera' is the go-to polite form when ordering.
+note|es|'Quisiera' expresa petición muy cortés.
+note|fr|« Quisiera » est la formule polie par excellence.
+note|de|„Quisiera“ ist die höflichste Bestellform.
+note|pt|'Quisiera' é a forma mais cortês para pedir.
+
+@ es-lis-bus-0
+banner|both
+rate|0.85|1.0
+title|id|Pengumuman bus menuju pelabuhan
+title|en|Port bus announcement
+title|es|Aviso de autobús al puerto
+title|fr|Annonce du bus pour le port
+title|de|Busdurchsage zum Hafen
+title|pt|Aviso de ônibus ao porto
+audio|Atención viajeros: el autobús número nueve hacia el puerto saldrá del andén tres a las ocho y media.
+ex|fill|El autobús sale del andén [tres].|número
+ex|choose|¿Cuál es el destino del autobús?|El puerto.|La montaña.,El aeropuerto.,El estadio.
+note|id|Ingat 'y media' berarti lewat tiga puluh menit (:30).
+note|en|'Y media' always means half past the hour.
+note|es|'Y media' indica siempre la media hora.
+note|fr|« Y media » signifie toujours et demie.
+note|de|„Y media“ heißt immer halb.
+note|pt|'Y media' indica sempre meia hora.
+
+@ es-lis-clase-0
+banner|both
+rate|0.85|1.0
+title|id|Jadwal kelas bahasa Spanyol
+title|en|Spanish classroom notice
+title|es|Horario de clase de español
+title|fr|Horaire du cours d’espagnol
+title|de|Kursplan Spanisch
+title|pt|Horário da aula de espanhol
+audio|Nuestra clase de conversación del martes empieza a las diez en el aula cinco del segundo piso.
+ex|fill|La clase está en el aula [cinco].|número
+ex|choose|¿Qué día es la clase?|El martes.|El sábado.,El domingo.,El viernes.
+note|id|Nama hari dalam bahasa Spanyol ditulis huruf kecil dan memakai artikel 'el'.
+note|en|Spanish weekdays take 'el' ('on Tuesday').
+note|es|Los días van en minúscula con 'el'.
+note|fr|Les jours prennent « el » sans majuscule.
+note|de|Wochentage stehen klein mit „el“.
+note|pt|Dias da semana usam minúscula e 'el'.
+
+@ es-lis-clima-0
+banner|both
+rate|0.85|1.0
+title|id|Prakiraan cuaca akhir pekan
+title|en|Weekend weather report
+title|es|Previsión del tiempo
+title|fr|Prévisions météo du week-end
+title|de|Wochenendwetter
+title|pt|Previsão do tempo
+audio|El sábado tendremos cielo claro todo el día, pero el domingo llegará lluvia fría desde la costa.
+ex|fill|El domingo llegará [lluvia] fría desde la costa.|clima
+ex|choose|¿Cómo estará el cielo el sábado?|Claro todo el día.|Cubierto de niebla.,Lleno de nieve.,Con fuerte tormenta.
+note|id|Kata 'pero' membalikkan situasi dari Sabtu cerah ke Minggu hujan.
+note|en|'Pero' separates Saturday sunshine from Sunday rain.
+note|es|'Pero' opone sábado soleado y domingo lluvioso.
+note|fr|« Pero » oppose le samedi clair au dimanche.
+note|de|„Pero“ trennt Sonne und Regen deutlich.
+note|pt|'Pero' contrasta sábado claro e domingo chuvoso.
+
+
+@ es-lis-bakery-v2-0
+banner|both
+rate|0.85|1.0
+title|id|Pesanan roti pagi
+title|en|Morning bakery order
+title|es|Pedido en panadería
+title|fr|Commande à la boulangerie
+title|de|Bäckereibestellung
+title|pt|Pedido na padaria
+audio|Buenos días, sus tres panes calientes y una tarta de manzana están listos en el mostrador dos.
+ex|fill|El pedido está listo en el mostrador [dos].|número
+ex|choose|¿Qué dulce incluye el pedido?|Una tarta de manzana.|Dos pasteles de limón.,Una sopa fría.,Fresas frescas.
+note|id|Escucha el postre y el número de mostrador.
+note|en|Escucha el postre y el número de mostrador.
+note|es|Escucha el postre y el número de mostrador.
+note|fr|Escucha el postre y el número de mostrador.
+note|de|Escucha el postre y el número de mostrador.
+note|pt|Escucha el postre y el número de mostrador.
+
+
+@ es-lis-library-v2-0
+banner|both
+rate|0.85|1.0
+title|id|Jam tutup perpustakaan
+title|en|Library closing notice
+title|es|Aviso de cierre de biblioteca
+title|fr|Fermeture de la bibliothèque
+title|de|Schließzeit der Bibliothek
+title|pt|Aviso de fechamento da biblioteca
+audio|Atención visitantes, la sala de lectura cierra en quince minutos; devuelvan los libros en la recepción.
+ex|fill|La sala cierra en [quince] minutos.|tiempo
+ex|choose|¿Dónde se devuelven los libros?|En la recepción.|En el jardín.,En el tercer piso.,En el sótano.
+note|id|Fíjate en el tiempo restante y el lugar.
+note|en|Fíjate en el tiempo restante y el lugar.
+note|es|Fíjate en el tiempo restante y el lugar.
+note|fr|Fíjate en el tiempo restante y el lugar.
+note|de|Fíjate en el tiempo restante y el lugar.
+note|pt|Fíjate en el tiempo restante y el lugar.

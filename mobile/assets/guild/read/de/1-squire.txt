@@ -1,0 +1,93 @@
+# Guild read · de · 1-squire
+
+@ de-read-markt-1
+banner|both
+title|id|Pasar mingguan hari Rabu
+title|en|Wednesday market day
+title|es|Mercado semanal del miércoles
+title|fr|Le marché du mercredi
+title|de|Wochenmarkt am Mittwoch
+title|pt|Feira semanal de quarta
+passage|Jeden Mittwoch stehen bunte Stände auf dem alten Marktplatz. Bauern aus der Umgebung [verkaufen] Kartoffeln, Käse und frische Blumen. Viele Nachbarn bleiben stehen, um über die [Ernte] zu sprechen und gemeinsam Kaffee zu [trinken].
+gloss|verkaufen|id=menjual|en=sell|es=venden|fr=vendent|de=verkaufen|pt=vendem
+gloss|Ernte|id=hasil panen|en=harvest|es=cosecha|fr=récolte|de=Ernte|pt=colheita
+gloss|trinken|id=minum|en=drink|es=beber|fr=boire|de=trinken|pt=beber
+q|id|Siapa yang menjual kentang dan keju di pasar?|en|Who sells potatoes and cheese?|es|¿Quién vende patatas y queso?|fr|Qui vend pommes de terre et fromage ?|de|Wer verkauft dort?|pt|Quem vende batatas e queijo?|Bauern aus der Umgebung.|Busfahrer aus dem Norden.,Lehrer aus der Schule.,Maler aus dem Museum.
+q|id|Mengapa warga berhenti berbincang?|en|Why do neighbors stop to chat?|es|¿Por qué se detienen los vecinos?|fr|Pourquoi les voisins s’arrêtent-ils ?|de|Warum bleiben Nachbarn stehen?|pt|Por que vizinhos param para conversar?|Um über die Ernte zu sprechen und Kaffee zu trinken.|Um Tickets zu drucken.,Um Fahrräder zu reparieren.,Um Schnee zu räumen.
+
+@ de-read-post-1
+banner|both
+title|id|Mengirim bingkisan untuk nenek
+title|en|Sending a parcel to grandmother
+title|es|Enviar un paquete a la abuela
+title|fr|Envoyer un colis à grand-mère
+title|de|Ein Paket für Oma
+title|pt|Mandar um pacote para a avó
+passage|Am Montag verpackt Jonas Tee und Honig in einen stabilen Karton. Auf dem Postamt [wiegt] die Mitarbeiterin das Paket und klebt zwei Marken darauf. Drei Tage später [ruft] seine Großmutter erfreut an, weil alles sicher [angekommen] ist.
+gloss|wiegt|id=menimbang|en=weighs|es=pesa|fr=pèse|de=wiegt|pt=pesa
+gloss|ruft|id=menelepon|en=calls|es=llama|fr=appelle|de=ruft an|pt=liga
+gloss|angekommen|id=tiba / sampai|en=arrived|es=llegado|fr=arrivé|de=angekommen|pt=chegado
+q|id|Apa isi kotak yang dikirim Jonas?|en|What did Jonas pack?|es|¿Qué empaquetó Jonas?|fr|Qu’a emballé Jonas ?|de|Was packte Jonas ein?|pt|O que Jonas embalou?|Tee und Honig.|Drei Wintermäntel.,Alte Bücher.,Neue Schuhe.
+q|id|Bagaimana reaksi neneknya?|en|How did his grandmother respond?|es|¿Cómo reaccionó su abuela?|fr|Comment sa grand-mère réagit-elle ?|de|Wie reagierte die Großmutter?|pt|Como a avó reagiu?|Sie rief erfreut an.|Sie schickte es zurück.,Sie schrieb einen Beschwerdebrief.,Sie kam sofort per Schiff.
+
+@ de-read-lern-1
+banner|both
+title|id|Kartu belajar di kereta komuter
+title|en|Flashcards on the morning train
+title|es|Tarjetas en el tren matinal
+title|fr|Cartes de révision dans le train
+title|de|Vokabelkarten in der S-Bahn
+title|pt|Cartões de estudo no trem
+passage|Auf dem zwanzigminütigen Weg ins Büro liest Eva keine Nachrichten, sondern wiederholt zehn kurze Wörter auf kleinen Papierkarten. Weil die Sätze [einfach] bleiben, merkt sie sich jeden Tag neue [Formen] ohne Druck und fühlt sich im Kurs viel [sicherer].
+gloss|einfach|id=sederhana|en=simple|es=sencillas|fr=simples|de=einfach|pt=simples
+gloss|Formen|id=bentuk kata|en=forms|es=formas|fr=formes|de=Formen|pt=formas
+gloss|sicherer|id=lebih percaya diri|en=more confident|es=más segura|fr=plus sûre|de=sicherer|pt=mais segura
+q|id|Apa yang Eva lakukan di dalam kereta pagi?|en|What does Eva do on the morning train?|es|¿Qué hace Eva en el tren?|fr|Que fait Eva dans le train ?|de|Was tut Eva in der S-Bahn?|pt|O que Eva faz no trem?|Sie wiederholt Wörter auf Papierkarten.|Sie liest lange Zeitungen.,Sie telefoniert laut.,Sie schläft die ganze Fahrt.
+q|id|Bagaimana dampaknya di kelas kursus?|en|How does it affect her in class?|es|¿Qué efecto nota en clase?|fr|Quel effet ressent-elle en cours ?|de|Wie fühlt sie sich im Kurs?|pt|Como isso ajuda nas aulas?|Sie fühlt sich sicherer.|Sie kommt immer zu spät.,Sie vergisst ihre Bücher.,Sie wechselt das Zimmer.
+
+@ de-read-uhr-1
+banner|both
+title|id|Bengkel jam tua di gang kecil
+title|en|The old clock shop
+title|es|El viejo taller de relojes
+title|fr|L’atelier du vieil horloger
+title|de|Die alte Uhrmacherwerkstatt
+title|pt|A oficina do velho relojoeiro
+passage|In einer schmalen Gasse repariert Herr Klein seit vierzig Jahren mechanische Uhren. Obwohl viele Menschen heute auf ihr Handy schauen, [bringen] Familien noch immer alte Taschenuhren vorbei, um das leise [Ticken] für die Enkel zu [bewahren].
+gloss|bringen|id=membawa|en=bring|es=traen|fr=apportent|de=bringen|pt=trazem
+gloss|Ticken|id=detak jarum|en=ticking|es=tictac|fr=tic-tac|de=Ticken|pt=tique-taque
+gloss|bewahren|id=menjaga lestari|en=preserve|es=conservar|fr=préserver|de=bewahren|pt=preservar
+q|id|Sudah berapa lama Tuan Klein bekerja di sana?|en|How long has Mr. Klein worked there?|es|¿Cuánto lleva trabajando allí?|fr|Depuis combien de temps y travaille-t-il ?|de|Wie lange arbeitet Herr Klein dort?|pt|Há quanto tempo o Sr. Klein trabalha ali?|Seit vierzig Jahren.|Seit vier Tagen.,Seit sechs Monaten.,Seit zwei Sommern.
+q|id|Mengapa keluarga merawat arloji saku lama?|en|Why do families bring old pocket watches?|es|¿Por qué llevan relojes de bolsillo?|fr|Pourquoi répare-t-on ces montres ?|de|Warum werden Taschenuhren repariert?|pt|Por que famílias levam relógios antigos?|Um sie für die Enkel zu bewahren.|Weil Uhren im Winter wärmen.,Weil Handys verboten sind.,Um Gold einzuschmelzen.
+
+
+@ de-read-bicycle-v2-1
+banner|both
+title|id|Bengkel sepeda komunitas
+title|en|Community bicycle repair shop
+title|es|Taller vecinal de bicicletas
+title|fr|Atelier vélo de quartier
+title|de|Nachbarschafts-Fahrradwerkstatt
+title|pt|Oficina comunitária de bicicletas
+passage|Jeden Donnerstagabend öffnen Nachbarn eine kostenlose [Werkstatt] für alte Fahrräder. Helfer prüfen [Bremsen], ölen Ketten und zeigen Kindern, wie man [Reifen] flickt.
+gloss|Werkstatt|id=bengkel|en=workshop|es=taller|fr=atelier|de=Werkstatt|pt=oficina
+gloss|Bremsen|id=rem|en=brakes|es=frenos|fr=freins|de=Bremsen|pt=freios
+gloss|Reifen|id=ban|en=tires|es=neumáticos|fr=pneus|de=Reifen|pt=pneus
+q|id|Wann öffnet die Werkstatt?|en|Wann öffnet die Werkstatt?|es|Wann öffnet die Werkstatt?|fr|Wann öffnet die Werkstatt?|de|Wann öffnet die Werkstatt?|pt|Wann öffnet die Werkstatt?|Jeden Donnerstagabend.|Montagmittag.,Einmal im Jahr.,Nur sonntags.
+q|id|Was lernen Kinder dort?|en|Was lernen Kinder dort?|es|Was lernen Kinder dort?|fr|Was lernen Kinder dort?|de|Was lernen Kinder dort?|pt|Was lernen Kinder dort?|Reifen zu flicken.|Stahl zu schweißen.,Bus zu fahren.,Schilder zu malen.
+
+
+@ de-read-ferry-read-v2-1
+banner|both
+title|id|Perjalanan pagi menyeberang selat
+title|en|Morning crossing by ferry
+title|es|Travesía matinal en ferri
+title|fr|Traversée matinale en ferry
+title|de|Morgendliche Fährüberfahrt
+title|pt|Travessia matinal de balsa
+passage|Pendler auf der Sieben-Uhr-[Fähre] genießen frische Seeluft vor der Arbeit. An klaren Tagen füllt sich das hölzerne [Deck] mit Lesern, die heißen [Kaffee] trinken.
+gloss|Fähre|id=feri|en=ferry|es=ferri|fr=ferry|de=Fähre|pt=balsa
+gloss|Deck|id=dek|en=deck|es=cubierta|fr=pont|de=Deck|pt=convés
+gloss|Kaffee|id=kopi|en=coffee|es=café|fr=café|de=Kaffee|pt=café
+q|id|Was genießen Pendler auf der Fähre?|en|Was genießen Pendler auf der Fähre?|es|Was genießen Pendler auf der Fähre?|fr|Was genießen Pendler auf der Fähre?|de|Was genießen Pendler auf der Fähre?|pt|Was genießen Pendler auf der Fähre?|Frische Seeluft vor der Arbeit.|Laute Musik.,Schneestürme.,Kostenlose Karten.
+q|id|Was passiert an klaren Tagen?|en|Was passiert an klaren Tagen?|es|Was passiert an klaren Tagen?|fr|Was passiert an klaren Tagen?|de|Was passiert an klaren Tagen?|pt|Was passiert an klaren Tagen?|Leser füllen das Holzdeck.|Die Fähre bleibt liegen.,Das Café schließt.,Autos parken oben.

@@ -1,0 +1,117 @@
+# Guild listen · de · 1-squire
+
+@ de-lis-kino-1
+banner|both
+rate|0.85|1.0
+title|id|Undangan menonton film dokumenter
+title|en|Cinema invitation with a friend
+title|es|Invitación al cine documental
+title|fr|Invitation au cinéma
+title|de|Einladung ins Kino
+title|pt|Convite para o cinema
+audio|Am Freitag läuft im alten Kino ein Film über Zugvögel. Sollen wir Karten für sieben Uhr holen?
+ex|fill|Der Film handelt von [Zugvögeln].|Tiere
+ex|choose|Wann soll der Film beginnen?|Um sieben Uhr.|Um fünf Uhr.,Um zehn Uhr.,Um zwölf Uhr.
+note|id|Kata ganti tanya 'Sollen wir...' dipakai untuk memberi ajakan halus.
+note|en|'Sollen wir...' proposes an idea warmly.
+note|es|'Sollen wir...' sirve para proponer un plan.
+note|fr|« Sollen wir… » propose une sortie.
+note|de|„Sollen wir…“ lädt freundlich ein.
+note|pt|'Sollen wir...' faz um convite leve.
+
+@ de-lis-fund-1
+banner|both
+rate|0.85|1.0
+title|id|Kacamata ditemukan di taman
+title|en|Found glasses at the park
+title|es|Gafas encontradas en el parque
+title|fr|Lunettes trouvées au parc
+title|de|Brille im Park gefunden
+title|pt|Óculos encontrados no parque
+audio|Im Stadtpark wurde gestern eine schwarze Brille neben dem Brunnen gefunden und im Rathaus abgegeben.
+ex|fill|Die Brille lag neben dem [Brunnen].|Wasserplatz
+ex|choose|Wo liegt die Brille jetzt?|Im Rathaus.|Auf einer Bank.,Im Busbahnhof.,In einer Bäckerei.
+note|id|Bentuk pasif lampau 'wurde ... gefunden' umum di pengumuman resmi.
+note|en|Passive 'wurde ... gefunden' is standard in public notices.
+note|es|La pasiva 'wurde ... gefunden' es común en avisos.
+note|fr|Le passif « wurde … gefunden » est courant.
+note|de|Das Passiv „wurde … gefunden“ prägt Fundmeldungen.
+note|pt|A passiva 'wurde ... gefunden' é comum em avisos.
+
+@ de-lis-rad-1
+banner|both
+rate|0.85|1.0
+title|id|Aturan sewa sepeda akhir pekan
+title|en|Weekend bicycle rental notice
+title|es|Norma de alquiler de bicicletas
+title|fr|Règle de location de vélos
+title|de|Ausleihregel für Räder
+title|pt|Regra de aluguel de bicicletas
+audio|Bitte schließen Sie Leihräder nach der Fahrt immer am Bahnhof ab und werfen den Schlüssel in den blauen Kasten.
+ex|fill|Werfen Sie den [Schlüssel] in den blauen Kasten.|Metallteil
+ex|choose|Wo stellt man das Leihrad ab?|Am Bahnhof.|Vor dem Museum.,Im Waldweg.,Neben der Brücke.
+note|id|Dua kata kerja berimbuhan terpisah: 'abschließen' dan 'einwerfen'.
+note|en|Spot 'abschließen' separated at the clause edge.
+note|es|Observa el prefijo separado de 'abschließen'.
+note|fr|Repère le verbe à particule « abschließen ».
+note|de|Achte auf „schließen … ab“.
+note|pt|Note o prefixo separado em 'schließen ... ab'.
+
+@ de-lis-arzt-1
+banner|both
+rate|0.85|1.0
+title|id|Pesan pergeseran jadwal klinik
+title|en|Doctor appointment update
+title|es|Cambio de consulta médica
+title|fr|Modification de rendez-vous
+title|de|Verschiebung der Sprechstunde
+title|pt|Mudança no horário clínico
+audio|Frau Weber, Ihr Kontrolltermin am Mittwoch verschiebt sich wegen einer Impfaktion um dreißig Minuten auf halb elf.
+ex|fill|Der Termin dauert ab halb [elf].|Uhrzeit
+ex|choose|Warum verschiebt sich der Termin?|Wegen einer Impfaktion.|Wegen Urlaubs.,Wegen Stromausfalls.,Wegen Bauarbeiten.
+note|id|Ingat! Dalam bahasa Jerman 'halb elf' berarti pukul 10:30, bukan 11:30.
+note|en|Crucial German idiom: 'halb elf' means 10:30!
+note|es|¡Ojo! 'Halb elf' equivale a las 10:30.
+note|fr|Attention : « halb elf » signifie 10 h 30.
+note|de|Merke: „halb elf“ meint 10:30 Uhr.
+note|pt|Cuidado: 'halb elf' significa 10h30!
+
+
+@ de-lis-ferry-v2-1
+banner|both
+rate|0.85|1.0
+title|id|Pengumuman feri pelabuhan
+title|en|Harbor ferry announcement
+title|es|Anuncio del ferri
+title|fr|Annonce du ferry
+title|de|Fährdurchsage im Hafen
+title|pt|Aviso da balsa no porto
+audio|Fahrgäste nach Grüninsel, das Einsteigen beginnt an Steg sechs, weil starker Wind Steg drei verzögert hat.
+ex|fill|Das Einsteigen beginnt an Steg [sechs].|Steg
+ex|choose|Warum wurde der Steg gewechselt?|Wegen starkem Wind.|Wegen starkem Schnee.,Wegen einer Parade.,Wegen Bauarbeiten.
+note|id|Achte auf die Begründung mit weil.
+note|en|Achte auf die Begründung mit weil.
+note|es|Achte auf die Begründung mit weil.
+note|fr|Achte auf die Begründung mit weil.
+note|de|Achte auf die Begründung mit weil.
+note|pt|Achte auf die Begründung mit weil.
+
+
+@ de-lis-museum-v2-1
+banner|both
+rate|0.85|1.0
+title|id|Tur berpemandu museum
+title|en|Museum guided tour
+title|es|Visita guiada al museo
+title|fr|Visite guidée du musée
+title|de|Museumsführung
+title|pt|Visita guiada ao museu
+audio|Unsere kostenlose Nachmittagsführung beginnt um halb drei am Bronzebrunnen und dauert vierzig Minuten.
+ex|fill|Die Führung startet am [Bronzebrunnen].|Treffpunkt
+ex|choose|Wie lange dauert die Führung?|Vierzig Minuten.|Zehn Minuten.,Zwei Stunden.,Den ganzen Abend.
+note|id|Merke dir Treffpunkt und Dauer.
+note|en|Merke dir Treffpunkt und Dauer.
+note|es|Merke dir Treffpunkt und Dauer.
+note|fr|Merke dir Treffpunkt und Dauer.
+note|de|Merke dir Treffpunkt und Dauer.
+note|pt|Merke dir Treffpunkt und Dauer.

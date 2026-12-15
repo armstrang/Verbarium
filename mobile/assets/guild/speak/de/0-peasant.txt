@@ -1,0 +1,146 @@
+# Guild speak · de · 0-peasant
+
+@ de-spk-greet-0
+banner|both
+mode|read_aloud
+title|id|Salam pagi di toko roti
+title|en|Morning greeting at a German bakery
+title|es|Saludo en panadería alemana
+title|fr|Salutation en boulangerie allemande
+title|de|Morgengruß beim Bäcker
+title|pt|Saudação na padaria alemã
+prompt|id|Baca keras dengan lafal 'ch' dan 'ü' yang lembut.
+prompt|en|Read aloud with soft 'ch' and rounded 'ü'.
+prompt|es|Lee en voz alta cuidando la 'ü'.
+prompt|fr|Lis à haute voix en soignant le « ü ».
+prompt|de|Lies laut vor und achte auf das „ü“.
+prompt|pt|Leia em voz alta cuidando do 'ü'.
+say|Guten Morgen, zwei frische Brötchen bitte.
+accept|guten morgen zwei frische brötchen bitte|guten morgen ich hätte gern zwei brötchen
+tip|id|Bulatkan bibir saat menyebut 'ö' pada Brötchen.
+tip|en|Round your lips tightly on 'ö' in Brötchen.
+tip|es|Redondea los labios en 'ö' de Brötchen.
+tip|fr|Arrondis les lèvres sur « ö » dans Brötchen.
+tip|de|Runde die Lippen beim „ö“ in Brötchen.
+tip|pt|Arredonde os lábios no 'ö' de Brötchen.
+
+@ de-spk-name-0
+banner|both
+mode|respond
+title|id|Memperkenalkan nama dan asal
+title|en|Saying name and home city
+title|es|Decir nombre y origen
+title|fr|Dire son nom et sa ville
+title|de|Name und Herkunft nennen
+title|pt|Dizer nome e cidade
+prompt|id|Jawab siapa namamu dan dari mana kamu berasal.
+prompt|en|Answer who you are and where you come from.
+prompt|es|Di cómo te llamas y de dónde vienes.
+prompt|fr|Dis comment tu t’appelles et d’où tu viens.
+prompt|de|Sag, wie du heißt und woher du kommst.
+prompt|pt|Diga seu nome e de onde você vem.
+say|Hallo, ich heiße Lukas und ich komme aus Köln.
+accept|hallo ich heiße lukas und ich komme aus köln|ich heiße lukas aus köln
+tip|id|Bunyi 'ß' selalu dibaca 's' tajam panjang setelah vokal ganda.
+tip|en|'ß' stays a crisp voiceless 's'.
+tip|es|'ß' suena como una 's' limpia.
+tip|fr|« ß » se prononce comme un « s » net.
+tip|de|„ß“ klingt nach langem Vokal scharf.
+tip|pt|'ß' soa como um 's' firme.
+
+@ de-spk-bus-0
+banner|both
+mode|respond
+title|id|Menanyakan jalur trem ke stasiun
+title|en|Asking tram direction to station
+title|es|Preguntar por el tranvía
+title|fr|Demander la ligne de tramway
+title|de|Nach der Straßenbahn fragen
+title|pt|Perguntar pela linha do bonde
+prompt|id|Tanya penumpang di halte apakah trem ini ke Hauptbahnhof.
+prompt|en|Ask politely if this tram goes to the main station.
+prompt|es|Pregunta si este tranvía va a la estación.
+prompt|fr|Demande si ce tram va à la gare centrale.
+prompt|de|Frage höflich nach dem Weg zum Hauptbahnhof.
+prompt|pt|Pergunte se este bonde vai à estação central.
+say|Entschuldigung, fährt diese Bahn zum Hauptbahnhof?
+accept|entschuldigung fährt diese bahn zum hauptbahnhof|fährt diese straßenbahn zum hauptbahnhof
+tip|id|Tekankan suku kata pertama 'Haupt-' pada Hauptbahnhof.
+tip|en|Stress the first syllable 'Haupt-' cleanly.
+tip|es|Acentúa la primera sílaba 'Haupt-'.
+tip|fr|Accentue bien la première syllabe « Haupt- ».
+tip|de|Betone „Haupt-“ deutlich am Anfang.
+tip|pt|Acentue bem 'Haupt-' no início.
+
+@ de-spk-water-0
+banner|both
+mode|read_aloud
+title|id|Memesan air mineral tanpa soda
+title|en|Ordering still water at a cafe
+title|es|Pedir agua sin gas
+title|fr|Commander de l’eau plate
+title|de|Stilles Wasser bestellen
+title|pt|Pedir água sem gás
+prompt|id|Ucapkan pesanan minuman dengan kata 'bitte' yang ramah.
+prompt|en|Order smoothly with a polite 'bitte'.
+prompt|es|Haz el pedido con tono amable.
+prompt|fr|Commande poliment avec « bitte ».
+prompt|de|Bestelle freundlich mit „bitte“.
+prompt|pt|Faça o pedido com 'bitte' gentil.
+say|Ich nehme ein Glas stilles Wasser ohne Eis, bitte.
+accept|ich nehme ein glas stilles wasser ohne eis bitte
+tip|id|Di Jerman 'stilles Wasser' berarti air putih tanpa soda.
+tip|en|'Stilles Wasser' specifies non-sparkling water.
+tip|es|'Stilles Wasser' pide agua sin gas.
+tip|fr|« Stilles Wasser » désigne l’eau plate.
+tip|de|„Stilles Wasser“ bestellt ohne Kohlensäure.
+tip|pt|'Stilles Wasser' significa água sem gás.
+
+
+@ de-spk-apotheke-v2-0
+banner|both
+mode|read_aloud
+title|id|Bertanya di apotek
+title|en|Asking at the pharmacy
+title|es|En la farmacia
+title|fr|À la pharmacie
+title|de|In der Apotheke
+title|pt|Na farmácia
+prompt|id|Baca dengan jelas untuk meminta teh hangat.
+prompt|en|Read clearly to ask for herbal tea.
+prompt|es|Lee claro para pedir té.
+prompt|fr|Lis clairement pour demander du thé.
+prompt|de|Lies klar, um Kräutertee zu erbitten.
+prompt|pt|Leia claro para pedir chá.
+say|Entschuldigung, haben Sie warmen Tee oder Honig gegen Halsschmerzen?
+accept|entschuldigung haben sie warmen tee oder honig gegen halsschmerzen
+tip|id|Ucapkan 'Halsschmerzen' dengan jelas.
+tip|en|Pronounce 'Halsschmerzen' cleanly.
+tip|es|Pronuncia bien 'Halsschmerzen'.
+tip|fr|Articule bien « Halsschmerzen ».
+tip|de|Sprich „Halsschmerzen“ deutlich.
+tip|pt|Articule bem 'Halsschmerzen'.
+
+@ de-spk-wetter-v2-0
+banner|both
+mode|respond
+title|id|Menanyakan cuaca sore
+title|en|Asking about weather
+title|es|El tiempo hoy
+title|fr|La météo du jour
+title|de|Wetter am Nachmittag
+title|pt|Clima à tarde
+prompt|id|Jawab teman yang menanyakan payung.
+prompt|en|Reply to a friend asking about an umbrella.
+prompt|es|Responde sobre el paraguas.
+prompt|fr|Réponds au sujet du parapluie.
+prompt|de|Antworte wegen des Regenschirms.
+prompt|pt|Responda sobre o guarda-chuva.
+say|Ja, nimm bitte einen Schirm mit, denn dunkle Wolken kommen.
+accept|ja nimm bitte einen schirm mit denn dunkle wolken kommen
+tip|id|Beri jeda ringan sebelum 'denn'.
+tip|en|Pause lightly before 'denn'.
+tip|es|Pausa breve antes de 'denn'.
+tip|fr|Pause courte avant « denn ».
+tip|de|Kurze Pause vor „denn“.
+tip|pt|Pausa leve antes de 'denn'.

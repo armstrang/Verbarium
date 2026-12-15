@@ -1,0 +1,147 @@
+# Guild write · fr · 0-peasant
+
+@ fr-wrt-intro-0
+banner|both
+kind|structured
+title|id|Kartu perkenalan singkat
+title|en|Short intro card
+title|es|Tarjeta de presentación
+title|fr|Carte de présentation
+title|de|Kurze Vorstellung
+title|pt|Cartão de apresentação
+prompt|id|Tulis 18–45 kata bahasa Prancis memperkenalkan nama, kota asal, dan alasan belajar memakai ’m’appelle’ dan ’apprendre’.
+prompt|en|Write 18–45 words introducing yourself using ’m’appelle’ and ’apprendre’.
+prompt|es|Escribe 18–45 palabras presentándote con ’m’appelle’ y ’apprendre’.
+prompt|fr|Écris 18 à 45 mots pour te présenter avec « m’appelle » et « apprendre ».
+prompt|de|Schreibe 18–45 Wörter über dich mit „m’appelle“ und „apprendre“.
+prompt|pt|Escreva 18–45 palavras se apresentando com ’m’appelle’ e ’apprendre’.
+must|min=16|max=55|kw=m’appelle|kw=apprendre
+model|Bonjour, je m’appelle Lina et j’habite à Medan. Je lis de courts textes chaque soir parce que je veux apprendre un français clair pour voyager.
+rubric|id|Menyebut nama dan kota tinggal;Memakai ’m’appelle’ dengan apostrof lengkung dan ’apprendre’;Kalimat penjelas sederhana rapi
+rubric|en|States name and hometown;Uses ’m’appelle’ and ’apprendre’;Clear closing reason
+rubric|es|Dice nombre y ciudad;Usa ’m’appelle’ y ’apprendre’;Motivo claro
+rubric|fr|Donne prénom et ville ;Utilise « m’appelle » et « apprendre » ;Phrase nette
+rubric|de|Nennt Name und Stadt;Nutzt „m’appelle“ und „apprendre“;Sauberer Satz
+rubric|pt|Cita nome e cidade;Usa ’m’appelle’ e ’apprendre’;Motivo claro
+
+@ fr-wrt-matin-0
+banner|both
+kind|structured
+title|id|Catatan rutinitas pagi
+title|en|Morning routine note
+title|es|Nota de rutina matinal
+title|fr|Note sur la routine du matin
+title|de|Morgenroutine
+title|pt|Rotina matinal
+prompt|id|Tulis 18–45 kata tentang rutinitas pagimu memakai ’matin’ dan ’avant’.
+prompt|en|Write 18–45 words on your morning habits using ’matin’ and ’avant’.
+prompt|es|Escribe 18–45 palabras sobre tu mañana con ’matin’ y ’avant’.
+prompt|fr|Écris 18 à 45 mots sur ton matin avec « matin » et « avant ».
+prompt|de|Schreibe 18–45 Wörter über deinen Morgen mit „matin“ und „avant“.
+prompt|pt|Escreva 18–45 palavras sobre sua manhã com ’matin’ e ’avant’.
+must|min=16|max=55|kw=matin|kw=avant
+model|Chaque matin je me réveille à six heures et je bois un grand verre d’eau. Je relis toujours mes mots avant de prendre mon pain grillé.
+rubric|id|Urutan kegiatan pagi jelas;Memakai ’matin’ dan ’avant’;Kata kerja refleksif ’me réveille’ akurat
+rubric|en|Clear morning sequence;Uses ’matin’ and ’avant’;Reflexive ’me réveille’ accurate
+rubric|es|Orden claro;Usa ’matin’ y ’avant’;Reflexivo correcto
+rubric|fr|Ordre clair ;Utilise « matin » et « avant » ;Pronominal exact
+rubric|de|Klarer Ablauf;Nutzt „matin“ und „avant“;Reflexiv richtig
+rubric|pt|Sequência clara;Usa ’matin’ e ’avant’;Reflexivo correto
+
+@ fr-wrt-repas-0
+banner|both
+kind|structured
+title|id|Hidangan akhir pekan bersama keluarga
+title|en|Weekend meal with family
+title|es|Comida familiar del fin de semana
+title|fr|Repas de week-end en famille
+title|de|Wochenendessen mit der Familie
+title|pt|Refeição em família
+prompt|id|Tulis 18–45 kata tentang memasak akhir pekan bersama keluarga memakai ’cuisiner’ dan ’ensemble’.
+prompt|en|Write 18–45 words about weekend family meals using ’cuisiner’ and ’ensemble’.
+prompt|es|Escribe 18–45 palabras sobre cocinar en familia con ’cuisiner’ y ’ensemble’.
+prompt|fr|Écris 18 à 45 mots sur la cuisine en famille avec « cuisiner » et « ensemble ».
+prompt|de|Schreibe 18–45 Wörter übers Kochen mit „cuisiner“ und „ensemble“.
+prompt|pt|Escreva 18–45 palavras sobre cozinhar com ’cuisiner’ e ’ensemble’.
+must|min=16|max=55|kw=cuisiner,cuisinons|kw=ensemble
+model|Le dimanche nous aimons cuisiner une soupe douce avec des carottes fraîches. Nous mettons la table tôt et mangeons ensemble en écoutant de la musique.
+rubric|id|Menyebut menu dan kebersamaan keluarga;Memakai ’cuisiner/cuisinons’ dan ’ensemble’;Artikel partitif atau tak tentu tepat
+rubric|en|Names meal and family warmth;Uses ’cuisiner’ and ’ensemble’;Correct French articles
+rubric|es|Nombra plato y compañía;Usa ’cuisiner’ y ’ensemble’;Artículos correctos
+rubric|fr|Indique plat et partage ;Utilise « cuisiner » et « ensemble » ;Articles justes
+rubric|de|Nennt Gericht und Runde;Nutzt „cuisiner“ und „ensemble“;Artikel richtig
+rubric|pt|Cita prato e companhia;Usa ’cuisiner’ e ’ensemble’;Artigos certos
+
+@ fr-wrt-mot-0
+banner|both
+kind|structured
+title|id|Pesan singkat menunggu teman di taman
+title|en|Note waiting in the park
+title|es|Aviso de espera en el parque
+title|fr|Petit mot d’attente au parc
+title|de|Kurze Nachricht im Park
+title|pt|Recado de espera no parque
+prompt|id|Tulis 18–45 kata mengabari teman di mana kamu menunggu memakai ’jardin’ dan ’attends’.
+prompt|en|Write 18–45 words letting a friend know where you wait using ’jardin’ and ’attends’.
+prompt|es|Escribe 18–45 palabras avisando dónde esperas con ’jardin’ y ’attends’.
+prompt|fr|Écris 18 à 45 mots pour dire où tu attends avec « jardin » et « attends ».
+prompt|de|Schreibe 18–45 Wörter mit „jardin“ und „attends“.
+prompt|pt|Escreva 18–45 palavras avisando onde espera com ’jardin’ e ’attends’.
+must|min=16|max=55|kw=jardin|kw=attends
+model|Salut Marc, je suis déjà au petit jardin derrière la mairie. Je lis un livre sur le banc vert près des fleurs et je t’attends calmement.
+rubric|id|Lokasi pertemuan dijelaskan jelas;Memakai ’jardin’ dan ’attends’;Elisi ’t’attends’ benar
+rubric|en|States clear waiting spot;Uses ’jardin’ and ’attends’;Uses ’t’attends’ accurately
+rubric|es|Da lugar claro;Usa ’jardin’ y ’attends’;Elisión correcta
+rubric|fr|Précise le lieu ;Utilise « jardin » et « attends » ;Élision exacte
+rubric|de|Nennt Treffpunkt;Nutzt „jardin“ und „attends“;Elision sauber
+rubric|pt|Informa o ponto exato;Usa ’jardin’ e ’attends’;Elisão exata
+
+
+@ fr-wrt-friend-v2-0
+banner|both
+kind|structured
+title|id|Surat singkat untuk sahabat
+title|en|Short note to a friend
+title|es|Nota breve a un amigo
+title|fr|Petit mot à un ami
+title|de|Kurze Nachricht an einen Freund
+title|pt|Bilhete curto a um amigo
+prompt|id|Écris 18 à 45 mots pour inviter un ami à prendre un thé avec « thé » et « dimanche ».
+prompt|en|Écris 18 à 45 mots pour inviter un ami à prendre un thé avec « thé » et « dimanche ».
+prompt|es|Écris 18 à 45 mots pour inviter un ami à prendre un thé avec « thé » et « dimanche ».
+prompt|fr|Écris 18 à 45 mots pour inviter un ami à prendre un thé avec « thé » et « dimanche ».
+prompt|de|Écris 18 à 45 mots pour inviter un ami à prendre un thé avec « thé » et « dimanche ».
+prompt|pt|Écris 18 à 45 mots pour inviter un ami à prendre un thé avec « thé » et « dimanche ».
+must|min=16|max=55|kw=the,thé|kw=dimanche
+model|Salut Claire, veux-tu boire un thé chaud avec moi ce dimanche après-midi ? Nous pouvons nous asseoir dans le jardin calme et parler de nos lectures.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ fr-wrt-market-w-v2-0
+banner|both
+kind|structured
+title|id|Daftar belanja pasar
+title|en|Market shopping note
+title|es|Nota de compras en el mercado
+title|fr|Liste du marché
+title|de|Einkaufsnotiz für den Markt
+title|pt|Nota de compras na feira
+prompt|id|Écris 18 à 45 mots sur tes achats au marché avec « frais » et « panier ».
+prompt|en|Écris 18 à 45 mots sur tes achats au marché avec « frais » et « panier ».
+prompt|es|Écris 18 à 45 mots sur tes achats au marché avec « frais » et « panier ».
+prompt|fr|Écris 18 à 45 mots sur tes achats au marché avec « frais » et « panier ».
+prompt|de|Écris 18 à 45 mots sur tes achats au marché avec « frais » et « panier ».
+prompt|pt|Écris 18 à 45 mots sur tes achats au marché avec « frais » et « panier ».
+must|min=16|max=55|kw=frais,fraiche,fraîche,fraiches,fraîches|kw=panier
+model|Chaque samedi, j’apporte un petit panier au marché de la place. J’achète des pommes fraîches, du pain chaud et des herbes vertes pour le dîner.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

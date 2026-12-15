@@ -1,0 +1,146 @@
+# Guild speak · es · 1-squire
+
+@ es-spk-cita-1
+banner|both
+mode|respond
+title|id|Meminta jadwal janji dokter
+title|en|Scheduling a clinic visit
+title|es|Pedir cita médica
+title|fr|Prendre rendez-vous médical
+title|de|Arzttermin anfragen
+title|pt|Marcar consulta médica
+prompt|id|Minta waktu kosong untuk hari Kamis pagi.
+prompt|en|Ask for an open appointment Thursday morning.
+prompt|es|Pide una hora disponible el jueves por la mañana.
+prompt|fr|Demande un créneau jeudi matin.
+prompt|de|Bitte um einen Termin am Donnerstagvormittag.
+prompt|pt|Peça um horário livre na quinta de manhã.
+say|¿Tiene alguna cita libre el jueves por la mañana?
+accept|tiene alguna cita libre el jueves por la mañana|hay cita disponible el jueves
+tip|id|Kata 'por la mañana' menandai bagian hari secara alami.
+tip|en|'Por la mañana' naturally marks morning hours.
+tip|es|'Por la mañana' sitúa bien la franja.
+tip|fr|« Por la mañana » situe le matin.
+tip|de|„Por la mañana“ nennt die Tageszeit klar.
+tip|pt|'Por la mañana' indica a manhã naturalmente.
+
+@ es-spk-error-1
+banner|both
+mode|respond
+title|id|Mengganti hidangan yang tertukar
+title|en|Correcting a mixed-up order
+title|es|Corregir un plato equivocado
+title|fr|Corriger un plat inversé
+title|de|Falsche Bestellung klären
+title|pt|Corrigir pedido trocado
+prompt|id|Sampaikan dengan sopan bahwa kamu memesan sup sayur.
+prompt|en|Remind the server gently that you asked for vegetable soup.
+prompt|es|Recuerda con amabilidad que pediste sopa de verduras.
+prompt|fr|Rappelle poliment que tu as commandé une soupe.
+prompt|de|Erinnere freundlich an die bestellte Gemüsesuppe.
+prompt|pt|Lembre com gentileza que pediu sopa de legumes.
+say|Perdone, creo que había pedido sopa de verduras sin carne.
+accept|perdone creo que había pedido sopa de verduras sin carne|perdón yo pedí sopa de verduras
+tip|id|Bentuk 'había pedido' terasa sangat sopan di restoran.
+tip|en|'Había pedido' softens corrections nicely.
+tip|es|'Había pedido' suaviza la corrección.
+tip|fr|« Había pedido » adoucit la remarque.
+tip|de|„Había pedido“ wirkt höflich zurückhaltend.
+tip|pt|'Había pedido' suaviza a correção.
+
+@ es-spk-tren-1
+banner|both
+mode|read_aloud
+title|id|Membaca pengumuman perubahan peron
+title|en|Reading platform change notice
+title|es|Leer aviso de cambio de vía
+title|fr|Lire l’annonce de changement de voie
+title|de|Gleisänderung vorlesen
+title|pt|Ler aviso de troca de plataforma
+prompt|id|Bacakan informasi waktu dengan jeda sebelum nama kota.
+prompt|en|Read clearly pausing gently after 'Madrid'.
+prompt|es|Lee con pausa suave tras 'Madrid'.
+prompt|fr|Lis avec une pause douce après « Madrid ».
+prompt|de|Lies mit leichter Pause nach „Madrid“.
+prompt|pt|Leia pausando levemente após 'Madrid'.
+say|El tren regional a Madrid saldrá hoy de la vía seis a las diez.
+accept|el tren regional a madrid saldrá hoy de la vía seis a las diez
+tip|id|Aksen future 'saldrá' menekan ujung kata dengan tegas.
+tip|en|Keep strong stress on the future ending '-drá'.
+tip|es|Marca la tilde futura en 'saldrá'.
+tip|fr|Appuie sur le futur « saldrá ».
+tip|de|Betone das Ende von „saldrá“ klar.
+tip|pt|Marque o acento agudo em 'saldrá'.
+
+@ es-spk-bib-1
+banner|both
+mode|respond
+title|id|Meminta bantuan mencari kamus
+title|en|Asking librarian for dictionaries
+title|es|Pedir ayuda al bibliotecario
+title|fr|Demander un rayon à la bibliothèque
+title|de|In der Bibliothek fragen
+title|pt|Pedir ajuda na biblioteca
+prompt|id|Tanyakan di rak mana buku sejarah seni disimpan.
+prompt|en|Ask politely where art history volumes are shelved.
+prompt|es|Pregunta dónde guardan los libros de historia.
+prompt|fr|Demande où sont rangés les livres d’histoire.
+prompt|de|Frage nach dem Regal für Geschichte.
+prompt|pt|Pergunte onde ficam os livros de história.
+say|¿Podría indicarme en qué estante están los diccionarios de historia?
+accept|podría indicarme en qué estante están los diccionarios de historia|dónde están los diccionarios
+tip|id|Bentuk sopan '¿Podría...' jauh lebih ramah dibanding perintah langsung.
+tip|en|'¿Podría...?' makes polite inquiries smooth.
+tip|es|'¿Podría...?' aporta cortesía inmediata.
+tip|fr|« ¿Podría…? » rend la demande très polie.
+tip|de|„¿Podría…? “ klingt angenehm höflich.
+tip|pt|'¿Podría...?' traz polidez imediata.
+
+
+@ es-spk-tren-v2-1
+banner|both
+mode|read_aloud
+title|id|Memesan tiket kereta
+title|en|Booking a train ticket
+title|es|Comprar billete de tren
+title|fr|Acheter un billet de train
+title|de|Zugticket kaufen
+title|pt|Comprar bilhete de trem
+prompt|id|Pesan tiket pulang-pergi dengan sopan.
+prompt|en|Ask for a return ticket politely.
+prompt|es|Pide un billete de ida y vuelta.
+prompt|fr|Demande un aller-retour poliment.
+prompt|de|Bitte um eine Rückfahrkarte.
+prompt|pt|Peça ida e volta com cortesia.
+say|Quisiera un billete de ida y vuelta a Toledo para el tren de las nueve, por favor.
+accept|quisiera un billete de ida y vuelta a toledo para el tren de las nueve por favor
+tip|id|Gunakan nada sopan pada 'Quisiera'.
+tip|en|Use a warm polite tone on 'Quisiera'.
+tip|es|Tono amable en 'Quisiera'.
+tip|fr|Ton aimable sur « Quisiera ».
+tip|de|Höflicher Ton bei „Quisiera“.
+tip|pt|Tom gentil em 'Quisiera'.
+
+@ es-spk-sabado-v2-1
+banner|both
+mode|respond
+title|id|Rencana akhir pekan
+title|en|Weekend plans
+title|es|Planes del sábado
+title|fr|Projets du samedi
+title|de|Samstagspläne
+title|pt|Planos de sábado
+prompt|id|Jelaskan rencana belajar dan jalan santai.
+prompt|en|Explain your study and walk plan.
+prompt|es|Cuenta tu plan de biblioteca y parque.
+prompt|fr|Raconte ton plan du samedi.
+prompt|de|Erzähle von deinem Samstag.
+prompt|pt|Conte seu plano de sábado.
+say|El sábado por la mañana pienso estudiar en la biblioteca y luego caminar por el parque.
+accept|el sabado por la manana pienso estudiar en la biblioteca y luego caminar por el parque
+tip|id|Jaga pelafalan 'ñ' pada 'mañana'.
+tip|en|Keep 'ñ' crisp in 'mañana'.
+tip|es|Marca clara la 'ñ' en 'mañana'.
+tip|fr|Articule bien le « ñ ».
+tip|de|Sprich das „ñ“ deutlich.
+tip|pt|Articule bem o 'ñ'.

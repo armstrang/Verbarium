@@ -1,0 +1,147 @@
+# Guild write · fr · 4-count
+
+@ fr-wrt-note4-4
+banner|both
+kind|guided
+title|id|Bahaya menilai sekolah hanya lewat satu angka ujian
+title|en|Dangers of single-score school targets
+title|es|Cuando un indicador único deforma la enseñanza
+title|fr|Quand un chiffre unique déforme l’école
+title|de|Wenn eine Kennzahl Bildung einengt
+title|pt|Quando nota única distorce escolas
+prompt|id|Tulis 45–105 kata menganalisis bagaimana ketergantungan pada satu skor ujian menyempitkan pengajaran memakai ’incitation’ dan ’réduire’.
+prompt|en|Write 45–105 words analyzing why single-score metrics narrow instruction using ’incitation’ and ’réduire’.
+prompt|es|Escribe 45–105 palabras sobre distorsión de cifra única con ’incitation’ y ’réduire’.
+prompt|fr|Écris 45 à 105 mots sur la dérive d’un score unique avec « incitation » et « réduire ».
+prompt|de|Schreibe 45–105 Wörter über Fehlanreize mit „incitation“ und „réduire“.
+prompt|pt|Escreva 45–105 palavras sobre distorção de nota única com ’incitation’ e ’réduire’.
+must|min=40|max=110|kw=incitation,incitations|kw=réduire,reduire,réduit
+model|Les relevés chiffrés aident utilement à repérer les classes démunies, mais lier tout crédit à un seul examen bouleverse l’incitation pédagogique. Plutôt que de cultiver la curiosité scientifique ou l’écriture patiente, nombre d’écoles tendent à réduire les cours à des exercices répétitifs qui flattent les moyennes annuelles. Une évaluation juste marie épreuves communes et dossiers suivis.
+rubric|id|Menghargai tujuan awal perbandingan sebelum kritik;Memakai ’incitation’ dan ’réduire’;Solusi gabungan tes dan portofolio
+rubric|en|Recognizes initial intent before critique;Uses ’incitation’ and ’réduire’;Proposes blended assessment
+rubric|es|Valora la detección inicial antes de criticar;Usa ’incitation’ y ’réduire’;Propone evaluación mixta
+rubric|fr|Salue le repérage puis critique ;Utilise « incitation » et « réduire » ;Propose des dossiers
+rubric|de|Nennt Nutzen vor Kritik;Nutzt „incitation“ und „réduire“;Portfolio-Vorschlag
+rubric|pt|Cita mérito inicial antes da crítica;Usa ’incitation’ e ’réduire’;Propõe portfólios
+
+@ fr-wrt-lang4-4
+banner|both
+kind|guided
+title|id|Merawat bahasa daerah melalui media anak sehari-hari
+title|en|Keeping regional tongues alive via daily media
+title|es|Preservar lenguas con medios cotidianos
+title|fr|Sauver une langue par les médias jeunesse
+title|de|Alltagsmedien für Regionalsprachen
+title|pt|Preservar línguas na mídia infantil
+prompt|id|Tulis 45–105 kata mengapa buku cerita anak dan radio menghidupkan bahasa lebih kuat dari sekadar papan nama memakai ’quotidien’ dan ’vivant’.
+prompt|en|Write 45–105 words arguing stories and radio preserve tongues better than plaques using ’quotidien’ and ’vivant’.
+prompt|es|Escribe 45–105 palabras sobre medios vivos frente a rótulos con ’quotidien’ y ’vivant’.
+prompt|fr|Écris 45 à 105 mots sur les médias vivants avec « quotidien » et « vivant ».
+prompt|de|Schreibe 45–105 Wörter über gelebte Medien mit „quotidien“ und „vivant“.
+prompt|pt|Escreva 45–105 palavras sobre mídia viva com ’quotidien’ e ’vivant’.
+must|min=40|max=110|kw=quotidien,quotidienne|kw=vivant,vivante
+model|Graver des plaques de rue dans une langue régionale offre une vitrine décorative tandis que la parole s’éteint à la cuisine. Une langue demeure vraiment vivante lorsqu’elle nourrit chansons d’enfants, fictions radio et albums illustrés présents dans le quotidien des familles. Soutenir la création sonore proche agit plus durablement que des panneaux figés.
+rubric|id|Membedakan hiasan seremonial dan pemakaian lisan nyata;Memakai ’quotidien’ dan ’vivant’;Contoh konkret audio dan buku anak
+rubric|en|Contrasts plaques with living speech;Uses ’quotidien’ and ’vivant’;Concrete cultural examples
+rubric|es|Distingue rótulo y uso real;Usa ’quotidien’ y ’vivant’;Ejemplos claros
+rubric|fr|Oppose décor et usage parlé ;Utilise « quotidien » et « vivant » ;Exemples concrets
+rubric|de|Trennt Symbolik von Alltag;Nutzt „quotidien“ und „vivant“;Konkrete Medien
+rubric|pt|Separa placa e fala viva;Usa ’quotidien’ e ’vivant’;Exemplos concretos
+
+@ fr-wrt-rail4-4
+banner|both
+kind|guided
+title|id|Prioritas kereta regional sebelum melebarkan jalan tol
+title|en|Regional rail ahead of highway expansion
+title|es|Trenes regionales antes de más carriles
+title|fr|Le train régional avant d’élargir l’autoroute
+title|de|Regionalbahn vor neuem Autobahnstreifen
+title|pt|Trem regional antes de ampliar rodovias
+prompt|id|Tulis 45–105 kata menjelaskan mengapa menambah lajur jalan tol kembali penuh memakai ’capacité’ dan ’alternative’.
+prompt|en|Write 45–105 words explaining induced road demand vs reliable rail using ’capacité’ and ’alternative’.
+prompt|es|Escribe 45–105 palabras sobre demanda inducida en autovías con ’capacité’ y ’alternative’.
+prompt|fr|Écris 45 à 105 mots sur le trafic induit avec « capacité » et « alternative ».
+prompt|de|Schreibe 45–105 Wörter über induzierten Verkehr mit „capacité“ und „alternative“.
+prompt|pt|Escreva 45–105 palavras sobre tráfego induzido usando ’capacité’ e ’alternative’.
+must|min=40|max=110|kw=capacité,capacite|kw=alternative
+model|Élargir une rocade périphérique soulage brièvement la circulation, car cette capacité nouvelle attire vite des logements lointains et de nouvelles voitures jusqu’à saturer les voies. En revanche, des trains régionaux fréquents reliés à des bus locaux offrent une alternative durable transportant beaucoup plus de voyageurs sur la même emprise foncière.
+rubric|id|Menjelaskan mekanisme permintaan terinduksi secara jernih;Memakai ’capacité’ dan ’alternative’;Kontras ruang transportasi rel vs mobil
+rubric|en|Explains induced demand cleanly;Uses ’capacité’ and ’alternative’;Sharp rail-vs-road comparison
+rubric|es|Explica la demanda inducida;Usa ’capacité’ y ’alternative’;Contraste limpio
+rubric|fr|Explique le trafic induit ;Utilise « capacité » et « alternative » ;Contraste net
+rubric|de|Erklärt induzierten Verkehr;Nutzt „capacité“ und „alternative“;Starker Kontrast
+rubric|pt|Explica demanda induzida;Usa ’capacité’ e ’alternative’;Contraste firme
+
+@ fr-wrt-source4-4
+banner|both
+kind|guided
+title|id|Membaca naskah utama di era ringkasan otomatis
+title|en|Primary sources despite automated digests
+title|es|Leer fuentes directas pese a resúmenes
+title|fr|Lire les sources face aux synthèses auto
+title|de|Quellenprüfung im Zeitalter von Auszügen
+title|pt|Ler fontes primárias além de resumos
+prompt|id|Tulis 45–105 kata mengevaluasi ketergantungan pada ringkasan instan dalam studi universitas memakai ’synthèse’ dan ’vérifier’.
+prompt|en|Write 45–105 words evaluating over-reliance on automated summaries using ’synthèse’ and ’vérifier’.
+prompt|es|Escribe 45–105 palabras sobre abuso de resúmenes con ’synthèse’ y ’vérifier’.
+prompt|fr|Écris 45 à 105 mots sur les résumés auto avec « synthèse » et « vérifier ».
+prompt|de|Schreibe 45–105 Wörter über maschinelle Auszüge mit „synthèse“ und „vérifier“.
+prompt|pt|Escreva 45–105 palavras sobre dependência de resumos com ’synthèse’ e ’vérifier’.
+must|min=40|max=110|kw=synthèse,synthese|kw=vérifier,verifier
+model|Les abrégés automatiques accélèrent indéniablement le tri initial parmi des centaines d’articles récents. Toutefois, se fier sans recul à cette synthèse prête à l’emploi efface les limites méthodologiques et empêche d’apprendre à vérifier les données d’origine. L’esprit critique mûrit précisément en confrontant les tableaux bruts et leurs réserves.
+rubric|id|Menempatkan ringkasan instan sebagai alat bantu awal;Memakai ’synthèse’ dan ’vérifier’;Gaya DALF C1 tenang dan akurat
+rubric|en|Frames digests strictly for initial triage;Uses ’synthèse’ and ’vérifier’;Crisp C1 academic tone
+rubric|es|Limita el resumen al cribado inicial;Usa ’synthèse’ y ’vérifier’;Registro C1 firme
+rubric|fr|Cantonne la synthèse au tri ;Utilise « synthèse » et « vérifier » ;Style C1 juste
+rubric|de|Beschränkt Auszüge auf Vorauswahl;Nutzt „synthèse“ und „vérifier“;C1-Stil sauber
+rubric|pt|Limita resumos à triagem;Usa ’synthèse’ e ’vérifier’;Voz C1 firme
+
+
+@ fr-wrt-energy-w-v2-4
+banner|both
+kind|guided
+title|id|Transisi energi daerah
+title|en|Regional clean energy transition
+title|es|Transición energética regional
+title|fr|Transition énergétique régionale
+title|de|Regionale Energiewende
+title|pt|Transição energética regional
+prompt|id|Écris 45 à 105 mots sur la transition énergétique avec « stockage » et « donc ».
+prompt|en|Écris 45 à 105 mots sur la transition énergétique avec « stockage » et « donc ».
+prompt|es|Écris 45 à 105 mots sur la transition énergétique avec « stockage » et « donc ».
+prompt|fr|Écris 45 à 105 mots sur la transition énergétique avec « stockage » et « donc ».
+prompt|de|Écris 45 à 105 mots sur la transition énergétique avec « stockage » et « donc ».
+prompt|pt|Écris 45 à 105 mots sur la transition énergétique avec « stockage » et « donc ».
+must|min=36|max=120|kw=stockage|kw=donc
+model|Développer le solaire et l’éolien réduit durablement les émissions, mais la météo crée encore de fortes variations quotidiennes. Les régions doivent donc investir dans le stockage réseau et des lignes souples en parallèle des nouvelles centrales. Cet équilibre assure aux hôpitaux et ateliers un courant fiable toute l’année.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ fr-wrt-mentoring-w-v2-4
+banner|both
+kind|guided
+title|id|Magang vokasi dan kesiapan kerja
+title|en|Apprenticeships and career readiness
+title|es|Aprendizaje práctico y empleo
+title|fr|Apprentissage et insertion
+title|de|Ausbildung und Berufseinstieg
+title|pt|Aprendizagem e emprego
+prompt|id|Écris 45 à 105 mots évaluant l’apprentissage professionnel avec « pratique » et « tandis que ».
+prompt|en|Écris 45 à 105 mots évaluant l’apprentissage professionnel avec « pratique » et « tandis que ».
+prompt|es|Écris 45 à 105 mots évaluant l’apprentissage professionnel avec « pratique » et « tandis que ».
+prompt|fr|Écris 45 à 105 mots évaluant l’apprentissage professionnel avec « pratique » et « tandis que ».
+prompt|de|Écris 45 à 105 mots évaluant l’apprentissage professionnel avec « pratique » et « tandis que ».
+prompt|pt|Écris 45 à 105 mots évaluant l’apprentissage professionnel avec « pratique » et « tandis que ».
+must|min=36|max=120|kw=pratique,pratiques|kw=tandis que
+model|L’apprentissage structuré relie la théorie scolaire aux exigences réelles en confiant aux jeunes des missions encadrées par des professionnels. Tandis que les parcours purement théoriques laissent parfois les diplômés démunis au quotidien, l’expérience pratique forge compétence et jugement. Étendre ces contrats renforce à la fois les métiers et la confiance.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

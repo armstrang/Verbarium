@@ -1,8 +1,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <!-- No network permission of our own. Google Play Billing (Dukung Verbarium) adds INTERNET to the built app; it is used only while the support page is open. -->
-    <!-- Light haptic feedback on answers -->
+    <!-- Light haptic feedback on answers and optional offline microphone practice in Guild -->
     <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
 
     <application
         android:label="@string/app_name"
@@ -48,10 +49,13 @@
             android:name="flutterEmbedding"
             android:value="2" />
     </application>
-    <!-- the phone's own text-to-speech engine, for saying a word aloud (offline) -->
+    <!-- the phone's own text-to-speech and speech recognition engines (offline) -->
     <queries>
         <intent>
             <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
         </intent>
     </queries>
 </manifest>

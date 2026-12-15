@@ -1,0 +1,147 @@
+# Guild write · fr · 1-squire
+
+@ fr-wrt-colis-1
+banner|both
+kind|structured
+title|id|Menanyakan paket buku yang belum datang
+title|en|Checking on a late book parcel
+title|es|Consultar un paquete retrasado
+title|fr|Suivre un colis en retard
+title|de|Verzögertes Paket anfragen
+title|pt|Consultar pacote atrasado
+prompt|id|Tulis 25–60 kata kepada toko buku mengenai pesanan tertunda memakai ’commandé’ dan ’parce que’.
+prompt|en|Write 25–60 words asking a bookshop about a delayed order using ’commandé’ and ’parce que’.
+prompt|es|Escribe 25–60 palabras preguntando por un envío con ’commandé’ y ’parce que’.
+prompt|fr|Écris 25 à 60 mots à une librairie avec « commandé » et « parce que ».
+prompt|de|Schreibe 25–60 Wörter wegen einer Bestellung mit „commandé“ und „parce que“.
+prompt|pt|Escreva 25–60 palavras à livraria com ’commandé’ e ’parce que’.
+must|min=22|max=70|kw=commandé,commande|kw=parce que
+model|Bonjour madame, je vous écris au sujet du dictionnaire que j’ai commandé mardi dernier. Le colis tarde encore parce que notre rue reste bloquée par des travaux. Pourriez-vous me donner la nouvelle date de livraison ?
+rubric|id|Menyebut pesanan buku dengan sopan;Memakai ’commandé’ dan ’parce que’;Menjaga sapaan formal ’vous’
+rubric|en|Identifies order politely;Uses ’commandé’ and ’parce que’;Consistent ’vous’ register
+rubric|es|Identifica bien el pedido;Usa ’commandé’ y ’parce que’;Tratamiento ’vous’ cortés
+rubric|fr|Identifie l’ouvrage ;Utilise « commandé » et « parce que » ;Vouvoiement soigné
+rubric|de|Nennt Bestellung höflich;Nutzt „commandé“ und „parce que“;„Vous“ durchgehalten
+rubric|pt|Identifica pedido;Usa ’commandé’ e ’parce que’;Uso polido de ’vous’
+
+@ fr-wrt-port-1
+banner|both
+kind|structured
+title|id|Cerita hari Minggu di tepi pelabuhan
+title|en|Sunday stroll along the harbor
+title|es|Domingo por el puerto
+title|fr|Promenade dominicale au port
+title|de|Sonntag am Hafen
+title|pt|Passeio de domingo no porto
+prompt|id|Tulis 25–60 kata memakai bentuk lampau passé composé memakai ’marché’ dan ’jusqu’à’.
+prompt|en|Write 25–60 words about a harbor Sunday in past tense using ’marché’ and ’jusqu’à’.
+prompt|es|Escribe 25–60 palabras en pasado con ’marché’ y ’jusqu’à’.
+prompt|fr|Écris 25 à 60 mots au passé avec « marché » et « jusqu’à ».
+prompt|de|Schreibe 25–60 Wörter in der Vergangenheit mit „marché“ und „jusqu’à“.
+prompt|pt|Escreva 25–60 palavras no passado com ’marché’ e ’jusqu’à’.
+must|min=22|max=70|kw=marché,marche|kw=jusqu’à,jusqu’a
+model|Dimanche dernier, ma sœur et moi avons pris le premier train vers le port. Nous avons marché doucement le long des quais calmes et regardé rentrer les voiliers jusqu’à ce que le ciel devienne tout doré.
+rubric|id|Penggunaan passé composé yang tepat;Memakai ’marché’ dan ’jusqu’à’;Akhir cerita bernuansa visual
+rubric|en|Uses passé composé cleanly;Uses ’marché’ and ’jusqu’à’;Vivid dusk image
+rubric|es|Passé composé preciso;Usa ’marché’ y ’jusqu’à’;Cierre visual claro
+rubric|fr|Passé composé exact ;Utilise « marché » et « jusqu’à » ;Fin visuelle nette
+rubric|de|Passé composé richtig;Nutzt „marché“ und „jusqu’à“;Schönes Schlussbild
+rubric|pt|Passé composé certo;Usa ’marché’ e ’jusqu’à’;Fechamento visual
+
+@ fr-wrt-cours-1
+banner|both
+kind|structured
+title|id|Meminta pindah jadwal kelompok praktikum
+title|en|Switching a practical class slot
+title|es|Cambiar horario de clase práctica
+title|fr|Changer de créneau de travaux pratiques
+title|de|Kurstermin tauschen
+title|pt|Trocar horário da aula prática
+prompt|id|Tulis 25–60 kata ke dosen atau tutor meminta pindah jam karena kerja paruh waktu memakai ’horaire’ dan ’si’.
+prompt|en|Write 25–60 words asking to switch lab group due to work using ’horaire’ and ’si’.
+prompt|es|Escribe 25–60 palabras pidiendo cambio de horario con ’horaire’ y ’si’.
+prompt|fr|Écris 25 à 60 mots pour changer de groupe avec « horaire » et « si ».
+prompt|de|Schreibe 25–60 Wörter für einen Gruppenwechsel mit „horaire“ und „si“.
+prompt|pt|Escreva 25–60 palavras pedindo troca de turma com ’horaire’ e ’si’.
+must|min=22|max=70|kw=horaire|kw=si
+model|Bonjour monsieur, mon petit emploi à la bibliothèque tombe pendant notre horaire de séance du mardi. Pouvez-vous me dire s’il reste une place libre dans le groupe du jeudi matin ? Je vous remercie vivement.
+rubric|id|Menjelaskan alasan bentrok secara sopan;Memakai ’horaire’ dan ’s’il/si’;Kalimat tanya sopan penutup lengkap
+rubric|en|Explains scheduling conflict clearly;Uses ’horaire’ and ’si/s’il’;Courteous thank-you
+rubric|es|Explica el choque de horas;Usa ’horaire’ y ’si’;Despedida cortés
+rubric|fr|Explique le chevauchement ;Utilise « horaire » et « s’il » ;Formule polie
+rubric|de|Erklärt Terminkollision höflich;Nutzt „horaire“ und „s’il“;Dankesformel sauber
+rubric|pt|Explica conflito com educação;Usa ’horaire’ e ’s’il’;Agradecimento polido
+
+@ fr-wrt-bus1-1
+banner|both
+kind|structured
+title|id|Komentar tentang layanan bus lokal
+title|en|Comment on the village bus service
+title|es|Opinión sobre el bus local
+title|fr|Avis sur le bus du village
+title|de|Meinung zum Ortsbus
+title|pt|Opinião sobre o ônibus local
+prompt|id|Tulis 25–60 kata menilai sisi baik dan kurang bus desa memakai ’pratique’ dan ’cependant’.
+prompt|en|Write 25–60 words reviewing local bus service using ’pratique’ and ’cependant’.
+prompt|es|Escribe 25–60 palabras valorando el bus con ’pratique’ y ’cependant’.
+prompt|fr|Écris 25 à 60 mots sur le bus local avec « pratique » et « cependant ».
+prompt|de|Schreibe 25–60 Wörter über den Dorfbus mit „pratique“ und „cependant“.
+prompt|pt|Escreva 25–60 palavras sobre o ônibus usando ’pratique’ e ’cependant’.
+must|min=22|max=70|kw=pratique|kw=cependant
+model|Le bus du matin aide beaucoup les familles du village à rejoindre le marché sans voiture. Le trajet reste économique et très pratique ; cependant, le dernier départ part à dix-neuf heures et limite les sorties tardives.
+rubric|id|Membandingkan keunggulan dan keterbatasan jadwal;Memakai ’pratique’ dan ’cependant’;Tanda baca rapi
+rubric|en|Balances benefit and schedule limit;Uses ’pratique’ and ’cependant’;Clean semicolon punctuation
+rubric|es|Equilibra mérito y límite;Usa ’pratique’ y ’cependant’;Puntuación cuidada
+rubric|fr|Équilibre atout et limite ;Utilise « pratique » et « cependant » ;Ponctuation propre
+rubric|de|Wägt Vorteil und Lücke ab;Nutzt „pratique“ und „cependant“;Saubere Zeichensetzung
+rubric|pt|Equilibra mérito e limite;Usa ’pratique’ e ’cependant’;Pontuação correta
+
+
+@ fr-wrt-trip-w-v2-1
+banner|both
+kind|structured
+title|id|Cerita perjalanan singkat
+title|en|Short weekend trip story
+title|es|Breve relato de viaje
+title|fr|Court récit de voyage
+title|de|Kurzer Reisebericht
+title|pt|Breve relato de viagem
+prompt|id|Écris 25 à 60 mots sur une excursion en train avec « gare » et « vue ».
+prompt|en|Écris 25 à 60 mots sur une excursion en train avec « gare » et « vue ».
+prompt|es|Écris 25 à 60 mots sur une excursion en train avec « gare » et « vue ».
+prompt|fr|Écris 25 à 60 mots sur une excursion en train avec « gare » et « vue ».
+prompt|de|Écris 25 à 60 mots sur une excursion en train avec « gare » et « vue ».
+prompt|pt|Écris 25 à 60 mots sur une excursion en train avec « gare » et « vue ».
+must|min=22|max=70|kw=gare|kw=vue
+model|Samedi dernier, j’ai pris un train matinal depuis la vieille gare en pierre. Le long du fleuve, la vue sur les collines était claire et paisible, alors j’ai rempli mon carnet.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ fr-wrt-hobby-w-v2-1
+banner|both
+kind|structured
+title|id|Hobi sore yang menenangkan
+title|en|A calming evening hobby
+title|es|Una afición tranquila
+title|fr|Un loisir apaisant
+title|de|Ein ruhiges Hobby
+title|pt|Um passatempo calmo
+prompt|id|Écris 25 à 60 mots sur un loisir apaisant avec « pratique » et « calme ».
+prompt|en|Écris 25 à 60 mots sur un loisir apaisant avec « pratique » et « calme ».
+prompt|es|Écris 25 à 60 mots sur un loisir apaisant avec « pratique » et « calme ».
+prompt|fr|Écris 25 à 60 mots sur un loisir apaisant avec « pratique » et « calme ».
+prompt|de|Écris 25 à 60 mots sur un loisir apaisant avec « pratique » et « calme ».
+prompt|pt|Écris 25 à 60 mots sur un loisir apaisant avec « pratique » et « calme ».
+must|min=22|max=70|kw=pratique|kw=calme
+model|Après les journées chargées, j’aime dessiner des arbres dans un petit carnet. Vingt minutes de pratique tranquille gardent mon esprit calme et m’aident à observer les détails du quartier.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

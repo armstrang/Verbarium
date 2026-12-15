@@ -11,6 +11,7 @@ import '../data/deck.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'crest.dart' show KingdomArms;
+import 'icons.dart';
 
 /// the exams a kingdom's road leads towards, as the test owners name them
 String examOf(String code) => switch (code) {
@@ -81,7 +82,7 @@ class BannerPill extends StatelessWidget {
         padding: const EdgeInsets.fromLTRB(8, 0, 10, 0),
         decoration: BoxDecoration(
           border: Border.all(color: pal.line),
-          borderRadius: BorderRadius.circular(20),
+          borderRadius: BorderRadius.circular(Rad.pill),
           color: pal.field,
         ),
         child: Row(
@@ -90,7 +91,8 @@ class BannerPill extends StatelessWidget {
             KingdomArms(k.code, height: 28),
             const SizedBox(width: 6),
             Text(k.language, style: T.body(14.5, pal.ink, w: FontWeight.w700)),
-            Icon(Icons.chevron_right, size: 18, color: pal.muted),
+            const SizedBox(width: 2),
+            CodexIcon(Glyph.chevronRight, size: 16, color: pal.muted),
           ],
         ),
       ),
@@ -117,7 +119,7 @@ Future<void> showBanner(BuildContext context) async {
           return Dialog(
             backgroundColor: pal.field,
             shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(3),
+              borderRadius: BorderRadius.circular(Rad.folio),
               side: BorderSide(color: pal.ink, width: 1.5),
             ),
             child: SingleChildScrollView(
@@ -250,7 +252,7 @@ class _ViaChip extends StatelessWidget {
             decoration: BoxDecoration(
               color: on ? pal.ink : Colors.transparent,
               border: Border.all(color: pal.ink, width: 1.5),
-              borderRadius: BorderRadius.circular(999),
+              borderRadius: BorderRadius.circular(Rad.pill),
             ),
             child: Text(name, style: T.body(15, on ? pal.bg : pal.ink, w: FontWeight.w700)),
           ),

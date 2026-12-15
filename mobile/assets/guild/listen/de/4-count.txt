@@ -1,0 +1,117 @@
+# Guild listen · de · 4-count
+
+@ de-lis-netz-4
+banner|both
+rate|0.85|1.0
+title|id|Kuliah singkat desain kota spons
+title|en|Stormwater design in modern towns
+title|es|Ciudad esponja contra inundaciones
+title|fr|Ville éponge face aux orages
+title|de|Prinzip der Schwammstadt
+title|pt|Princípio da cidade-esponja
+audio|Statt Niederschläge sofort in enge Betonrohre abzuleiten, speichert eine Schwammstadt Regenwasser in begrünten Mulden, sodass Bäume Trockenwochen besser überstehen.
+ex|fill|Eine Schwammstadt speichert Wasser in begrünten [Mulden].|Vertiefungen
+ex|choose|Wer profitiert besonders in Trockenwochen?|Städtische Bäume.|Hafenkräne.,Schneepflüge.,Grenzstationen.
+note|id|Urutan logis C1: metode ditolak ('Statt ... abzuleiten') → solusi ('speichert') → dampak ('sodass').
+note|en|Follow the logical chain: instead of X -> store -> so Y.
+note|es|Sigue la cadena: en vez de X -> almacena -> de modo que Y.
+note|fr|Suis la chaîne : au lieu de X -> stocke -> si bien que Y.
+note|de|Verfolge: Statt X -> speichert -> sodass Y.
+note|pt|Siga a cadeia: em vez de X -> retém -> de modo que Y.
+
+@ de-lis-druck-4
+banner|both
+rate|0.85|1.0
+title|id|Sejarah buku saku abad kelima belas
+title|en|Birth of portable octavo editions
+title|es|Nacimiento del libro portátil
+title|fr|Naissance du format de poche
+title|de|Aufkommen handlicher Buchformate
+title|pt|Surgimento do livro portátil
+audio|Als Lumpenpapier im fünfzehnten Jahrhundert erschwinglicher wurde, verkleinerten venezianische Drucker wuchtige Folianten zu handlichen Oktavbänden für Reisende.
+ex|fill|Drucker verkleinerten schwere Folianten zu handlichen [Oktavbänden].|Büchern
+ex|choose|Was ermöglichte diese Verkleinerung?|Erschwinglicheres Lumpenpapier.|Schnellere Postkutschen.,Elektrische Leselampen.,Plastikfolie aus Übersee.
+note|id|Perhatikan bentuk lampau 'erschwinglicher wurde' sebagai pemicu sejarah.
+note|en|Notice how historical cost drop enables format shift.
+note|es|Observa cómo la bajada de costes impulsa el formato.
+note|fr|Relie la baisse des coûts au nouveau format.
+note|de|Verbinde günstigere Herstellung mit neuem Format.
+note|pt|Conecte a redução de custo ao novo formato.
+
+@ de-lis-studie-4
+banner|both
+rate|0.85|1.0
+title|id|Perdebatan studi potong lintang vs jangka panjang
+title|en|Cross-sectional vs panel surveys
+title|es|Encuesta puntual frente a seguimiento
+title|fr|Enquête ponctuelle vs suivi long
+title|de|Querschnitt vs Langzeitbeobachtung
+title|pt|Estudo pontual vs acompanhamento
+audio|Eine Momentaufnahme erfasst rasch große Gruppen, während erst eine zehnjährige Panelstudie offenlegt, wie sich Überzeugungen innerhalb derselben Menschen wandeln.
+ex|fill|Nur Panelstudien zeigen inneren [Wandel] derselben Personen.|Veränderung
+ex|choose|Worin liegt die Stärke einer Momentaufnahme?|Sie erfasst rasch große Gruppen.|Sie verhindert jeden Messfehler.,Sie läuft zehn Jahre lang.,Sie kostet keinerlei Analyse.
+note|id|'Während' di tengah kalimat berfungsi sebagai kontras metodologis.
+note|en|Middle-clause 'während' contrasts two methods cleanly.
+note|es|'Während' en medio de la frase contrasta métodos.
+note|fr|« Während » oppose ici deux méthodes.
+note|de|„Während“ stellt beide Methoden gegenüber.
+note|pt|'Während' contrapõe aqui os dois métodos.
+
+@ de-lis-licht-4
+banner|both
+rate|0.85|1.0
+title|id|Studi cahaya jalan berwarna hangat terhadap serangga
+title|en|Warm streetlamps and nocturnal moths
+title|es|Farolas cálidas e insectos
+title|fr|Éclairage ambré et papillons de nuit
+title|de|Bernsteinlicht und Nachtfalter
+title|pt|Luz âmbar e insetos noturnos
+audio|Der Wechsel von kaltweißem Straßenlicht auf bernsteinfarbene Strahler halbierte den Orientierungsverlust von Nachtfaltern, ohne die Sicht auf Zebrastreifen zu schmälern.
+ex|fill|Warmes Licht schonte Falter ohne schlechtere [Sicht].|Erkennbarkeit
+ex|choose|Welche Lichtfarbe schützte die Insekten?|Bernsteinfarbenes Licht.|Kaltweißes Flutlicht.,Violettes Neonlicht.,Blaues Blinklicht.
+note|id|Preposisi 'ohne ... zu' menyangkal kekhawatiran sampingan keselamatan jalan.
+note|en|'Ohne ... zu schmälern' rules out the feared drawback.
+note|es|'Ohne ... zu' descarta el temor de perder visibilidad.
+note|fr|« Ohne … zu » écarte le risque redouté.
+note|de|„Ohne … zu“ räumt den Sicherheitszweifel aus.
+note|pt|'Ohne ... zu' descarta o prejuízo temido.
+
+
+@ de-lis-wetland-v2-4
+banner|both
+rate|0.85|1.0
+title|id|Restorasi lahan basah pesisir
+title|en|Coastal wetland restoration
+title|es|Restauración de humedales
+title|fr|Restauration des zones humides
+title|de|Wiederherstellung von Feuchtgebieten
+title|pt|Restauração de zonas úmidas
+audio|Wiederhergestellte Küstenmoore dämpfen Sturmfluten weit günstiger als Betonmauern und beleben zugleich Brutgebiete für Zugvögel.
+ex|fill|Küstenmoore dämpfen [Sturmfluten] günstig.|Phänomen
+ex|choose|Welcher ökologische Nutzen wird genannt?|Brutgebiete für Zugvögel.|Windkraft.,Salzabbau.,Tiefere Fahrrinnen.
+note|id|Achte auf den Vergleich mit Betonmauern.
+note|en|Achte auf den Vergleich mit Betonmauern.
+note|es|Achte auf den Vergleich mit Betonmauern.
+note|fr|Achte auf den Vergleich mit Betonmauern.
+note|de|Achte auf den Vergleich mit Betonmauern.
+note|pt|Achte auf den Vergleich mit Betonmauern.
+
+
+@ de-lis-sleep-v2-4
+banner|both
+rate|0.85|1.0
+title|id|Tidur dan konsolidasi memori
+title|en|Sleep and memory consolidation
+title|es|Sueño y memoria
+title|fr|Sommeil et mémoire
+title|de|Schlaf und Gedächtnis
+title|pt|Sono e memória
+audio|Kognitionsstudien zeigen, dass verteiltes Lernen über drei Nächte besser wirkt als Pauken, weil Tiefschlaf neue Wörter festigt.
+ex|fill|Tiefschlaf festigt neue [Wörter].|Begriff
+ex|choose|Warum schlägt verteiltes Lernen das Pauken?|Tiefschlaf festigt das Gedächtnis.|Man liest weniger.,Man meidet schwere Wörter.,Man spart Licht.
+note|id|Höre auf den Zusammenhang von Tiefschlaf und Behalten.
+note|en|Höre auf den Zusammenhang von Tiefschlaf und Behalten.
+note|es|Höre auf den Zusammenhang von Tiefschlaf und Behalten.
+note|fr|Höre auf den Zusammenhang von Tiefschlaf und Behalten.
+note|de|Höre auf den Zusammenhang von Tiefschlaf und Behalten.
+note|pt|Höre auf den Zusammenhang von Tiefschlaf und Behalten.

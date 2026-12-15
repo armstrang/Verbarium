@@ -1,0 +1,93 @@
+# Guild read · en · 3-baron
+
+@ en-read-library-3
+banner|both
+title|id|Perubahan peran perpustakaan umum
+title|en|Public libraries beyond silent shelves
+title|es|Bibliotecas más allá de los libros
+title|fr|Bibliothèques au-delà des livres
+title|de|Bibliotheken jenseits der Regale
+title|pt|Bibliotecas além das estantes
+passage|Modern municipal libraries have [evolved] from quiet warehouses into civic workshops where residents borrow tools alongside novels. By offering free repair cafes and media labs, these halls [bridge] age divides that commercial spaces often [reinforce].
+gloss|evolved|id=berevolusi / berkembang|en=evolved|es=evolucionado|fr=évolué|de=entwickelt|pt=evoluído
+gloss|bridge|id=menjembatani|en=bridge|es=acortan|fr=comblent|de=überbrücken|pt=conectam
+gloss|reinforce|id=memperkuat|en=reinforce|es=refuerzan|fr=renforcent|de=verstärken|pt=reforçam
+q|id|Apa hal baru yang dipinjamkan perpustakaan modern?|en|What else do modern libraries lend besides books?|es|¿Qué más prestan las bibliotecas?|fr|Que prêtent-elles d’autre aujourd’hui ?|de|Was verleihen Bibliotheken noch?|pt|O que mais as bibliotecas emprestam?|Practical household tools.|Private electric cars.,Restaurant uniforms.,Airport lounges.
+q|id|Peran sosial apa yang dicapai lewat ruang perbaikan bersama?|en|What social effect do shared labs create?|es|¿Qué logro social alcanzan?|fr|Quel effet social produisent-elles ?|de|Welche soziale Wirkung entsteht?|pt|Que efeito social elas geram?|Connecting different age groups.|Doubling parking fees.,Silencing young visitors.,Replacing high schools.
+
+@ en-read-tide-3
+banner|both
+title|id|Rawa bakau sebagai perisai pesisir
+title|en|Coastal marshes as storm buffers
+title|es|Marismas como defensa costera
+title|fr|Marais côtiers contre les tempêtes
+title|de|Küstenmoore als Sturmschutz
+title|pt|Manguezais como escudo costeiro
+passage|Engineers once drained coastal wetlands to expand dry docks, yet satellite telemetry now [confirms] that living marshes absorb surging storm energy far more cheaply than brittle concrete walls. Unlike rigid barriers, healthy reeds [accumulate] sediment and [rise] alongside modest sea shifts.
+gloss|confirms|id=mengonfirmasi|en=confirms|es=confirma|fr=confirme|de=bestätigt|pt=confirma
+gloss|accumulate|id=mengumpulkan|en=accumulate|es=acumulan|fr=accumulent|de=sammeln|pt=acumulam
+gloss|rise|id=naik bertumbuh|en=rise|es=se elevan|fr=s’élèvent|de=anwachsen|pt=se elevam
+q|id|Mengapa rawa alami unggul dibanding tembok beton kaku?|en|Why can marshes outperform rigid concrete walls?|es|¿Por qué superan al hormigón rígido?|fr|Pourquoi valent-elles mieux que le béton ?|de|Warum übertreffen sie Betonmauern?|pt|Por que superam muros de concreto?|They trap sediment and adapt vertically.|They cost nothing to map.,They freeze ocean waves.,They block cargo cranes.
+q|id|Bagaimana teknik insinyur dahulu memperlakukan lahan basah?|en|How did older engineering treat coastal wetlands?|es|¿Qué hacía la ingeniería antigua?|fr|Que faisait-on autrefois des marais ?|de|Was tat man früher mit Mooren?|pt|Como se tratavam brejos antigamente?|Drained them for dry land.|Painted them bright blue.,Flooded nearby deserts.,Locked them inside glass.
+
+@ en-read-note-3
+banner|toefl
+title|id|Manfaat mencatat dengan tangan
+title|en|Longhand notes and conceptual recall
+title|es|Apuntes a mano y comprensión
+title|fr|Notes manuscritas et compréhension
+title|de|Handschrift und Verstehen
+title|pt|Notas à mão e compreensão
+passage|Cognitive studies [demonstrate] that students typing lectures verbatim often process wording superficially. By contrast, writing slower longhand forces listeners to [distill] core claims into their own structure, [yielding] stronger performance on conceptual synthesis questions days later.
+gloss|demonstrate|id=menunjukkan|en=demonstrate|es=demuestran|fr=démontrent|de=belegen|pt=demonstram
+gloss|distill|id=menyaring inti|en=distill|es=sintetizar|fr=synthétiser|de=verdichten|pt=sintetizar
+gloss|yielding|id=menghasilkan|en=yielding|es=produciendo|fr=donnant|de=hervorbringend|pt=gerando
+q|id|Apa kelemahan mengetik kata demi kata saat kuliah?|en|What drawback does verbatim typing carry?|es|¿Qué desventaja tiene copiar literal?|fr|Quel défaut a la prise littérale ?|de|Was ist das Problem beim Mittippen?|pt|Qual a desvantagem de digitar palavra por palavra?|Information stays processed on the surface.|Notebooks get ruined quickly.,Screens dim every minute.,Hands move too slowly for names.
+q|id|Keunggulan apa yang muncul pada mahasiswa penulis tangan?|en|How does slower longhand help recall later?|es|¿Cómo ayuda escribir a mano?|fr|Comment la main aide-t-elle ?|de|Wie hilft die Handschrift später?|pt|Como escrever à mão ajuda depois?|Stronger synthesis of core ideas.|Perfect spelling of long dates.,Higher word count per sheet.,Shorter exam time.
+
+@ en-read-arch-3
+banner|ielts
+title|id|Pendinginan pasif rumah tradisional
+title|en|Passive cooling in vernacular homes
+title|es|Climatización pasiva tradicional
+title|fr|Fraîcheur passive dans l’habitat ancien
+title|de|Passive Kühlung alter Häuser
+title|pt|Resfriamento passivo tradicional
+passage|Long before mechanical air conditioning arrived, courtyard houses in hot climates [harnessed] thermal mass and shaded breezes. Thick earthen walls [absorb] daytime heat slowly, while narrow upper vents [flush] warm air out once night cools the roof.
+gloss|harnessed|id=memanfaatkan|en=harnessed|es=aprovecharon|fr=exploitaient|de=nutzten|pt=aproveitavam
+gloss|absorb|id=menyerap|en=absorb|es=absorben|fr=absorbent|de=aufnehmen|pt=absorvem
+gloss|flush|id=mengalirkan keluar|en=flush|es=expulsan|fr=évacuent|de=abführen|pt=expulsam
+q|id|Kapan udara hangat dialirkan keluar lewat ventilasi atas?|en|When do upper vents release warm air?|es|¿Cuándo sale el aire cálido?|fr|Quand l’air chaud s’échappe-t-il ?|de|Wann entweicht die warme Luft?|pt|Quando o ar quente sai pelo alto?|At night after the roof cools.|At noon during dust storms.,Only in rainy winters.,Before doors open.
+q|id|Apa fungsi dinding tanah yang tebal pada siang hari?|en|What do thick earthen walls do by day?|es|¿Qué hacen los muros gruesos de día?|fr|Que font les murs épais le jour ?|de|Was leisten dicke Lehmwände tagsüber?|pt|O que fazem paredes grossas de dia?|They soak up heat gradually.|They reflect snow outward.,They run electric fans.,They store roof rain.
+
+
+@ en-read-shade-v2-3
+banner|both
+title|id|Koridor pohon peneduh kota
+title|en|Urban tree-canopy corridors
+title|es|Corredores de sombra urbana
+title|fr|Corridors d’arbres urbains
+title|de|Städtische Schattenkorridore
+title|pt|Corredores de sombra urbana
+passage|Planting native shade trees along asphalt avenues lowers summer [pavement] temperatures by up to six degrees. Cooler sidewalks encourage [pedestrians] to walk short errands, easing local [emissions].
+gloss|pavement|id=trotoar / aspal|en=pavement|es=pavimento|fr=chaussée|de=Belag|pt=pavimento
+gloss|pedestrians|id=pejalan kaki|en=pedestrians|es=peatones|fr=piétons|de=Fußgänger|pt=pedestres
+gloss|emissions|id=emisi|en=emissions|es=emisiones|fr=émissions|de=Emissionen|pt=emissões
+q|id|By how much can shade trees cool pavement?|en|By how much can shade trees cool pavement?|es|By how much can shade trees cool pavement?|fr|By how much can shade trees cool pavement?|de|By how much can shade trees cool pavement?|pt|By how much can shade trees cool pavement?|Up to six degrees.|Up to twenty degrees.,Half a degree.,Not at all.
+q|id|How do cooler sidewalks reduce emissions?|en|How do cooler sidewalks reduce emissions?|es|How do cooler sidewalks reduce emissions?|fr|How do cooler sidewalks reduce emissions?|de|How do cooler sidewalks reduce emissions?|pt|How do cooler sidewalks reduce emissions?|More people walk short errands.|Cars drive twice as fast.,Buses stop running.,Shops close at noon.
+
+
+@ en-read-craft-v2-3
+banner|ielts
+title|id|Kebangkitan perbaikan barang
+title|en|The rise of repair cafés
+title|es|Auge de los cafés de reparación
+title|fr|Essor des cafés de réparation
+title|de|Aufschwung der Reparaturcafés
+title|pt|Alta dos cafés de reparo
+passage|Across European towns, repair cafés bring skilled [technicians] together with residents holding broken toasters or torn coats. Beyond saving [waste], the gatherings rebuild practical [confidence] in everyday tools.
+gloss|technicians|id=teknisi|en=technicians|es=técnicos|fr=techniciens|de=Techniker|pt=técnicos
+gloss|waste|id=limbah|en=waste|es=residuos|fr=déchets|de=Abfall|pt=lixo
+gloss|confidence|id=percaya diri|en=confidence|es=confianza|fr=confiance|de=Vertrauen|pt=confiança
+q|id|Who volunteers at repair cafés?|en|Who volunteers at repair cafés?|es|Who volunteers at repair cafés?|fr|Who volunteers at repair cafés?|de|Who volunteers at repair cafés?|pt|Who volunteers at repair cafés?|Skilled local technicians.|Airline pilots.,Opera singers.,Bank auditors.
+q|id|What social benefit is highlighted besides less waste?|en|What social benefit is highlighted besides less waste?|es|What social benefit is highlighted besides less waste?|fr|What social benefit is highlighted besides less waste?|de|What social benefit is highlighted besides less waste?|pt|What social benefit is highlighted besides less waste?|Practical confidence with everyday tools.|Faster internet speeds.,Cheaper plane tickets.,Longer office hours.

@@ -171,10 +171,27 @@ class App extends ChangeNotifier {
     _ => british ? 'en-GB' : 'en-US',
   };
 
+  /// Normalizes bracketed glosses and punctuation so offline TTS pauses naturally without reading markup.
+  static String cleanForSpeech(String raw) => raw
+      .replaceAll('[', '')
+      .replaceAll(']', '')
+      .replaceAll('—', ', ')
+      .replaceAll('…', '. ')
+      .replaceAll(RegExp(r'\s+'), ' ')
+      .trim();
+
   /// says a word with the phone's own voice (offline); [force] for a tap on a word, even with the setting off
-  void say(String text, {bool force = false}) {
-    if (text.isEmpty || (!force && !sayOn)) return;
-    Native.speak(text, voice);
+  void say(String text, {bool force = false, double rate = 1.0}) {
+    final cleaned = cleanForSpeech(text);
+    if (cleaned.isEmpty || (!force && !sayOn)) return;
+    Native.speak(cleaned, voice, rate: rate);
+  }
+
+  /// async variant returning 'ok' | 'starting' | 'nolang' | null for Guild Speaking & Listening wings
+  Future<String?> speak(String text, {bool force = true, double rate = 1.0}) {
+    final cleaned = cleanForSpeech(text);
+    if (cleaned.isEmpty || (!force && !sayOn)) return Future.value(null);
+    return Native.speak(cleaned, voice, rate: rate);
   }
 
   String get theme => _set['theme'] as String? ?? 'system';

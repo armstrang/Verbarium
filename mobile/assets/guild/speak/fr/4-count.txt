@@ -1,0 +1,146 @@
+# Guild speak · fr · 4-count
+
+@ fr-spk-tele-4
+banner|both
+mode|respond
+title|id|Dampak kerja jarak jauh bagi pemula
+title|en|Remote work effects on trainees
+title|es|Impacto del teletrabajo en novatos
+title|fr|Télétravail et jeunes recrues
+title|de|Homeoffice und Berufsanfänger
+title|pt|Trabalho remoto e recém-chegados
+prompt|id|Tekankan bahwa staf baru kehilangan tanya-jawab ringan di lorong kantor.
+prompt|en|Highlight lost casual hallway learning for junior staff.
+prompt|es|Destaca la pérdida de aprendizaje informal.
+prompt|fr|Souligne la perte d’échange spontané.
+prompt|de|Betone fehlenden spontanen Austausch.
+prompt|pt|Destaque a perda da troca informal.
+say|Tandis que les anciens gagnent du temps, les débutants perdent l’apprentissage informel quotidien.
+accept|tandis que les anciens gagnent du temps les débutants perdent l’apprentissage informel quotidien
+tip|id|Konjungsi ’Tandis que’ menata perbandingan simetris khas DALF C1.
+tip|en|’Tandis que’ builds crisp C1 balance.
+tip|es|’Tandis que’ crea simetría C1.
+tip|fr|« Tandis que » structure le contraste C1.
+tip|de|„Tandis que“ gliedert C1 sauber.
+tip|pt|’Tandis que’ estrutura o contraste C1.
+
+@ fr-spk-main-4
+banner|both
+mode|read_aloud
+title|id|Membaca kritik barang cepat rusak
+title|en|Critiquing disposable manufacturing
+title|es|Crítica al diseño desechable
+title|fr|Critique de l’objet jetable
+title|de|Kritik an Wegwerfwaren
+title|pt|Crítica a produtos descartáveis
+prompt|id|Pertahankan napas tenang pada klausa sebab-akibat.
+prompt|en|Keep unhurried pacing through ’parce qu’il’.
+prompt|es|Mantén ritmo sereno al pronunciar ’parce qu’il’.
+prompt|fr|Garde un souffle posé sur « parce qu’il ».
+prompt|de|Bleibe ruhig beim Übergang zu „parce qu’il“.
+prompt|pt|Mantenha fôlego sereno em ’parce qu’il’.
+say|Le savoir-faire patient résiste à la hâte parce qu’il privilégie la durée réparable.
+accept|le savoir-faire patient résiste à la hâte parce qu’il privilégie la durée réparable
+tip|id|Jangan bisukan bunyi ’h’ beraspirasi di depan ’hâte’ (’la hâte’).
+tip|en|Respect aspirated ’h’ in ’la hâte’ (never l’hâte).
+tip|es|No hagas elisión ante ’hâte’.
+tip|fr|Respecte le « h » aspiré dans « la hâte ».
+tip|de|Achte auf „la hâte“ ohne Elision.
+tip|pt|Respeite ’la hâte’ sem elisão.
+
+@ fr-spk-algo-4
+banner|both
+mode|respond
+title|id|Menuntut keterbukaan algoritma layanan publik
+title|en|Transparency in public scoring rules
+title|es|Exigir transparencia algorítmica
+title|fr|Exiger la lisibilité des critères
+title|de|Transparenz automatischer Auswahl
+title|pt|Exigir critérios abertos em seleções
+prompt|id|Jelaskan bahwa warga berhak mengetahui kriteria seleksi otomatis.
+prompt|en|Argue citizens deserve visible criteria on automated decisions.
+prompt|es|Defiende el derecho a conocer los criterios.
+prompt|fr|Défends le droit d’accès aux critères.
+prompt|de|Begründe, warum Kriterien prüfbar bleiben.
+prompt|pt|Defenda acesso público aos critérios.
+say|Aucun tri automatique n’est légitime tant que les usagers ignorent les critères retenus.
+accept|aucun tri automatique n’est légitime tant que les usagers ignorent les critères retenus
+tip|id|Kata ’usagers’ adalah istilah pas untuk warga pengguna layanan publik.
+tip|en|’Usagers’ fits public-service C1 tone.
+tip|es|’Usagers’ es el término justo en servicios.
+tip|fr|« Usagers » convient parfaitement ici.
+tip|de|„Usagers“ passt genau zu öffentlichen Diensten.
+tip|pt|’Usagers’ é o termo ideal para cidadãos.
+
+@ fr-spk-musee-4
+banner|both
+mode|respond
+title|id|Membela gratis tiket koleksi tetap museum
+title|en|Defending free museum collections
+title|es|Defender acceso libre a colecciones
+title|fr|Défendre l’entrée libre aux collections
+title|de|Freier Eintritt in Sammlungen
+title|pt|Defender acesso livre a acervos
+prompt|id|Jelaskan bagaimana akses gratis mengubah museum menjadi ruang bersama.
+prompt|en|Explain how free access fosters shared civic curiosity.
+prompt|es|Explica cómo la gratuidad abre el saber común.
+prompt|fr|Explique comment la gratuité crée un bien commun.
+prompt|de|Erkläre den Wandel zum offenen Bildungsraum.
+prompt|pt|Explique como a gratuidade cria espaço comum.
+say|Rendre l’entrée gratuite transforme le musée en bien commun plutôt qu’en privilège.
+accept|rendre l’entrée gratuite transforme le musée en bien commun plutôt qu’en privilège
+tip|id|Perbandingan ’plutôt qu’en...’ menutup argumen C1 dengan elegan.
+tip|en|’Plutôt qu’en’ tightens the final claim.
+tip|es|’Plutôt qu’en’ afina la conclusión.
+tip|fr|« Plutôt qu’en » referme avec élégance.
+tip|de|„Plutôt qu’en“ rundet C1 sauber ab.
+tip|pt|’Plutôt qu’en’ fecha o argumento com elegância.
+
+
+@ fr-spk-enquete-v2-4
+banner|both
+mode|read_aloud
+title|id|Menilai bukti survei
+title|en|Evaluating survey data
+title|es|Evaluar datos
+title|fr|Évaluer une enquête
+title|de|Umfragedaten prüfen
+title|pt|Avaliar pesquisa
+prompt|id|Bacakan evaluasi metodologi dengan tenang.
+prompt|en|Read a calm methodological critique.
+prompt|es|Lee la crítica metodológica.
+prompt|fr|Lis la critique méthodologique.
+prompt|de|Lies die Kritik sachlich.
+prompt|pt|Leia a crítica.
+say|Bien que l’enquête initiale semble encourageante, un échantillon plus large reste nécessaire avant de généraliser.
+accept|bien que l enquete initiale semble encourageante un echantillon plus large reste necessaire avant de generaliser
+tip|id|Artikulasikan ’échantillon’ dengan jelas.
+tip|en|Articulate ’échantillon’ cleanly.
+tip|es|Articula bien ’échantillon’.
+tip|fr|Articule bien « échantillon ».
+tip|de|Sprich „échantillon“ klar aus.
+tip|pt|Articule bem ’échantillon’.
+
+@ fr-spk-eau-v2-4
+banner|both
+mode|respond
+title|id|Merawat jaringan air
+title|en|Water networks
+title|es|Redes de agua
+title|fr|Entretien des réseaux d’eau
+title|de|Wassernetze warten
+title|pt|Redes de água
+prompt|id|Bela perawatan infrastruktur dasar.
+prompt|en|Defend preventive maintenance.
+prompt|es|Defiende el mantenimiento.
+prompt|fr|Défends l’entretien préventif.
+prompt|de|Verteidige Wartung.
+prompt|pt|Defenda manutenção.
+say|Entretenir les réseaux d’eau existants évite des pannes coûteuses et assure un service fiable à tous les habitants.
+accept|entretenir les reseaux d eau existants evite des pannes couteuses et assure un service fiable a tous les habitants
+tip|id|Jaga liaison ’tous les habitants’.
+tip|en|Link ’les habitants’ smoothly.
+tip|es|Enlaza ’les habitants’.
+tip|fr|Soigne la liaison « les habitants ».
+tip|de|Bindung bei „les habitants“.
+tip|pt|Ligue ’les habitants’.

@@ -1,0 +1,93 @@
+# Guild read · de · 2-knight
+
+@ de-read-nacht-2
+banner|both
+title|id|Kereta malam lintas batas Eropa
+title|en|Cross-border night rail
+title|es|Trenes nocturnos transfronterizos
+title|fr|Trains de nuit transfrontaliers
+title|de|Nachtzüge über Grenzen hinweg
+title|pt|Trens noturnos entre fronteiras
+passage|Da viele Reisende Emissionen einsparen möchten, gewinnen Schlafwagenzüge zwischen europäischen Hauptstädten erneut an Beliebtheit. Wer abends ruhig einsteigt, [erwacht] ausgeruht mitten im Zielort und vermeidet lange Warteschlangen an [überfüllten] Flughäfen ohne verlorenen [Arbeitstag].
+gloss|erwacht|id=terbangun|en=wakes up|es=despierta|fr=se réveille|de=erwacht|pt=desperta
+gloss|überfüllten|id=penuh sesak|en=crowded|es=abarrotados|fr=bondés|de=überfüllten|pt=lotados
+gloss|Arbeitstag|id=hari kerja|en=workday|es=jornada|fr=journée de travail|de=Arbeitstag|pt=dia útil
+q|id|Mengapa kereta malam kembali diminati?|en|Why are night trains regaining interest?|es|¿Por qué recuperan interés?|fr|Pourquoi attirent-ils de nouveau ?|de|Warum gewinnen Nachtzüge wieder?|pt|Por que os trens noturnos crescem?|Viele wollen Emissionen sparen.|Flugzeuge fliegen nicht im Juni.,Tickets sind völlig kostenlos.,Hotels wurden abgerissen.
+q|id|Apa keuntungan bangun langsung di pusat kota?|en|What convenience does arriving downtown bring?|es|¿Qué ventaja práctica aporta llegar al centro?|fr|Quel avantage donne l’arrivée au centre ?|de|Welchen Vorteil bringt das Aufwachen im Zentrum?|pt|Que ganho traz chegar no centro?|Man spart einen verlorenen Arbeitstag.|Man bekommt freies Frühstück im Bus.,Man spart das Lesen von Schildern.,Man braucht keinen Koffer mehr.
+
+@ de-read-holz-2
+banner|both
+title|id|Tukang restorasi kayu lingkungan
+title|en|Restoring wooden heirloom chairs
+title|es|Restaurar sillas familiares
+title|fr|Restaurer des chaises de famille
+title|de|Stühle für Generationen reparieren
+title|pt|Restaurar cadeiras de família
+passage|Statt wackelige Stühle sofort wegzuwerfen, bringen Anwohner alte Erbstücke in Leilas kleine Schreinerwerkstatt. Mit ruhiger Hand [verleimt] sie gesprungene Zapfen neu und [schleift] abgenutzte Flächen so behutsam, dass die ursprüngliche Holzmaserung über Jahrzehnte [erhalten] bleibt.
+gloss|verleimt|id=mengelem kembali|en=re-glues|es=encola|fr=recolle|de=verleimt|pt=recola
+gloss|schleift|id=mengamplas halus|en=sands|es=lija|fr=ponce|de=schleift|pt=lixa
+gloss|erhalten|id=terpelihara|en=preserved|es=conservada|fr=préservée|de=erhalten|pt=preservada
+q|id|Apa yang dijaga agar tidak hilang saat pengamplasan?|en|What detail is carefully protected during sanding?|es|¿Qué cuida Leila al lijar?|fr|Que préserve Leila en ponçant ?|de|Worauf achtet Leila beim Schleifen?|pt|O que Leila preserva ao lixar?|Die ursprüngliche Holzmaserung.|Die alten Preisschilder.,Ein dicker Plastiküberzug.,Metallnägel vom Flohmarkt.
+q|id|Apa alternatif yang dipilih warga selain membuang perabot?|en|What choice do residents make instead of discarding?|es|¿Qué deciden en vez de tirar muebles?|fr|Que choisissent les voisins ?|de|Was tun Anwohner statt Wegwerfen?|pt|O que fazem moradores em vez de jogar fora?|Sie lassen Erbstücke reparieren.|Sie verbrennen alles im Hof.,Sie kaufen Gartenstühle aus Stahl.,Sie lagern Stühle im Fluss.
+
+@ de-read-rad-2
+banner|both
+title|id|Mengapa jalur sepeda terlindung mengubah jalan
+title|en|How protected bike paths shift traffic
+title|es|Carriles protegidos y tráfico
+title|fr|Pistes séparées et trafic urbain
+title|de|Geschützte Radwege verändern Straßen
+title|pt|Ciclovias protegidas mudam o tráfego
+passage|Aufgemalte Linien zwischen schnellen Lieferwagen geben selten genügend Sicherheit. Erst ein niedriger Bordstein als [Schutzstreifen] ermutigt Familien und Schüler zum täglichen Umstieg, was morgendliche Staus auf engen Hauptstraßen spürbar [entlastet] und für ruhigere [Luft] sorgt.
+gloss|Schutzstreifen|id=jalur pelindung fisik|en=protective buffer|es=carril protegido|fr=bande protégée|de=Schutzstreifen|pt=faixa protegida
+gloss|entlastet|id=mengurangi beban|en=relieves|es=alivia|fr=allège|de=entlastet|pt=alivia
+gloss|Luft|id=udara|en=air|es=aire|fr=air|de=Luft|pt=ar
+q|id|Apa perbedaan garis cat dan trotoar pembatas rendah?|en|What makes a low curb better than painted lines?|es|¿Por qué supera el bordillo a la pintura?|fr|Pourquoi la bordure vaut-elle mieux que la peinture ?|de|Warum reicht bloße Farbe oft nicht?|pt|Por que a guia física supera a tinta?|Sie vermittelt reale Sicherheit zum Umstieg.|Sie ist billiger als gelbe Farbe.,Sie blockiert Regenwasser komplett.,Sie verlangsamt Fußgänger.
+q|id|Dampak apa yang dirasakan jalan raya pagi?|en|What improves on main morning streets?|es|¿Qué mejora en las avenidas?|fr|Qu’améliore ce choix le matin ?|de|Was entspannt sich morgens?|pt|O que melhora nas avenidas pela manhã?|Staus lassen spürbar nach.|Lieferwagen verschwinden sofort.,Ampeln bleiben dunkel.,Züge halten häufiger.
+
+@ de-read-schwim-2
+banner|both
+title|id|Klub berenang air dingin pagi hari
+title|en|Morning cold-water swimming clubs
+title|es|Natación matinal en agua fría
+title|fr|Nage matinale en eau fraîche
+title|de|Morgenschwimmen im kalten See
+title|pt|Natação matinal em água fria
+passage|In zahlreichen Städten treffen sich kleine Gruppen sogar im Spätherbst frühmorgens am Seeufer. Teilnehmer [berichten], dass wenige Minuten im kühlen Wasser den Kopf vor der Arbeit [klären] und verlässliche [Bekanntschaften] quer durch alle Altersgruppen stiften.
+gloss|berichten|id=melaporkan|en=report|es=cuentan|fr=rapportent|de=berichten|pt=relatam
+gloss|klären|id=menjernihkan|en=clear|es=despejan|fr=éclaircissent|de=klären|pt=clareiam
+gloss|Bekanntschaften|id=kenalan baru|en=acquaintances|es=amistades|fr=connaissances|de=Bekanntschaften|pt=amizades
+q|id|Siapa saja yang terhubung lewat klub renang pagi ini?|en|Who connects through this morning club?|es|¿Quién se une en estos grupos?|fr|Qui ce rituel réunit-il ?|de|Wen bringt das Schwimmen zusammen?|pt|Quem esse grupo aproxima?|Menschen aller Altersgruppen.|Nur Profisportler im Sommer.,Nur Touristen aus dem Süden.,Nur Kapitäne großer Schiffe.
+q|id|Apa efek utama bagi peserta sebelum bekerja?|en|What mental effect do swimmers notice?|es|¿Qué efecto sienten antes de trabajar?|fr|Quel bienfait ressentent-ils ?|de|Was bemerken Teilnehmer vor der Arbeit?|pt|Que efeito notam antes do trabalho?|Das Wasser klärt ihren Kopf.|Sie werden den ganzen Tag müde.,Sie vergessen ihre Tasche.,Sie sparen kalte Getränke.
+
+
+@ de-read-seed-v2-2
+banner|both
+title|id|Perpustakaan benih lokal
+title|en|A neighborhood seed library
+title|es|Biblioteca vecinal de semillas
+title|fr|Grainothèque de quartier
+title|de|Saatgutbibliothek im Viertel
+title|pt|Biblioteca comunitária de sementes
+passage|In der Stadtbibliothek bewahrt ein hölzerner [Schrank] Tütchen mit altem Saatgut statt Büchern auf. Nutzer säen die [Samen] im Frühjahr und bringen im Herbst eine neue [Ernte] zurück.
+gloss|Schrank|id=lemari|en=cabinet|es=armario|fr=armoire|de=Schrank|pt=armário
+gloss|Samen|id=benih|en=seeds|es=semillas|fr=graines|de=Samen|pt=sementes
+gloss|Ernte|id=panen|en=harvest|es=cosecha|fr=récolte|de=Ernte|pt=colheita
+q|id|Was liegt im Holzschrank?|en|Was liegt im Holzschrank?|es|Was liegt im Holzschrank?|fr|Was liegt im Holzschrank?|de|Was liegt im Holzschrank?|pt|Was liegt im Holzschrank?|Tütchen mit altem Saatgut.|Silbermünzen.,Kinokarten.,Alte Geigen.
+q|id|Was bringen Nutzer im Herbst zurück?|en|Was bringen Nutzer im Herbst zurück?|es|Was bringen Nutzer im Herbst zurück?|fr|Was bringen Nutzer im Herbst zurück?|de|Was bringen Nutzer im Herbst zurück?|pt|Was bringen Nutzer im Herbst zurück?|Eine neue Samenernte.|Einen Aufsatz.,Einen Eimer.,Zwei Ausweise.
+
+
+@ de-read-mentorship-v2-2
+banner|both
+title|id|Program mentor mahasiswa baru
+title|en|Peer mentoring for freshmen
+title|es|Mentoría entre estudiantes
+title|fr|Tutorat étudiant
+title|de|Mentoring für Erstsemester
+title|pt|Mentoria entre estudantes
+passage|Universitäten, die Erstsemester mit erfahrenen [Mentoren] verbinden, melden höhere Teilnahme in Prüfungswochen. Lockere wöchentliche [Treffen] helfen, [Hürden] früh zu lösen.
+gloss|Mentoren|id=mentor|en=mentors|es=mentores|fr=mentors|de=Mentoren|pt=mentores
+gloss|Treffen|id=pertemuan|en=meetings|es=reuniones|fr=rencontres|de=Treffen|pt=encontros
+gloss|Hürden|id=hambatan|en=obstacles|es=obstáculos|fr=obstacles|de=Hürden|pt=obstáculos
+q|id|Was melden Universitäten mit Mentoring?|en|Was melden Universitäten mit Mentoring?|es|Was melden Universitäten mit Mentoring?|fr|Was melden Universitäten mit Mentoring?|de|Was melden Universitäten mit Mentoring?|pt|Was melden Universitäten mit Mentoring?|Höhere Teilnahme in Prüfungswochen.|Kürzere Ferien.,Billigere Mensa.,Größere Säle.
+q|id|Wie helfen wöchentliche Treffen?|en|Wie helfen wöchentliche Treffen?|es|Wie helfen wöchentliche Treffen?|fr|Wie helfen wöchentliche Treffen?|de|Wie helfen wöchentliche Treffen?|pt|Wie helfen wöchentliche Treffen?|Sie lösen Lernhürden früh.|Sie ersetzen Prüfungen.,Sie kosten extra.,Sie streichen Labore.

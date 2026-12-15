@@ -1,0 +1,117 @@
+# Guild listen · es · 5-duke
+
+@ es-lis-clic-5
+banner|both
+rate|0.85|1.0
+title|id|Mengapa data klik belum mampu membaca niat pembaca
+title|en|Why raw click logs miss motivation
+title|es|Por qué los clics no explican motivos
+title|fr|Pourquoi les clics cachent l’intention
+title|de|Warum Klickdaten Motive verfehlen
+title|pt|Por que cliques não explicam motivos
+audio|Los registros de clics muestran dónde duda un lector, pero solo entrevistas abiertas aclaran si esa pausa nace de confusión o reflexión genuina.
+ex|fill|Solo entrevistas aclaran si la pausa nace de [reflexión] genuina.|pensamiento
+ex|choose|¿Qué revela exactamente un registro de clics?|Dónde se detiene el lector.|Qué edad tiene su familia.,Por qué siente confusión.,Qué libros compró ayer.
+note|id|Perhatikan struktur tanya tak langsung ganda 'si ... nace de A o B'.
+note|en|Follow the indirect binary 'si nace de A o B'.
+note|es|Capta la disyuntiva indirecta 'si ... de A o B'.
+note|fr|Repère l’alternative « si … de A o B ».
+note|de|Erkenne das Entweder-Oder „de A o B“.
+note|pt|Note a alternativa 'si ... de A o B'.
+
+@ es-lis-anillo-5
+banner|both
+rate|0.85|1.0
+title|id|Membaca iklim masa lalu lewat cincin pohon dan isotop
+title|en|Checking tree-ring drought via isotopes
+title|es|Anillos arbóreos e isótopos climáticos
+title|fr|Cernes d’arbres et vérification isotopique
+title|de|Jahrringe und Isotopenabgleich
+title|pt|Anéis de árvores e isótopos
+audio|Un anillo estrecho puede engañar al investigador a menos que se cruce con proporciones químicas capaces de distinguir heladas severas de sequías largas.
+ex|fill|Las pruebas químicas separan heladas de [sequías] largas.|clima
+ex|choose|¿Por qué puede engañar un anillo estrecho por sí solo?|Tanto el frío como la sequía lo estrechan.|Los árboles pierden corteza en junio.,El viento borra las marcas.,La nieve tiñe la madera.
+note|id|Penghubung bersyarat 'a menos que' selalu diikuti subjungtif ('se cruce').
+note|en|'A menos que' mandates subjunctive ('se cruce').
+note|es|'A menos que' rige subjuntivo obligatorio.
+note|fr|« A menos que » exige le subjonctif.
+note|de|„A menos que“ verlangt den Subjuntivo.
+note|pt|'A menos que' exige modo subjuntivo.
+
+@ es-lis-verso-5
+banner|both
+rate|0.85|1.0
+title|id|Ketegangan antara rima ketat dan kejut puitis
+title|en|Sound fidelity vs freshness in poetry
+title|es|Métrica fiel frente a sorpresa poética
+title|fr|Fidélité sonore et élan en poésie
+title|de|Klangtreue gegen Überraschung im Vers
+title|pt|Fidelidade métrica vs surpresa poética
+audio|Forzar una métrica rígida en otra lengua suele apagar el asombro, por eso quien traduce sopesa la música exacta frente al vigor expresivo vivo.
+ex|fill|Quien traduce sopesa la música frente al [vigor] vivo.|fuerza
+ex|choose|¿Qué riesgo corre forzar el metro rígido?|Apagar el asombro poético.|Aumentar el peso del libro.,Cambiar el nombre del autor.,Perder notas al pie.
+note|id|Klausa 'por eso quien traduce...' menyorot proses keputusan penerjemah.
+note|en|'Sopesar ... frente a' expresses thoughtful balance.
+note|es|'Sopesar' expresa equilibrio reflexivo.
+note|fr|« Sopesar » marque la mise en balance.
+note|de|„Sopesar“ bedeutet behutsames Abwägen.
+note|pt|'Sopesar' indica ponderação cuidada.
+
+@ es-lis-valv-5
+banner|both
+rate|0.85|1.0
+title|id|Risiko rantai pasok tanpa cadangan komponen
+title|en|Fragile supply chains missing one valve
+title|es|Cadenas vulnerables por una sola pieza
+title|fr|Chaînes vulnérables à un blocage
+title|de|Lieferketten ohne Reserveteile
+title|pt|Cadeias vulneráveis sem reserva
+audio|Almacenes mínimos ahorran alquiler en años tranquilos, aunque un único canal bloqueado paraliza plantas enteras mientras esperan una válvula específica en altamar.
+ex|fill|Plantas enteras esperan una [válvula] en altamar.|pieza
+ex|choose|¿Cuándo funcionan bien los almacenes mínimos?|En años tranquilos sin bloqueos.|Durante tormentas de puertos.,Cuando suben los precios de acero.,En inviernos muy largos.
+note|id|Kata kerja 'paraliza' menggarisbawahi efek domino dari satu titik lemah.
+note|en|Notice how one missing part halts entire plants.
+note|es|Un fallo puntual frena toda la cadena.
+note|fr|Un point unique bloque tout le système.
+note|de|Ein Engpass legt ganze Werke lahm.
+note|pt|Um gargalo único trava tudo.
+
+
+@ es-lis-supply-v2-5
+banner|both
+rate|0.85|1.0
+title|id|Ketahanan rantai pasok pangan
+title|en|Food supply resilience
+title|es|Resiliencia alimentaria
+title|fr|Résilience alimentaire
+title|de|Lebensmittel-Resilienz
+title|pt|Resiliência alimentar
+audio|Depender de un solo proveedor lejano abarata costos en calma, pero vuelve vulnerables los mercados locales cuando se bloquean las rutas marítimas.
+ex|fill|Un solo proveedor vuelve [vulnerables] los mercados.|riesgo
+ex|choose|¿Qué dilema se plantea?|Costos bajos frente a riesgo de bloqueo.|Salarios frente a horario.,Impuestos frente a turismo.,Rutas frente a trenes.
+note|id|Capta la tensión entre ahorro y vulnerabilidad.
+note|en|Capta la tensión entre ahorro y vulnerabilidad.
+note|es|Capta la tensión entre ahorro y vulnerabilidad.
+note|fr|Capta la tensión entre ahorro y vulnerabilidad.
+note|de|Capta la tensión entre ahorro y vulnerabilidad.
+note|pt|Capta la tensión entre ahorro y vulnerabilidad.
+
+
+@ es-lis-privacy-v2-5
+banner|both
+rate|0.85|1.0
+title|id|Desain perangkat lunak tanpa pelacakan
+title|en|Privacy-by-design software
+title|es|Privacidad desde el diseño
+title|fr|Confidentialité dès la conception
+title|de|Datenschutz durch Technik
+title|pt|Privacidade desde o desenho
+audio|Guardar el historial solo en el dispositivo elimina filtraciones de raíz en lugar de prometer proteger servidores remotos más tarde.
+ex|fill|El guardado local evita [filtraciones] de raíz.|principio
+ex|choose|¿Cómo protege el guardado local?|Nunca envía datos a servidores remotos.|Cifra anuncios.,Cambia claves en la nube.,Oculta menús.
+note|id|Fíjate en el contraste en lugar de.
+note|en|Fíjate en el contraste en lugar de.
+note|es|Fíjate en el contraste en lugar de.
+note|fr|Fíjate en el contraste en lugar de.
+note|de|Fíjate en el contraste en lugar de.
+note|pt|Fíjate en el contraste en lugar de.

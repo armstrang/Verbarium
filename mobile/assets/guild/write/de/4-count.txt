@@ -1,0 +1,147 @@
+# Guild write · de · 4-count
+
+@ de-wrt-note4-4
+banner|both
+kind|guided
+title|id|Risiko mengukur sekolah hanya lewat satu angka ujian
+title|en|Dangers of single-score school metrics
+title|es|Peligros de evaluar con una sola cifra
+title|fr|Quand un indicateur unique fausse l’école
+title|de|Wenn Einzelnoten Bildung verengen
+title|pt|Riscos de avaliar escolas por nota única
+prompt|id|Tulis 45–105 kata menganalisis bagaimana ketergantungan pada satu skor ujian menyempitkan pengajaran memakai 'Anreiz' dan 'Verstehen'.
+prompt|en|Write 45–105 words analyzing how single-test incentives narrow education using 'Anreiz' and 'Verstehen'.
+prompt|es|Escribe 45–105 palabras sobre cómo un indicador único estrecha el aprendizaje con 'Anreiz' y 'Verstehen'.
+prompt|fr|Écris 45 à 105 mots sur la dérive d’un score unique avec « Anreiz » et « Verstehen ».
+prompt|de|Schreibe 45–105 Wörter über Fehlanreize einzelner Tests mit „Anreiz“ und „Verstehen“.
+prompt|pt|Escreva 45–105 palavras analisando distorções de nota única usando 'Anreiz' e 'Verstehen'.
+must|min=40|max=110|kw=anreiz,anreize|kw=verstehen
+model|Vergleichende Zahlen können überforderte Schulen rasch sichtbar machen, doch sobald Budgets starr an einer einzigen Jahresprüfung hängen, kippt jeder Anreiz im Klassenzimmer. Statt echtes Verstehen oder Experimente im Labor zu pflegen, trainieren Pläne rasch bloße Aufgabenmuster für die Statistik. Aussagekräftige Kontrolle verbindet deshalb Vergleichsdaten mit langfristigen Schülerportfolios.
+rubric|id|Menunjukkan manfaat awal perbandingan sebelum kritik;Memakai 'Anreiz' dan 'Verstehen';Menutup dengan solusi evaluasi majemuk
+rubric|en|Credits visibility goal before distortion;Uses 'Anreiz' and 'Verstehen';Proposes portfolio mix
+rubric|es|Reconoce utilidad antes de criticar;Usa 'Anreiz' y 'Verstehen';Propone portfolios
+rubric|fr|Note l’intention saine puis l’écart ;Utilise « Anreiz » et « Verstehen » ;Propone des dossiers
+rubric|de|Nennt erst Transparenzziel, dann Fehlanreiz;Nutzt „Anreiz“ und „Verstehen“;Portfolio-Lösung
+rubric|pt|Cita mérito antes da falha;Usa 'Anreiz' e 'Verstehen';Propõe portfólios
+
+@ de-wrt-sprache-4
+banner|both
+kind|guided
+title|id|Menjaga bahasa daerah melalui media anak sehari-hari
+title|en|Sustaining regional tongues via daily media
+title|es|Preservar lenguas con medios cotidianos
+title|fr|Sauver une langue par les médias quotidiens
+title|de|Alltagsmedien statt bloßer Schilder
+title|pt|Preservar línguas na mídia cotidiana
+prompt|id|Tulis 45–105 kata mengapa buku anak dan siaran radio lebih menghidupkan bahasa daripada papan nama jalan memakai 'Alltag' dan 'lebendig'.
+prompt|en|Write 45–105 words arguing daily stories beat street signs for language survival using 'Alltag' and 'lebendig'.
+prompt|es|Escribe 45–105 palabras sobre medios vivos frente a rótulos con 'Alltag' y 'lebendig'.
+prompt|fr|Écris 45 à 105 mots sur les médias vivants avec « Alltag » et « lebendig ».
+prompt|de|Schreibe 45–105 Wörter über gelebte Medien mit „Alltag“ und „lebendig“.
+prompt|pt|Escreva 45–105 palavras sobre mídia viva usando 'Alltag' e 'lebendig'.
+must|min=40|max=110|kw=alltag|kw=lebendig,lebendige
+model|Zweisprachige Ortsschilder setzen zwar ein ehrenwertes Zeichen, retten jedoch keine Sprache, die am Küchentisch verstummt. Eine Mundart bleibt allein dann lebendig, wenn Kinder Hörspiele, Lieder und witzige Bilderbücher selbstverständlich in ihrem eigenen Alltag erleben. Gezielte Förderung junger Erzählformate wirkt deshalb nachhaltiger als teure Steintafeln.
+rubric|id|Membedakan simbol seremonial dan pemakaian harian;Memakai 'Alltag' dan 'lebendig';Menyebut jenis media konkret
+rubric|en|Contrasts symbolic signs with spoken habit;Uses 'Alltag' and 'lebendig';Names audio & books
+rubric|es|Distingue rótulo y uso vivo;Usa 'Alltag' y 'lebendig';Cita radio y cuentos
+rubric|fr|Oppose panneau et usage vivant ;Utilise « Alltag » et « lebendig » ;Cite contes et radio
+rubric|de|Trennt Symbolik von Alltag;Nutzt „Alltag“ und „lebendig“;Konkrete Formate
+rubric|pt|Separa placa e fala diária;Usa 'Alltag' e 'lebendig';Cita livros e rádio
+
+@ de-wrt-bahn-4
+banner|both
+kind|guided
+title|id|Transportasi rel regional sebelum melebarkan jalan tol
+title|en|Regional rail ahead of highway widening
+title|es|Trenes regionales antes de ampliar autopistas
+title|fr|Le train régional avant d’élargir la route
+title|de|Regionalbahn vor neuem Autobahnstreifen
+title|pt|Trens regionais antes de ampliar rodovias
+prompt|id|Tulis 45–105 kata menjelaskan fenomena lalu lintas baru akibat pelebaran jalan memakai 'Verkehr' dan 'Takt'.
+prompt|en|Write 45–105 words explaining induced road traffic vs frequent rail using 'Verkehr' and 'Takt'.
+prompt|es|Escribe 45–105 palabras sobre tráfico inducido y tren con 'Verkehr' y 'Takt'.
+prompt|fr|Écris 45 à 105 mots sur le trafic induit avec « Verkehr » et « Takt ».
+prompt|de|Schreibe 45–105 Wörter über induzierten Verkehr und Bahntakt mit „Verkehr“ und „Takt“.
+prompt|pt|Escreva 45–105 palavras explicando tráfego induzido e trens com 'Verkehr' e 'Takt'.
+must|min=40|max=110|kw=verkehr|kw=takt
+model|Zusätzliche Autobahnspuren entlasten Engpässe meist nur vorübergehend, weil mehr Platz sofort neuen Verkehr aus entlegenen Vororten anzieht. Dichte Regionalzüge im festen Takt samt anschließenden Dorfbuslinien befördern hingegen ein Vielfaches an Fahrgästen auf demselben Raumkorridor und schaffen eine dauerhafte Alternative zum Zweitwagen.
+rubric|id|Menjelaskan sebab pelebaran jalan kembali macet;Memakai 'Verkehr' dan 'Takt';Menghubungkan jadwal tetap ke pilihan warga
+rubric|en|Explains induced traffic cleanly;Uses 'Verkehr' and 'Takt';Shows coordinated rail-bus solution
+rubric|es|Explica el tráfico inducido;Usa 'Verkehr' y 'Takt';Une tren y autobús
+rubric|fr|Explique le trafic induit ;Utilise « Verkehr » et « Takt » ;Relie train et bus
+rubric|de|Erklärt induzierten Verkehr;Nutzt „Verkehr“ und „Takt“;Verbundlösung klar
+rubric|pt|Explica tráfego induzido;Usa 'Verkehr' e 'Takt';Conecta trem e ônibus
+
+@ de-wrt-zusammen-4
+banner|both
+kind|guided
+title|id|Membaca karya asli di era ringkasan otomatis
+title|en|Reading primary texts despite auto-digests
+title|es|Leer fuentes directas pese a resúmenes
+title|fr|Lire les sources malgré les synthèses auto
+title|de|Quellenstudium neben automatischen Auszügen
+title|pt|Ler fontes primárias além de resumos
+prompt|id|Tulis 45–105 kata menilai batas ringkasan otomatis di perguruan tinggi memakai 'Quelle' dan 'prüfen'.
+prompt|en|Write 45–105 words evaluating automated summaries in universities using 'Quelle' and 'prüfen'.
+prompt|es|Escribe 45–105 palabras sobre resúmenes automáticos con 'Quelle' y 'prüfen'.
+prompt|fr|Écris 45 à 105 mots sur les résumés auto à l’université avec « Quelle » et « prüfen ».
+prompt|de|Schreibe 45–105 Wörter über maschinelle Zusammenfassungen mit „Quelle“ und „prüfen“.
+prompt|pt|Escreva 45–105 palavras sobre resumos automáticos usando 'Quelle' e 'prüfen'.
+must|min=40|max=110|kw=quelle,quellen|kw=prüfen,pruefen
+model|Automatische Kurzfassungen helfen beim ersten Sichten großer Literaturlisten enorm. Verlassen sich Studierende jedoch blind auf fremde Auszüge, verlieren sie statistische Einschränkungen aus dem Blick und verlernen, jede Quelle kritisch am Original zu prüfen. Wissenschaftliche Reife entsteht genau im mühsamen Lesen widersprüchlicher Detaildaten.
+rubric|id|Menempatkan ringkasan otomatis sebagai penyaring awal;Memakai 'Quelle' dan 'prüfen';Nada akademik Goethe C1 jernih
+rubric|en|Places digests as initial triage only;Uses 'Quelle' and 'prüfen';Crisp C1 academic voice
+rubric|es|Ubica el resumen solo como filtro;Usa 'Quelle' y 'prüfen';Tono C1 sólido
+rubric|fr|Cantonne la synthèse au tri ;Utilise « Quelle » et « prüfen » ;Voix C1 claire
+rubric|de|Trennt Vorauswahl von Prüfung;Nutzt „Quelle“ und „prüfen“;C1-Stil treffend
+rubric|pt|Limita resumos à triagem;Usa 'Quelle' e 'prüfen';Voz C1 firme
+
+
+@ de-wrt-energy-w-v2-4
+banner|both
+kind|guided
+title|id|Transisi energi daerah
+title|en|Regional clean energy transition
+title|es|Transición energética regional
+title|fr|Transition énergétique régionale
+title|de|Regionale Energiewende
+title|pt|Transição energética regional
+prompt|id|Schreibe 45–105 Wörter über regionale Energiewende mit „Speicher“ und „deshalb“.
+prompt|en|Schreibe 45–105 Wörter über regionale Energiewende mit „Speicher“ und „deshalb“.
+prompt|es|Schreibe 45–105 Wörter über regionale Energiewende mit „Speicher“ und „deshalb“.
+prompt|fr|Schreibe 45–105 Wörter über regionale Energiewende mit „Speicher“ und „deshalb“.
+prompt|de|Schreibe 45–105 Wörter über regionale Energiewende mit „Speicher“ und „deshalb“.
+prompt|pt|Schreibe 45–105 Wörter über regionale Energiewende mit „Speicher“ und „deshalb“.
+must|min=36|max=120|kw=speicher|kw=deshalb
+model|Der Ausbau von Wind- und Solarparks senkt Emissionen verlässlich, doch Wetterwechsel erzeugen weiterhin deutliche Schwankungen im täglichen Netz. Deshalb müssen regionale Planer neben neuen Anlagen gezielt in moderne Speicher und flexible Leitungen investieren. Nur diese Verbindung garantiert Betrieben und Kliniken das ganze Jahr über stabile Versorgung.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ de-wrt-mentoring-w-v2-4
+banner|both
+kind|guided
+title|id|Magang vokasi dan kesiapan kerja
+title|en|Apprenticeships and career readiness
+title|es|Aprendizaje práctico y empleo
+title|fr|Apprentissage et insertion
+title|de|Ausbildung und Berufseinstieg
+title|pt|Aprendizagem e emprego
+prompt|id|Schreibe 45–105 Wörter über duale Ausbildung mit „praktisch“ und „während“.
+prompt|en|Schreibe 45–105 Wörter über duale Ausbildung mit „praktisch“ und „während“.
+prompt|es|Schreibe 45–105 Wörter über duale Ausbildung mit „praktisch“ und „während“.
+prompt|fr|Schreibe 45–105 Wörter über duale Ausbildung mit „praktisch“ und „während“.
+prompt|de|Schreibe 45–105 Wörter über duale Ausbildung mit „praktisch“ und „während“.
+prompt|pt|Schreibe 45–105 Wörter über duale Ausbildung mit „praktisch“ und „während“.
+must|min=36|max=120|kw=praktisch,praktische|kw=wahrend,während
+model|Eine strukturierte Ausbildung verbindet Theorie mit echten Betriebsabläufen, weil junge Lernende unter erfahrener Anleitung konkrete Aufgaben lösen. Während rein theoretische Kurse Absolventen im Alltag manchmal unsicher lassen, stärken praktische Einsätze sowohl Fachwissen als auch Urteilsvermögen. Faire Ausbildungsplätze nutzen Betrieben und Jugendlichen gleichermaßen.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

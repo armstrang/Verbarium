@@ -1,4 +1,4 @@
-/// The app's frame: MaterialApp, the opening, the first-run choices, the three tabs and Today.
+/// The app's frame: MaterialApp, the opening, the first-run choices, the five tabs and Today.
 library;
 
 import 'dart:math';
@@ -15,14 +15,16 @@ import '../engine/game.dart';
 import 'banner.dart' show examOf;
 import 'chronicle.dart';
 import 'crest.dart' show KingdomArms;
+import 'guild.dart' show GuildHub, GuildDue;
 import 'hero.dart';
-import 'law.dart' show LawCard;
+import 'icons.dart';
 import 'world.dart';
 import 'pixel.dart';
 import 'run.dart';
 import 'settings.dart';
 import 'motion.dart';
 import 'fx.dart';
+import 'surfaces.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -352,7 +354,11 @@ class _OnboardingState extends State<Onboarding> {
                   Press(
                     onTap: () => setState(() => _step--),
                     label: tr('Kembali', 'Back', 'Atrás', 'Retour', 'Zurück', 'Voltar'),
-                    child: SizedBox(width: 44, height: 44, child: Icon(Icons.arrow_back, color: pal.ink)),
+                    child: SizedBox(
+                      width: 48,
+                      height: 48,
+                      child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
+                    ),
                   )
                 else
                   const Seal(size: 34),
@@ -379,7 +385,7 @@ class _OnboardingState extends State<Onboarding> {
                             height: 8,
                             decoration: BoxDecoration(
                               color: i <= _step ? pal.ink : pal.line,
-                              borderRadius: BorderRadius.circular(4),
+                              borderRadius: BorderRadius.circular(Rad.folio),
                             ),
                           ),
                       ],
@@ -441,12 +447,12 @@ class _OnboardingState extends State<Onboarding> {
             decoration: BoxDecoration(
               color: pal.field,
               border: Border.all(color: on ? pal.ink : pal.line, width: on ? 2 : 1),
-              borderRadius: BorderRadius.circular(12),
+              borderRadius: BorderRadius.circular(Rad.folio),
             ),
             child: Row(
               children: [
                 Expanded(child: child),
-                if (on) Icon(Icons.check_circle, size: 24, color: pal.ink),
+                if (on) CodexIcon(Glyph.waxCheck, size: 22, color: pal.ink),
               ],
             ),
           ),
@@ -655,7 +661,7 @@ class _OnboardingState extends State<Onboarding> {
       decoration: BoxDecoration(
         color: pal.field,
         border: Border.all(color: pal.line),
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(Rad.folio),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -729,7 +735,7 @@ class _OnboardingState extends State<Onboarding> {
                           decoration: BoxDecoration(
                             color: _via == code ? pal.ink : Colors.transparent,
                             border: Border.all(color: pal.ink, width: 1.5),
-                            borderRadius: BorderRadius.circular(999),
+                            borderRadius: BorderRadius.circular(Rad.pill),
                           ),
                           child: Text(name, style: T.body(15, _via == code ? pal.bg : pal.ink, w: FontWeight.w700)),
                         ),
@@ -831,21 +837,26 @@ class _OnboardingState extends State<Onboarding> {
             'Todos começam como Peasant. Se seu vocabulário já vai longe, o teste de nivelamento pode subir você na hora, até Baron.',
           ),
         ),
-        Container(
+        FolioCard(
+          strong: true,
+          accentEdge: Color(k.tint),
           padding: const EdgeInsets.all(14),
-          decoration: BoxDecoration(
-            color: pal.field,
-            border: Border.all(color: pal.line),
-            borderRadius: BorderRadius.circular(12),
-          ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(
-                tr('JALANMU', 'YOUR ROAD', 'TU CAMINO', 'TA ROUTE', 'DEIN WEG', 'SEU CAMINHO'),
-                style: T.label(pal.muted),
+              Row(
+                children: [
+                  const Seal(size: 22),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(
+                      tr('JALANMU', 'YOUR ROAD', 'TU CAMINO', 'TA ROUTE', 'DEIN WEG', 'SEU CAMINHO'),
+                      style: T.smallCaps(12.5, pal.muted, w: FontWeight.w700),
+                    ),
+                  ),
+                ],
               ),
-              const SizedBox(height: 8),
+              const SizedBox(height: 10),
               Row(
                 children: [
                   KingdomArms(k.code, height: 44),
@@ -900,7 +911,7 @@ class _OnboardingState extends State<Onboarding> {
         ),
         option(
           true,
-          Icon(Icons.star_border, color: pal.ink, size: 28),
+          CodexIcon(Glyph.exam, color: pal.ink, size: 24),
           tr(
             'Ikut ujian penempatan',
             'Take the placement test',
@@ -951,7 +962,7 @@ class _BannerCard extends StatelessWidget {
           decoration: BoxDecoration(
             color: chosen ? pal.field : Colors.transparent,
             border: Border.all(color: chosen ? pal.ink : pal.line, width: chosen ? 2 : 1.5),
-            borderRadius: BorderRadius.circular(3),
+            borderRadius: BorderRadius.circular(Rad.folio),
           ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
@@ -961,7 +972,7 @@ class _BannerCard extends StatelessWidget {
               Row(
                 children: [
                   Expanded(child: Text(title, style: T.display(28, pal.ink))),
-                  if (chosen) Icon(Icons.check, size: 22, color: pal.ink),
+                  if (chosen) CodexIcon(Glyph.waxCheck, size: 20, color: pal.ink),
                 ],
               ),
               const SizedBox(height: 4),
@@ -999,7 +1010,7 @@ class _PennantPainter extends CustomPainter {
 class Shell extends StatefulWidget {
   const Shell({super.key});
 
-  /// the tab shown; anything may move it (the kingdom's name on Today opens Negeri)
+  /// the tab shown; anything may move it (the kingdom's name on Today opens Negeri, tab 2)
   static final tab = ValueNotifier<int>(0);
 
   @override
@@ -1008,19 +1019,44 @@ class Shell extends StatefulWidget {
 
 class _ShellState extends State<Shell> {
   int get _tab => Shell.tab.value;
+  int _prevTab = 0;
+  String _guildKey = '';
 
-  void _moved() => setState(() {});
+  void _moved() {
+    setState(() {});
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _prevTab = _tab;
+    });
+  }
+
+  String _modeKey() {
+    final app = App.I;
+    return '${app.realm}:${app.banner}:${app.langCode}:${app.via}';
+  }
+
+  void _checkMode() {
+    final k = _modeKey();
+    if (k != _guildKey) {
+      _guildKey = k;
+      GuildDue.refresh();
+    }
+  }
 
   @override
   void initState() {
     super.initState();
     Shell.tab.value = 0; // a new shell (a new start) opens on Today
+    _prevTab = 0;
     Shell.tab.addListener(_moved);
+    _guildKey = _modeKey();
+    App.I.addListener(_checkMode);
+    WidgetsBinding.instance.addPostFrameCallback((_) => GuildDue.refresh());
   }
 
   @override
   void dispose() {
     Shell.tab.removeListener(_moved);
+    App.I.removeListener(_checkMode);
     super.dispose();
   }
 
@@ -1030,22 +1066,30 @@ class _ShellState extends State<Shell> {
     final pal = look.pal;
     final names = [
       tr('Hari ini', 'Today', 'Hoy', 'Aujourd’hui', 'Heute', 'Hoje'),
+      tr('Guild', 'Guild', 'Gremio', 'Guilde', 'Gilde', 'Guilda'),
       tr('Negeri', 'Realm', 'Reino', 'Royaume', 'Reich', 'Reino'),
       tr('Karakter', 'Character', 'Personaje', 'Personnage', 'Figur', 'Personagem'),
       tr('Kronik', 'Chronicle', 'Crónica', 'Chronique', 'Chronik', 'Crônica'),
     ];
-    const icons = [Icons.edit_outlined, Icons.map_outlined, Icons.shield_outlined, Icons.menu_book_outlined];
-    final pages = [const Today(), const RealmWorld(), const HeroTab(), const ChronicleTab()];
+    const glyphs = [Glyph.quill, Glyph.guild, Glyph.compass, Glyph.helm, Glyph.tome];
+    final pages = [
+      const Today(),
+      const GuildHub(),
+      const RealmWorld(),
+      const HeroTab(),
+      const ChronicleTab(),
+    ];
+    final alignX = -1.0 + (2.0 * _tab / (names.length - 1));
     return Material(
       type: MaterialType.transparency,
       child: Paper(
         child: Column(
           children: [
             Expanded(
-              child: AnimatedSwitcher(
-                duration: look.calm ? Duration.zero : Dur.enter,
-                reverseDuration: look.calm ? Duration.zero : Dur.out,
-                child: KeyedSubtree(key: ValueKey(_tab), child: pages[_tab]),
+              child: TabSlideTransition(
+                index: _tab,
+                previousIndex: _prevTab,
+                child: pages[_tab],
               ),
             ),
             Container(
@@ -1057,56 +1101,114 @@ class _ShellState extends State<Shell> {
                 top: false,
                 child: SizedBox(
                   height: 64,
-                  child: Row(
+                  child: Stack(
                     children: [
-                      for (var i = 0; i < names.length; i++)
-                        Expanded(
-                          child: Press(
-                            onTap: () {
-                              if (_tab != i) {
-                                App.I.sfx('page', 0.5);
-                                Shell.tab.value = i;
-                              }
-                            },
-                            sound: false,
-                            label: names[i],
-                            child: Semantics(
-                              selected: _tab == i,
-                              child: Stack(
-                                alignment: Alignment.center,
-                                children: [
-                                  Positioned(
-                                    top: 0,
-                                    child: AnimatedContainer(
-                                      duration: Dur.enter,
-                                      curve: Curves.easeOutCubic,
-                                      height: 3,
-                                      width: _tab == i ? 44 : 0,
-                                      color: look.accent,
-                                    ),
-                                  ),
-                                  Column(
-                                    mainAxisSize: MainAxisSize.min,
-                                    children: [
-                                      Icon(icons[i], size: 22, color: _tab == i ? pal.ink : pal.muted),
-                                      const SizedBox(height: 3),
-                                      ExcludeSemantics(
-                                        child: Text(
-                                          names[i],
-                                          style: T.body(
-                                            14,
-                                            _tab == i ? pal.ink : pal.muted,
-                                            w: _tab == i ? FontWeight.w700 : FontWeight.w500,
-                                          ),
-                                        ),
-                                      ),
-                                    ],
-                                  ),
-                                ],
+                      // Magnetic sliding ink ribbon along the top edge of the navigation bar
+                      Positioned(
+                        left: 0,
+                        right: 0,
+                        top: 0,
+                        child: AnimatedAlign(
+                          duration: Dur.of(Dur.enter, look.calm),
+                          curve: Ease.ink,
+                          alignment: Alignment(alignX, 0),
+                          child: FractionallySizedBox(
+                            widthFactor: 1 / names.length,
+                            child: Center(
+                              child: Container(
+                                height: 3,
+                                width: 38,
+                                decoration: BoxDecoration(
+                                  color: look.accent,
+                                  borderRadius: const BorderRadius.vertical(bottom: Radius.circular(Rad.sharp)),
+                                ),
                               ),
                             ),
                           ),
                         ),
+                      ),
+                      Row(
+                        children: [
+                          for (var i = 0; i < names.length; i++)
+                            Expanded(
+                              child: Press(
+                                onTap: () {
+                                  if (_tab != i) {
+                                    _prevTab = _tab;
+                                    App.I.sfx('page', 0.5);
+                                    Shell.tab.value = i;
+                                  }
+                                },
+                                sound: false,
+                                label: names[i],
+                                child: Semantics(
+                                  selected: _tab == i,
+                                  child: Center(
+                                    child: Column(
+                                      mainAxisSize: MainAxisSize.min,
+                                      children: [
+                                        if (i == 1)
+                                          ValueListenableBuilder<int>(
+                                            valueListenable: GuildDue.count,
+                                            builder: (context, due, icon) => Stack(
+                                              clipBehavior: Clip.none,
+                                              children: [
+                                                icon!,
+                                                if (due > 0)
+                                                  Positioned(
+                                                    right: -4,
+                                                    top: -2,
+                                                    child: Container(
+                                                      width: 6,
+                                                      height: 6,
+                                                      decoration: BoxDecoration(
+                                                        color: look.accent,
+                                                        shape: BoxShape.circle,
+                                                      ),
+                                                    ),
+                                                  ),
+                                              ],
+                                            ),
+                                            child: CodexIcon(
+                                              glyphs[i],
+                                              size: 22,
+                                              color: _tab == i ? pal.ink : pal.muted,
+                                              active: _tab == i,
+                                            ),
+                                          )
+                                        else
+                                          CodexIcon(
+                                            glyphs[i],
+                                            size: 22,
+                                            color: _tab == i ? pal.ink : pal.muted,
+                                            active: _tab == i,
+                                          ),
+                                        const SizedBox(height: 3),
+                                        ExcludeSemantics(
+                                          child: Padding(
+                                            padding: const EdgeInsets.symmetric(horizontal: 2),
+                                            child: FittedBox(
+                                              fit: BoxFit.scaleDown,
+                                              child: Text(
+                                                names[i],
+                                                maxLines: 1,
+                                                style: T.body(
+                                                  13.5,
+                                                  _tab == i ? pal.ink : pal.muted,
+                                                  w: _tab == i ? FontWeight.w700 : FontWeight.w500,
+                                                ),
+                                              ),
+                                            ),
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                ),
+                              ),
+                            ),
+                        ],
+                      ),
                     ],
                   ),
                 ),
@@ -1151,6 +1253,7 @@ class TabBody extends StatelessWidget {
 Future<void> runFrom(BuildContext context, RunScreen screen) async {
   await Navigator.of(context).push(runRoute(screen));
   App.I.changed();
+  await GuildDue.refresh();
 }
 
 /// the fight that stands next, as a card with the enemy on it; shown on Today and under the map
@@ -1225,7 +1328,7 @@ class FightCard extends StatelessWidget {
         decoration: BoxDecoration(
           color: pal.field,
           border: Border.all(color: pal.ink, width: 1.5),
-          borderRadius: BorderRadius.circular(3),
+          borderRadius: BorderRadius.circular(Rad.folio),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -1451,9 +1554,7 @@ class TodayStatus extends StatelessWidget {
           'Bem-vindo de volta. Os próximos ${g.rested} XP contam em dobro.',
         ),
     ];
-    // the training ground opens from the Squire on, or as soon as an exam is set
-    final train = days != null || (e.rank >= 1 && g.nemeses.isNotEmpty);
-    if (lines.isEmpty && !train) return const SizedBox.shrink();
+    if (lines.isEmpty) return const SizedBox.shrink();
     return Padding(
       padding: const EdgeInsets.only(top: 12),
       child: Column(
@@ -1463,35 +1564,6 @@ class TodayStatus extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(bottom: 6),
               child: Text(l, style: T.body(15, pal.ink, height: 1.4)),
-            ),
-          if (train)
-            Align(
-              alignment: Alignment.centerLeft,
-              child: Press(
-                onTap: () => runFrom(context, const RunScreen(kind: RunKind.learn, practice: true)),
-                label: tr(
-                  'Lapangan Latihan',
-                  'Training ground',
-                  'Campo de entrenamiento',
-                  'Terrain d’entraînement',
-                  'Übungsplatz',
-                  'Campo de treino',
-                ),
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(vertical: 10),
-                  child: Text(
-                    tr(
-                      'Lapangan Latihan: ulang kata lemah tanpa mengubah jadwal →',
-                      'Training ground: go over weak words without touching the schedule →',
-                      'Campo de entrenamiento: repasa palabras débiles sin tocar el calendario →',
-                      'Terrain d’entraînement : repasse les mots fragiles sans toucher au calendrier →',
-                      'Übungsplatz: schwache Wörter üben, ohne den Plan zu ändern →',
-                      'Campo de treino: revise palavras fracas sem mexer no cronograma →',
-                    ),
-                    style: T.body(15, pal.ink, w: FontWeight.w600),
-                  ),
-                ),
-              ),
             ),
         ],
       ),
@@ -1516,50 +1588,71 @@ class Today extends StatelessWidget {
 
     final next = min(rank + 1, Engine.maxRank);
     final road = e.stat(next);
+    final realmTag = app.realm == 'en'
+        ? '${app.kingdom.name} · ${bannerName(app.banner)}'
+        : '${app.kingdom.name} · ${app.kingdom.language}';
     return TabBody(
       candle: true,
       children: [
         Row(
           children: [
             Expanded(
-              child: Text(
-                tr('Hari ini', 'Today', 'Hoy', 'Aujourd’hui', 'Heute', 'Hoje'),
-                style: T.display(30, pal.ink),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    tr('Hari ini', 'Today', 'Hoy', 'Aujourd’hui', 'Heute', 'Hoje'),
+                    style: T.display(30, pal.ink),
+                  ),
+                  Text(realmTag, style: T.body(13.5, pal.muted, w: FontWeight.w500)),
+                ],
               ),
             ),
             if (e.streak > 0)
               Padding(
-                padding: const EdgeInsets.only(right: 4),
-                child: Text(
-                  tr(
-                    'Rentetan ${e.streak} hari',
-                    '${e.streak}-day streak',
-                    'Racha de ${e.streak} días',
-                    'Série de ${e.streak} jours',
-                    '${e.streak} Tage in Folge',
-                    '${e.streak} dias seguidos',
+                padding: const EdgeInsets.only(right: 6),
+                child: Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                  decoration: BoxDecoration(
+                    color: pal.field,
+                    borderRadius: BorderRadius.circular(Rad.pill),
+                    border: Border.all(color: pal.line),
                   ),
-                  style: T.body(15, pal.gold, w: FontWeight.w700),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      CodexIcon(Glyph.candle, size: 15, color: pal.goldInk),
+                      const SizedBox(width: 4),
+                      Text(
+                        tr(
+                          '${e.streak} hari',
+                          '${e.streak}d',
+                          '${e.streak} d',
+                          '${e.streak} j',
+                          '${e.streak} T',
+                          '${e.streak} d',
+                        ),
+                        style: T.numeric(13.5, pal.goldInk, w: FontWeight.w700),
+                      ),
+                    ],
+                  ),
                 ),
               ),
-            const DonateButton(),
             Press(
               onTap: () => Navigator.of(context).push(paperRoute<void>(context, const SettingsPage())),
               label: tr('Pengaturan', 'Settings', 'Ajustes', 'Réglages', 'Einstellungen', 'Configurações'),
-              child: SizedBox(width: 48, height: 48, child: Icon(Icons.tune, color: pal.ink, size: 24)),
+              child: SizedBox(
+                width: 48,
+                height: 48,
+                child: Center(child: CodexIcon(Glyph.astrolabe, size: 22, color: pal.ink)),
+              ),
             ),
           ],
         ),
-        const Align(alignment: Alignment.centerLeft, child: KingdomName()),
-        const SizedBox(height: 6),
+        const SizedBox(height: 10),
         Rise(
-          child: Container(
-            padding: const EdgeInsets.fromLTRB(12, 12, 14, 12),
-            decoration: BoxDecoration(
-              color: pal.field,
-              border: Border.all(color: pal.line),
-              borderRadius: BorderRadius.circular(12),
-            ),
+          child: FolioCard(
+            padding: const EdgeInsets.fromLTRB(12, 10, 14, 10),
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.end,
               children: [
@@ -1572,7 +1665,7 @@ class Today extends StatelessWidget {
                   livery: App.I.livery,
                   // the day's work done: nothing waiting, no new word left for today
                   pose: e.dueCount == 0 && e.plan().fresh == 0 ? HeroPose.read : HeroPose.idle,
-                  size: 64,
+                  size: 58,
                 ),
                 const SizedBox(width: 12),
                 Expanded(
@@ -1581,13 +1674,13 @@ class Today extends StatelessWidget {
                     children: [
                       Row(
                         children: [
-                          Shield(rank, width: 20),
+                          Shield(rank, width: 18),
                           const SizedBox(width: 8),
                           Expanded(
                             child: FittedBox(
                               fit: BoxFit.scaleDown,
                               alignment: Alignment.centerLeft,
-                              child: Text('${rankNames[rank]} · ${g.job.name}', style: T.display(24, pal.ink)),
+                              child: Text('${rankNames[rank]} · ${g.job.name}', style: T.display(22, pal.ink)),
                             ),
                           ),
                         ],
@@ -1595,7 +1688,7 @@ class Today extends StatelessWidget {
                       const SizedBox(height: 2),
                       Text(
                         '${App.I.realm == 'en' ? '' : '${App.I.kingdom.name} · '}${rank < Engine.maxRank ? '${tr('tingkat', 'stage', 'etapa', 'étape', 'Stufe', 'etapa')} ${stageName(e.stage)} · ' : ''}Level ${g.level}${g.title.isEmpty ? '' : ' · ${g.title}'}',
-                        style: T.body(14.5, pal.ink, w: FontWeight.w500),
+                        style: T.body(14, pal.ink, w: FontWeight.w500),
                       ),
                       Text(
                         tr(
@@ -1606,7 +1699,7 @@ class Today extends StatelessWidget {
                           'Wortschatz auf dem Niveau von ${scoreLine(rank, app.realm == 'en' ? app.banner : '')}',
                           'Vocabulário no nível de ${scoreLine(rank, app.realm == 'en' ? app.banner : '')}',
                         ),
-                        style: T.body(14, pal.muted),
+                        style: T.body(13.5, pal.muted),
                       ),
                       const SizedBox(height: 6),
                       Semantics(
@@ -1639,99 +1732,104 @@ class Today extends StatelessWidget {
             ),
           ),
         ),
-        const SizedBox(height: 10),
-        Text(rankGreeting(rank), style: T.display(18.5, pal.muted, italic: true)),
-        const SizedBox(height: 14),
+        const SizedBox(height: 12),
         Rise(
           delay: Dur.step,
-          child: Row(
-            children: [
-              _Tile(
-                plan.reviews,
-                tr('ulang', 'to review', 'por repasar', 'à réviser', 'zu wiederholen', 'para revisar'),
-              ),
-              const SizedBox(width: 8),
-              _Tile(
-                plan.fresh,
-                tr('kata baru', 'new words', 'palabras nuevas', 'nouveaux mots', 'neue Wörter', 'palavras novas'),
-              ),
-              const SizedBox(width: 8),
-              _Tile(e.solidTotal, tr('kukuh', 'solid', 'firmes', 'ancrés', 'gefestigt', 'firmes')),
-            ],
+          child: FolioCard(
+            strong: true,
+            accentEdge: Color(app.kingdom.tint),
+            padding: const EdgeInsets.fromLTRB(14, 12, 14, 14),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Text(rankGreeting(rank), style: T.display(17.5, pal.muted, italic: true)),
+                const SizedBox(height: 10),
+                Row(
+                  children: [
+                    _Tile(
+                      plan.reviews,
+                      tr('ulang', 'to review', 'por repasar', 'à réviser', 'zu wiederholen', 'para revisar'),
+                    ),
+                    const SizedBox(width: 8),
+                    _Tile(
+                      plan.fresh,
+                      tr('kata baru', 'new words', 'palabras nuevas', 'nouveaux mots', 'neue Wörter', 'palavras novas'),
+                    ),
+                    const SizedBox(width: 8),
+                    _Tile(e.solidTotal, tr('kukuh', 'solid', 'firmes', 'ancrés', 'gefestigt', 'firmes')),
+                  ],
+                ),
+                const SizedBox(height: 12),
+                if (!plan.empty)
+                  InkButton(
+                    plan.doneToday > 0
+                        ? tr(
+                            'Lanjut belajar',
+                            'Continue learning',
+                            'Seguir aprendiendo',
+                            'Continuer d’apprendre',
+                            'Weiterlernen',
+                            'Continuar aprendendo',
+                          )
+                        : tr(
+                            'Mulai belajar',
+                            'Start learning',
+                            'Empezar a aprender',
+                            'Commencer à apprendre',
+                            'Lernen beginnen',
+                            'Começar a aprender',
+                          ),
+                    onTap: () => runFrom(context, const RunScreen(kind: RunKind.learn)),
+                  )
+                else ...[
+                  Text(
+                    plan.doneToday > 0
+                        ? tr(
+                            'Tercatat. Tugas hari ini selesai.',
+                            'Noted. Today\'s tasks are done.',
+                            'Anotado. Las tareas de hoy están hechas.',
+                            'Noté. Les tâches du jour sont faites.',
+                            'Verzeichnet. Die Aufgaben für heute sind erledigt.',
+                            'Registrado. As tarefas de hoje estão feitas.',
+                          )
+                        : tr(
+                            'Belum ada yang perlu diulang hari ini.',
+                            'Nothing needs review today.',
+                            'Hoy no hay nada que repasar.',
+                            'Rien à réviser aujourd’hui.',
+                            'Heute ist nichts zu wiederholen.',
+                            'Nada precisa de revisão hoje.',
+                          ),
+                    style: T.display(20, pal.ink, italic: true),
+                  ),
+                  if (moreFresh > 0 && e.gateReason.isEmpty) ...[
+                    const SizedBox(height: 10),
+                    InkButton(
+                      tr(
+                        'Tambah $moreFresh kata baru',
+                        'Add $moreFresh new words',
+                        'Añadir $moreFresh palabras nuevas',
+                        'Ajouter $moreFresh nouveaux mots',
+                        '$moreFresh neue Wörter hinzufügen',
+                        'Adicionar $moreFresh palavras novas',
+                      ),
+                      outline: true,
+                      onTap: () => runFrom(context, const RunScreen(kind: RunKind.learn, extraFresh: 10)),
+                    ),
+                  ],
+                ],
+              ],
+            ),
           ),
         ),
         if (g.ledger != null) LedgerCard(g.ledger!),
         const TodayStatus(),
-        const Padding(padding: EdgeInsets.only(top: 12), child: LawCard()),
-        const SizedBox(height: 14),
-        if (!plan.empty)
-          InkButton(
-            plan.doneToday > 0
-                ? tr(
-                    'Lanjut belajar',
-                    'Continue learning',
-                    'Seguir aprendiendo',
-                    'Continuer d’apprendre',
-                    'Weiterlernen',
-                    'Continuar aprendendo',
-                  )
-                : tr(
-                    'Mulai belajar',
-                    'Start learning',
-                    'Empezar a aprender',
-                    'Commencer à apprendre',
-                    'Lernen beginnen',
-                    'Começar a aprender',
-                  ),
-            onTap: () => runFrom(context, const RunScreen(kind: RunKind.learn)),
-          )
-        else ...[
-          Text(
-            plan.doneToday > 0
-                ? tr(
-                    'Tercatat. Tugas hari ini selesai.',
-                    'Noted. Today\'s tasks are done.',
-                    'Anotado. Las tareas de hoy están hechas.',
-                    'Noté. Les tâches du jour sont faites.',
-                    'Verzeichnet. Die Aufgaben für heute sind erledigt.',
-                    'Registrado. As tarefas de hoje estão feitas.',
-                  )
-                : tr(
-                    'Belum ada yang perlu diulang hari ini.',
-                    'Nothing needs review today.',
-                    'Hoy no hay nada que repasar.',
-                    'Rien à réviser aujourd’hui.',
-                    'Heute ist nichts zu wiederholen.',
-                    'Nada precisa de revisão hoje.',
-                  ),
-            style: T.display(22, pal.ink, italic: true),
-          ),
-          const SizedBox(height: 12),
-          if (moreFresh > 0 && e.gateReason.isEmpty)
-            InkButton(
-              tr(
-                'Tambah $moreFresh kata baru',
-                'Add $moreFresh new words',
-                'Añadir $moreFresh palabras nuevas',
-                'Ajouter $moreFresh nouveaux mots',
-                '$moreFresh neue Wörter hinzufügen',
-                'Adicionar $moreFresh palavras novas',
-              ),
-              outline: true,
-              onTap: () => runFrom(context, const RunScreen(kind: RunKind.learn, extraFresh: 10)),
-            ),
-        ],
         if (rank < Engine.maxRank) ...[
           const SizedBox(height: 14),
           Rise(
             delay: Dur.beat,
-            child: Container(
+            child: FolioCard(
               padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
-              decoration: BoxDecoration(
-                color: pal.field,
-                border: Border.all(color: pal.line),
-                borderRadius: BorderRadius.circular(12),
-              ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
@@ -1792,11 +1890,15 @@ class Today extends StatelessWidget {
           const SizedBox(height: 16),
           Container(
             padding: const EdgeInsets.fromLTRB(12, 12, 14, 12),
-            decoration: BoxDecoration(color: pal.deep, borderRadius: BorderRadius.circular(12)),
+            decoration: BoxDecoration(
+              color: pal.deep,
+              borderRadius: BorderRadius.circular(Rad.folio),
+              border: Border.all(color: pal.line),
+            ),
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Icon(Icons.lightbulb_outline, size: 20, color: pal.ink),
+                CodexIcon(Glyph.lantern, size: 20, color: pal.goldInk),
                 const SizedBox(width: 10),
                 Expanded(
                   child: Column(
@@ -1873,7 +1975,7 @@ class _Tile extends StatelessWidget {
             decoration: BoxDecoration(
               color: pal.field,
               border: Border.all(color: pal.line),
-              borderRadius: BorderRadius.circular(10),
+              borderRadius: BorderRadius.circular(Rad.folio),
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -1886,7 +1988,7 @@ class _Tile extends StatelessWidget {
                   builder: (context, v, _) => FittedBox(
                     fit: BoxFit.scaleDown,
                     alignment: Alignment.centerLeft,
-                    child: Text(_grouped(v.round()), style: T.display(30, pal.ink, height: 1.1)),
+                    child: Text(_grouped(v.round()), style: T.numeric(30, pal.ink, serif: true, height: 1.1)),
                   ),
                 ),
               ],
@@ -1955,7 +2057,7 @@ class QuestRow extends StatelessWidget {
                 height: 44,
                 padding: const EdgeInsets.symmetric(horizontal: 12),
                 alignment: Alignment.center,
-                decoration: BoxDecoration(color: Look.of(context).accent, borderRadius: BorderRadius.circular(3)),
+                decoration: BoxDecoration(color: Look.of(context).accent, borderRadius: BorderRadius.circular(Rad.folio)),
                 child: Text(
                   tr(
                     'Ambil +${App.I.game.questXp(q)}',
@@ -2003,14 +2105,14 @@ class Notice extends StatelessWidget {
         decoration: BoxDecoration(
           color: pal.field,
           border: Border.all(color: strong ? pal.bad : pal.ink, width: 1.5),
-          borderRadius: BorderRadius.circular(3),
+          borderRadius: BorderRadius.circular(Rad.folio),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Row(
               children: [
-                if (strong) ...[Icon(Icons.warning_amber_rounded, color: pal.bad, size: 22), const SizedBox(width: 8)],
+                if (strong) ...[CodexIcon(Glyph.warning, color: pal.bad, size: 22), const SizedBox(width: 8)],
                 Expanded(child: Text(title, style: T.display(23, pal.ink))),
               ],
             ),
@@ -2066,7 +2168,7 @@ class LedgerCard extends StatelessWidget {
         decoration: BoxDecoration(
           color: pal.field,
           border: Border.all(color: pal.gold, width: 1.2),
-          borderRadius: BorderRadius.circular(12),
+          borderRadius: BorderRadius.circular(Rad.folio),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,

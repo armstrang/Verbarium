@@ -1,0 +1,93 @@
+# Guild read · es · 2-knight
+
+@ es-read-noct-2
+banner|both
+title|id|Kebangkitan kereta tidur lintas negara
+title|en|Return of cross-border sleeper trains
+title|es|Vuelta de los trenes nocturnos
+title|fr|Le retour des trains-couchettes
+title|de|Comeback der Nachtzüge
+title|pt|Retorno dos trens-leito
+passage|Quienes buscan viajar con menor huella eligen de nuevo trenes cama entre capitales vecinas. Subir al anochecer permite [despertar] descansado cerca de otro centro urbano sin perder la jornada en [colas] eternas de aeropuerto ni pagar noches [adicionales] de hotel.
+gloss|despertar|id=bangun|en=wake up|es=despertar|fr=se réveiller|de=erwachen|pt=despertar
+gloss|colas|id=antrean|en=queues|es=colas|fr=files|de=Schlangen|pt=filas
+gloss|adicionales|id=tambahan|en=extra|es=adicionales|fr=supplémentaires|de=zusätzliche|pt=adicionais
+q|id|Apa penghematan praktis penumpang kereta malam?|en|What do night-train riders save?|es|¿Qué ahorran estos viajeros?|fr|Qu’économisent ces voyageurs ?|de|Was sparen Nachtzugfahrer?|pt|O que esses passageiros economizam?|Tiempo de día y noches de hotel.|Comida en restaurantes.,Gasolina agrícola.,Libros impresos.
+q|id|Di mana penumpang tiba saat bangun pagi?|en|Where do passengers arrive in the morning?|es|¿Dónde llegan al despertar?|fr|Où arrivent-ils au matin ?|de|Wo wachen Fahrgäste auf?|pt|Onde chegam ao acordar?|Cerca de otro centro urbano.|En un muelle remoto.,En pistas de nieve.,En afueras industriales.
+
+@ es-read-carp-2
+banner|both
+title|id|Bengkel perbaikan perabot warisan
+title|en|Neighborhood wood joinery repair
+title|es|Taller de reparación de sillas
+title|fr|Atelier de restauration de meubles
+title|de|Möbelreparatur im Viertel
+title|pt|Oficina de restauro no bairro
+passage|En lugar de tirar sillas inestables, los vecinos llevan piezas familiares al taller de Lucía. Con herramientas manuales y cola templada, ella [ajusta] las espigas flojas y [conserva] la veta original para que los recuerdos sigan [intactos].
+gloss|ajusta|id=menyelaraskan / mengencangkan|en=tightens / fits|es=ajusta|fr=ajuste|de=fügt ein|pt=ajusta
+gloss|conserva|id=menjaga|en=preserves|es=conserva|fr=préserve|de=bewahrt|pt=preserva
+gloss|intactos|id=utuh|en=intact|es=intactos|fr=intacts|de=unversehrt|pt=intactos
+q|id|Apa yang dijaga agar tetap utuh dalam perbaikan?|en|What does Lucía keep intact?|es|¿Qué mantiene intacto Lucía?|fr|Que préserve Lucía sur le bois ?|de|Was bleibt bei der Arbeit unberührt?|pt|O que Lucía preserva na madeira?|La veta original de la madera.|Las etiquetas de tienda.,Pintura plástica azul.,Tornillos oxidados.
+q|id|Mengapa barang-barang itu diperbaiki alih-alih dibuang?|en|Why bring old chairs instead of throwing them out?|es|¿Por qué no tiran estas sillas?|fr|Pourquoi ne pas jeter ces chaises ?|de|Warum werden Stühle gebracht?|pt|Por que não descartam as cadeiras?|Son piezas familiares con recuerdos.|La madera está prohibida en vertederos.,Las nuevas pesan demasiado.,Faltan tiendas de pintura.
+
+@ es-read-abeja-2
+banner|both
+title|id|Taman atap bagi lebah penyendiri kota
+title|en|Wild-bee rooftop patches
+title|es|Azoteas verdes para abejas solitarias
+title|fr|Toits fleuris pour abeilles sauvages
+title|de|Dachbeete für Wildbienen
+title|pt|Terraços floridos para abelhas
+passage|Incluso los barrios densos pueden [alojar] polinizadores silvestres si las azoteas cultivan flores autóctonas. A diferencia de la colmena doméstica, las especies solitarias casi nunca pican y solo buscan tallos huecos para [cuidar] su pequeña [cría].
+gloss|alojar|id=menampung|en=shelter|es=alojar|fr=abriter|de=beherbergen|pt=abrigar
+gloss|cuidar|id=merawat|en=raise / care for|es=cuidar|fr=élever|de=pflegen|pt=cuidar
+gloss|cría|id=anak / larva|en=brood|es=cría|fr=couvée|de=Brut|pt=ninhada
+q|id|Mengapa lebah penyendiri aman di dekat warga?|en|Why are solitary bees gentle neighbors?|es|¿Por qué son seguras en la ciudad?|fr|Pourquoi sont-elles peu risquées ?|de|Warum stören Wildbienen kaum?|pt|Por que abelhas solitarias são seguras?|Casi nunca pican.|Viven solo bajo el agua.,Duermen todo el verano.,No tienen alas largas.
+q|id|Apa yang mereka butuhkan untuk bersarang?|en|What do they use as nests?|es|¿Qué necesitan para anidar?|fr|De quoi ont-elles besoin pour nicher ?|de|Was brauchen sie zum Nisten?|pt|Do que precisam para fazer ninho?|Tallos huecos.|Grandes cajas de hierro.,Cables eléctricos.,Vidrios de colores.
+
+@ es-read-lido-2
+banner|both
+title|id|Kelompok renang air dingin pagi hari
+title|en|Cold-water morning swimmers
+title|es|Nadadores de madrugada en agua fría
+title|fr|Nageurs matinaux en eau fraîche
+title|de|Frühschwimmer am kalten Wasser
+title|pt|Nadadores matinais de água fria
+passage|En varias localidades del norte, grupos vecinales han reabierto piscinas al aire libre para nadar incluso en otoño. Quienes asisten [aseguran] que diez minutos en agua fría despejan la [mente] y tejen [amistades] sólidas antes del trabajo.
+gloss|aseguran|id=meyakinkan / menuturkan|en=insist / report|es=aseguran|fr=affirment|de=versichern|pt=garantem
+gloss|mente|id=pikiran|en=mind|es=mente|fr=esprit|de=Geist|pt=mente
+gloss|amistades|id=persahabatan|en=friendships|es=amistades|fr=amitiés|de=Freundschaften|pt=amizades
+q|id|Apa dua manfaat yang disebut para perenang?|en|What two benefits do swimmers describe?|es|¿Qué dos beneficios destacan?|fr|Quels deux bienfaits citent-ils ?|de|Welche zwei Vorteile nennen sie?|pt|Que dois benefícios destacam?|Mente despejada y amistades sólidas.|Menos gastos de autobús y sueño profundo.,Más calor en casa y café gratis.,Pelo más oscuro y voz fuerte.
+q|id|Di musim apa mereka masih rutin berenang?|en|Which cooler season do they keep swimming in?|es|¿En qué estación siguen nadando?|fr|En quelle saison continuent-ils ?|de|Wann schwimmen sie sogar noch?|pt|Em que estação continuam nadando?|Incluso en otoño.|Solo dos días de julio.,Únicamente en noches de fiesta.,Cuando se hiela la piscina.
+
+
+@ es-read-seed-v2-2
+banner|both
+title|id|Perpustakaan benih lokal
+title|en|A neighborhood seed library
+title|es|Biblioteca vecinal de semillas
+title|fr|Grainothèque de quartier
+title|de|Saatgutbibliothek im Viertel
+title|pt|Biblioteca comunitária de sementes
+passage|En la biblioteca municipal, un [armario] de madera guarda sobres de semillas tradicionales en vez de libros. Los vecinos siembran las [semillas] en primavera y devuelven nueva [cosecha] en otoño.
+gloss|armario|id=lemari|en=cabinet|es=armario|fr=armoire|de=Schrank|pt=armário
+gloss|semillas|id=benih|en=seeds|es=semillas|fr=graines|de=Samen|pt=sementes
+gloss|cosecha|id=panen|en=harvest|es=cosecha|fr=récolte|de=Ernte|pt=colheita
+q|id|¿Qué guarda el armario de madera?|en|¿Qué guarda el armario de madera?|es|¿Qué guarda el armario de madera?|fr|¿Qué guarda el armario de madera?|de|¿Qué guarda el armario de madera?|pt|¿Qué guarda el armario de madera?|Sobres de semillas tradicionales.|Monedas de plata.,Entradas de cine.,Violines viejos.
+q|id|¿Qué devuelven los vecinos en otoño?|en|¿Qué devuelven los vecinos en otoño?|es|¿Qué devuelven los vecinos en otoño?|fr|¿Qué devuelven los vecinos en otoño?|de|¿Qué devuelven los vecinos en otoño?|pt|¿Qué devuelven los vecinos en otoño?|Una nueva cosecha de semillas.|Un ensayo.,Un cubo.,Dos carnés.
+
+
+@ es-read-mentorship-v2-2
+banner|both
+title|id|Program mentor mahasiswa baru
+title|en|Peer mentoring for freshmen
+title|es|Mentoría entre estudiantes
+title|fr|Tutorat étudiant
+title|de|Mentoring für Erstsemester
+title|pt|Mentoria entre estudantes
+passage|Las universidades que unen a novatos con [mentores] veteranos registran mayor asistencia en exámenes. Las [reuniones] semanales resuelven [obstáculos] de estudio antes de que crezca el estrés.
+gloss|mentores|id=mentor|en=mentors|es=mentores|fr=mentors|de=Mentoren|pt=mentores
+gloss|reuniones|id=pertemuan|en=meetings|es=reuniones|fr=rencontres|de=Treffen|pt=encontros
+gloss|obstáculos|id=hambatan|en=obstacles|es=obstáculos|fr=obstacles|de=Hürden|pt=obstáculos
+q|id|¿Qué resultado logran estos programas?|en|¿Qué resultado logran estos programas?|es|¿Qué resultado logran estos programas?|fr|¿Qué resultado logran estos programas?|de|¿Qué resultado logran estos programas?|pt|¿Qué resultado logran estos programas?|Mayor asistencia en exámenes.|Vacaciones cortas.,Menús baratos.,Aulas enormes.
+q|id|¿Cómo ayudan las reuniones semanales?|en|¿Cómo ayudan las reuniones semanales?|es|¿Cómo ayudan las reuniones semanales?|fr|¿Cómo ayudan las reuniones semanales?|de|¿Cómo ayudan las reuniones semanales?|pt|¿Cómo ayudan las reuniones semanales?|Resuelven obstáculos a tiempo.|Eliminan exámenes.,Cobran cuotas.,Cierran laboratorios.

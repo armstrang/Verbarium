@@ -1,0 +1,146 @@
+# Guild speak · pt · 6-king
+
+@ pt-spk-dicio-6
+banner|both
+mode|read_aloud
+title|id|Tesis filsafat bahasa tentang kamus dan ketepatan
+title|en|C2 thesis on dictionaries and clarity
+title|es|Tesis C2 sobre los diccionarios
+title|fr|Thèse C2 sur les dictionnaires
+title|de|Sprachphilosophische C2-These
+title|pt|Tese C2 sobre dicionários
+prompt|id|Jaga keseimbangan nada antara klausa pertama dan sesudah 'embora'.
+prompt|en|Deliver both balanced halves cleanly across 'embora'.
+prompt|es|Equilibra ambas mitades con sosiego.
+prompt|fr|Équilibre les deux volets autour de « embora ».
+prompt|de|Sprich beide Hälften ausgewogen.
+prompt|pt|Equilibre as duas partes em torno de 'embora'.
+say|Dicionários registram o uso vivo em vez de decretar leis, embora zelar pela clareza siga dever comum.
+accept|dicionários registram o uso vivo em vez de decretar leis embora zelar pela clareza siga dever comum
+tip|id|Subjungtif 'siga' setelah 'embora' menutup kalimat C2 dengan tepat.
+tip|en|'Embora ... siga' reflects polished C2 control.
+tip|es|El subjuntivo 'siga' eleva el estilo.
+tip|fr|Le subjonctif « siga » parfait le C2.
+tip|de|Konjunktiv „siga“ zeigt C2-Stil.
+tip|pt|O subjuntivo 'siga' marca o domínio C2.
+
+@ pt-spk-cifra-6
+banner|both
+mode|respond
+title|id|Mengkritik kepastian semu angka statistik desimal
+title|en|Critiquing illusion of decimal certainty
+title|es|Falsa certeza de cifras decimales
+title|fr|Illusion de précision chiffrée
+title|de|Scheingenauigkeit durch Dezimalen
+title|pt|Ilusão de exatidão decimal
+prompt|id|Jelaskan bahwa angka rinci berlebihan kerap menidurkan kewaspadaan terhadap asumsi dasar.
+prompt|en|Show how extra decimals lull readers over fragile premises.
+prompt|es|Muestra cómo tantos decimales ocultan premisas débiles.
+prompt|fr|Explique comment l’excès de décimales trompe l’esprit.
+prompt|de|Zeige, wie Dezimalen unsichere Annahmen tarnen.
+prompt|pt|Mostre como decimais escondem premissas frágeis.
+say|Exibir décimos minuciosos costuma adormecer o senso crítico onde as premissas iniciais permanecem frágeis.
+accept|exibir décimos minuciosos costuma adormecer o senso crítico onde as premissas iniciais permanecem frágeis
+tip|id|Metafora 'adormecer o senso crítico' tajam dan akademis.
+tip|en|'Adormecer o senso crítico' conveys sharp critique.
+tip|es|'Adormecer' expresa bien la falsa calma.
+tip|fr|« Adormecer » exprime l’illusion douce.
+tip|de|„Adormecer“ trifft die Illusion genau.
+tip|pt|'Adormecer o senso crítico' traduz bem a ideia.
+
+@ pt-spk-clas-6
+banner|both
+mode|respond
+title|id|Mengapa setiap zaman menerjemahkan ulang karya klasik
+title|en|Why classics get translated anew
+title|es|Por qué cada generación retraduce clásicos
+title|fr|Pourquoi retraduire les classiques
+title|de|Warum Klassiker neu übersetzt werden
+title|pt|Por que cada geração retraduz clássicos
+prompt|id|Jelaskan bahwa menerjemahkan ulang mempertemukan suara tua dengan telinga pembaca kini.
+prompt|en|Explain how retranslation sparks a fresh encounter with present listeners.
+prompt|es|Explica la retraducción como diálogo actual.
+prompt|fr|Explique la retraduction comme dialogue neuf.
+prompt|de|Erkläre Neuübersetzung als neues Gespräch.
+prompt|pt|Explique a retradução como encontro atual.
+say|Retraduzir um clássico não emenda deslizes antigos tanto quanto inaugura escuta viva para leitores atuais.
+accept|retraduzir um clássico não emenda deslizes antigos tanto quanto inaugura escuta viva para leitores atuais
+tip|id|Konstruksi perbandingan 'não ... tanto quanto ...' sangat elegan di C2.
+tip|en|'Não ... tanto quanto ...' yields C2 precision.
+tip|es|'Não ... tanto quanto ...' da rigor C2.
+tip|fr|« Não … tanto quanto … » affirme le style C2.
+tip|de|„Não … tanto quanto …“ wirkt elegant.
+tip|pt|'Não ... tanto quanto ...' confere elegância C2.
+
+@ pt-spk-civi-6
+banner|both
+mode|respond
+title|id|Membela perawatan senyap prasarana jangka panjang
+title|en|Defending quiet civic stewardship
+title|es|Defender el cuidado público constante
+title|fr|Défendre l’entretien public durable
+title|de|Fürsorge für stille Infrastruktur
+title|pt|Defender manutenção pública duradoura
+prompt|id|Rumuskan mengapa merawat jaringan kota lebih berharga daripada sekadar peresmian megah.
+prompt|en|Contrast showy openings with quiet generational maintenance.
+prompt|es|Contrasta inauguraciones vistosas con cuidado paciente.
+prompt|fr|Oppose faste éphémère et soin durable.
+prompt|de|Stelle Prunk gegen stille Pflege.
+prompt|pt|Contraste vitrines breves com cuidado contínuo.
+say|A maturidade cívica mede-se menos por placas inaugurais brilhantes do que pela zeladoria discreta de redes vitais.
+accept|a maturidade cívica mede-se menos por placas inaugurais brilhantes do que pela zeladoria discreta de redes vitais
+tip|id|Kata 'zeladoria' memberi nuansa pengabdian kota yang sangat otentik.
+tip|en|'Zeladoria' is idiomatic Brazilian stewardship vocabulary.
+tip|es|'Zeladoria' capta cuidado cívico preciso.
+tip|fr|« Zeladoria » rend exactement le soin civique.
+tip|de|„Zeladoria“ steht für verlässliche Pflege.
+tip|pt|'Zeladoria' traz precisão autêntica do português.
+
+
+@ pt-spk-juris-v2-6
+banner|both
+mode|read_aloud
+title|id|Yurisprudensi dan keadilan
+title|en|Jurisprudence and justice
+title|es|Jurisprudencia
+title|fr|Jurisprudence
+title|de|Rechtsprechung
+title|pt|Jurisprudência e justiça
+prompt|id|Sampaikan pernyataan hukum tingkat C2.
+prompt|en|Deliver a poised C2 legal statement.
+prompt|es|Pronuncia esta declaración C2.
+prompt|fr|Prononce cette déclaration C2.
+prompt|de|Sprich diese C2-Aussage ruhig.
+prompt|pt|Faça a declaração C2.
+say|Uma jurisprudência duradoura concilia fidelidade ao precedente com a coragem moral de rever normas que já não servem à justiça.
+accept|uma jurisprudencia duradoura concilia fidelidade ao precedente com a coragem moral de rever normas que ja nao servem a justica
+tip|id|Jaga wibawa tempo di seluruh kalimat.
+tip|en|Maintain poised tempo throughout.
+tip|es|Mantén ritmo sereno.
+tip|fr|Garde un rythme posé.
+tip|de|Halte ruhiges Tempo.
+tip|pt|Mantenha ritmo sereno.
+
+@ pt-spk-traducao-v2-6
+banner|both
+mode|respond
+title|id|Kritik terjemahan sastra
+title|en|Literary translation
+title|es|Traducción literaria
+title|fr|Traduction littéraire
+title|de|Übersetzungskritik
+title|pt|Tradução literária
+prompt|id|Uraikan hakikat terjemahan bermutu.
+prompt|en|Articulate what defines a great translation.
+prompt|es|Explica qué define una gran traducción.
+prompt|fr|Explique la qualité d’une traduction.
+prompt|de|Erkläre gelungene Übersetzung.
+prompt|pt|Explique boa tradução.
+say|Uma tradução notável raramente espelha a sintaxe palavra por palavra; antes, recria a gravidade serena da voz original.
+accept|uma traducao notavel raramente espelha a sintaxe palavra por palavra antes recria a gravidade serena da voz original
+tip|id|Beri jeda retoris sebelum 'antes, recria'.
+tip|en|Pause smoothly before 'antes, recria'.
+tip|es|Pausa antes de 'antes, recria'.
+tip|fr|Pause avant « antes, recria ».
+tip|de|Pause vor „antes, recria“.
+tip|pt|Pausa antes de 'antes, recria'.

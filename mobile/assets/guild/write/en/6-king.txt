@@ -1,0 +1,147 @@
+# Guild write · en · 6-king
+
+@ en-wrt-hist6-6
+banner|both
+kind|guided
+title|id|Esai reflektif tentang kecepatan vs kebijaksanaan
+title|en|Essay on friction, speed, and wisdom
+title|es|Ensayo sobre fricción y criterio
+title|fr|Essai sur la lenteur et le discernement
+title|de|Essay über Tempo und Urteilskraft
+title|pt|Ensaio sobre atrito, pressa e critério
+prompt|id|Tulis 55–140 kata mengeksplorasi mengapa mengikis seluruh hambatan (*friction*) dalam berpikir justru dapat melemahkan kedalaman pertimbangan manusia memakai 'friction' dan 'judgment'.
+prompt|en|Write 55–140 words examining why erasing every cognitive friction can weaken human judgment, using 'friction' and 'judgment'.
+prompt|es|Escribe 55–140 palabras sobre por qué borrar toda fricción debilita el juicio con 'friction' y 'judgment'.
+prompt|fr|Écris 55 à 140 mots expliquant pourquoi supprimer toute friction affaiblit le discernement avec « friction » et « judgment ».
+prompt|de|Schreibe 55–140 Wörter darüber, warum reibungsloses Denken Urteilskraft schwächt, mit „friction“ und „judgment“.
+prompt|pt|Escreva 55–140 palavras sobre por que eliminar todo atrito enfraquece o critério usando 'friction' e 'judgment'.
+must|min=52|max=145|kw=friction|kw=judgment,judgement
+model|Contemporary tools rightly celebrate removing petty bureaucracy when paying bills or filing forms, yet effortless smoothness becomes perilous inside intellectual work. Drafting a difficult argument, translating subtle prose, or checking archival sources introduces productive friction that compels minds to confront weak assumptions before publishing. Without pauses that test conviction against counterevidence, speed merely multiplies polished error. Preserving deliberate deliberation therefore guards human judgment from surrendering subtlety to reflexive convenience.
+rubric|id|Membedakan hambatan administratif vs hambatan produktif dalam berpikir;Memakai 'friction' dan 'judgment';Kepaduan paragraf C2 dengan kalimat akhir bergema
+rubric|en|Separates trivial hassle from productive thought;Uses 'friction' and 'judgment';C2 rhetorical poise
+rubric|es|Distingue traba trivial y esfuerzo fértil;Usa 'friction' y 'judgment';Cierre C2 contundente
+rubric|fr|Distingue tracas et effort fécond ;Utilise « friction » et « judgment » ;Éloquence C2
+rubric|de|Trennt Bürokratie von produktiver Reibung;Nutzt „friction“ und „judgment“;C2-Schlusskraft
+rubric|pt|Distingue burocracia e atrito fértil;Usa 'friction' e 'judgment';Fechamento C2 elegante
+
+@ en-wrt-civ6-6
+banner|both
+kind|guided
+title|id|Catatan kebijakan infrastruktur jangka panjang
+title|en|Stewardship beyond election cycles
+title|es|Inversión pública más allá del ciclo corto
+title|fr|Investir au-delà du temps court
+title|de|Infrastruktur jenseits kurzer Zyklen
+title|pt|Investimento além do curto prazo
+prompt|id|Tulis 55–140 kata tentang mekanisme menjaga proyek air bersih dan arsip daerah agar selamat melintasi pergantian kepemimpinan memakai 'stewardship' dan 'endure'.
+prompt|en|Write 55–140 words on protecting vital waterworks and civic archives beyond short political cycles using 'stewardship' and 'endure'.
+prompt|es|Escribe 55–140 palabras sobre continuidad institucional en obras clave con 'stewardship' y 'endure'.
+prompt|fr|Écris 55 à 140 mots sur la continuité des biens publics avec « stewardship » et « endure ».
+prompt|de|Schreibe 55–140 Wörter über Verlässlichkeit über Wahlzyklen hinweg mit „stewardship“ und „endure“.
+prompt|pt|Escreva 55–140 palavras sobre continuidade de obras públicas com 'stewardship' e 'endure'.
+must|min=52|max=145|kw=stewardship|kw=endure,endures,enduring
+model|Every prosperous town stands atop quiet water mains, soil surveys, and parchment registries laid decades before present citizens were born. Because routine maintenance yields no dramatic ribbon-cuttings, short-sighted budgets routinely defer pipe inspection in favor of flashy storefronts. True civic stewardship treats maintenance budgets as sacred public trusts protected by independent engineers and open ledger reporting, allowing essential infrastructure to endure safely across generations without sudden collapse.
+rubric|id|Menyoroti dilema insentif peresmian proyek baru vs perawatan senyap;Memakai 'stewardship' dan 'endure';Solusi kelembagaan konkret & jernih
+rubric|en|Highlights maintenance neglect vs visibility;Uses 'stewardship' and 'endure';Proposes clear accountability
+rubric|es|Opone mantenimiento silencioso y obra vistosa;Usa 'stewardship' y 'endure';Propone control abierto
+rubric|fr|Opone entretien discret et geste d’éclat ;Utilise « stewardship » et « endure » ;Contrôle clair
+rubric|de|Stellt Wartung gegen Prestigeprojekte;Nutzt „stewardship“ und „endure“;Klare Governance
+rubric|pt|Contrasta manutenção silenciosa e vitrine;Usa 'stewardship' e 'endure';Propõe controle aberto
+
+@ en-wrt-toefl6-6
+banner|toefl
+kind|guided
+title|id|Esai akademik lintas disiplin di riset kota
+title|en|Interdisciplinary tension in urban policy
+title|es|Tensión interdisciplinaria en política urbana
+title|fr|Dialogue interdisciplinaire en ville
+title|de|Interdisziplinäre Spannung in der Stadtplanung
+title|pt|Tensão interdisciplinar na política urbana
+prompt|id|Tulis 55–140 kata mengenai tantangan menggabungkan data ekonom dan sejarawan dalam merencanakan pasar tradisional memakai 'quantify' dan 'complement'.
+prompt|en|Write 55–140 words on pairing economic models with oral history in market planning using 'quantify' and 'complement'.
+prompt|es|Escribe 55–140 palabras sobre unir modelos económicos e historia oral con 'quantify' y 'complement'.
+prompt|fr|Écris 55 à 140 mots sur l’alliance économie et histoire avec « quantify » et « complement ».
+prompt|de|Schreibe 55–140 Wörter über Ökonomie und Stadtgeschichte mit „quantify“ und „complement“.
+prompt|pt|Escreva 55–140 palavras unindo modelos econômicos e história local com 'quantify' e 'complement'.
+must|min=52|max=145|kw=quantify,quantifies|kw=complement,complements
+model|Economists understandably favor standardized price datasets that quantify vendor turnover cleanly across sprawling districts. Yet numbers alone struggle to capture why elderly stallholders remain anchored to specific stone arcades for mutual childcare and informal credit. When quantitative models are taught to complement archival ethnography rather than dismiss lived stories as noise, redevelopment plans avoid erasing fragile social networks beneath clean concrete plazas.
+rubric|id|Menghargai kekuatan model kuantitatif sekaligus menandai batasnya;Memakai 'quantify' dan 'complement';Nada akademik TOEFL 29–30/30 sangat tajam
+rubric|en|Respects economic data while naming blind spots;Uses 'quantify' and 'complement';Crisp synthesis
+rubric|es|Respeta los datos antes de señalar límites;Usa 'quantify' y 'complement';Síntesis clara
+rubric|fr|Salue les modèles avant leurs angles morts ;Utilise « quantify » et « complement » ;Synthèse fine
+rubric|de|Schätzt Kennzahlen vor Kritik;Nutzt „quantify“ und „complement“;Präzise Synthese
+rubric|pt|Valoriza dados antes das lacunas;Usa 'quantify' e 'complement';Síntese nítida
+
+@ en-wrt-ielts6-6
+banner|ielts
+kind|guided
+title|id|Menimbang bahasa pengantar tunggal dalam sains
+title|en|Evaluating a single lingua franca in science
+title|es|Evaluar una lengua única en la ciencia
+title|fr|Une langue unique en science
+title|de|Eine Einheitssprache in der Wissenschaft
+title|pt|Uma língua franca única na ciência
+prompt|id|Tulis 55–140 kata membahas manfaat keseragaman komunikasi ilmiah internasional sekaligus biaya hilangnya keragaman istilah lokal memakai 'exchange' dan 'irreplaceable'.
+prompt|en|Write 55–140 words evaluating global scientific exchange in one language alongside lost regional insight using 'exchange' and 'irreplaceable'.
+prompt|es|Escribe 55–140 palabras evaluando una lengua científica única con 'exchange' y 'irreplaceable'.
+prompt|fr|Écris 55 à 140 mots sur la langue scientifique unique avec « exchange » et « irreplaceable ».
+prompt|de|Schreibe 55–140 Wörter über eine Weltsprache der Forschung mit „exchange“ und „irreplaceable“.
+prompt|pt|Escreva 55–140 palavras avaliando uma língua científica única usando 'exchange' e 'irreplaceable'.
+must|min=52|max=145|kw=exchange|kw=irreplaceable
+model|Adopting a common scientific tongue has undeniably accelerated cross-continental exchange, allowing climate laboratories in Tokyo, Oslo, and Recife to compare climate datasets almost instantaneously. However, relegating local botanical and ecological classifications solely to footnotes risks severing researchers from irreplaceable field knowledge guarded in regional vocabularies. Funding bilingual journals preserves universal access without impoverishing how communities name and safeguard their native landscapes.
+rubric|id|Menyeimbangkan percepatan kolaborasi global dengan kearifan lokal;Memakai 'exchange' dan 'irreplaceable';Band 8.5–9 komposisi seimbang dan solusi nyata
+rubric|en|Balances rapid collaboration with local insight;Uses 'exchange' and 'irreplaceable';Concrete bilingual solution
+rubric|es|Equilibra rapidez global y saber local;Usa 'exchange' y 'irreplaceable';Propone revistas bilingües
+rubric|fr|Équilibre échange mondial et savoirs locaux ;Utilise « exchange » et « irreplaceable » ;Revues bilingues
+rubric|de|Wägt globalen Austausch gegen Lokalwissen ab;Nutzt „exchange“ und „irreplaceable“;Zweisprachige Journale
+rubric|pt|Equilibra troca global e saber local;Usa 'exchange' e 'irreplaceable';Propõe periódicos bilíngues
+
+
+@ en-wrt-institutions-w-v2-6
+banner|both
+kind|guided
+title|id|Kepercayaan publik dan keteladanan lembaga
+title|en|Institutional legitimacy and trust
+title|es|Legitimidad institucional
+title|fr|Légitimité institutionnelle
+title|de|Institutionelle Legitimität
+title|pt|Legitimidade institucional
+prompt|id|Write 65–145 words synthesizing why legitimacy depends on restraint using 'legitimacy' and 'consequently'.
+prompt|en|Write 65–145 words synthesizing why legitimacy depends on restraint using 'legitimacy' and 'consequently'.
+prompt|es|Write 65–145 words synthesizing why legitimacy depends on restraint using 'legitimacy' and 'consequently'.
+prompt|fr|Write 65–145 words synthesizing why legitimacy depends on restraint using ’legitimacy’ and ’consequently’.
+prompt|de|Write 65–145 words synthesizing why legitimacy depends on restraint using 'legitimacy' and 'consequently'.
+prompt|pt|Write 65–145 words synthesizing why legitimacy depends on restraint using 'legitimacy' and 'consequently'.
+must|min=46|max=160|kw=legitimacy|kw=consequently
+model|Durable institutional legitimacy rarely rests on formal authority alone; it grows from visible restraint, transparent reasoning, and equal application of rules even when outcomes prove inconvenient to those in power. Consequently, every shortcut taken in the name of urgency erodes the quiet reserve of public consent that policies require during genuine crises. Strengthening independent oversight and clear civic reporting therefore serves not as bureaucratic friction, but as the bedrock of resilient governance.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ en-wrt-attention-w-v2-6
+banner|ielts
+kind|guided
+title|id|Ekologi perhatian di era digital
+title|en|Ecology of human attention
+title|es|Ecología de la atención
+title|fr|Écologie de l’attention
+title|de|Ökologie der Aufmerksamkeit
+title|pt|Ecologia da atenção
+prompt|id|Write 65–145 words examining how digital interfaces shape deep thought using 'attention' and 'whereas'.
+prompt|en|Write 65–145 words examining how digital interfaces shape deep thought using 'attention' and 'whereas'.
+prompt|es|Write 65–145 words examining how digital interfaces shape deep thought using 'attention' and 'whereas'.
+prompt|fr|Write 65–145 words examining how digital interfaces shape deep thought using ’attention’ and ’whereas’.
+prompt|de|Write 65–145 words examining how digital interfaces shape deep thought using 'attention' and 'whereas'.
+prompt|pt|Write 65–145 words examining how digital interfaces shape deep thought using 'attention' and 'whereas'.
+must|min=46|max=160|kw=attention|kw=whereas
+model|Human attention is a finite civic and intellectual commons rather than an inexhaustible commodity. Whereas notification-driven feeds reward reflexive outrage and fragmented skimming, calm tools designed for deliberate reading cultivate sustained synthesis and empathy. Reclaiming unhurried concentration therefore requires both personal habits and deliberate design choices that treat the learner's silence as sacred rather than as empty space to monetize.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

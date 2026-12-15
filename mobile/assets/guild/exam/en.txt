@@ -1,0 +1,115 @@
+# Guild exam blueprints · en
+
+@ en-exam-toefl-quick
+mode|quick
+banner|toefl
+minutes|10
+name|id|Uji Cepat TOEFL iBT
+name|en|TOEFL iBT Quick Check
+name|es|Prueba rápida TOEFL iBT
+name|fr|Test rapide TOEFL iBT
+name|de|TOEFL-iBT-Kurzcheck
+name|pt|Teste rápido TOEFL iBT
+desc|id|16 butir cepat: membaca akademik, menyimak kuliah, tata bahasa Hukum & kosakata US, serta tutur singkat.
+desc|en|16 quick items across academic reading, lecture listening, Law grammar, US vocabulary, and speaking.
+desc|es|16 ítems rápidos: lectura, escucha, gramática, léxico EE. UU. y habla.
+desc|fr|16 épreuves rapides : lecture, écoute, grammaire, lexique US et expression orale.
+desc|de|16 Aufgaben: Lesen, Hören, Grammatik, US-Wortschatz und Sprechen.
+desc|pt|16 itens rápidos: leitura, escuta, gramática, vocabulário EUA e fala.
+disclaimer|id|Indikator kesiapan latihan Verbarium (setara CEFR gelar aktif), bukan skor resmi ETS TOEFL iBT.
+disclaimer|en|Verbarium practice readiness indicator (CEFR-aligned), not an official ETS TOEFL iBT score.
+disclaimer|es|Indicador orientativo de práctica (según MCER), no una puntuación oficial ETS.
+disclaimer|fr|Indicateur d’entraînement (aligné CECR), non un score officiel ETS TOEFL.
+disclaimer|de|Übungsindikator (GER-basiert), kein offizielles ETS-TOEFL-Ergebnis.
+disclaimer|pt|Indicador de prontidão de treino (alinhado ao QCER), não nota oficial ETS.
+section|vocab|5|Vocabulary Cloze
+section|law|4|Grammar & Form
+section|read|3|Reading
+section|listen|3|Listening
+section|speak|1|Speaking
+
+@ en-exam-toefl-full
+mode|full
+banner|toefl
+minutes|25
+name|id|Simulasi Penuh TOEFL iBT
+name|en|TOEFL iBT Full Simulation
+name|es|Simulacro completo TOEFL iBT
+name|fr|Simulation complète TOEFL iBT
+name|de|TOEFL-iBT-Gesamtsimulation
+name|pt|Simulado completo TOEFL iBT
+desc|id|Latihan 5 komponen terpadu bernafas kampus Amerika: Baca, Dengar, Struktur Hukum, Tulis Terpandu, dan Panggung Tutur.
+desc|en|Full 5-part academic workout: Reading, Listening, Law & Cloze, Guided Writing, and Spoken Response.
+desc|es|Simulacro integral de 5 partes académicas al estilo universitario norteamericano.
+desc|fr|Simulation complète en 5 volets sur le modèle universitaire nord-américain.
+desc|de|Vollständige 5-Teile-Simulation im US-Hochschulformat.
+desc|pt|Simulação completa em 5 etapas no formato universitário americano.
+disclaimer|id|Indikator kesiapan latihan Verbarium (setara CEFR gelar aktif), bukan skor resmi ETS TOEFL iBT.
+disclaimer|en|Verbarium practice readiness indicator (CEFR-aligned), not an official ETS TOEFL iBT score.
+disclaimer|es|Indicador orientativo de práctica (según MCER), no una puntuación oficial ETS.
+disclaimer|fr|Indicateur d’entraînement (aligné CECR), non un score officiel ETS TOEFL.
+disclaimer|de|Übungsindikator (GER-basiert), kein offizielles ETS-TOEFL-Ergebnis.
+disclaimer|pt|Indicador de prontidão de treino (alinhado ao QCER), não nota oficial ETS.
+section|read|6|Academic Reading
+section|listen|4|Campus Listening
+section|vocab|6|Academic Cloze
+section|law|4|Sentence Structure
+section|write|1|Academic Writing
+section|speak|1|Spoken Response
+
+@ en-exam-ielts-quick
+mode|quick
+banner|ielts
+minutes|10
+name|id|Uji Cepat IELTS Academic
+name|en|IELTS Academic Quick Check
+name|es|Prueba rápida IELTS Academic
+name|fr|Test rapide IELTS Academic
+name|de|IELTS-Academic-Kurzcheck
+name|pt|Teste rápido IELTS Academic
+desc|id|16 butir cepat bernafas Inggris (en-GB): wacana, audio teliti detail, Hukum Inggris, dan respons singkat.
+desc|en|16 quick UK-toned items across Reading, detail Listening, Law grammar, Cloze, and Speaking.
+desc|es|16 ítems rápidos con enfoque británico: lectura, escucha, gramática y habla.
+desc|fr|16 épreuves rapides au format britannique : lecture, écoute, grammaire et oral.
+desc|de|16 Aufgaben in britischem Format: Lesen, Hören, Grammatik und Sprechen.
+desc|pt|16 itens rápidos em padrão britânico: leitura, escuta, gramática e fala.
+disclaimer|id|Indikator kesiapan latihan Verbarium (estimasi kesiapan CEFR), bukan nilai band resmi IELTS.
+disclaimer|en|Verbarium practice readiness indicator (CEFR estimate), not an official IELTS Band score.
+disclaimer|es|Indicador orientativo de práctica (según MCER), no una calificación oficial IELTS.
+disclaimer|fr|Indicateur d’entraînement (estimation CECR), non une note officielle IELTS.
+disclaimer|de|Übungsindikator (GER-Schätzung), kein offizielles IELTS-Zertifikat.
+disclaimer|pt|Indicador de prontidão de treino (estimativa QCER), não nota oficial IELTS.
+section|vocab|5|Lexical Precision
+section|law|4|Grammar & Cohesion
+section|read|3|Reading
+section|listen|3|Listening Detail
+section|speak|1|Part 3 Speaking
+
+@ en-exam-ielts-full
+mode|full
+banner|ielts
+minutes|25
+name|id|Simulasi Penuh IELTS Academic
+name|en|IELTS Academic Full Simulation
+name|es|Simulacro completo IELTS Academic
+name|fr|Simulation complète IELTS Academic
+name|de|IELTS-Academic-Gesamtsimulation
+name|pt|Simulado completo IELTS Academic
+desc|id|Simulasi lengkap 5 komponen ragam Inggris: Reading, Listening teliti, Penggunaan Bahasa, Tugas Tulis, dan Wawancara Tutur.
+desc|en|Full 5-part British-English simulation across Reading, Listening, Use of English, Writing, and Speaking.
+desc|es|Simulacro completo en 5 secciones británicas: lectura, escucha, uso, escritura y oral.
+desc|fr|Simulation complète en 5 épreuves britanniques : lecture, écoute, structure, écrit et oral.
+desc|de|Vollständige 5-Teile-Simulation: Lesen, Hören, Sprachgebrauch, Schreiben und Sprechen.
+desc|pt|Simulação completa em 5 seções britânicas: leitura, escuta, uso, redação e oral.
+disclaimer|id|Indikator kesiapan latihan Verbarium (estimasi kesiapan CEFR), bukan nilai band resmi IELTS.
+disclaimer|en|Verbarium practice readiness indicator (CEFR estimate), not an official IELTS Band score.
+disclaimer|es|Indicador orientativo de práctica (según MCER), no una calificación oficial IELTS.
+disclaimer|fr|Indicateur d’entraînement (estimation CECR), non une note officielle IELTS.
+disclaimer|de|Übungsindikator (GER-Schätzung), kein offizielles IELTS-Zertifikat.
+disclaimer|pt|Indicador de prontidão de treino (estimativa QCER), não nota oficial IELTS.
+section|read|6|Academic Passage
+section|listen|4|Section Listening
+section|vocab|6|Lexical Cloze
+section|law|4|Cohesive Grammar
+section|write|1|Argument Essay
+section|speak|1|Interview Turn

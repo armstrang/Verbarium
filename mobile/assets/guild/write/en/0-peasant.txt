@@ -1,0 +1,147 @@
+# Guild write · en · 0-peasant
+
+@ en-wrt-intro-0
+banner|both
+kind|structured
+title|id|Kartu perkenalan singkat
+title|en|Short introduction card
+title|es|Tarjeta de presentación
+title|fr|Carte de présentation
+title|de|Kurze Vorstellung
+title|pt|Cartão de apresentação
+prompt|id|Tulis 18–45 kata memperkenalkan nama, kota asal, dan alasan belajar bahasa Inggris. Gunakan kata 'name' dan 'learn'.
+prompt|en|Write 18–45 words introducing your name, city, and why you study English, using 'name' and 'learn'.
+prompt|es|Escribe 18–45 palabras presentándote con 'name' y 'learn'.
+prompt|fr|Écris 18 à 45 mots pour te présenter avec « name » et « learn ».
+prompt|de|Schreibe 18–45 Wörter über dich mit „name“ und „learn“.
+prompt|pt|Escreva 18–45 palavras se apresentando com 'name' e 'learn'.
+must|min=16|max=55|kw=name|kw=learn,learning
+model|Hello, my name is Dimas and I live in Bogor. I read short stories every evening because I want to learn clear English for work and travel.
+rubric|id|Menyebutkan nama dan kota asal dengan tepat;Memakai kata wajib 'name' dan 'learn';Kalimat sederhana tersambung logis
+rubric|en|States name and hometown clearly;Uses both 'name' and 'learn';Links ideas smoothly
+rubric|es|Dice nombre y ciudad;Usa 'name' y 'learn';Conecta las ideas
+rubric|fr|Indique nom et ville ;Utilise « name » et « learn » ;Relie clairement les idées
+rubric|de|Nennt Name und Stadt;Nutzt „name“ und „learn“;Verbindet Sätze sauber
+rubric|pt|Cita nome e cidade;Usa 'name' e 'learn';Liga bem as ideias
+
+@ en-wrt-day-0
+banner|both
+kind|structured
+title|id|Catatan rutinitas pagi
+title|en|Morning routine note
+title|es|Nota de rutina matinal
+title|fr|Note sur le matin
+title|de|Morgenroutine
+title|pt|Nota da rotina matinal
+prompt|id|Tulis 18–45 kata tentang kebiasaan pagimu memakai kata 'morning' dan 'before'.
+prompt|en|Write 18–45 words about your morning habits using 'morning' and 'before'.
+prompt|es|Escribe 18–45 palabras sobre tu mañana con 'morning' y 'before'.
+prompt|fr|Écris 18 à 45 mots sur ton matin avec « morning » et « before ».
+prompt|de|Schreibe 18–45 Wörter über deinen Morgen mit „morning“ und „before“.
+prompt|pt|Escreva 18–45 palavras sobre sua manhã com 'morning' e 'before'.
+must|min=16|max=55|kw=morning|kw=before
+model|Every morning I wake at six and drink warm water. I always check my notebook before breakfast so I remember my daily study plan.
+rubric|id|Menjelaskan urutan kegiatan pagi hari;Memakai kata 'morning' dan 'before' secara akurat;Tata tulis huruf besar dan tanda titik benar
+rubric|en|Explains morning sequence clearly;Uses 'morning' and 'before' accurately;Uses clean punctuation
+rubric|es|Describe la secuencia matinal;Usa bien 'morning' y 'before';Puntuación correcta
+rubric|fr|Décrit l’ordre du matin ;Utilise « morning » et « before » ;Ponctuation correcte
+rubric|de|Zeigt Morgenablauf klar;Nutzt „morning“ und „before“;Saubere Zeichensetzung
+rubric|pt|Descreve a sequência da manhã;Usa 'morning' e 'before';Pontuação correta
+
+@ en-wrt-room-0
+banner|toefl
+kind|structured
+title|id|Pesan ke teman sekamar kampus
+title|en|Note to a dorm roommate
+title|es|Nota al compañero de cuarto
+title|fr|Mot pour un colocataire
+title|de|Notiz an Mitbewohner
+title|pt|Bilhete para colega de quarto
+prompt|id|Tulis 18–45 kata memberi tahu bahwa kamu pergi ke perpustakaan memakai 'library' dan 'back'.
+prompt|en|Write 18–45 words telling your roommate you went to the library, using 'library' and 'back'.
+prompt|es|Escribe 18–45 palabras avisando que vas a la biblioteca con 'library' y 'back'.
+prompt|fr|Écris 18 à 45 mots pour dire que tu vas à la bibliothèque avec « library » et « back ».
+prompt|de|Schreibe 18–45 Wörter an deinen Mitbewohner mit „library“ und „back“.
+prompt|pt|Escreva 18–45 palavras avisando que foi à biblioteca com 'library' e 'back'.
+must|min=16|max=55|kw=library|kw=back
+model|Hi Sam, I walked over to the campus library to finish my reading notes. I will be back at five and we can cook noodles together.
+rubric|id|Menyampaikan tujuan kepergian secara sopan;Memakai kata 'library' dan 'back';Menyebut perkiraan waktu pulang
+rubric|en|States destination politely;Uses 'library' and 'back';Includes return time
+rubric|es|Indica el destino con cortesía;Usa 'library' y 'back';Señala hora de vuelta
+rubric|fr|Annonce la destination ;Utilise « library » et « back » ;Précise l’heure du retour
+rubric|de|Nennt Ziel höflich;Nutzt „library“ und „back“;Nennung der Rückkehrzeit
+rubric|pt|Informa o destino com educação;Usa 'library' e 'back';Informa hora de volta
+
+@ en-wrt-tea-0
+banner|ielts
+kind|structured
+title|id|Mengajak teman minum teh akhir pekan
+title|en|Weekend tea invitation
+title|es|Invitación al té del fin de semana
+title|fr|Invitation au thé du week-end
+title|de|Einladung zum Tee
+title|pt|Convite para chá no fim de semana
+prompt|id|Tulis 18–45 kata mengundang teman ke taman pada hari Sabtu memakai 'Saturday' dan 'garden'.
+prompt|en|Write 18–45 words inviting a friend to a park on Saturday using 'Saturday' and 'garden'.
+prompt|es|Escribe 18–45 palabras invitando al parque el sábado con 'Saturday' y 'garden'.
+prompt|fr|Écris 18 à 45 mots pour inviter un ami samedi avec « Saturday » et « garden ».
+prompt|de|Schreibe 18–45 Wörter für eine Einladung mit „Saturday“ und „garden“.
+prompt|pt|Escreva 18–45 palavras convidando um amigo com 'Saturday' e 'garden'.
+must|min=16|max=55|kw=saturday|kw=garden
+model|Would you like to meet near the green garden this Saturday at three? The weather looks bright and we can drink hot tea by the fountain.
+rubric|id|Menyebut ajakan dengan waktu dan tempat jelas;Memakai 'Saturday' dan 'garden';Nada ramah dan mudah dipahami
+rubric|en|Includes clear time and place;Uses 'Saturday' and 'garden';Warm and polite tone
+rubric|es|Indica hora y lugar claros;Usa 'Saturday' y 'garden';Tono cordial
+rubric|fr|Précise jour et lieu ;Utilise « Saturday » et « garden » ;Ton chaleureux
+rubric|de|Nennt Ort und Zeit klar;Nutzt „Saturday“ und „garden“;Freundlicher Ton
+rubric|pt|Define hora e local;Usa 'Saturday' e 'garden';Tom cordial
+
+
+@ en-wrt-friend-v2-0
+banner|both
+kind|structured
+title|id|Surat singkat untuk sahabat
+title|en|Short note to a friend
+title|es|Nota breve a un amigo
+title|fr|Petit mot à un ami
+title|de|Kurze Nachricht an einen Freund
+title|pt|Bilhete curto a um amigo
+prompt|id|Write 18–45 words inviting a friend for tea this weekend using 'tea' and 'Sunday'.
+prompt|en|Write 18–45 words inviting a friend for tea this weekend using 'tea' and 'Sunday'.
+prompt|es|Write 18–45 words inviting a friend for tea this weekend using 'tea' and 'Sunday'.
+prompt|fr|Write 18–45 words inviting a friend for tea this weekend using ’tea’ and ’Sunday’.
+prompt|de|Write 18–45 words inviting a friend for tea this weekend using 'tea' and 'Sunday'.
+prompt|pt|Write 18–45 words inviting a friend for tea this weekend using 'tea' and 'Sunday'.
+must|min=16|max=55|kw=tea|kw=sunday
+model|Hi Maya, would you like to drink warm tea with me this Sunday afternoon? We can sit near the garden and talk about our favorite books.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ en-wrt-market-w-v2-0
+banner|ielts
+kind|structured
+title|id|Daftar belanja pasar
+title|en|Market shopping note
+title|es|Nota de compras en el mercado
+title|fr|Liste du marché
+title|de|Einkaufsnotiz für den Markt
+title|pt|Nota de compras na feira
+prompt|id|Write 18–45 words about buying fresh food at the market using 'fresh' and 'basket'.
+prompt|en|Write 18–45 words about buying fresh food at the market using 'fresh' and 'basket'.
+prompt|es|Write 18–45 words about buying fresh food at the market using 'fresh' and 'basket'.
+prompt|fr|Write 18–45 words about buying fresh food at the market using ’fresh’ and ’basket’.
+prompt|de|Write 18–45 words about buying fresh food at the market using 'fresh' and 'basket'.
+prompt|pt|Write 18–45 words about buying fresh food at the market using 'fresh' and 'basket'.
+must|min=16|max=55|kw=fresh|kw=basket
+model|Every Saturday I carry a small basket to the street market. I buy fresh apples, warm bread, and green herbs for our family dinner.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

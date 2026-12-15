@@ -1,0 +1,117 @@
+# Guild listen · pt · 4-count
+
+@ pt-lis-esponja-4
+banner|both
+rate|0.85|1.0
+title|id|Desain kota spons menyerap hujan badai
+title|en|Sponge cities soaking storm surges
+title|es|Ciudades esponja frente a riadas
+title|fr|Villes éponges face aux crues
+title|de|Schwammstadt gegen Starkregen
+title|pt|Cidades-esponja contra enchentes
+audio|Em vez de apressar a enxurrada em dutos estreitos, calçadas permeáveis infiltram a tempestade aos poucos até lençóis subterrâneos limpos.
+ex|fill|Calçadas permeáveis alimentam lençóis [subterrâneos].|local
+ex|choose|Que abordagem substitui os dutos estreitos?|Infiltrar a água aos poucos.|Fechar pontes centrais.,Secar parques públicos.,Subir muros de tijolo.
+note|id|'Aos poucos' menjelaskan kunci pengendalian banjir lewat perlambatan aliran.
+note|en|'Aos poucos' captures gentle storm absorption.
+note|es|'Aos poucos' describe infiltración gradual.
+note|fr|« Aos poucos » exprime l’absorption progressive.
+note|de|„Aos poucos“ bedeutet nach und nach.
+note|pt|'Aos poucos' explica o controle gradual.
+
+@ pt-lis-bolso-4
+banner|both
+rate|0.85|1.0
+title|id|Kertas murah dan lahirnya buku saku
+title|en|Cheaper paper and portable editions
+title|es|Papel accesible y libro de bolsillo
+title|fr|Papier économique et format de poche
+title|de|Billigeres Papier und Handbücher
+title|pt|Papel barato e livros portáteis
+audio|À medida que o papel de trapos ficou mais acessível no século quinze, tipógrafos reduziram pesados fólio a livros portáteis para viajantes.
+ex|fill|Tipógrafos criaram livros portáteis para [viajantes].|público
+ex|choose|O que permitiu diminuir o tamanho dos volumes?|Papel de trapos mais acessível.|Tinta azul elétrica.,Ferrovias rápidas.,Telégrafos modernos.
+note|id|Penghubung 'À medida que' menyatakan kemajuan ekonomi paralel dengan perubahan produk.
+note|en|'À medida que' links economic cause and format change.
+note|es|'À medida que' une causa y cambio gradual.
+note|fr|« À medida que » relie baisse et format.
+note|de|„À medida que“ verknüpft Wandel sauber.
+note|pt|'À medida que' liga causa e mudança gradual.
+
+@ pt-lis-painel-4
+banner|both
+rate|0.85|1.0
+title|id|Survei sesaat versus studi jangka panjang
+title|en|Snapshot polling vs decade cohort tracking
+title|es|Encuesta rápida frente a seguimiento
+title|fr|Enquête ponctuelle vs suivi de cohorte
+title|de|Momentaufnahme vs Langzeitstudie
+title|pt|Pesquisa pontual vs acompanhamento longo
+audio|Um retrato pontual capta tendências amplas depressa, enquanto acompanhar o mesmo grupo por dez anos revela como mudam opiniões internas.
+ex|fill|Acompanhar o grupo revela como mudam [opiniões] internas.|ideias
+ex|choose|Qual é a vantagem do retrato pontual?|Capta tendências amplas depressa.|Elimina perdas de endereço.,Prova causas biológicas.,Evita todo erro de leitura.
+note|id|Kata kerja 'revela' menghubungkan jangka waktu 10 tahun dengan perubahan batin.
+note|en|Contrasts quick snapshot with deep change.
+note|es|Contrasta foto rápida y cambio íntimo.
+note|fr|Oppose photo rapide et évolution fine.
+note|de|Stellt Schnellbild gegen Tiefenwandel.
+note|pt|Contrasta retrato rápido e evolução íntima.
+
+@ pt-lis-ambar-4
+banner|both
+rate|0.85|1.0
+title|id|Lampu jalan kuning amber bagi ngengat malam
+title|en|Amber lamps protecting nocturnal moths
+title|es|Farolas ámbar y fauna nocturna
+title|fr|Lampadaires ambrés et papillons
+title|de|Bernsteinlicht für Nachtfalter
+title|pt|Luz âmbar e insetos noturnos
+audio|Trocar postes branco-azulados por luz âmbar reduziu quase pela metade o desnorteio de mariposas sem prejudicar a visibilidade das faixas.
+ex|fill|A luz âmbar reduziu o [desnorteio] das mariposas.|efeito
+ex|choose|O que permaneceu seguro após a troca?|A visibilidade das faixas de pedestres.|A temperatura do asfalto.,O horário de trens.,A altura dos muros.
+note|id|'Sem prejudicar' menegaskan tidak ada kompromi terhadap keselamatan penyeberang.
+note|en|'Sem prejudicar' keeps street safety clear.
+note|es|'Sem prejudicar' confirma seguridad intacta.
+note|fr|« Sem prejudicar » confirme la sûreté.
+note|de|„Sem prejudicar“ schließt Nachteile aus.
+note|pt|'Sem prejudicar' garante segurança intacta.
+
+
+@ pt-lis-wetland-v2-4
+banner|both
+rate|0.85|1.0
+title|id|Restorasi lahan basah pesisir
+title|en|Coastal wetland restoration
+title|es|Restauración de humedales
+title|fr|Restauration des zones humides
+title|de|Wiederherstellung von Feuchtgebieten
+title|pt|Restauração de zonas úmidas
+audio|Manguezais costeiros restaurados absorvem ressacas de forma mais econômica que muros de concreto e revitalizam habitats de aves migratórias.
+ex|fill|Os manguezais absorvem [ressacas] com menor custo.|fenômeno
+ex|choose|Qual benefício ecológico é citado?|Habitats de aves migratórias.|Energia eólica.,Extração de sal.,Dragagem naval.
+note|id|Repare na comparação com muros de concreto.
+note|en|Repare na comparação com muros de concreto.
+note|es|Repare na comparação com muros de concreto.
+note|fr|Repare na comparação com muros de concreto.
+note|de|Repare na comparação com muros de concreto.
+note|pt|Repare na comparação com muros de concreto.
+
+
+@ pt-lis-sleep-v2-4
+banner|both
+rate|0.85|1.0
+title|id|Tidur dan konsolidasi memori
+title|en|Sleep and memory consolidation
+title|es|Sueño y memoria
+title|fr|Sommeil et mémoire
+title|de|Schlaf und Gedächtnis
+title|pt|Sono e memória
+audio|Estudos cognitivos indicam que espaçar revisões por três noites supera estudar tudo de vez porque o sono profundo estabiliza o vocabulário.
+ex|fill|O sono profundo estabiliza o [vocabulário].|conceito
+ex|choose|Por que espaçar vence a maratona?|O sono profundo fixa a memória.|Usa menos páginas.,Pula palavras difíceis.,Corta o tempo.
+note|id|Capte a ligação entre sono profundo e retenção.
+note|en|Capte a ligação entre sono profundo e retenção.
+note|es|Capte a ligação entre sono profundo e retenção.
+note|fr|Capte a ligação entre sono profundo e retenção.
+note|de|Capte a ligação entre sono profundo e retenção.
+note|pt|Capte a ligação entre sono profundo e retenção.

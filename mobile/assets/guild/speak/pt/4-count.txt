@@ -1,0 +1,146 @@
+# Guild speak · pt · 4-count
+
+@ pt-spk-remoto-4
+banner|both
+mode|respond
+title|id|Dampak kerja jarak jauh bagi staf muda
+title|en|Remote work effects on trainees
+title|es|Teletrabajo y aprendices jóvenes
+title|fr|Télétravail et jeunes recrues
+title|de|Homeoffice und Berufsanfänger
+title|pt|Trabalho remoto e profissionais novos
+prompt|id|Bandingkan efisiensi perjalanan dengan berkurangnya bimbingan spontan.
+prompt|en|Contrast commute savings against lost informal mentoring.
+prompt|es|Contrasta ahorro de tiempo y aprendizaje informal.
+prompt|fr|Oppose gain de trajet et tutorat informel.
+prompt|de|Vergleiche Zeitersparnis mit fehlendem Austausch.
+prompt|pt|Compare economia de tempo e mentoria informal.
+say|Enquanto veteranos economizam horas de trânsito, iniciantes perdem orientações informais valiosas.
+accept|enquanto veteranos economizam horas de trânsito iniciantes perdem orientações informais valiosas
+tip|id|Konjungsi kontras 'Enquanto..., ...' menata argumen C1 secara seimbang.
+tip|en|'Enquanto...' structures crisp C1 contrast.
+tip|es|'Enquanto...' ordena el contraste C1.
+tip|fr|« Enquanto… » structure l’opposition C1.
+tip|de|„Enquanto…“ gliedert den C1-Gegensatz.
+tip|pt|'Enquanto...' estrutura bem o contraste C1.
+
+@ pt-spk-oficio-4
+banner|both
+mode|read_aloud
+title|id|Membaca refleksi ketahanan barang buatan tangan
+title|en|Reading reflection on patient craftsmanship
+title|es|Leer reflexión sobre trabajo artesanal
+title|fr|Lire sur le soin artisanal
+title|de|Über sorgfältiges Handwerk lesen
+title|pt|Ler reflexão sobre trabalho artesanal
+prompt|id|Baca mantap pada pasangan akhir 'paciência' dan 'durável'.
+prompt|en|Balance both closing qualities smoothly.
+prompt|es|Equilibra las dos cualidades finales.
+prompt|fr|Équilibre les deux qualités finales.
+prompt|de|Betone die beiden Schlusswerte ruhig.
+prompt|pt|Equilibre as duas qualidades finais.
+say|O trabalho artesanal resiste à pressa porque valoriza paciência e reparo durável.
+accept|o trabalho artesanal resiste à pressa porque valoriza paciência e reparo durável
+tip|id|Aksen krase 'à' pada 'resiste à pressa' menjaga tata bahasa presisi.
+tip|en|Keep crisp contrast on prepositional crasis 'à'.
+tip|es|Cuida la crasis en 'resiste à pressa'.
+tip|fr|Respecte la crase dans « resiste à pressa ».
+tip|de|Beachte die Krase in „resiste à pressa“.
+tip|pt|Preserve a crase exata em 'resiste à pressa'.
+
+@ pt-spk-alg-4
+banner|both
+mode|respond
+title|id|Menuntut keterbukaan aturan penilaian otomatis
+title|en|Requiring explainable public algorithms
+title|es|Exigir transparencia en decisiones automáticas
+title|fr|Exiger des critères publics lisibles
+title|de|Transparenz automatischer Auswahl fordern
+title|pt|Exigir critérios abertos em seleções
+prompt|id|Jelaskan bahwa seleksi otomatis tidak sah jika kriterianya tertutup dari warga.
+prompt|en|Explain why public automated screening must remain open to audit.
+prompt|es|Explica por qué los filtros públicos deben ser auditables.
+prompt|fr|Explique pourquoi tout tri public doit rester lisible.
+prompt|de|Erkläre die Pflicht zur Nachvollziehbarkeit.
+prompt|pt|Explique por que critérios públicos devem ser auditáveis.
+say|Nenhuma triagem automática se sustenta enquanto os cidadãos ignorarem os critérios usados.
+accept|nenhuma triagem automática se sustenta enquanto os cidadãos ignorarem os critérios usados
+tip|id|Futuro do subjuntivo 'ignorarem' mengikuti 'enquanto' secara tepat di tingkat C1.
+tip|en|Future subjunctive 'ignorarem' shines at C1!
+tip|es|El futuro de subjuntivo 'ignorarem' brilla en C1.
+tip|fr|Le futur du subjonctif brille au niveau C1.
+tip|de|Futur Konjunktiv „ignorarem“ zeigt C1-Niveau.
+tip|pt|O futuro do subjuntivo 'ignorarem' brilha no C1.
+
+@ pt-spk-museu-4
+banner|both
+mode|respond
+title|id|Membela akses gratis ke koleksi museum umum
+title|en|Advocating free civic museum admission
+title|es|Defender entrada gratuita a museos
+title|fr|Défendre la gratuité des collections
+title|de|Freien Eintritt in Sammlungen verteidigen
+title|pt|Defender acesso gratuito a acervos
+prompt|id|Terangkan pergeseran peran museum dari kemewahan tertutup menjadi ruang belajar bersama.
+prompt|en|Explain how free access turns galleries into shared civic classrooms.
+prompt|es|Explica cómo la gratuidad abre espacios comunes.
+prompt|fr|Explique comment l’accès libre crée un bien commun.
+prompt|de|Erkläre den Wandel zum offenen Bildungsraum.
+prompt|pt|Explique como a gratuidade cria espaço comum.
+say|Abrir os museus gratuitamente transforma acervos em patrimônio vivo em vez de privilégio.
+accept|abrir os museus gratuitamente transforma acervos em patrimônio vivo em vez de privilégio
+tip|id|Akhiri perbandingan dengan tegas di kata 'privilégio'.
+tip|en|Land calmly on 'em vez de privilégio'.
+tip|es|Cierra con firmeza en 'privilégio'.
+tip|fr|Pose la voix sur « privilégio ».
+tip|de|Schließe bestimmt auf „privilégio“.
+tip|pt|Feche com firmeza em 'privilégio'.
+
+
+@ pt-spk-pesquisa-v2-4
+banner|both
+mode|read_aloud
+title|id|Menilai bukti riset
+title|en|Evaluating research
+title|es|Evaluar evidencia
+title|fr|Évaluer une étude
+title|de|Forschung bewerten
+title|pt|Avaliar evidências
+prompt|id|Sampaikan evaluasi sampel secara akademis.
+prompt|en|Deliver an academic critique calmly.
+prompt|es|Expón la crítica académica.
+prompt|fr|Présente l’évaluation académique.
+prompt|de|Trage die Bewertung vor.
+prompt|pt|Apresente a avaliação.
+say|Embora a pesquisa inicial pareça promissora, uma amostra mais ampla continua necessária antes de generalizar.
+accept|embora a pesquisa inicial pareca promissora uma amostra mais ampla continua necessaria antes de generalizar
+tip|id|Artikulasikan 'generalizar' dengan jelas.
+tip|en|Articulate 'generalizar' clearly.
+tip|es|Articula bien 'generalizar'.
+tip|fr|Articule bien « generalizar ».
+tip|de|Sprich „generalizar“ klar aus.
+tip|pt|Articule bem 'generalizar'.
+
+@ pt-spk-agua-v2-4
+banner|both
+mode|respond
+title|id|Merawat jaringan air
+title|en|Water networks
+title|es|Redes de agua
+title|fr|Réseaux d’eau
+title|de|Wassernetze
+title|pt|Redes de água
+prompt|id|Bela perawatan infrastruktur dasar.
+prompt|en|Defend preventive maintenance.
+prompt|es|Defiende el mantenimiento.
+prompt|fr|Défends l’entretien préventif.
+prompt|de|Verteidige Wartung.
+prompt|pt|Defenda manutenção preventiva.
+say|Manter as redes de água existentes evita falhas custosas e garante serviço confiável a todos os moradores.
+accept|manter as redes de agua existentes evita falhas custosas e garante servico confiavel a todos os moradores
+tip|id|Tutup tegas pada 'todos os moradores'.
+tip|en|Close firmly on 'todos os moradores'.
+tip|es|Cierra firme en 'todos os moradores'.
+tip|fr|Termine fermement.
+tip|de|Schließe bestimmt ab.
+tip|pt|Feche com firmeza.

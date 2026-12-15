@@ -1,0 +1,147 @@
+# Guild write · en · 5-duke
+
+@ en-wrt-data-5
+banner|both
+kind|guided
+title|id|Etika privasi kota pintar tanpa pelacakan pasif
+title|en|Civic privacy in smart-city sensors
+title|es|Privacidad urbana en sensores públicos
+title|fr|Vie privée et capteurs urbains
+title|de|Datenschutz bei Stadtsensoren
+title|pt|Privacidade urbana em sensores públicos
+prompt|id|Tulis 55–120 kata mengenai cara merancang pengukur lalu lintas luring tanpa merekam identitas individu memakai 'aggregate' dan 'consent'.
+prompt|en|Write 55–120 words on designing traffic sensors without tracking individuals using 'aggregate' and 'consent'.
+prompt|es|Escribe 55–120 palabras sobre sensores urbanos sin rastreo con 'aggregate' y 'consent'.
+prompt|fr|Écris 55 à 120 mots sur les capteurs anonymes avec « aggregate » et « consent ».
+prompt|de|Schreibe 55–120 Wörter über anonyme Verkehrssensoren mit „aggregate“ und „consent“.
+prompt|pt|Escreva 55–120 palavras sobre sensores sem rastreamento usando 'aggregate' e 'consent'.
+must|min=50|max=125|kw=aggregate,aggregated|kw=consent
+model|Municipal planners rightly seek reliable pedestrian counts before redesigning dangerous intersections, yet mounting continuous identity trackers across streets erodes civic trust. Technical architecture itself should enforce privacy by edge processing raw signals locally and exporting strictly aggregate tallies discarded daily. Where individual logs could ever appear, explicit public consent and independent sunset audits remain essential so efficiency never matures into quiet surveillance.
+rubric|id|Membedakan kebutuhan hitungan teknis vs pengawasan individu;Memakai 'aggregate' dan 'consent';Memberikan prinsip desain teknis konkret
+rubric|en|Separates planning counts from personal tracking;Uses 'aggregate' and 'consent';Names concrete architectural safeguards
+rubric|es|Distingue conteo técnico y vigilancia;Usa 'aggregate' y 'consent';Propone límites técnicos claros
+rubric|fr|Distingue comptage et pistage ;Utilise « aggregate » et « consent » ;Garanties techniques nettes
+rubric|de|Trennt Zählung von Überwachung;Nutzt „aggregate“ und „consent“;Nennt technische Schutzregeln
+rubric|pt|Separa contagem de vigilância;Usa 'aggregate' e 'consent';Propõe limites técnicos
+
+@ en-wrt-scicomm-5
+banner|both
+kind|guided
+title|id|Menyampaikan ketidakpastian ilmiah kepada publik
+title|en|Communicating uncertainty without losing trust
+title|es|Comunicar incertidumbre científica sin miedo
+title|fr|Communiquer l’incertitude scientifique
+title|de|Wissenschaftliche Unsicherheit vermitteln
+title|pt|Comunicar incerteza científica com rigor
+prompt|id|Tulis 55–120 kata mengapa menyembunyikan margin galat justru merusak kredibilitas sains memakai 'caveat' dan 'revise'.
+prompt|en|Write 55–120 words explaining why hiding error margins erodes scientific credibility using 'caveat' and 'revise'.
+prompt|es|Escribe 55–120 palabras explicando por qué ocultar márgenes daña la ciencia con 'caveat' y 'revise'.
+prompt|fr|Écris 55 à 120 mots expliquant pourquoi cacher les marges nuit à la science avec « caveat » et « revise ».
+prompt|de|Schreibe 55–120 Wörter über Fehlerbalken und Vertrauen mit „caveat“ und „revise“.
+prompt|pt|Escreva 55–120 palavras explicando o dano de ocultar margens usando 'caveat' e 'revise'.
+must|min=50|max=125|kw=caveat,caveats|kw=revise,revises,revised
+model|During fast-moving public crises, spokespeople feel tempted to flatten early findings into simple absolutes. Yet stripping away every caveat leaves audiences unprepared when incoming measurements compel researchers to revise earlier advice. Explaining confidence ranges honestly from day one frames self-correction as proof of rigor rather than sudden betrayal, equipping citizens to interpret shifting evidence calmly.
+rubric|id|Menjelaskan alasan godaan penyederhanaan lalu risiko baliknya;Memakai 'caveat' dan 'revise';Nada jernih dan meyakinkan setingkat Duke
+rubric|en|Explains pressure to oversimplify and its backlash;Uses 'caveat' and 'revise';Frames revision as scientific strength
+rubric|es|Explica la tentación de simplificar y su riesgo;Usa 'caveat' y 'revise';Presenta la revisión como rigor
+rubric|fr|Explique le piège de simplifier ;Utilise « caveat » et « revise » ;Présente la révision comme rigueur
+rubric|de|Erklärt Vereinfachungsdruck und Gegenreaktion;Nutzt „caveat“ und „revise“;Zeigt Korrektur als Stärke
+rubric|pt|Explica pressão de simplificar e risco;Usa 'caveat' e 'revise';Mostra revisão como rigor
+
+@ en-wrt-canon5-5
+banner|toefl
+kind|guided
+title|id|Sintesis argumen subsidi riset energi bersih
+title|en|Synthesizing clean-grid subsidy policy
+title|es|Sintetizar subsidios para red limpia
+title|fr|Synthétiser les aides au réseau propre
+title|de|Synthese zur Netzförderung
+title|pt|Sintetizar subsídios de rede limpa
+prompt|id|Tulis 55–120 kata menimbang subsidi instalasi panel surya tanpa memperbaiki gardu transmisi memakai 'bottleneck' dan 'coordinate'.
+prompt|en|Write 55–120 words evaluating solar generation subsidies without grid storage upgrades using 'bottleneck' and 'coordinate'.
+prompt|es|Escribe 55–120 palabras evaluando subsidios solares sin mejora de red con 'bottleneck' y 'coordinate'.
+prompt|fr|Écris 55 à 120 mots sur les aides solaires sans réseau adapté avec « bottleneck » et « coordinate ».
+prompt|de|Schreibe 55–120 Wörter über Solarförderung ohne Netzausbau mit „bottleneck“ und „coordinate“.
+prompt|pt|Escreva 55–120 palavras avaliando subsídios sem rede elétrica com 'bottleneck' e 'coordinate'.
+must|min=50|max=125|kw=bottleneck,bottlenecks|kw=coordinate,coordinated,coordinating
+model|Subsidizing solar arrays rapidly drives down unit manufacturing costs, yet flooding midday feeders without battery storage creates an expensive transmission bottleneck. Operators end up curtailing clean megawatts precisely when sunshine peaks. Policy must therefore coordinate generation grants directly with substation storage and flexible pricing so renewable capacity reaches evening households reliably.
+rubric|id|Mengakui keberhasilan awal menurunkan biaya unit;Memakai 'bottleneck' dan 'coordinate';Menawarkan keselarasan kebijakan konkret
+rubric|en|Recognizes cost drop before bottleneck issue;Uses 'bottleneck' and 'coordinate';Proposes concrete policy alignment
+rubric|es|Reconoce la caída de precios antes del cuello de botella;Usa 'bottleneck' y 'coordinate';Propone ajuste concreto
+rubric|fr|Reconnaît la baisse de coût puis le goulot ;Utilise « bottleneck » et « coordinate » ;Ajustement précis
+rubric|de|Nennt erst Preissenkung, dann Netzengpass;Nutzt „bottleneck“ und „coordinate“;Konkrete Lösung
+rubric|pt|Reconhece queda de custo antes do gargalo;Usa 'bottleneck' e 'coordinate';Propõe ajuste claro
+
+@ en-wrt-cult5-5
+banner|ielts
+kind|guided
+title|id|Menjaga ruang hening di kota berpenduduk padat
+title|en|Preserving quiet pockets in dense cities
+title|es|Preservar quietud en ciudades densas
+title|fr|Préserver le calme en ville dense
+title|de|Ruheoasen in dichten Städten
+title|pt|Preservar quietude em cidades densas
+prompt|id|Tulis 55–120 kata berargumen mengapa kota padat membutuhkan taman saku yang tenang seperti halnya transportasi cepat memakai 'restorative' dan 'density'.
+prompt|en|Write 55–120 words arguing dense cities need tranquil pocket parks as much as fast transit using 'restorative' and 'density'.
+prompt|es|Escribe 55–120 palabras defendiendo parques tranquilos en alta densidad con 'restorative' y 'density'.
+prompt|fr|Écris 55 à 120 mots sur le calme nécessaire en ville dense avec « restorative » et « density ».
+prompt|de|Schreibe 55–120 Wörter über stille Parks trotz hoher Dichte mit „restorative“ und „density“.
+prompt|pt|Escreva 55–120 palavras defendendo parques tranquilos na alta densidade com 'restorative' e 'density'.
+must|min=50|max=125|kw=restorative|kw=density
+model|Compact urban density concentrates jobs, clinics, and clean rail within walking reach, lowering household energy demand significantly. Yet constant acoustic friction gradually wears down residents who lack affordable retreats away from screens and traffic. Carving small shaded courtyards lined with hedges offers restorative stillness just minutes from busy intersections, ensuring dense city life feels generous rather than exhausting.
+rubric|id|Menyebutkan kelebihan kepadatan kota secara adil;Memakai 'restorative' dan 'density';Kaya kosakata sensorik dan kohesi lancar
+rubric|en|Credits benefits of compact density first;Uses 'restorative' and 'density';Vivid Band 8+ lexical control
+rubric|es|Reconoce los méritos de la densidad;Usa 'restorative' y 'density';Control léxico preciso
+rubric|fr|Salue d’abord la densité compacte ;Utilise « restorative » et « density » ;Maîtrise lexicale C1–C2
+rubric|de|Erkennt erst Dichte-Vorteile an;Nutzt „restorative“ und „density“;Starker Wortschatz
+rubric|pt|Reconhece méritos da densidade;Usa 'restorative' e 'density';Controle lexical fino
+
+
+@ en-wrt-algorithm-w-v2-5
+banner|both
+kind|guided
+title|id|Akuntabilitas keputusan algoritmik
+title|en|Accountability in automated decisions
+title|es|Responsabilidad algorítmica
+title|fr|Responsabilité algorithmique
+title|de|Verantwortung bei Algorithmen
+title|pt|Responsabilidade algorítmica
+prompt|id|Write 55–125 words arguing for auditability in automated public systems using 'transparency' and 'nevertheless'.
+prompt|en|Write 55–125 words arguing for auditability in automated public systems using 'transparency' and 'nevertheless'.
+prompt|es|Write 55–125 words arguing for auditability in automated public systems using 'transparency' and 'nevertheless'.
+prompt|fr|Write 55–125 words arguing for auditability in automated public systems using ’transparency’ and ’nevertheless’.
+prompt|de|Write 55–125 words arguing for auditability in automated public systems using 'transparency' and 'nevertheless'.
+prompt|pt|Write 55–125 words arguing for auditability in automated public systems using 'transparency' and 'nevertheless'.
+must|min=40|max=140|kw=transparency|kw=nevertheless
+model|Automated screening tools promise faster processing across crowded public agencies, trimming routine backlogs significantly. Nevertheless, efficiency cannot justify opaque decisions when housing, credit, or healthcare access is at stake. Mandatory transparency—including independent bias audits and clear human appeal channels—protects citizens from silent errors while preserving public trust in modern administration.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ en-wrt-heritage-w-v2-5
+banner|toefl
+kind|guided
+title|id|Pelestarian bahasa daerah
+title|en|Safeguarding regional languages
+title|es|Preservar lenguas regionales
+title|fr|Préserver les langues régionales
+title|de|Regionalsprachen bewahren
+title|pt|Preservar línguas regionais
+prompt|id|Write 55–125 words explaining why preserving minority languages matters using 'heritage' and 'moreover'.
+prompt|en|Write 55–125 words explaining why preserving minority languages matters using 'heritage' and 'moreover'.
+prompt|es|Write 55–125 words explaining why preserving minority languages matters using 'heritage' and 'moreover'.
+prompt|fr|Write 55–125 words explaining why preserving minority languages matters using ’heritage’ and ’moreover’.
+prompt|de|Write 55–125 words explaining why preserving minority languages matters using 'heritage' and 'moreover'.
+prompt|pt|Write 55–125 words explaining why preserving minority languages matters using 'heritage' and 'moreover'.
+must|min=40|max=140|kw=heritage|kw=moreover
+model|Each regional language encodes centuries of ecological observation, oral literature, and communal heritage that cannot be translated without loss. Moreover, bilingual schooling strengthens students' analytical versatility rather than hindering fluency in national languages. Recording elders' stories and supporting local classrooms ensures linguistic diversity endures as a living resource rather than a museum artifact.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

@@ -1,0 +1,146 @@
+# Guild speak · en · 5-duke
+
+@ en-spk-ethics-5
+banner|both
+mode|respond
+title|id|Membahas tanggung jawab algoritma
+title|en|Addressing algorithmic accountability
+title|es|Debatir responsabilidad algorítmica
+title|fr|Débattre de la responsabilité numérique
+title|de|Algorithmische Verantwortung diskutieren
+title|pt|Debater responsabilidade algorítmica
+prompt|id|Tekankan bahwa sistem otomatis tetap membutuhkan audit manusia berkala.
+prompt|en|Emphasize that automated systems still require independent human audits.
+prompt|es|Subraya que todo sistema automatizado exige auditoría humana.
+prompt|fr|Souligne qu’un système automatisé exige un contrôle humain.
+prompt|de|Betone, dass automatisierte Systeme menschliche Prüfung brauchen.
+prompt|pt|Enfatize que sistemas automáticos exigem auditoria humana.
+say|Convenience must not obscure accountability when automated scores shape livelihoods.
+accept|convenience must not obscure accountability when automated scores shape livelihoods
+tip|id|Beri jeda makna tipis setelah 'accountability'.
+tip|en|Let 'accountability' land before starting 'when...'.
+tip|es|Deja respirar 'accountability' antes de 'when...'.
+tip|fr|Laisse résonner « accountability » avant « when… ».
+tip|de|Lass „accountability“ kurz wirken.
+tip|pt|Deixe 'accountability' assentar antes de 'when...'.
+
+@ en-spk-hist-5
+banner|both
+mode|read_aloud
+title|id|Membaca kutipan sejarah maritim
+title|en|Reading a maritime history passage
+title|es|Leer un pasaje de historia marítima
+title|fr|Lire un extrait d’histoire maritime
+title|de|Einen Text über Seefahrt lesen
+title|pt|Ler trecho de história marítima
+prompt|id|Bacakan dengan wibawa seolah menutup seminar sejarah.
+prompt|en|Deliver this line with calm seminar authority.
+prompt|es|Pronuncia esta frase como cierre de seminario.
+prompt|fr|Dis cette phrase comme une conclusion de séminaire.
+prompt|de|Sprich den Satz wie ein Seminarfazit.
+prompt|pt|Leia como fechamento calmo de seminário.
+say|What began as a quest for spice routes inadvertently redrew global cartography.
+accept|what began as a quest for spice routes inadvertently redrew global cartography
+tip|id|Kata 'inadvertently' diucap tanpa mempercepat tempo.
+tip|en|Keep an unhurried pace through 'inadvertently'.
+tip|es|No aceleres al decir 'inadvertently'.
+tip|fr|N’accélère pas sur « inadvertently ».
+tip|de|Beschleunige bei „inadvertently“ nicht.
+tip|pt|Não acelere ao pronunciar 'inadvertently'.
+
+@ en-spk-peer-5
+banner|toefl
+mode|respond
+title|id|Menyanggah bukti anekdotal di seminar
+title|en|Rebutting anecdotal evidence
+title|es|Refutar evidencia anecdótica
+title|fr|Réfuter une preuve anecdotique
+title|de|Anekdotische Belege widerlegen
+title|pt|Refutar evidência anedótica
+prompt|id|Tolak kesimpulan berbasis satu kisah pribadi dengan sopan dan tajam.
+prompt|en|Challenge a sweeping claim based only on one personal story respectfully.
+prompt|es|Refuta con respeto una afirmación basada en una sola anécdota.
+prompt|fr|Conteste avec tact une généralisation fondée sur un seul récit.
+prompt|de|Widersprich höflich einer Pauschalaussage auf Einzelbasis.
+prompt|pt|Conteste com elegância um argumento baseado em caso isolado.
+say|While that anecdote is compelling, policy requires evidence tested across cohorts.
+accept|while that anecdote is compelling policy requires evidence tested across cohorts
+tip|id|Akui dulu cerita lawan ('compelling') sebelum menggeser ke bukti sistemik.
+tip|en|Conceding first strengthens academic rebuttal.
+tip|es|Conceder antes de refutar fortalece tu postura.
+tip|fr|Concéder d’abord renforce la réfutation.
+tip|de|Zuerst anerkennen, dann sachlich einordnen.
+tip|pt|Reconhecer primeiro fortalece sua réplica.
+
+@ en-spk-press-5
+banner|ielts
+mode|respond
+title|id|Mengomentari kelelahan berita digital
+title|en|Commenting on digital news fatigue
+title|es|Comentar la fatiga informativa
+title|fr|Commenter la fatigue médiatique
+title|de|Über Nachrichtenmüdigkeit sprechen
+title|pt|Comentar fadiga informativa
+prompt|id|Uraikan dampak aliran berita terus-menerus terhadap kedalaman analisis.
+prompt|en|Explain how non-stop headlines erode analytical depth.
+prompt|es|Explica cómo el flujo continuo erosiona el análisis profundo.
+prompt|fr|Explique comment l’info continue érode l’analyse de fond.
+prompt|de|Erkläre, wie Dauer-Nachrichten tiefe Analyse schwächen.
+prompt|pt|Explique como notícias contínuas reduzem a profundidade.
+say|Relentless updates reward immediacy, leaving scant room for measured synthesis.
+accept|relentless updates reward immediacy leaving scant room for measured synthesis
+tip|id|Klausa partisipial 'leaving...' meringkas akibat dengan elegan.
+tip|en|A trailing participle clause sounds crisp at Band 8+.
+tip|es|La cláusula participial da elegancia C1–C2.
+tip|fr|La participiale finale affine le niveau C1–C2.
+tip|de|Der Partizipsatz klingt präzise und elegant.
+tip|pt|A oração participial final eleva o estilo.
+
+
+@ en-spk-ethics-v2-5
+banner|both
+mode|read_aloud
+title|id|Etika otomasi layanan publik
+title|en|Ethics of public automation
+title|es|Ética de la automatización pública
+title|fr|Éthique de l’automatisation
+title|de|Ethik öffentlicher Automatisierung
+title|pt|Ética da automação pública
+prompt|id|Bacakan pernyataan kebijakan tentang transparansi algoritma.
+prompt|en|Deliver a policy statement on algorithmic transparency.
+prompt|es|Lee una postura sobre transparencia algorítmica.
+prompt|fr|Lis une déclaration sur la transparence.
+prompt|de|Trage eine Stellungnahme zur Transparenz vor.
+prompt|pt|Leia declaração sobre transparência algorítmica.
+say|Whenever automated systems influence public benefits, citizens must retain a transparent right to human appeal.
+accept|whenever automated systems influence public benefits citizens must retain a transparent right to human appeal
+tip|id|Tekankan 'transparent right to human appeal'.
+tip|en|Give weight to 'transparent right to human appeal'.
+tip|es|Da peso a 'transparent right to human appeal'.
+tip|fr|Appuie sur « transparent right to human appeal ».
+tip|de|Betone „transparent right to human appeal“.
+tip|pt|Dê peso a 'transparent right to human appeal'.
+
+@ en-spk-tradeoff-v2-5
+banner|ielts
+mode|respond
+title|id|Kompromi ekonomi & konservasi
+title|en|Balancing growth and conservation
+title|es|Equilibrar crecimiento y conservación
+title|fr|Équilibrer croissance et écologie
+title|de|Wachstum und Naturschutz abwägen
+title|pt|Equilibrar crescimento e conservação
+prompt|id|Jelaskan mengapa pertumbuhan harus menghormati daya dukung alam.
+prompt|en|Explain why durable growth respects ecological limits.
+prompt|es|Explica por qué crecer exige respetar límites.
+prompt|fr|Explique pourquoi croître exige des limites.
+prompt|de|Erkläre, warum Wachstum Grenzen achten muss.
+prompt|pt|Explique por que crescer exige respeitar limites.
+say|Short-term extraction often inflates quarterly returns while eroding the ecological capital future generations rely upon.
+accept|short term extraction often inflates quarterly returns while eroding the ecological capital future generations rely upon
+tip|id|Gunakan jeda kontras sebelum 'while eroding'.
+tip|en|Pause subtly before 'while eroding'.
+tip|es|Haz pausa sutil antes de 'while eroding'.
+tip|fr|Marque une pause avant « while eroding ».
+tip|de|Pausiere kurz vor „while eroding“.
+tip|pt|Faça breve pausa antes de 'while eroding'.

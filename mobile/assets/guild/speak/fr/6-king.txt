@@ -1,0 +1,146 @@
+# Guild speak · fr · 6-king
+
+@ fr-spk-dico-6
+banner|both
+mode|read_aloud
+title|id|Tesis filsafat bahasa tentang peran kamus
+title|en|C2 thesis on dictionaries and usage
+title|es|Tesis C2 sobre el diccionario
+title|fr|Thèse C2 sur les dictionnaires
+title|de|Sprachphilosophische C2-These
+title|pt|Tese C2 sobre dicionários
+prompt|id|Seimbangkan nada sebelum dan sesudah koma dengan mantap.
+prompt|en|Balance both clauses cleanly across the middle comma.
+prompt|es|Equilibra ambas mitades con sosiego.
+prompt|fr|Équilibre les deux volets de cette phrase C2.
+prompt|de|Sprich beide Satzhälften ausgewogen.
+prompt|pt|Equilibre ambas as partes com precisão C2.
+say|Les dictionnaires consignent l’usage vivant au lieu de le décréter, mais la clarté reste un soin partagé.
+accept|les dictionnaires consignent l’usage vivant au lieu de le décréter mais la clarté reste un soin partagé
+tip|id|Kata ’consignent’ terdengar sangat tepat untuk pencatatan leksikal.
+tip|en|’Consignent’ expresses formal recording precision.
+tip|es|’Consignent’ da rigor académico.
+tip|fr|« Consignent » porte une précision savante.
+tip|de|„Consignent“ klingt präzise und gewählt.
+tip|pt|’Consignent’ traz rigor acadêmico.
+
+@ fr-spk-chiffre-6
+banner|both
+mode|respond
+title|id|Mengkritisi ilusi ketepatan angka desimal
+title|en|Critiquing illusion of decimal certainty
+title|es|Falsa certeza de cifras decimales
+title|fr|Illusion de précision chiffrée
+title|de|Scheingenauigkeit durch Dezimalen
+title|pt|Falsa precisão de decimais
+prompt|id|Jelaskan bahwa desimal rinci menutup ketidakpastian model dasar.
+prompt|en|Show how extra decimals disguise fragile assumptions.
+prompt|es|Explica cómo tantos decimales ocultan modelos débiles.
+prompt|fr|Explique comment l’excès de décimales trompe l’esprit.
+prompt|de|Zeige, wie Dezimalen unsichere Annahmen verbergen.
+prompt|pt|Explique como decimais ocultam modelos frágeis.
+say|Multiplier les décimales endort souvent l’esprit critique là où l’hypothèse initiale reste fragile.
+accept|multiplier les décimales endort souvent l’esprit critique là où l’hypothèse initiale reste fragile
+tip|id|Ekspresi ’là où...’ menegaskan batasan epistemologis secara elegan.
+tip|en|’Là où’ anchors philosophical qualification.
+tip|es|’Là où’ delimita la crítica con fineza.
+tip|fr|« Là où » nuance brillamment en C2.
+tip|de|„Là où“ setzt eine feine Abgrenzung.
+tip|pt|’Là où’ delimita a crítica com elegância.
+
+@ fr-spk-clas-6
+banner|both
+mode|respond
+title|id|Mengapa karya klasik selalu diterjemahkan ulang
+title|en|Why each age retranslates classics
+title|es|Por qué se retraducen los clásicos
+title|fr|Pourquoi retraduire les classiques
+title|de|Warum Klassiker neu übersetzt werden
+title|pt|Por que clássicos são retraduzidos
+prompt|id|Terangkan alasan sastra untuk menyambut kembali suara lama bagi pendengar kini.
+prompt|en|Articulate how retranslation stages a living dialogue.
+prompt|es|Explica la retraducción como encuentro vivo.
+prompt|fr|Explique la retraduction comme dialogue actuel.
+prompt|de|Erkläre Neuübersetzung als lebendigen Dialog.
+prompt|pt|Explique a retradução como diálogo vivo.
+say|Retraduire un chef-d’œuvre ne corrige pas tant ses aînés qu’il n’ouvre une écoute contemporaine.
+accept|retraduire un chef-d’œuvre ne corrige pas tant ses aînés qu’il n’ouvre une écoute contemporaine
+tip|id|Konstruksi ’ne ... pas tant ... que ne ...’ adalah mahkota sintaksis DALF C2.
+tip|en|’Ne pas tant ... qu’il n’...’ showcases C2 command.
+tip|es|’Ne pas tant... que...’ muestra dominio C2.
+tip|fr|« Ne pas tant … qu’il n’… » brille au niveau C2.
+tip|de|„Ne pas tant … qu’il n’…“ zeigt C2-Stil.
+tip|pt|’Ne pas tant ... qu’il n’...’ mostra domínio C2.
+
+@ fr-spk-cite-6
+banner|both
+mode|respond
+title|id|Membela perawatan senyap prasarana publik
+title|en|Defending quiet civic maintenance
+title|es|Defender el mantenimiento discreto
+title|fr|Défendre l’entretien public durable
+title|de|Fürsorge für öffentliche Infrastruktur
+title|pt|Defender a manutenção pública contínua
+prompt|id|Bandingkan upacara peresmian sesaat dengan pemeliharaan bertahun-tahun.
+prompt|en|Contrast fleeting ribbon-cuttings against patient stewardship.
+prompt|es|Contrasta inauguraciones vistosas con cuidado paciente.
+prompt|fr|Oppose faste éphémère et soin durable.
+prompt|de|Vergleiche feierlichen Glanz mit stiller Pflege.
+prompt|pt|Contraste vitrines breves com cuidado contínuo.
+say|La maturité publique se mesure moins aux inaugurations éclatantes qu’à l’entretien fidèle des réseaux.
+accept|la maturité publique se mesure moins aux inaugurations éclatantes qu’à l’entretien fidèle des réseaux
+tip|id|Kata ’fidèle’ memberi nuansa pengabdian tenang yang manusiawi.
+tip|en|’Entretien fidèle’ adds humane literary warmth.
+tip|es|’Entretien fidèle’ aporta calidez literaria.
+tip|fr|« Entretien fidèle » donne une juste noblesse.
+tip|de|„Entretien fidèle“ verleiht ruhige Würde.
+tip|pt|’Entretien fidèle’ traz nobreza serena.
+
+
+@ fr-spk-droit-v2-6
+banner|both
+mode|read_aloud
+title|id|Kepastian hukum dan keadilan
+title|en|Precedent and justice
+title|es|Jurisprudencia
+title|fr|Précédent et justice
+title|de|Rechtsprechung
+title|pt|Jurisprudência
+prompt|id|Sampaikan pernyataan hukum tingkat C2.
+prompt|en|Deliver a poised C2 legal statement.
+prompt|es|Expón esta reflexión C2.
+prompt|fr|Prononce cette réflexion C2.
+prompt|de|Sprich diese C2-Aussage ruhig.
+prompt|pt|Faça a reflexão C2.
+say|Une jurisprudence durable concilie la fidélité au précédent avec le courage moral de réviser les règles devenues injustes.
+accept|une jurisprudence durable concilie la fidelite au precedent avec le courage moral de reviser les regles devenues injustes
+tip|id|Jaga tempo tenang dan berwibawa.
+tip|en|Keep a calm, authoritative tempo.
+tip|es|Mantén ritmo sereno.
+tip|fr|Garde un rythme posé et ferme.
+tip|de|Halte ruhiges Tempo.
+tip|pt|Mantenha ritmo sereno.
+
+@ fr-spk-traduction-v2-6
+banner|both
+mode|respond
+title|id|Kritik terjemahan sastra
+title|en|Literary translation
+title|es|Traducción literaria
+title|fr|Traduction littéraire
+title|de|Übersetzungskritik
+title|pt|Tradução literária
+prompt|id|Jelaskan perbedaan literalitas dan irama.
+prompt|en|Contrast literal rendering with cadence.
+prompt|es|Contrasta literalidad y ritmo.
+prompt|fr|Oppose littéralité et cadence.
+prompt|de|Vergleiche Treue und Klang.
+prompt|pt|Contraste literalidade e ritmo.
+say|Une grande traduction calque rarement la syntaxe mot à mot ; elle recrée plutôt la gravité discrète de la voix originelle.
+accept|une grande traduction calque rarement la syntaxe mot a mot elle recree plutot la gravite discrete de la voix originelle
+tip|id|Beri jeda retoris sebelum ’elle recrée’.
+tip|en|Hold a brief pause before ’elle recrée’.
+tip|es|Pausa breve antes de ’elle recrée’.
+tip|fr|Pause rhétorique avant « elle recrée ».
+tip|de|Kurze Pause vor „elle recrée“.
+tip|pt|Pausa antes de ’elle recrée’.

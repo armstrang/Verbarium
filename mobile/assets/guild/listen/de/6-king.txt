@@ -1,0 +1,117 @@
+# Guild listen · de · 6-king
+
+@ de-lis-chron-6
+banner|both
+rate|0.85|1.0
+title|id|Arsip pajak resmi versus nyanyian rakyat
+title|en|Ledgers vs oral songs in history
+title|es|Registros fiscales frente a cantos
+title|fr|Registres fiscaux et chants oraux
+title|de|Steuerbücher vs Volkslieder
+title|pt|Registros fiscais vs cantos orais
+audio|Staatliche Steuerbücher bewahren akribische Zahlen, glätten jedoch Konflikte; mündliche Lieder hingegen bewahren die seelische Färbung einer Zeit, selbst wenn exakte Jahreszahlen verschwimmen.
+ex|fill|Staatliche Bücher glätten oft politische [Konflikte].|Streit
+ex|choose|Welche Schwäche haben mündliche Lieder für Historiker?|Exakte Jahreszahlen verschwimmen.|Sie enthalten keinerlei Gefühle.,Sie wurden amtlich zensiert.,Sie beschreiben nur Steuern.
+note|id|Kata keterangan 'hingegen' menegaskan keseimbangan dua sisi di tingkat C2.
+note|en|'Hingegen' marks an incisive C2 symmetrical contrast.
+note|es|'Hingegen' señala un contraste simétrico C2.
+note|fr|« Hingegen » pose un contraste symétrique C2.
+note|de|„Hingegen“ bildet ein klares C2-Gegengewicht.
+note|pt|'Hingegen' marca contraste simétrico C2.
+
+@ de-lis-prog-6
+banner|both
+rate|0.85|1.0
+title|id|Ilusi ketepatan angka ramalan desimal
+title|en|Illusion of decimal certainty
+title|es|Falsa seguridad en cifras decimales
+title|fr|Illusion de précision décimale
+title|de|Scheingenauigkeit von Prognosen
+title|pt|Ilusão de precisão decimal
+audio|Wer eine unsichere Schätzung als zweiundsiebzig Komma vier Prozent ausgibt, wiegt Zuhörer in falscher Sicherheit über brüchige Grundannahmen.
+ex|fill|Genaue Kommastellen wiegen Zuhörer in falscher [Sicherheit].|Gewissheit
+ex|choose|Was bleibt hinter der genauen Zahl tatsächlich verborgen?|Brüchige Grundannahmen.|Schnellere Rechenleistung.,Geheime Druckerfarben.,Neue Steuertabellen.
+note|id|Idiom 'in falscher Sicherheit wiegen' berarti meninabobokan keyakinan palsu.
+note|en|'In Sicherheit wiegen' means lulling into false confidence.
+note|es|'In Sicherheit wiegen' equivale a dar falsa calma.
+note|fr|« In Sicherheit wiegen » signifie bercer d’illusions.
+note|de|„In Sicherheit wiegen“ heißt trügerisch beruhigen.
+note|pt|'In Sicherheit wiegen' significa iludir com falsa segurança.
+
+@ de-lis-jevons-6
+banner|both
+rate|0.85|1.0
+title|id|Paradoks efisiensi energi dalam industri
+title|en|Rebound paradox in energy savings
+title|es|Paradoja del rebote energético
+title|fr|Paradoxe du rebond énergétique
+title|de|Rebound-Effekt bei Energieeinsparung
+title|pt|Efeito rebote na eficiência energética
+audio|Sobald Antriebe pro Fahrt merklich sparsamer laufen, steigt der Gesamtverbrauch häufig wieder an, sofern klare Preisregeln nicht die eingesparte Kapazität begrenzen.
+ex|fill|Der Gesamtverbrauch steigt ohne Begrenzung wieder [an].|zunehmen
+ex|choose|Was verhindert den unerwarteten Anstieg?|Klare Preisregeln für die Nutzung.|Breitere Landstraßen.,Dunklere Werkhallen.,Längere Sommerferien.
+note|id|Tangkap kata kerja 'ansteigen' yang terpisah ('steigt ... wieder an').
+note|en|Notice 'steigt ... an' (= increases again).
+note|es|Observa el verbo separable 'steigt ... an'.
+note|fr|Repère « steigt … an » (augmente à nouveau).
+note|de|Erkenne „steigt … an“.
+note|pt|Note o verbo separado 'steigt ... an'.
+
+@ de-lis-civic-6
+banner|both
+rate|0.85|1.0
+title|id|Monumen megah versus balai warga sederhana
+title|en|Monuments vs everyday civic halls
+title|es|Monumentos frente a casas vecinales
+title|fr|Monuments ou maisons de quartier
+title|de|Prunkbauten vs Stadtteilhäuser
+title|pt|Monumentos vs centros de bairro
+audio|Repräsentative Prunkbauten schmeicheln Stiftern am Eröffnungstag, während schlichte Nachbarschaftshäuser erst durch jahrzehntelange spontane Aneignung echte Zuneigung gewinnen.
+ex|fill|Schlichte Häuser gewinnen über Jahre echte [Zuneigung].|Wertschätzung
+ex|choose|Wen beeindrucken Prunkbauten vor allem sofort?|Stifter am Eröffnungstag.|Nachtwächter im Park.,Schüler im Bus.,Briefträger im Regen.
+note|id|Nuansa C2 antara gengsi seremonial sesaat dan kepemilikan warga jangka panjang.
+note|en|Contrast fleeting prestige against lived daily affection.
+note|es|Contrasta prestigio efímero y afecto cotidiano.
+note|fr|Oppose prestige éphémère et appropriation durable.
+note|de|Stelle Tagesruhm gegen gelebte Alltagsbindung.
+note|pt|Contraste prestígio imediato e vínculo duradouro.
+
+
+@ de-lis-rhetoric-v2-6
+banner|both
+rate|0.85|1.0
+title|id|Retorika kebijakan publik
+title|en|Rhetoric of public policy
+title|es|Retórica de políticas públicas
+title|fr|Rhétorique publique
+title|de|Rhetorik öffentlicher Debatten
+title|pt|Retórica de políticas públicas
+audio|Wenn öffentliche Debatten komplexe Abwägungen auf Parolen verkürzen, verlieren Bürger das Vokabular, um Institutionen an messbaren Ergebnissen zu messen.
+ex|fill|Parolen schwächen die Prüfung [messbarer] Ergebnisse.|Nuance
+ex|choose|Worin liegt die Gefahr von Parolen?|Ergebnisse lassen sich kaum noch prüfen.|Reden werden länger.,Zeitungen drucken weniger.,Sitzungen beginnen früher.
+note|id|Achte auf die präzise Kausalität.
+note|en|Achte auf die präzise Kausalität.
+note|es|Achte auf die präzise Kausalität.
+note|fr|Achte auf die präzise Kausalität.
+note|de|Achte auf die präzise Kausalität.
+note|pt|Achte auf die präzise Kausalität.
+
+
+@ de-lis-historiography-v2-6
+banner|both
+rate|0.85|1.0
+title|id|Bias sumber sejarah primer
+title|en|Primary source historiography
+title|es|Historiografía de fuentes
+title|fr|Critique des sources historiques
+title|de|Quellenkritik in der Geschichte
+title|pt|Crítica de fontes históricas
+audio|Sorgfältige Historiker lesen höfische Chroniken neben schlichten Steuerbüchern, da Auslassungen oft ebenso viel verraten wie feierliche Berichte.
+ex|fill|Historiker prüfen Chroniken neben [Steuerbüchern].|Quelle
+ex|choose|Warum vergleicht man beide Quellen?|Auslassungen verraten ebenso viel wie Lob.|Steuerbücher sind bunter.,Chroniken fehlen stets.,Steuerlisten sind kürzer.
+note|id|Erkenne die C2-Antithese zwischen Auslassen und Feiern.
+note|en|Erkenne die C2-Antithese zwischen Auslassen und Feiern.
+note|es|Erkenne die C2-Antithese zwischen Auslassen und Feiern.
+note|fr|Erkenne die C2-Antithese zwischen Auslassen und Feiern.
+note|de|Erkenne die C2-Antithese zwischen Auslassen und Feiern.
+note|pt|Erkenne die C2-Antithese zwischen Auslassen und Feiern.

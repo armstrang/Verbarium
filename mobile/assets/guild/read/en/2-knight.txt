@@ -1,0 +1,93 @@
+# Guild read · en · 2-knight
+
+@ en-read-nighttrain-2
+banner|both
+title|id|Kebangkitan kereta malam lintas negara
+title|en|Return of cross-border night trains
+title|es|El regreso de los trenes nocturnos
+title|fr|Le retour des trains de nuit
+title|de|Rückkehr der Nachtzüge
+title|pt|O retorno dos trens noturnos
+passage|As travelers seek lower carbon footprints, sleeper trains are [gaining] fresh popularity across neighboring capitals. Boarding in the evening lets passengers wake near a new city center without [wasting] daylight on airport [queues].
+gloss|gaining|id=memperoleh / meningkat|en=gaining|es=ganando|fr=gagnant|de=gewinnen|pt=ganhando
+gloss|wasting|id=membuang percuma|en=wasting|es=desperdiciando|fr=gaspiller|de=verschwenden|pt=desperdiçar
+gloss|queues|id=antrean|en=queues|es=colas|fr=files|de=Schlangen|pt=filas
+q|id|Apa keuntungan praktis naik kereta malam?|en|What practical advantage do night trains offer?|es|¿Qué ventaja práctica ofrecen?|fr|Quel avantage pratique offrent-ils ?|de|Welchen praktischen Vorteil bieten sie?|pt|Qual vantagem prática eles trazem?|Saving daylight that airports consume.|Cheaper mountain hotels.,Faster highway taxis.,Unlimited free baggage.
+q|id|Mengapa peminatnya meningkat sekarang?|en|Why is demand rising now?|es|¿Por qué aumenta ahora su demanda?|fr|Pourquoi leur succès grandit-il ?|de|Warum steigt die Nachfrage jetzt?|pt|Por que a procura cresce agora?|Travelers seek lower carbon emissions.|Rail tracks just opened yesterday.,Short flights banned luggage.,Hotels closed downtown.
+
+@ en-read-craft-2
+banner|both
+title|id|Bengkel perbaikan perabot tua
+title|en|A neighborhood furniture restorer
+title|es|Taller de restauración de muebles
+title|fr|Atelier de restauration de bois
+title|de|Werkstatt für alte Möbel
+title|pt|Oficina de restauro de móveis
+passage|Instead of discarding wobbly wooden chairs, residents bring heirloom pieces to Omar’s workshop. With patience and hand tools, he [replaces] split joints and preserves original grain so memories stay [intact] across [generations].
+gloss|replaces|id=mengganti|en=replaces|es=reemplaza|fr=remplace|de=ersetzt|pt=substitui
+gloss|intact|id=utuh terjaga|en=intact|es=intacto|fr=intact|de=unversehrt|pt=intacto
+gloss|generations|id=generasi|en=generations|es=generaciones|fr=générations|de=Generationen|pt=gerações
+q|id|Mengapa pelanggan tidak langsung membuang kursi lama?|en|Why do residents keep old chairs?|es|¿Por qué conservan las sillas antiguas?|fr|Pourquoi garde-t-on ces chaises ?|de|Warum behalten Bewohner alte Stühle?|pt|Por que moradores guardam cadeiras?|They are cherished family pieces.|Plastic chairs cost ten times more.,The city forbids furniture trash.,Maple trees went extinct.
+q|id|Bagaimana cara kerja Omar di bengkelnya?|en|How does Omar restore the chairs?|es|¿Cómo restaura Omar las sillas?|fr|Comment Omar les répare-t-il ?|de|Wie arbeitet Omar?|pt|Como Omar restaura as peças?|With patience and hand tools.|With heavy metal cranes.,Using plastic foam sheets.,Shipping parts overseas.
+
+@ en-read-bee-2
+banner|toefl
+title|id|Taman atap bagi lebah penyendiri
+title|en|Rooftop habitats for wild bees
+title|es|Hábitats de azotea para abejas
+title|fr|Refuges sur les toits pour abeilles
+title|de|Dachgärten für Wildbienen
+title|pt|Refúgios de terraço para abelhas
+passage|Even dense city centers can [shelter] solitary pollinators when high rooftops grow native wildflowers. Unlike hive bees, solitary species rarely sting and only need narrow hollow stems to [raise] their next [brood].
+gloss|shelter|id=melindungi / menaungi|en=shelter|es=albergar|fr=abriter|de=schützen|pt=abrigar
+gloss|raise|id=membesarkan|en=raise|es=criar|fr=élever|de=aufziehen|pt=criar
+gloss|brood|id=keturunan|en=brood|es=cría|fr=couvée|de=Brut|pt=ninhada
+q|id|Apa ciri khas lebah penyendiri dibanding lebah madu?|en|How do solitary bees differ from hive bees?|es|¿En qué difieren de las de colmena?|fr|En quoi diffèrent-elles des ruches ?|de|Wie unterscheiden sich Wildbienen?|pt|Como elas diferem das abelhas de colmeia?|They rarely sting and nest in hollow stems.|They produce tons of dark honey.,They migrate thousands of miles.,They destroy glass windows.
+q|id|Tanaman apa yang sebaiknya ditanam di atap?|en|What should be planted on roofs?|es|¿Qué conviene plantar en azoteas?|fr|Que faut-il planter sur les toits ?|de|Was sollte auf Dächern wachsen?|pt|O que plantar nos terraços?|Native wildflowers.|Exotic palm trees.,Synthetic turf grass.,Tall pine forests.
+
+@ en-read-swim-2
+banner|ielts
+title|id|Kolam renang terbuka musim dingin
+title|en|Open-air lidos in cold cities
+title|es|Piscinas al aire libre en invierno
+title|fr|Piscines d’hiver en plein air
+title|de|Freibäder in kalten Städten
+title|pt|Piscinas abertas no frio
+passage|Across northern towns, volunteers have reopened historic stone lidos for brisk morning swims. Enthusiasts [insist] that stepping into cold water sharpens [focus] and builds quiet social [bonds] before work.
+gloss|insist|id=bersikeras / meyakini|en=insist|es=insisten|fr=assurent|de=betonen|pt=insistem
+gloss|focus|id=konsentrasi|en=focus|es=concentración|fr=concentration|de=Konzentration|pt=concentração
+gloss|bonds|id=ikatan kebersamaan|en=bonds|es=lazos|fr=liens|de=Bindungen|pt=laços
+q|id|Apa manfaat yang dirasakan perenang pagi?|en|What benefits do swimmers report?|es|¿Qué beneficios dicen sentir?|fr|Quels bienfaits ressentent-ils ?|de|Welche Vorteile nennen Schwimmer?|pt|Que benefícios os nadadores relatam?|Sharper focus and morning fellowship.|Higher body height.,Zero heating bills.,Instant sunburn relief.
+q|id|Siapa yang mengaktifkan kembali kolam ini?|en|Who helped reopen these pools?|es|¿Quién impulsó reabrir las piscinas?|fr|Qui a rouvert ces bassins ?|de|Wer half bei der Wiedereröffnung?|pt|Quem reabriu essas piscinas?|Local volunteers.|Foreign airline crews.,Computer factories.,Taxi cooperatives.
+
+
+@ en-read-seed-v2-2
+banner|both
+title|id|Perpustakaan benih lokal
+title|en|A neighborhood seed library
+title|es|Biblioteca vecinal de semillas
+title|fr|Grainothèque de quartier
+title|de|Saatgutbibliothek im Viertel
+title|pt|Biblioteca comunitária de sementes
+passage|Inside the town library, a wooden [cabinet] holds packets of heirloom seeds instead of books. Borrowers plant the [seeds] in spring and return a fresh [harvest] in autumn.
+gloss|cabinet|id=lemari|en=cabinet|es=armario|fr=armoire|de=Schrank|pt=armário
+gloss|seeds|id=benih|en=seeds|es=semillas|fr=graines|de=Samen|pt=sementes
+gloss|harvest|id=panen|en=harvest|es=cosecha|fr=récolte|de=Ernte|pt=colheita
+q|id|What is stored inside the wooden cabinet?|en|What is stored inside the wooden cabinet?|es|What is stored inside the wooden cabinet?|fr|What is stored inside the wooden cabinet?|de|What is stored inside the wooden cabinet?|pt|What is stored inside the wooden cabinet?|Packets of heirloom seeds.|Rare silver coins.,Old cinema tickets.,Broken violins.
+q|id|What do borrowers return in autumn?|en|What do borrowers return in autumn?|es|What do borrowers return in autumn?|fr|What do borrowers return in autumn?|de|What do borrowers return in autumn?|pt|What do borrowers return in autumn?|A fresh harvest of seeds.|A written essay.,A metal bucket.,Two library cards.
+
+
+@ en-read-mentorship-v2-2
+banner|toefl
+title|id|Program mentor mahasiswa baru
+title|en|Peer mentoring for freshmen
+title|es|Mentoría entre estudiantes
+title|fr|Tutorat étudiant
+title|de|Mentoring für Erstsemester
+title|pt|Mentoria entre estudantes
+passage|Universities that pair first-year students with senior [mentors] report higher attendance during exam weeks. Informal weekly [meetings] help newcomers solve study [obstacles] before stress builds.
+gloss|mentors|id=mentor|en=mentors|es=mentores|fr=mentors|de=Mentoren|pt=mentores
+gloss|meetings|id=pertemuan|en=meetings|es=reuniones|fr=rencontres|de=Treffen|pt=encontros
+gloss|obstacles|id=hambatan|en=obstacles|es=obstáculos|fr=obstacles|de=Hürden|pt=obstáculos
+q|id|What outcome do mentoring programs report?|en|What outcome do mentoring programs report?|es|What outcome do mentoring programs report?|fr|What outcome do mentoring programs report?|de|What outcome do mentoring programs report?|pt|What outcome do mentoring programs report?|Higher attendance during exam weeks.|Shorter summer breaks.,Cheaper dorm meals.,Larger lecture halls.
+q|id|How do weekly meetings help newcomers?|en|How do weekly meetings help newcomers?|es|How do weekly meetings help newcomers?|fr|How do weekly meetings help newcomers?|de|How do weekly meetings help newcomers?|pt|How do weekly meetings help newcomers?|They solve study obstacles early.|They replace final exams.,They assign extra fees.,They cancel morning labs.

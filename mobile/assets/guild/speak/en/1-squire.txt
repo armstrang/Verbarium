@@ -1,0 +1,146 @@
+# Guild speak · en · 1-squire
+
+@ en-spk-cafe-1
+banner|both
+mode|respond
+title|id|Mengganti pesanan yang keliru
+title|en|Politely fixing a wrong order
+title|es|Corregir un pedido equivocado
+title|fr|Corriger une commande erronée
+title|de|Eine falsche Bestellung klären
+title|pt|Corrigir um pedido errado
+prompt|id|Pelayan membawakan kopi dingin padahal kamu memesan teh panas.
+prompt|en|The server brought iced coffee when you ordered hot tea.
+prompt|es|El camarero trajo café frío en lugar de té caliente.
+prompt|fr|Le serveur a apporté un café glacé au lieu d’un thé chaud.
+prompt|de|Der Kellner brachte Eiskaffee statt heißem Tee.
+prompt|pt|O garçom trouxe café gelado em vez de chá quente.
+say|I am sorry to bother you, but I actually ordered hot tea.
+accept|i am sorry to bother you but i actually ordered hot tea|sorry i think i ordered hot tea|excuse me i ordered hot tea
+tip|id|Mulai dengan 'I am sorry to bother you' agar terdengar ramah.
+tip|en|Open gently with 'I am sorry to bother you'.
+tip|es|Empieza con suavidad para sonar amable.
+tip|fr|Commence doucement pour rester aimable.
+tip|de|Beginne freundlich mit einer Entschuldigung.
+tip|pt|Comece de forma gentil e direta.
+
+@ en-spk-doctor-1
+banner|both
+mode|read_aloud
+title|id|Menjelaskan jadwal kunjungan klinik
+title|en|Explaining a clinic appointment
+title|es|Explicar una cita médica
+title|fr|Expliquer un rendez-vous médical
+title|de|Einen Arzttermin erklären
+title|pt|Explicar uma consulta
+prompt|id|Bacakan kalimat ini dengan penekanan pada waktu dan hari.
+prompt|en|Read aloud stressing the day and time clearly.
+prompt|es|Lee en voz alta marcando el día y la hora.
+prompt|fr|Lis à haute voix en marquant le jour et l’heure.
+prompt|de|Lies laut vor und betone Tag und Uhrzeit.
+prompt|pt|Leia em voz alta destacando dia e horário.
+say|My appointment was moved from Tuesday morning to Thursday afternoon.
+accept|my appointment was moved from tuesday morning to thursday afternoon
+tip|id|Tekankan kata 'Tuesday' dan 'Thursday' supaya kontras waktu jelas.
+tip|en|Contrast 'Tuesday' and 'Thursday' clearly.
+tip|es|Contrasta bien 'Tuesday' y 'Thursday'.
+tip|fr|Détache bien « Tuesday » et « Thursday ».
+tip|de|Betone „Tuesday“ und „Thursday“ deutlich.
+tip|pt|Destaque 'Tuesday' e 'Thursday' com clareza.
+
+@ en-spk-dorm-1
+banner|toefl
+mode|respond
+title|id|Menawarkan belajar kelompok asrama
+title|en|Proposing a dorm study session
+title|es|Proponer una sesión de estudio
+title|fr|Proposer une séance d’étude
+title|de|Eine Lerngruppe vorschlagen
+title|pt|Propor um grupo de estudo
+prompt|id|Ajak teman kuliah mengulang catatan sebelum kuis Jumat.
+prompt|en|Invite a classmate to review notes before Friday's quiz.
+prompt|es|Invita a un compañero a repasar antes del examen.
+prompt|fr|Invite un camarade à réviser avant l’interro.
+prompt|de|Lade einen Kommilitonen zum Wiederholen ein.
+prompt|pt|Convide um colega para revisar antes do teste.
+say|Would you like to review our lecture notes before Friday?
+accept|would you like to review our lecture notes before friday|do you want to review our notes before friday
+tip|id|Rangkaikan 'Would you like to' dengan lancar tanpa terputus.
+tip|en|Link 'Would you like to' smoothly.
+tip|es|Enlaza 'Would you like to' con fluidez.
+tip|fr|Enchaîne « Would you like to » sans coupure.
+tip|de|Verbinde „Would you like to“ flüssig.
+tip|pt|Conecte 'Would you like to' naturalmente.
+
+@ en-spk-flat-1
+banner|ielts
+mode|read_aloud
+title|id|Menyampaikan kabar kamar sewa
+title|en|Sharing flat rental details
+title|es|Comentar detalles de un piso
+title|fr|Décrire une location d’appartement
+title|de|Mietdetails einer Wohnung nennen
+title|pt|Detalhar o aluguel de um quarto
+prompt|id|Lafalkan pengumuman singkat sewa apartemen Inggris dengan tenang.
+prompt|en|Read this short British flatshare summary smoothly.
+prompt|es|Lee este breve anuncio británico con calma.
+prompt|fr|Lis cette annonce britannique calmement.
+prompt|de|Lies diese britische Wohnungsnotiz ruhig vor.
+prompt|pt|Leia este breve relato britânico com calma.
+say|The flat near the park includes heating in the monthly rent.
+accept|the flat near the park includes heating in the monthly rent
+tip|id|Jaga intonasi turun datar pada kata 'rent' di akhir kalimat.
+tip|en|Keep a steady falling tone on 'rent'.
+tip|es|Mantén un tono descendente al final.
+tip|fr|Baisse légèrement la voix sur « rent ».
+tip|de|Senke die Stimme ruhig bei „rent“.
+tip|pt|Desça o tom suavemente ao final.
+
+
+@ en-spk-train-v2-1
+banner|both
+mode|read_aloud
+title|id|Memesan tiket kereta
+title|en|Booking a return train ticket
+title|es|Reservar billete de tren
+title|fr|Réserver un billet de train
+title|de|Rückfahrkarte buchen
+title|pt|Reservar passagem de trem
+prompt|id|Ucapkan permintaan tiket pulang-pergi dengan sopan.
+prompt|en|Request a return ticket politely.
+prompt|es|Pide un billete de ida y vuelta.
+prompt|fr|Demande un aller-retour poliment.
+prompt|de|Bitte höflich um eine Rückfahrkarte.
+prompt|pt|Peça uma passagem de ida e volta.
+say|I would like a return ticket to York on the nine o'clock train, please.
+accept|i would like a return ticket to york on the nine o clock train please|i want a return ticket to york at nine please
+tip|id|Ucapkan 'nine o'clock' dengan ritme tenang.
+tip|en|Keep 'nine o'clock' crisp and unhurried.
+tip|es|Pronuncia 'nine o'clock' con calma.
+tip|fr|Prononce « nine o’clock » posément.
+tip|de|Sprich „nine o'clock“ ruhig aus.
+tip|pt|Fale 'nine o'clock' com calma.
+
+@ en-spk-weekend-v2-1
+banner|toefl
+mode|respond
+title|id|Rencana akhir pekan
+title|en|Sharing weekend plans
+title|es|Planes de fin de semana
+title|fr|Projets du week-end
+title|de|Wochenendpläne teilen
+title|pt|Planos de fim de semana
+prompt|id|Jelaskan rencana kunjungan perpustakaan dan taman.
+prompt|en|Describe your plan to visit the library and park.
+prompt|es|Explica tu plan de biblioteca y parque.
+prompt|fr|Décris ton projet de bibliothèque et parc.
+prompt|de|Beschreibe deinen Plan für Bibliothek und Park.
+prompt|pt|Descreva seu plano de biblioteca e parque.
+say|On Saturday morning I plan to study at the library, then walk through the park.
+accept|on saturday morning i plan to study at the library then walk through the park
+tip|id|Beri jeda tipis sebelum 'then'.
+tip|en|Pause briefly before 'then'.
+tip|es|Haz una pausa breve antes de 'then'.
+tip|fr|Fais une courte pause avant « then ».
+tip|de|Mache eine kurze Pause vor „then“.
+tip|pt|Faça breve pausa antes de 'then'.

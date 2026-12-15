@@ -9,6 +9,7 @@ import 'package:flutter/material.dart';
 import '../app/app.dart';
 import '../app/lang.dart';
 import '../app/widget_glass.dart';
+import 'icons.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -130,7 +131,11 @@ class _WidgetStylePageState extends State<WidgetStylePage> {
                   Press(
                     onTap: () => Navigator.of(context).pop(),
                     label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                    child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
+                    child: SizedBox(
+                      width: 48,
+                      height: 48,
+                      child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
+                    ),
                   ),
                   Expanded(
                     child: Text(
@@ -261,7 +266,7 @@ class _StyleCard extends StatelessWidget {
           decoration: BoxDecoration(
             color: pal.field,
             border: Border.all(color: chosen ? pal.ink : pal.line, width: chosen ? 2.5 : 1),
-            borderRadius: BorderRadius.circular(12),
+            borderRadius: BorderRadius.circular(Rad.folio),
           ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -269,7 +274,7 @@ class _StyleCard extends StatelessWidget {
               Row(
                 children: [
                   Expanded(child: Text(glassName(glass), style: T.display(20, pal.ink))),
-                  if (chosen) Icon(Icons.check, color: pal.ink, size: 22, semanticLabel: null),
+                  if (chosen) CodexIcon(Glyph.waxCheck, color: pal.ink, size: 20),
                 ],
               ),
               Text(_glassAbout(glass), style: T.body(14.5, pal.muted, height: 1.35)),
@@ -568,7 +573,7 @@ class _YourWall extends StatelessWidget {
       decoration: BoxDecoration(
         color: pal.field,
         border: Border.all(color: pal.line),
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(Rad.folio),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -607,7 +612,7 @@ class _YourWall extends StatelessWidget {
           const SizedBox(height: 10),
           ExcludeSemantics(
             child: ClipRRect(
-              borderRadius: BorderRadius.circular(12),
+              borderRadius: BorderRadius.circular(Rad.frame),
               child: Container(
                 height: 190,
                 padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 14),

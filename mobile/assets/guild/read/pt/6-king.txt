@@ -1,0 +1,93 @@
+# Guild read · pt · 6-king
+
+@ pt-read-lei6-6
+banner|both
+title|id|Preseden hukum menghadapi lonjakan teknis cepat
+title|en|Legal analogy amid fast technical change
+title|es|Precedente jurídico ante cambios rápidos
+title|fr|Analogie juridique et rupture technique
+title|de|Rechtsanalogie im raschen Wandel
+title|pt|Analogia jurídica em era técnica
+passage|Os tribunais garantem previsibilidade econômica raciocinando por analogia com casos anteriores mesmo quando códigos avançam devagar. Contudo, sempre que contratos digitais [separam] ganho material e domicílio legal, metáforas esticadas geram doutrina [frágil] até que legisladores voltem a [formular] deveres básicos.
+gloss|separam|id=memisahkan|en=sever|es=desvinculan|fr=dissocient|de=trennen|pt=separam
+gloss|frágil|id=rapuh|en=brittle|es=frágil|fr=fragile|de=brüchig|pt=frágil
+gloss|formular|id=merumuskan kembali|en=restate|es=reformular|fr=reformuler|de=neu fassen|pt=formular
+q|id|Kapan penalaran analogi di pengadilan menjadi rapuh?|en|When does legal reasoning by analogy turn brittle?|es|¿Cuándo falla el razonamiento analógico?|fr|Quand l’analogie devient-elle fragile ?|de|Wann wird Rechtsanalogie brüchig?|pt|Quando a analogia jurídica falha?|Quando contratos separam ganho e domicílio legal.|Quando juízes leem depressa.,Quando audiências duram pouco.,Quando bibliotecas fecham à tarde.
+q|id|Siapa yang wajib turun tangan menegaskan ulang kewajiban dasar?|en|Who must intervene to restate foundational duties?|es|¿Quién debe redefinir deberes?|fr|Qui doit reformuler les devoirs ?|de|Wer muss Grundpflichten neu bestimmen?|pt|Quem deve reformular deveres?|Os legisladores.|Editores de dicionário.,Guias de museus.,Inspetores postais.
+
+@ pt-read-homero6-6
+banner|both
+title|id|Mengapa setiap generasi menerjemahkan ulang karya klasik
+title|en|Why each age retranslates classics
+title|es|Por qué retraducimos los clásicos
+title|fr|Pourquoi retraduire les classiques
+title|de|Warum jede Epoche neu übersetzt
+title|pt|Por que cada época retraduz clássicos
+passage|O texto original permanece em sílabas estáveis enquanto toda tradução envelhece fatalmente, nutrida dos modismos e inquietações de um único decênio. Retraduzir Camões ou Homero significa menos corrigir tropeços passados do que [encenar] um encontro novo com o ouvido contemporâneo, impedindo a obra de [petrificar] como gesso de [museu].
+gloss|encenar|id=mementaskan kembali|en=stage|es=escenificar|fr=mettre en scène|de=inszenieren|pt=encenar
+gloss|petrificar|id=membatu kaku|en=petrify|es=petrificar|fr=pétrifier|de=versteinern|pt=petrificar
+gloss|museu|id=museum beku|en=museum|es=museo|fr=musée|de=Museum|pt=museu
+q|id|Mengapa terjemahan menua jauh lebih cepat dari naskah asli?|en|Why do translations date faster than originals?|es|¿Por qué envejece antes la traducción?|fr|Pourquoi vieillit-elle plus vite ?|de|Warum altern Übersetzungen rascher?|pt|Por que traduções envelhecem antes?|Bebem das inquietações de uma única década.|O papel antigo é inquebrável.,Autores reescrevem poemas todo ano.,Livros perdem páginas soltas.
+q|id|Apa peran terdalam penerjemahan ulang karya klasik?|en|What deeper purpose drives retranslation?|es|¿Qué busca en el fondo retraducir?|fr|Quel dessein porte la retraduction ?|de|Was bezweckt die Neuübersetzung?|pt|Qual o objetivo real de retraduzir?|Abrir um encontro vivo para o ouvido atual.|Corrigir apenas erros de impressão.,Encurtar capítulos longos.,Esconder notas críticas.
+
+@ pt-read-bayes6-6
+banner|both
+title|id|Lalai angka dasar dalam uji klinis penyakit langka
+title|en|Base-rate neglect in rare screenings
+title|es|Sesgo de tasa base en pruebas raras
+title|fr|Négligence du taux de base diagnostique
+title|de|Basisratenfehler in seltenen Tests
+title|pt|Negligência da taxa base clínica
+passage|Mesmo um exame clínico com sensibilidade de noventa e nove por cento gera falsos alertas numerosos quando aplicado em grupo onde a enfermidade é extremamente [rara]. Sem ponderar o cálculo conforme a [prevalência] real, submetem-se pessoas sãs a exames ansiosos sem clareza [diagnóstica].
+gloss|rara|id=sangat langka|en=scarce / rare|es=rarísima|fr=rarissime|de=selten|pt=rara
+gloss|prevalência|id=angka kejadian dasar|en=prevalence|es=prevalencia|fr=prévalence|de=Prävalenz|pt=prevalência
+gloss|diagnóstica|id=diagnostik|en=diagnostic|es=diagnóstica|fr=diagnostique|de=diagnostisch|pt=diagnóstica
+q|id|Mengapa tes akurat 99% menghasilkan banyak positif palsu?|en|Why can a 99%-sensitive test cause many false positives?|es|¿Por qué da falsos positivos un test al 99 %?|fr|Pourquoi tant de faux positifs à 99 % ?|de|Warum häufen sich Fehlalarme?|pt|Por que gera tantos falsos positivos?|Quando a enfermidade é muito rara na população.|Quando falta luz elétrica.,Quando formulários vêm em cinza.,Quando clínicas fecham cedo.
+q|id|Apa risiko bagi orang sehat bila prevalensi diabaikan?|en|What harm strikes healthy people when prevalence is ignored?|es|¿Qué riesgo amenaza a sanos?|fr|Quel tort subissent les sains ?|de|Was trifft gesunde Personen?|pt|Que dano atinge pessoas sãs?|Exames ansiosos sem ganho real de clareza.|Aumento no preço do metrô.,Perda do título eleitoral.,Fechamento de escolas.
+
+@ pt-read-oficio6-6
+banner|both
+title|id|Disiplin kerajinan tangan di era kesempurnaan mesin
+title|en|Handmade discipline amid uniform factory finish
+title|es|Disciplina manual frente a la serie
+title|fr|Patience artisanale et fini parfait
+title|de|Handwerkliche Strenge in glatter Zeit
+title|pt|Disciplina artesanal na era da perfeição
+passage|Quando máquinas entregam superfícies impecáveis a custo mínimo, o público volta a prezar leves marcas de goiva que revelam atenção humana. Romantizar o trabalho manual como mero enfeite ignora, porém, sua dura [disciplina]: educar vista e pulso em longos erros até a resistência da matéria [ceder] diante de sóbria [verdade].
+gloss|disciplina|id=disiplin tempaan keras|en=discipline|es=disciplina|fr=discipline|de=Disziplin|pt=disciplina
+gloss|ceder|id=luluh / menyerah|en=yield|es=ceder|fr=céder|de=nachgeben|pt=ceder
+gloss|verdade|id=kejujuran bentuk|en=truth|es=verdad|fr=vérité|de=Wahrheit|pt=verdade
+q|id|Sisi keras apa yang dilupakan pandangan romantis atas kriya?|en|What demanding core of craft does romance ignore?|es|¿Qué rigor oculta la idealización?|fr|Qu’oublie la vision romantique ?|de|Was übersieht bloße Verklärung?|pt|Que rigor a visão romântica esquece?|Longos anos de erro disciplinado com o material.|Pintar placas douradas de loja.,Comprar vitrines de vidro fino.,Vender café em galerias.
+q|id|Mengapa jejak alat tangan kini kembali dihargai?|en|Why are subtle hand marks cherished again?|es|¿Por qué se valoran hoy las huellas de herramienta?|fr|Pourquoi aime-t-on les traces d’outil ?|de|Warum schätzt man Werkzeugspuren neu?|pt|Por que marcas manuais voltaram a ser prezadas?|Atestam atenção humana real além da série impecável.|Tornam mesas bem mais leves.,Evitam poeira no verão.,Custam metade do plástico.
+
+
+@ pt-read-epistemology-v2-6
+banner|both
+title|id|Kerendahan hati epistemik
+title|en|Epistemic humility in science
+title|es|Humildad epistémica
+title|fr|Humilité épistémique
+title|de|Epistemische Bescheidenheit
+title|pt|Humildade epistêmica
+passage|A autoridade científica não nasce da [infalibilidade], mas da disposição de publicar anomalias que desafiam [paradigmas] vigentes. Quando o consenso vira dogma, a pesquisa perde sua [vitalidade] autocorretiva.
+gloss|infalibilidade|id=ketakbersalahan|en=infallibility|es=infalibilidad|fr=infaillibilité|de=Unfehlbarkeit|pt=infalibilidade
+gloss|paradigmas|id=paradigma|en=paradigms|es=paradigmas|fr=paradigmes|de=Paradigmen|pt=paradigmas
+gloss|vitalidade|id=daya hidup|en=vitality|es=vitalidad|fr=vitalité|de=Vitalität|pt=vitalidade
+q|id|De onde vem a autoridade científica?|en|De onde vem a autoridade científica?|es|De onde vem a autoridade científica?|fr|De onde vem a autoridade científica?|de|De onde vem a autoridade científica?|pt|De onde vem a autoridade científica?|De publicar anomalias contra paradigmas.|Da infalibilidade.,Do silêncio.,De slogans.
+q|id|O que ocorre quando o consenso vira dogma?|en|O que ocorre quando o consenso vira dogma?|es|O que ocorre quando o consenso vira dogma?|fr|O que ocorre quando o consenso vira dogma?|de|O que ocorre quando o consenso vira dogma?|pt|O que ocorre quando o consenso vira dogma?|A pesquisa perde a vitalidade autocorretiva.|Os dados dobram.,As provas somem.,Os livros encurtam.
+
+
+@ pt-read-cartography-v2-6
+banner|both
+title|id|Peta sebagai argumen budaya
+title|en|Cartography as cultural argument
+title|es|La cartografía como argumento
+title|fr|La cartographie comme récit
+title|de|Kartografie als Kulturdeutung
+title|pt|Cartografia como argumento
+passage|Nenhum mapa é um [espelho] neutro; toda projeção escolhe o que fica no centro e onde ocorre [distorção]. Ler atlas históricos com rigor exige observar tanto o traço quanto os [silêncios].
+gloss|espelho|id=cermin|en=mirror|es=espejo|fr=miroir|de=Spiegel|pt=espelho
+gloss|distorção|id=distorsi|en=distortion|es=distorsión|fr=distorsion|de=Verzerrung|pt=distorção
+gloss|silêncios|id=kebisuan / yang luput|en=silences|es=silencios|fr=silences|de=Leerstellen|pt=silêncios
+q|id|Por que nenhum mapa é neutro?|en|Por que nenhum mapa é neutro?|es|Por que nenhum mapa é neutro?|fr|Por que nenhum mapa é neutro?|de|Por que nenhum mapa é neutro?|pt|Por que nenhum mapa é neutro?|Toda projeção escolhe centro e distorção.|Usa muita tinta.,É pequeno.,Bússolas falham.
+q|id|O que exige a leitura crítica de atlas?|en|O que exige a leitura crítica de atlas?|es|O que exige a leitura crítica de atlas?|fr|O que exige a leitura crítica de atlas?|de|O que exige a leitura crítica de atlas?|pt|O que exige a leitura crítica de atlas?|Observar tanto o traço quanto os silêncios.|Decorar capitais.,Ignorar fronteiras.,Contar rios.

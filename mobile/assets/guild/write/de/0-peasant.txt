@@ -1,0 +1,147 @@
+# Guild write · de · 0-peasant
+
+@ de-wrt-intro-0
+banner|both
+kind|structured
+title|id|Kartu perkenalan singkat
+title|en|Short self introduction
+title|es|Presentación breve
+title|fr|Courte présentation
+title|de|Kurze Vorstellung
+title|pt|Apresentação curta
+prompt|id|Tulis 18–45 kata bahasa Jerman memperkenalkan nama, kota asal, dan satu hal yang kamu suka memakai 'heiße' dan 'komme'.
+prompt|en|Write 18–45 words introducing your name and city using 'heiße' and 'komme'.
+prompt|es|Escribe 18–45 palabras presentándote con 'heiße' y 'komme'.
+prompt|fr|Écris 18 à 45 mots pour te présenter avec « heiße » et « komme ».
+prompt|de|Schreibe 18–45 Wörter über dich mit „heiße“ und „komme“.
+prompt|pt|Escreva 18–45 palavras se apresentando com 'heiße' e 'komme'.
+must|min=16|max=55|kw=heiße,heisse|kw=komme
+model|Hallo! Ich heiße Mira und ich komme aus Yogyakarta. Jetzt lerne ich jeden Abend ein wenig Deutsch, weil ich bald durch Europa reisen möchte.
+rubric|id|Menyebutkan nama dan asal kota;Memakai 'heiße' dan 'komme' dengan akhiran -e;Huruf kapital pada kata benda Jerman tepat
+rubric|en|States name and origin;Uses 'heiße' and 'komme';Capitalizes German nouns cleanly
+rubric|es|Indica nombre y ciudad;Usa 'heiße' y 'komme';Mayúsculas en sustantivos
+rubric|fr|Donne nom et origine ;Utilise « heiße » et « komme » ;Majuscules des noms respectées
+rubric|de|Nennt Name und Ort;Nutzt „heiße“ und „komme“;Nomen großgeschrieben
+rubric|pt|Cita nome e cidade;Usa 'heiße' e 'komme';Substantivos em maiúscula
+
+@ de-wrt-morgen-0
+banner|both
+kind|structured
+title|id|Rutinitas pagi sebelum berangkat
+title|en|Morning routine note
+title|es|Rutina matinal
+title|fr|Routine du matin
+title|de|Mein Morgen
+title|pt|Rotina matinal
+prompt|id|Tulis 18–45 kata menceritakan pagimu memakai 'trinke' dan 'dann'.
+prompt|en|Write 18–45 words about your morning using 'trinke' and 'dann'.
+prompt|es|Escribe 18–45 palabras sobre tu mañana con 'trinke' y 'dann'.
+prompt|fr|Écris 18 à 45 mots sur ton matin avec « trinke » et « dann ».
+prompt|de|Schreibe 18–45 Wörter über deinen Morgen mit „trinke“ und „dann“.
+prompt|pt|Escreva 18–45 palavras sobre sua manhã com 'trinke' e 'dann'.
+must|min=16|max=55|kw=trinke|kw=dann
+model|Am Morgen stehe ich um halb sieben auf. Zuerst trinke ich eine große Tasse Tee, und dann gehe ich ruhig zu Fuß bis zur Haltestelle.
+rubric|id|Urutan kegiatan pagi jelas;Memakai 'trinke' dan 'dann' (inversi setelah 'dann');Penulisan waktu atau tempat rapi
+rubric|en|Clear morning order;Uses 'trinke' and 'dann' cleanly;Inverts verb after 'dann'
+rubric|es|Orden claro;Usa 'trinke' y 'dann';Invierte verbo tras 'dann'
+rubric|fr|Ordre matinal clair ;Utilise « trinke » et « dann » ;Inversion respectée
+rubric|de|Klarer Ablauf;Nutzt „trinke“ und „dann“;Verbposition beachtet
+rubric|pt|Sequência clara;Usa 'trinke' e 'dann';Inversão correta após 'dann'
+
+@ de-wrt-essen-0
+banner|both
+kind|structured
+title|id|Makan malam favorit keluarga
+title|en|Favorite family dinner
+title|es|Cena favorita en familia
+title|fr|Dîner favori en famille
+title|de|Lieblingsessen am Abend
+title|pt|Jantar favorito em família
+prompt|id|Tulis 18–45 kata tentang makanan kesukaanmu di akhir pekan memakai 'kochen' dan 'gern'.
+prompt|en|Write 18–45 words about favorite weekend meals using 'kochen' and 'gern'.
+prompt|es|Escribe 18–45 palabras sobre tu comida favorita con 'kochen' y 'gern'.
+prompt|fr|Écris 18 à 45 mots sur un repas aimé avec « kochen » et « gern ».
+prompt|de|Schreibe 18–45 Wörter übers Essen mit „kochen“ und „gern“.
+prompt|pt|Escreva 18–45 palavras sobre comida favorita com 'kochen' e 'gern'.
+must|min=16|max=55|kw=koche,kochen|kw=gern,gerne
+model|Am Sonntag kochen meine Eltern und ich sehr gern zusammen. Es gibt frisches Gemüse, warmes Brot aus dem Ofen und nachher süße Äpfel.
+rubric|id|Menyebut siapa yang memasak dan menunya;Memakai 'kochen' dan 'gern';Ejaan kata benda berhuruf besar tepat
+rubric|en|Names dish and company;Uses 'kochen' and 'gern';Proper German capitalization
+rubric|es|Nombra plato y compañía;Usa 'kochen' y 'gern';Mayúsculas correctas
+rubric|fr|Indique plat et compagnie ;Utilise « kochen » et « gern » ;Majuscules exactes
+rubric|de|Nennt Gericht und Runde;Nutzt „kochen“ und „gern“;Rechtschreibung sauber
+rubric|pt|Cita prato e companhia;Usa 'kochen' e 'gern';Maiúsculas corretas
+
+@ de-wrt-brief-0
+banner|both
+kind|structured
+title|id|Pesan singkat ke teman di perpustakaan
+title|en|Short note to a friend
+title|es|Nota breve a un amigo
+title|fr|Petit mot à un ami
+title|de|Kurze Nachricht an einen Freund
+title|pt|Bilhete para um amigo
+prompt|id|Tulis 18–45 kata mengabari teman kamu di taman atau perpustakaan memakai 'heute' dan 'warte'.
+prompt|en|Write 18–45 words telling a friend where you are waiting using 'heute' and 'warte'.
+prompt|es|Escribe 18–45 palabras avisando dónde esperas con 'heute' y 'warte'.
+prompt|fr|Écris 18 à 45 mots pour dire où tu attends avec « heute » et « warte ».
+prompt|de|Schreibe 18–45 Wörter an einen Freund mit „heute“ und „warte“.
+prompt|pt|Escreva 18–45 palavras dizendo onde espera com 'heute' e 'warte'.
+must|min=16|max=55|kw=heute|kw=warte
+model|Hallo Felix, ich bin heute schon früh am blauen Brunnen im Stadtpark. Ich lese noch mein Heft und warte hier ganz in Ruhe auf dich.
+rubric|id|Menyampaikan lokasi dan waktu dengan ramah;Memakai 'heute' dan 'warte';Kalimat lengkap bersubjek jelas
+rubric|en|Gives time and meeting spot warmly;Uses 'heute' and 'warte';Complete natural sentences
+rubric|es|Da lugar y hora con cercanía;Usa 'heute' y 'warte';Frases completas
+rubric|fr|Précise lieu et moment ;Utilise « heute » et « warte » ;Phrases complètes
+rubric|de|Nennt Treffpunkt freundlich;Nutzt „heute“ und „warte“;Vollständige Sätze
+rubric|pt|Informa local e hora;Usa 'heute' e 'warte';Frases completas
+
+
+@ de-wrt-friend-v2-0
+banner|both
+kind|structured
+title|id|Surat singkat untuk sahabat
+title|en|Short note to a friend
+title|es|Nota breve a un amigo
+title|fr|Petit mot à un ami
+title|de|Kurze Nachricht an einen Freund
+title|pt|Bilhete curto a um amigo
+prompt|id|Schreibe 18–45 Wörter und lade einen Freund zum Tee ein mit „Tee“ und „Sonntag“.
+prompt|en|Schreibe 18–45 Wörter und lade einen Freund zum Tee ein mit „Tee“ und „Sonntag“.
+prompt|es|Schreibe 18–45 Wörter und lade einen Freund zum Tee ein mit „Tee“ und „Sonntag“.
+prompt|fr|Schreibe 18–45 Wörter und lade einen Freund zum Tee ein mit „Tee“ und „Sonntag“.
+prompt|de|Schreibe 18–45 Wörter und lade einen Freund zum Tee ein mit „Tee“ und „Sonntag“.
+prompt|pt|Schreibe 18–45 Wörter und lade einen Freund zum Tee ein mit „Tee“ und „Sonntag“.
+must|min=16|max=55|kw=tee|kw=sonntag
+model|Hallo Lukas, möchtest du am Sonntag Nachmittag warmen Tee mit mir trinken? Wir können ruhig im Garten sitzen und über unsere neuen Bücher sprechen.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ de-wrt-market-w-v2-0
+banner|both
+kind|structured
+title|id|Daftar belanja pasar
+title|en|Market shopping note
+title|es|Nota de compras en el mercado
+title|fr|Liste du marché
+title|de|Einkaufsnotiz für den Markt
+title|pt|Nota de compras na feira
+prompt|id|Schreibe 18–45 Wörter über deinen Einkauf auf dem Markt mit „frisch“ und „Korb“.
+prompt|en|Schreibe 18–45 Wörter über deinen Einkauf auf dem Markt mit „frisch“ und „Korb“.
+prompt|es|Schreibe 18–45 Wörter über deinen Einkauf auf dem Markt mit „frisch“ und „Korb“.
+prompt|fr|Schreibe 18–45 Wörter über deinen Einkauf auf dem Markt mit „frisch“ und „Korb“.
+prompt|de|Schreibe 18–45 Wörter über deinen Einkauf auf dem Markt mit „frisch“ und „Korb“.
+prompt|pt|Schreibe 18–45 Wörter über deinen Einkauf auf dem Markt mit „frisch“ und „Korb“.
+must|min=16|max=55|kw=frisch,frische|kw=korb
+model|Jeden Samstag trage ich einen kleinen Korb zum Wochenmarkt. Dort kaufe ich frische Äpfel, warmes Brot und grüne Kräuter für unser gemeinsames Abendessen.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

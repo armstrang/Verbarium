@@ -1,0 +1,146 @@
+# Guild speak · pt · 5-duke
+
+@ pt-spk-margem-5
+banner|both
+mode|respond
+title|id|Kerapuhan sistem pasokan tanpa cadangan darurat
+title|en|Fragility of zero-margin logistics
+title|es|Fragilidad de cadenas sin reservas
+title|fr|Fragilité du stock zéro
+title|de|Risiko fehlender Puffer erklären
+title|pt|Fragilidade sem estoque reserva
+prompt|id|Jelaskan bagaimana meniadakan stok cadangan menghentikan pabrik ketika satu jalur terganggu.
+prompt|en|Explain why cutting all buffers stalls plants when one link fails.
+prompt|es|Explica cómo suprimir reservas detiene fábricas.
+prompt|fr|Explique comment supprimer les stocks bloque l’usine.
+prompt|de|Erkläre, warum fehlende Puffer Stillstand bringen.
+prompt|pt|Explique como suprimir estoques paralisa fábricas.
+say|Cortar toda reserva funciona em tempos calmos, mas basta um porto parado para travar fábricas.
+accept|cortar toda reserva funciona em tempos calmos mas basta um porto parado para travar fábricas
+tip|id|Ungkapan 'basta um...' langsung menghidupkan risiko sistemik secara konkret.
+tip|en|'Basta um...' spotlights systemic fragility crisply.
+tip|es|'Basta um...' subraya el riesgo con claridad.
+tip|fr|« Basta um… » frappe juste avec concision.
+tip|de|„Basta um…“ bringt das Risiko auf den Punkt.
+tip|pt|'Basta um...' destaca o risco com concisão.
+
+@ pt-spk-pressa-5
+banner|both
+mode|read_aloud
+title|id|Komentar atas kelelahan berita cepat terus-menerus
+title|en|Essay on nonstop instant alerts
+title|es|Reflexión sobre noticias continuas
+title|fr|Essai sur l’urgence médiatique
+title|de|Kommentar zur Nachrichteneile
+title|pt|Ensaio sobre notícias imediatas
+prompt|id|Bacakan dengan intonasi tajuk radio yang tenang.
+prompt|en|Read with measured editorial calm.
+prompt|es|Lee con serenidad editorial.
+prompt|fr|Lis avec le calme d’un éditorialiste.
+prompt|de|Lies im ruhigen Leitartikel-Ton.
+prompt|pt|Leia com serenidade de cronista.
+say|Avisos urgentes premiam a velocidade imediata e deixam pouco fôlego para apurar nuances.
+accept|avisos urgentes premiam a velocidade imediata e deixam pouco fôlego para apurar nuances
+tip|id|Kata 'fôlego' mengumpamakan kesempatan bernapas sebelum menilai berita.
+tip|en|'Pouco fôlego' evokes lack of breathing space.
+tip|es|'Pouco fôlego' evoca falta de respiro.
+tip|fr|« Pouco fôlego » exprime le manque de souffle.
+tip|de|„Pouco fôlego“ heißt wenig Atem.
+tip|pt|'Pouco fôlego' evoca falta de respiro analítico.
+
+@ pt-spk-regra-5
+banner|both
+mode|respond
+title|id|Kejelasan aturan sebagai pilar kepercayaan publik
+title|en|Why predictable procedure guards trust
+title|es|Previsibilidad procesal y confianza
+title|fr|Règles lisibles et confiance publique
+title|de|Klare Verfahren sichern Vertrauen
+title|pt|Clareza de ritos e confiança pública
+prompt|id|Jelaskan bahwa prosedur keberatan yang terbuka menjaga kepercayaan warga walau tak selalu setuju.
+prompt|en|Show how transparent appeals sustain trust amid disagreement.
+prompt|es|Muestra cómo el recurso claro protege la confianza.
+prompt|fr|Montre comment un recours net garde la confiance.
+prompt|de|Zeige, wie offene Rechtswege Vertrauen halten.
+prompt|pt|Mostre como recurso claro sustenta confiança.
+say|O público aceita decisões difíceis quando enxerga critérios estáveis e direito claro de revisão.
+accept|o público aceita decisões difíceis quando enxerga critérios estáveis e direito claro de revisão
+tip|id|Verba 'enxerga' memberikan kesan melihat secara jernih dengan akal.
+tip|en|'Enxerga' carries crisp visual clarity.
+tip|es|'Enxerga' aporta claridad visual.
+tip|fr|« Enxerga » donne une perception nette.
+tip|de|„Enxerga“ meint klar durchschauen.
+tip|pt|'Enxerga' traz percepção clara e natural.
+
+@ pt-spk-lingua-5
+banner|both
+mode|respond
+title|id|Merawat bahasa daerah lewat sastra anak dan radio
+title|en|Children's stories vs ceremonial street signs
+title|es|Cuentos vivos frente a rótulos
+title|fr|Contes vivants face aux plaques
+title|de|Kindermedien statt bloßer Schilder
+title|pt|Histórias vivas acima de placas
+prompt|id|Tegaskan bahwa lagu dan dongeng anak sehari-hari menjaga bahasa lebih nyata daripada papan jalan.
+prompt|en|Argue bedtime stories save tongues better than stone signs.
+prompt|es|Defiende los cuentos diarios frente a placas.
+prompt|fr|Soutiens les contes vivants avant les plaques.
+prompt|de|Begründe, warum Geschichten Schilder übertreffen.
+prompt|pt|Defenda histórias vivas além de placas.
+say|Uma língua sobrevive de verdade quando acompanha cantigas infantis e conversas diárias sem receio.
+accept|uma língua sobrevive de verdade quando acompanha cantigas infantis e conversas diárias sem receio
+tip|id|Akhiri kalimat dengan frasa 'sem receio' (tanpa rasa canggung) dengan tenang.
+tip|en|Close steadily on 'sem receio'.
+tip|es|Cierra con firmeza en 'sem receio'.
+tip|fr|Pose sereinement la fin sur « sem receio ».
+tip|de|Schließe ruhig auf „sem receio“.
+tip|pt|Feche com tranquilidade em 'sem receio'.
+
+
+@ pt-spk-etica-v2-5
+banner|both
+mode|read_aloud
+title|id|Etika layanan otomatis
+title|en|Ethics of automation
+title|es|Ética pública
+title|fr|Éthique publique
+title|de|Ethik der Automatisierung
+title|pt|Ética da automação
+prompt|id|Bacakan pernyataan hak banding warga.
+prompt|en|Read a policy statement on human appeal.
+prompt|es|Lee esta declaración.
+prompt|fr|Lis cette déclaration.
+prompt|de|Lies die Erklärung vor.
+prompt|pt|Leia a declaração.
+say|Sempre que sistemas automáticos decidem benefícios públicos, os cidadãos devem manter o direito transparente à revisão humana.
+accept|sempre que sistemas automaticos decidem beneficios publicos os cidadaos devem manter o direito transparente a revisao humana
+tip|id|Tekankan 'revisão humana' di akhir.
+tip|en|Stress 'revisão humana'.
+tip|es|Resalta 'revisão humana'.
+tip|fr|Souligne « revisão humana ».
+tip|de|Betone „revisão humana“.
+tip|pt|Destaque 'revisão humana'.
+
+@ pt-spk-equilibrio-v2-5
+banner|both
+mode|respond
+title|id|Pertumbuhan dan konservasi
+title|en|Growth and conservation
+title|es|Crecimiento y naturaleza
+title|fr|Croissance et nature
+title|de|Wachstum und Natur
+title|pt|Crescimento e conservação
+prompt|id|Jelaskan risiko eksploitasi jangka pendek.
+prompt|en|Explain short-term extraction risk.
+prompt|es|Explica el riesgo cortoplacista.
+prompt|fr|Explique le risque à court terme.
+prompt|de|Erkläre das Risiko.
+prompt|pt|Explique o risco de curto prazo.
+say|A exploração de curto prazo infla ganhos imediatos, mas corrói o capital ecológico do qual dependem futuras gerações.
+accept|a exploracao de curto prazo infla ganhos imediatos mas corroi o capital ecologico do qual dependem futuras geracoes
+tip|id|Beri jeda kontras sebelum 'mas corrói'.
+tip|en|Pause before 'mas corrói'.
+tip|es|Pausa antes de 'mas corrói'.
+tip|fr|Pause avant « mas corrói ».
+tip|de|Pause vor „mas corrói“.
+tip|pt|Pausa antes de 'mas corrói'.

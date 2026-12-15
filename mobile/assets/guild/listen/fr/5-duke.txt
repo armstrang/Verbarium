@@ -1,0 +1,117 @@
+# Guild listen · fr · 5-duke
+
+@ fr-lis-clic-5
+banner|both
+rate|0.85|1.0
+title|id|Mengapa catatan klik gagal menangkap niat pembaca
+title|en|Why click metrics miss real reading intent
+title|es|Por qué los clics ocultan motivos
+title|fr|Pourquoi les clics cachent l’intention
+title|de|Warum Klickdaten Motive verfehlen
+title|pt|Por que cliques não explicam motivos
+audio|Les journaux de clics montrent où le lecteur hésite sur la page, mais seuls des entretiens cernent si ce doute vient d’un flou ou d’une réflexion féconde.
+ex|fill|Seuls des entretiens précisent si le doute naît d’une [réflexion] féconde.|pensée
+ex|choose|Que montrent exactement les clics seuls ?|Où le lecteur marque une hésitation.|Pourquoi il ferme son livre.,Quelle langue il préfère.,Quel âge il possède.
+note|id|Verba tepat ’cernent’ (mengukur batas jelas) khas ujian DALF C1.
+note|en|’Cernent’ means pinpoint cleanly.
+note|es|’Cernent’ significa precisan.
+note|fr|« Cernent » veut dire identifient nettement.
+note|de|„Cernent“ meint exakt erfassen.
+note|pt|’Cernent’ indica delimitar com precisão.
+
+@ fr-lis-cernes-5
+banner|both
+rate|0.85|1.0
+title|id|Menguji cincin pertumbuhan pohon dengan isotop
+title|en|Checking drought rings via isotope ratios
+title|es|Anillos e isótopos climáticos
+title|fr|Cernes d’arbres et vérification isotopique
+title|de|Jahrringe mit Isotopen gegenprüfen
+title|pt|Anéis de árvores e isótopos
+audio|Des cernes étroits peuvent tromper le chercheur à moins qu’on ne croise ces traces avec des rapports isotopiques distinguant gel sévère et sécheresse d’été.
+ex|fill|Les isotopes séparent le gel sévère de la [sécheresse] d’été.|climat
+ex|choose|Pourquoi un cerne étroit seul peut-il tromper ?|Le gel et la sécheresse rétrécissent tous deux le cerne.|Les oiseaux effacent les lignes.,La neige brûle l’écorce.,Le vent coupe les branches.
+note|id|’À moins que + ne explétif + subjonctif’ adalah struktur C1 penting.
+note|en|Notice formal expletive ’ne’ after ’à moins que’.
+note|es|Repara en el ’ne’ expletivo tras ’à moins que’.
+note|fr|Note le « ne » explétif après « à moins que ».
+note|de|Beachte das stilistische „ne“ nach „à moins que“.
+note|pt|Note o ’ne’ expletivo após ’à moins que’.
+
+@ fr-lis-vers-5
+banner|both
+rate|0.85|1.0
+title|id|Mengimbangi metrum puitis dan kesegaran irama
+title|en|Meter vs poetic surprise in translation
+title|es|Métrica fiel y sorpresa en poesía
+title|fr|Traduire le mètre sans figer l’élan
+title|de|Metrum vs Überraschung im Gedicht
+title|pt|Métrica vs surpresa na tradução poética
+audio|Imposer une métrique stricte dans une autre langue étouffe souvent la surprise ; le traducteur pèse donc la justesse sonore face au souffle vivant.
+ex|fill|Le traducteur pèse la justesse sonore face au [souffle] vivant.|style
+ex|choose|Que risque une contrainte métrique trop rigide ?|Étouffer la surprise poétique.|Doubler le prix du livre.,Effacer le nom d’auteur.,Ralentir l’impression.
+note|id|Kata ’souffle’ merujuk pada napas hidup dan daya gerak puisi.
+note|en|’Souffle’ evokes vital rhythmic life.
+note|es|’Souffle’ alude al aliento poético.
+note|fr|« Souffle » désigne l’élan vivant du texte.
+note|de|„Souffle“ meint den lebendigen Atem.
+note|pt|’Souffle’ evoca o fôlego vivo do texto.
+
+@ fr-lis-stock-5
+banner|both
+rate|0.85|1.0
+title|id|Kerentanan rantai logistik tanpa persediaan penyangga
+title|en|Vulnerability of zero-margin logistics
+title|es|Riesgo de almacenes sin reserva
+title|fr|Vulnérabilité du flux trop tendu
+title|de|Verwundbarkeit knapper Lieferketten
+title|pt|Vulnerabilidade sem estoque reserva
+audio|Des dépôts minimalistes économisent des frais en période stable, mais un seul canal bloqué immobilise des usines entières dans l’attente d’une pièce précise en mer.
+ex|fill|Un seul [canal] bloqué immobilise des usines.|voie
+ex|choose|Qu’attendent les usines à l’arrêt ?|Une pièce précise bloquée en mer.|De nouveaux billets de train.,Une baisse du prix du blé.,Des pluies abondantes.
+note|id|Frasa ’dans l’attente de’ menggantikan klausa panjang dengan ringkas.
+note|en|’Dans l’attente de’ packs causality crisply.
+note|es|’Dans l’attente de’ resume la espera.
+note|fr|« Dans l’attente de » condense l’énoncé.
+note|de|„Dans l’attente de“ verdichtet elegant.
+note|pt|’Dans l’attente de’ condensa a espera.
+
+
+@ fr-lis-supply-v2-5
+banner|both
+rate|0.85|1.0
+title|id|Ketahanan rantai pasok pangan
+title|en|Food supply resilience
+title|es|Resiliencia alimentaria
+title|fr|Résilience alimentaire
+title|de|Lebensmittel-Resilienz
+title|pt|Resiliência alimentar
+audio|Dépendre d’un seul fournisseur lointain abaisse les coûts en période calme, mais rend les marchés régionaux vulnérables dès qu’un corridor maritime bloque.
+ex|fill|Un fournisseur unique rend les marchés [vulnérables].|risque
+ex|choose|Quel arbitrage est décrit ?|Coûts bas contre risque de rupture.|Salaires contre horaires.,Impôts contre tourisme.,Routes contre rail.
+note|id|Repère l’opposition entre période calme et blocage.
+note|en|Repère l’opposition entre période calme et blocage.
+note|es|Repère l’opposition entre période calme et blocage.
+note|fr|Repère l’opposition entre période calme et blocage.
+note|de|Repère l’opposition entre période calme et blocage.
+note|pt|Repère l’opposition entre période calme et blocage.
+
+
+@ fr-lis-privacy-v2-5
+banner|both
+rate|0.85|1.0
+title|id|Desain perangkat lunak tanpa pelacakan
+title|en|Privacy-by-design software
+title|es|Privacidad desde el diseño
+title|fr|Confidentialité dès la conception
+title|de|Datenschutz durch Technik
+title|pt|Privacidade desde o desenho
+audio|Conserver les progrès uniquement sur l’appareil élimine les fuites à la racine plutôt que de promettre de sécuriser des serveurs distants.
+ex|fill|Le stockage local élimine les [fuites] à la racine.|principe
+ex|choose|Comment le stockage local protège-t-il ?|En n’envoyant rien vers des serveurs distants.|En chiffrant la pub.,En changeant de mot de passe.,En cachant les menus.
+note|id|Repère l’opposition introduite par plutôt que.
+note|en|Repère l’opposition introduite par plutôt que.
+note|es|Repère l’opposition introduite par plutôt que.
+note|fr|Repère l’opposition introduite par plutôt que.
+note|de|Repère l’opposition introduite par plutôt que.
+note|pt|Repère l’opposition introduite par plutôt que.

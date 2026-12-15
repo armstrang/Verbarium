@@ -1,0 +1,117 @@
+# Guild listen · en · 4-count
+
+@ en-lis-water-4
+banner|both
+rate|0.85|1.0
+title|id|Strategi kota spons penahan banjir
+title|en|Sponge city stormwater design
+title|es|Diseño urbano de ciudad esponja
+title|fr|Ville éponge contre les crues
+title|de|Schwammstadt gegen Starkregen
+title|pt|Cidade esponja contra cheias
+audio|Rather than rushing rainwater down concrete pipes, permeable pavements soak storm surges gradually into underground aquifers.
+ex|fill|Permeable pavements feed underground [aquifers].|water layers
+ex|choose|What approach does the speaker contrast against pipes?|Letting water soak gradually.|Pumping water uphill.,Closing city bridges.,Building higher walls.
+note|id|Ungkapan 'Rather than...' menandai alternatif kebijakan yang lebih dianjurkan.
+note|en|'Rather than...' marks the rejected baseline method.
+note|es|'Rather than...' señala el método que se descarta.
+note|fr|« Rather than… » indique la méthode écartée.
+note|de|„Rather than…“ nennt den überholten Ansatz.
+note|pt|'Rather than...' indica o método preterido.
+
+@ en-lis-print-4
+banner|both
+rate|0.85|1.0
+title|id|Revolusi kertas dan edisi saku
+title|en|Paper supply and pocket editions
+title|es|Papel barato y libros de bolsillo
+title|fr|Essor du papier et livre de poche
+title|de|Papier und Taschenbücher
+title|pt|Papel barato e livros de bolso
+audio|As rag paper prices fell in the fifteenth century, printers shrank heavy folios into portable octavos aimed at traveling readers.
+ex|fill|Printers shrank heavy folios into portable [octavos].|small books
+ex|choose|Who were these smaller editions meant for?|Traveling readers.|Court painters.,Shipbuilders.,Stone masons.
+note|id|Fokus pada hubungan sebab akibat teknis ('As prices fell... printers shrank...').
+note|en|Connect economic drop ('prices fell') to format shift ('portable').
+note|es|Conecta la bajada de precio con el formato portátil.
+note|fr|Relie la baisse des coûts au format portatif.
+note|de|Verbinde sinkende Preise mit handlichem Format.
+note|pt|Relacione a queda de preço ao formato portátil.
+
+@ en-lis-sem-4
+banner|toefl
+rate|0.85|1.0
+title|id|Diskusi metode penelitian lintas waktu
+title|en|Cross-sectional vs longitudinal debate
+title|es|Estudio transversal frente a longitudinal
+title|fr|Étude transversale vs longitudinale
+title|de|Querschnitt- vs Längsschnittstudie
+title|pt|Estudo transversal vs longitudinal
+audio|A snapshot survey captures broad habits quickly, whereas tracking the same cohort over a decade exposes shifting attitudes within individuals.
+ex|fill|Long-term tracking exposes shifting [attitudes].|views
+ex|choose|What is the main advantage of a snapshot survey?|It captures broad habits quickly.|It proves lifetime causes.,It eliminates dropouts.,It costs nothing to clean.
+note|id|Kata hubung 'whereas' menandai perbandingan langsung antara dua metode riset.
+note|en|'Whereas' splits the strengths of each research design.
+note|es|'Whereas' divide las ventajas de cada método.
+note|fr|« Whereas » oppose les atouts de chaque méthode.
+note|de|„Whereas“ trennt die Stärken beider Methoden.
+note|pt|'Whereas' divide as vantagens de cada método.
+
+@ en-lis-mon-4
+banner|ielts
+rate|0.85|1.0
+title|id|Dampak lampu jalan terhadap serangga malam
+title|en|Street lighting and nocturnal insects
+title|es|Alumbrado público e insectos nocturnos
+title|fr|Éclairage urbain et insectes
+title|de|Straßenlicht und Nachtinsekten
+title|pt|Iluminação pública e insetos
+audio|Switching coastal lamps from bright blue-white LEDs to warm amber beams cut moth disorientation nearly in half without reducing road visibility.
+ex|fill|Warm beams cut moth [disorientation].|confusion
+ex|choose|What remained unaffected by switching to amber?|Road visibility.|Electricity prices.,Traffic speed limits.,Winter rainfall.
+note|id|Poin kunci IELTS Part 4: perbaikan ekologi tercapai tanpa mengorbankan keselamatan jalan.
+note|en|Track dual outcome: ecological benefit + preserved visibility.
+note|es|Rastrea doble resultado: ecología más visibilidad segura.
+note|fr|Repère le double bilan : écologie et visibilité intacte.
+note|de|Beachte das Doppel-Ergebnis: Schutz plus Sichtweite.
+note|pt|Observe o duplo ganho: ecologia e visibilidade.
+
+
+@ en-lis-wetland-v2-4
+banner|both
+rate|0.85|1.0
+title|id|Restorasi lahan basah pesisir
+title|en|Coastal wetland restoration
+title|es|Restauración de humedales
+title|fr|Restauration des zones humides
+title|de|Wiederherstellung von Feuchtgebieten
+title|pt|Restauração de zonas úmidas
+audio|Restored coastal marshes absorb storm surges far more economically than concrete walls while reviving breeding habitats for migratory birds.
+ex|fill|Coastal marshes absorb [storm] surges economically.|phenomenon
+ex|choose|What ecological benefit is mentioned?|Reviving migratory bird habitats.|Generating wind power.,Mining sea salt.,Deepening shipping lanes.
+note|id|Note the comparison against concrete walls.
+note|en|Note the comparison against concrete walls.
+note|es|Note the comparison against concrete walls.
+note|fr|Note the comparison against concrete walls.
+note|de|Note the comparison against concrete walls.
+note|pt|Note the comparison against concrete walls.
+
+
+@ en-lis-sleep-v2-4
+banner|ielts
+rate|0.85|1.0
+title|id|Tidur dan konsolidasi memori
+title|en|Sleep and memory consolidation
+title|es|Sueño y memoria
+title|fr|Sommeil et mémoire
+title|de|Schlaf und Gedächtnis
+title|pt|Sono e memória
+audio|Cognitive studies indicate that spacing review sessions across three nights outperforms cramming because deep sleep stabilizes newly encoded vocabulary.
+ex|fill|Deep sleep stabilizes newly encoded [vocabulary].|concept
+ex|choose|Why does spacing beat cramming?|Deep sleep stabilizes new memory.|It uses fewer pages.,It skips difficult words.,It doubles screen time.
+note|id|Catch the causal link between deep sleep and retention.
+note|en|Catch the causal link between deep sleep and retention.
+note|es|Catch the causal link between deep sleep and retention.
+note|fr|Catch the causal link between deep sleep and retention.
+note|de|Catch the causal link between deep sleep and retention.
+note|pt|Catch the causal link between deep sleep and retention.

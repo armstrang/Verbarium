@@ -1,0 +1,117 @@
+# Guild listen · de · 3-baron
+
+@ de-lis-archiv-3
+banner|both
+rate|0.85|1.0
+title|id|Pengumuman penutupan perpustakaan kota
+title|en|City library closing announcement
+title|es|Aviso de cierre de biblioteca
+title|fr|Fermeture de la bibliothèque
+title|de|Durchsage zur Schließung
+title|pt|Aviso de fechamento
+audio|Achtung, liebe Besucherinnen und Besucher. Die Stadtbibliothek schließt in fünfzehn Minuten. Bitte geben Sie ausgeliehene Bücher bis achtzehn Uhr an der Haupttheke zurück.
+ex|fill|Die Bibliothek schließt in [fünfzehn] Minuten.|Zahl
+ex|choose|Wo gibt man ausgeliehene Bücher zurück?|An der Haupttheke.|Im Lesesaal.,Am Hintereingang.,Im ersten Stock.
+note|id|Perhatikan angka 'fünfzehn' (15) dan kata majemuk 'Haupttheke' (meja utama).
+note|en|Notice 'fünfzehn' (15) and compound noun 'Haupttheke'.
+note|es|Fíjate en 'fünfzehn' y el compuesto 'Haupttheke'.
+note|fr|Repère « fünfzehn » et le mot composé « Haupttheke ».
+note|de|Achte auf „fünfzehn“ und „Haupttheke“.
+note|pt|Repare em 'fünfzehn' e no composto 'Haupttheke'.
+
+@ de-lis-bienen-3
+banner|both
+rate|0.85|1.0
+title|id|Wawancara kebun atap perkotaan
+title|en|Urban rooftop garden interview
+title|es|Entrevista sobre azotea verde
+title|fr|Entretien sur un toit végétalisé
+title|de|Interview zum Dachgarten
+title|pt|Entrevista sobre horta em terraço
+audio|Seit unser Hausmeister heimische Wildblumen auf dem Garagendach aussät, brummen dort dutzende friedliche Wildbienen und das Dach bleibt im Juli deutlich kühler.
+ex|fill|Auf dem Dach wachsen heimische [Wildblumen].|Pflanzen
+ex|choose|Welcher Nebeneffekt tritt im Juli auf?|Das Dach bleibt deutlich kühler.|Autos verbrauchen mehr Benzin.,Vögel meiden den Garten.,Regen fließt lauter ab.
+note|id|Konjungsi 'seit' menunjukkan awal perubahan yang hasilnya masih terasa.
+note|en|'Seit' marks an action with ongoing benefits.
+note|es|'Seit' marca un cambio con efecto continuo.
+note|fr|« Seit » indique une action à effet continu.
+note|de|„Seit“ beschreibt anhaltende Verbesserungen.
+note|pt|'Seit' indica mudança com efeito contínuo.
+
+@ de-lis-moor-3
+banner|both
+rate|0.85|1.0
+title|id|Laporan pemulihan lahan rawa gambut
+title|en|Peatland restoration report
+title|es|Informe de restauración de turberas
+title|fr|Rapport sur la remise en eau des tourbières
+title|de|Bericht zur Moorrenaturierung
+title|pt|Relatório sobre turfeiras
+audio|Wiedervernässte Moore wirken in Dürrejahren wie riesige Naturschwämme: Sie bremsen Sturzfluten und binden langfristig mehr Kohlenstoff als trockene Kiefernforste.
+ex|fill|Moore bremsen bei Starkregen gefährliche [Sturzfluten].|Hochwasser
+ex|choose|Womit werden die Moore verglichen?|Mit trockenen Kiefernforsten.|Mit steilen Felsgipfeln.,Mit tiefen Autobahntunneln.,Mit alten Stahlbrücken.
+note|id|Gunakan perbandingan komparatif 'mehr ... als ...' sebagai penanda fakta inti.
+note|en|Note the comparison 'mehr ... als ...'.
+note|es|Capta la comparación 'mehr ... als ...'.
+note|fr|Repère la comparaison « mehr … als … ».
+note|de|Achte auf den Vergleich „mehr … als …“.
+note|pt|Observe a comparação 'mehr ... als ...'.
+
+@ de-lis-holz-3
+banner|both
+rate|0.85|1.0
+title|id|Laporan sekolah berbahan kayu modern
+title|en|Timber architecture for schools
+title|es|Arquitectura escolar en madera
+title|fr|Architecture scolaire en bois
+title|de|Moderner Holzbau für Schulen
+title|pt|Arquitetura escolar em madeira
+audio|Vorgefertigte Holzbauteile verkürzen die Bauzeit einer neuen Grundschule oft auf wenige Monate und sorgen obendrein für eine spürbar ruhige Akustik in Klassenräumen.
+ex|fill|Holzbauteile schaffen in Klassen eine ruhige [Akustik].|Klang
+ex|choose|Welcher praktische Vorteil tritt beim Bauen auf?|Verkürzte Bauzeit auf wenige Monate.|Vollständiger Verzicht auf Fenster.,Unbegrenzte Kellerhöhe.,Kostenlose Schulbusse.
+note|id|Kata 'obendrein' menambah nilai lebih tak terduga di samping poin utama.
+note|en|'Obendrein' introduces a bonus advantage.
+note|es|'Obendrein' añade una ventaja extra.
+note|fr|« Obendrein » ajoute un atout supplémentaire.
+note|de|„Obendrein“ nennt einen angenehmen Zusatznutzen.
+note|pt|'Obendrein' acrescenta uma vantagem extra.
+
+
+@ de-lis-solar-v2-3
+banner|both
+rate|0.85|1.0
+title|id|Laporan panel surya sekolah
+title|en|School solar panel report
+title|es|Informe solar escolar
+title|fr|Bilan solaire scolaire
+title|de|Solarbericht der Schule
+title|pt|Relatório solar escolar
+audio|In ihrem ersten vollen Jahr senkte die Dachsolaranlage die Stromrechnung der Schule um achtunddreißig Prozent und versorgte alle Labore.
+ex|fill|Die Anlage senkte die Rechnung um [achtunddreißig] Prozent.|Zahl
+ex|choose|Was versorgten die Module zusätzlich?|Alle Labore.|Das Stadion.,Den Bahnhof.,Nahe Höfe.
+note|id|Höre auf Prozentwert und Zusatznutzen.
+note|en|Höre auf Prozentwert und Zusatznutzen.
+note|es|Höre auf Prozentwert und Zusatznutzen.
+note|fr|Höre auf Prozentwert und Zusatznutzen.
+note|de|Höre auf Prozentwert und Zusatznutzen.
+note|pt|Höre auf Prozentwert und Zusatznutzen.
+
+
+@ de-lis-archive-v2-3
+banner|both
+rate|0.85|1.0
+title|id|Digitalisasi arsip sejarah
+title|en|Digitizing historical archives
+title|es|Digitalización de archivos
+title|fr|Numérisation d’archives
+title|de|Archivdigitalisierung
+title|pt|Digitalização de arquivos
+audio|Archivare fotografieren empfindliche Briefe unter kühlen LED-Lampen, damit Studierende weltweit sie prüfen können, ohne die Tinte zu berühren.
+ex|fill|Briefe werden unter kühlen [LED]-Lampen fotografiert.|Methode
+ex|choose|Warum werden die Briefe digitalisiert?|Um sie ohne Berührung zu prüfen.|Für den Verkauf.,Für leere Regale.,Für neue Einbände.
+note|id|Achte auf den Zweck im damit-Satz.
+note|en|Achte auf den Zweck im damit-Satz.
+note|es|Achte auf den Zweck im damit-Satz.
+note|fr|Achte auf den Zweck im damit-Satz.
+note|de|Achte auf den Zweck im damit-Satz.
+note|pt|Achte auf den Zweck im damit-Satz.

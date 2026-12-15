@@ -1,0 +1,117 @@
+# Guild listen · pt · 0-peasant
+
+@ pt-lis-pao-0
+banner|both
+rate|0.85|1.0
+title|id|Membeli buah dan roti pagi
+title|en|Morning fruit and bread purchase
+title|es|Compra matinal en la tienda
+title|fr|Achats du matin
+title|de|Morgeneinkauf beim Bäcker
+title|pt|Compras na padaria matinal
+audio|Bom dia, eu queria cinco laranjas doces e um pão caseiro pequeno para o café.
+ex|fill|O cliente pede cinco [laranjas] doces.|fruta
+ex|choose|O que ele compra junto?|Um pão caseiro pequeno.|Duas garrafas de suco.,Um melão grande.,Quatro cadernos verdes.
+note|id|Dalam bahasa lisan Brasil, 'eu queria' (imperfek) terdengar jauh lebih ramah saat memesan.
+note|en|'Eu queria' works politely just like 'I would like'.
+note|es|'Eu queria' equivale al cortés 'quisiera'.
+note|fr|« Eu queria » adoucit poliment la commande.
+note|de|„Eu queria“ entspricht höflichem „ich hätte gern“.
+note|pt|'Eu queria' funciona como forma polida ao pedir.
+
+@ pt-lis-onibus-0
+banner|both
+rate|0.85|1.0
+title|id|Pengumuman bus menuju pelabuhan
+title|en|Harbor bus departure announcement
+title|es|Aviso de autobús al puerto
+title|fr|Départ du bus vers le port
+title|de|Busdurchsage zum Hafen
+title|pt|Aviso de ônibus ao porto
+audio|Atenção passageiros: o ônibus número sete para o porto sai da plataforma dois às oito e meia.
+ex|fill|O ônibus sai da plataforma [dois].|número
+ex|choose|Para onde vai o ônibus sete?|Para o porto.|Para a montanha.,Para o aeroporto.,Para o estádio.
+note|id|'Às oito e meia' selalu berarti pukul 08:30.
+note|en|'E meia' marks half past the hour.
+note|es|'E meia' equivale a y media.
+note|fr|« E meia » indique toujours et demie.
+note|de|„E meia“ heißt immer halb.
+note|pt|'E meia' indica sempre meia hora.
+
+@ pt-lis-aula-0
+banner|both
+rate|0.85|1.0
+title|id|Jadwal kelas bahasa hari Selasa
+title|en|Tuesday class schedule notice
+title|es|Horario de clase del martes
+title|fr|Horaire du cours de mardi
+title|de|Kursplan am Dienstag
+title|pt|Horário da aula de terça
+audio|Nossa aula de conversa na terça começa às nove horas na sala oito do segundo andar.
+ex|fill|A aula fica na sala [oito].|número
+ex|choose|Em que andar fica a sala?|No segundo andar.|No porão.,No terraço.,No estacionamento.
+note|id|Di Brasil, lantai dasar disebut 'térreo', lalu lantai di atasnya 'primeiro/segundo andar'.
+note|en|Know Brazilian floor naming cleanly.
+note|es|Recuerda el orden de pisos brasileño.
+note|fr|Note l’usage brésilien des étages.
+note|de|Beachte die Stockwerkzählung.
+note|pt|Note a numeração de andares.
+
+@ pt-lis-tempo-0
+banner|both
+rate|0.85|1.0
+title|id|Prakiraan cuaca akhir pekan
+title|en|Weekend weather forecast
+title|es|Previsión del fin de semana
+title|fr|Bulletin météo du week-end
+title|de|Wochenendwetter
+title|pt|Previsão do tempo
+audio|No sábado teremos sol forte o dia inteiro, mas no domingo chega chuva fria pelo litoral.
+ex|fill|No domingo chega [chuva] fria pelo litoral.|tempo
+ex|choose|Como ficará o sábado?|Com sol forte o dia inteiro.|Com neblina densa.,Com neve nas ruas.,Com vento gelado.
+note|id|Kata 'mas' (tetapi) memisahkan kondisi cerah Sabtu dan hujan Minggu.
+note|en|'Mas' divides sunny Saturday from rainy Sunday.
+note|es|'Mas' separa sábado de sol y domingo de lluvia.
+note|fr|« Mas » oppose samedi ensoleillé et dimanche pluvieux.
+note|de|„Mas“ trennt Sonne und Regen klar.
+note|pt|'Mas' separa sábado de sol e domingo chuvoso.
+
+
+@ pt-lis-bakery-v2-0
+banner|both
+rate|0.85|1.0
+title|id|Pesanan roti pagi
+title|en|Morning bakery order
+title|es|Pedido en panadería
+title|fr|Commande à la boulangerie
+title|de|Bäckereibestellung
+title|pt|Pedido na padaria
+audio|Bom dia, seus três pães quentes e uma torta de maçã estão prontos no balcão dois.
+ex|fill|O pedido está pronto no balcão [dois].|número
+ex|choose|Qual doce acompanha os pães?|Uma torta de maçã.|Dois bolos de limão.,Uma sopa fria.,Morangos frescos.
+note|id|Repare no doce e no número do balcão.
+note|en|Repare no doce e no número do balcão.
+note|es|Repare no doce e no número do balcão.
+note|fr|Repare no doce e no número do balcão.
+note|de|Repare no doce e no número do balcão.
+note|pt|Repare no doce e no número do balcão.
+
+
+@ pt-lis-library-v2-0
+banner|both
+rate|0.85|1.0
+title|id|Jam tutup perpustakaan
+title|en|Library closing notice
+title|es|Aviso de cierre de biblioteca
+title|fr|Fermeture de la bibliothèque
+title|de|Schließzeit der Bibliothek
+title|pt|Aviso de fechamento da biblioteca
+audio|Atenção visitantes, a sala de leitura fecha em quinze minutos; devolvam os livros na recepção.
+ex|fill|A sala fecha em [quinze] minutos.|tempo
+ex|choose|Onde os livros devem ser devolvidos?|Na recepção.|No portão do jardim.,No terceiro andar.,No porão.
+note|id|Preste atenção ao prazo e ao local.
+note|en|Preste atenção ao prazo e ao local.
+note|es|Preste atenção ao prazo e ao local.
+note|fr|Preste atenção ao prazo e ao local.
+note|de|Preste atenção ao prazo e ao local.
+note|pt|Preste atenção ao prazo e ao local.

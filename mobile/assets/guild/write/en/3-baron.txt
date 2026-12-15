@@ -1,0 +1,147 @@
+# Guild write · en · 3-baron
+
+@ en-wrt-read-3
+banner|both
+kind|guided
+title|id|Kertas cetak vs layar baca di universitas
+title|en|Print pages vs screens in deep reading
+title|es|Papel impreso frente a pantalla
+title|fr|Papier ou écran en lecture longue
+title|de|Papier gegen Bildschirm im Studium
+title|pt|Papel vs tela na leitura profunda
+prompt|id|Tulis 40–90 kata menjelaskan mengapa banyak pembaca memilih kertas cetak untuk naskah panjang memakai 'focus' dan 'spatial'.
+prompt|en|Write 40–90 words explaining why readers often favor printed pages for long texts using 'focus' and 'spatial'.
+prompt|es|Escribe 40–90 palabras explicando la ventaja del papel en textos largos con 'focus' y 'spatial'.
+prompt|fr|Écris 40 à 90 mots sur l’atout du papier en lecture longue avec « focus » et « spatial ».
+prompt|de|Schreibe 40–90 Wörter über gedruckte Texte mit „focus“ und „spatial“.
+prompt|pt|Escreva 40–90 palavras sobre leitura impressa com 'focus' e 'spatial'.
+must|min=38|max=95|kw=focus|kw=spatial
+model|Digital documents are ideal for quick searches, yet scrolling breaks our spatial memory of where an argument sat on a page. Turning physical sheets anchors ideas to corners and margins while shielding eyes from alerts. As a result, learners retain deeper focus during demanding philosophical essays.
+rubric|id|Menyebut satu keunggulan layar lalu batasannya;Memakai 'focus' dan 'spatial' secara alami;Memakai kata hubung sebab-akibat ('As a result')
+rubric|en|Notes digital benefit before stating its limit;Uses 'focus' and 'spatial';Connects cause and outcome clearly
+rubric|es|Menciona el mérito digital antes del límite;Usa 'focus' y 'spatial';Relación causal explícita
+rubric|fr|Cite l’atout numérique puis sa limite ;Utilise « focus » et « spatial » ;Lien de cause net
+rubric|de|Nennt erst digitalen Nutzen, dann Grenze;Nutzt „focus“ und „spatial“;Klarer Kausalbezug
+rubric|pt|Cita vantagem digital antes do limite;Usa 'focus' e 'spatial';Nexo causal explícito
+
+@ en-wrt-repair-3
+banner|both
+kind|guided
+title|id|Hak perbaikan untuk perangkat elektronik rumah
+title|en|Right to repair household tools
+title|es|Derecho a reparar aparatos
+title|fr|Droit à la réparation des appareils
+title|de|Recht auf Reparatur
+title|pt|Direito ao reparo de aparelhos
+prompt|id|Tulis 40–90 kata membela aturan yang mewajibkan suku cadang tersedia memakai 'waste' dan 'spare'.
+prompt|en|Write 40–90 words arguing for spare-part rules to curb e-waste using 'waste' and 'spare'.
+prompt|es|Escribe 40–90 palabras defendiendo repuestos accesibles con 'waste' y 'spare'.
+prompt|fr|Écris 40 à 90 mots pour l’accès aux pièces détachées avec « waste » et « spare ».
+prompt|de|Schreibe 40–90 Wörter über Ersatzteilregeln mit „waste“ und „spare“.
+prompt|pt|Escreva 40–90 palavras defendendo peças de reposição com 'waste' e 'spare'.
+must|min=38|max=95|kw=waste|kw=spare
+model|Sealed batteries turn modest repairs into costly replacements, filling landfills with usable motors and screens. Requiring makers to sell standard spare parts empowers local shops to fix appliances within minutes. Over time, households cut repair bills while towns shrink toxic electronic waste without slowing fresh hardware innovation.
+rubric|id|Mengaitkan desain tertutup dengan penumpukan limbah;Memakai 'waste' dan 'spare';Menjawab kekhawatiran inovasi tidak terhambat
+rubric|en|Links sealed design to landfill growth;Uses 'waste' and 'spare';Anticipates innovation concern
+rubric|es|Asocia el sellado con residuos;Usa 'waste' y 'spare';Responde al argumento de innovación
+rubric|fr|Relie conception fermée et déchets ;Utilise « waste » et « spare » ;Anticipe l’objection
+rubric|de|Verbindet Verklebung mit Müll;Nutzt „waste“ und „spare“;Greift Innovationseinwand auf
+rubric|pt|Liga design fechado ao descarte;Usa 'waste' e 'spare';Responde sobre inovação
+
+@ en-wrt-grad-3
+banner|toefl
+kind|guided
+title|id|Menilai tahun jeda sebelum kuliah
+title|en|Weighing a gap year before college
+title|es|Evaluar un año sabático preuniversitario
+title|fr|Évaluer une année de césure
+title|de|Vor- und Nachteile eines Zwischenjahres
+title|pt|Avaliar um ano sabático antes da faculdade
+prompt|id|Tulis 40–90 kata menimbang pengalaman kerja selama setahun sebelum kuliah memakai 'maturity' dan 'momentum'.
+prompt|en|Write 40–90 words weighing a pre-college work year using 'maturity' and 'momentum'.
+prompt|es|Escribe 40–90 palabras sopesando un año laboral previo con 'maturity' y 'momentum'.
+prompt|fr|Écris 40 à 90 mots sur une année de césure avec « maturity » et « momentum ».
+prompt|de|Schreibe 40–90 Wörter über ein Arbeitsjahr vor dem Studium mit „maturity“ und „momentum“.
+prompt|pt|Escreva 40–90 palavras avaliando um ano de trabalho antes do curso com 'maturity' e 'momentum'.
+must|min=38|max=95|kw=maturity|kw=momentum
+model|Stepping straight from high school into university preserves study momentum for disciplined learners. However, spending one structured year working or volunteering builds practical maturity and clarifies genuine academic interests. Most students who plan concrete goals return energized rather than distracted by vague expectations.
+rubric|id|Menimbang kedua sisi secara objektif;Memakai 'maturity' dan 'momentum';Kesimpulan menetapkan syarat keberhasilan
+rubric|en|Balances both viewpoints objectively;Uses 'maturity' and 'momentum';Gives conditional conclusion
+rubric|es|Sopesa ambas posturas;Usa 'maturity' y 'momentum';Conclusión matizada
+rubric|fr|Pèse les deux aspects ;Utilise « maturity » et « momentum » ;Conclusion nuancée
+rubric|de|Wägt beide Seiten ab;Nutzt „maturity“ und „momentum“;Differenziertes Fazit
+rubric|pt|Pesa os dois lados;Usa 'maturity' e 'momentum';Conclusão ponderada
+
+@ en-wrt-shop3-3
+banner|ielts
+kind|guided
+title|id|Dampak jam buka toko kecil di pusat kota
+title|en|Small independent shops on high streets
+title|es|Comercios locales en calles principales
+title|fr|Petits commerces en centre-ville
+title|de|Kleine Läden in Innenstädten
+title|pt|Pequenas lojas nos centros urbanos
+prompt|id|Tulis 40–90 kata membahas peran toko mandiri di tengah dominasi toko rantai besar memakai 'character' dan 'local'.
+prompt|en|Write 40–90 words discussing independent high-street shops using 'character' and 'local'.
+prompt|es|Escribe 40–90 palabras sobre tiendas independientes con 'character' y 'local'.
+prompt|fr|Écris 40 à 90 mots sur les boutiques indépendantes avec « character » et « local ».
+prompt|de|Schreibe 40–90 Wörter über unabhängige Läden mit „character“ und „local“.
+prompt|pt|Escreva 40–90 palavras sobre lojas independentes usando 'character' e 'local'.
+must|min=38|max=95|kw=character|kw=local
+model|Identical chain stores offer predictable convenience, yet every neighborhood starts looking interchangeable. Independent bakers and stationers lend distinctive character to high streets while keeping spending circulating inside the local economy. Modest rent relief often decides whether experienced craftspeople stay downtown or vanish altogether.
+rubric|id|Mengkritik keseragaman toko rantai secara seimbang;Memakai 'character' dan 'local';Menyebutkan faktor kebijakan sewa
+rubric|en|Contrasts chain predictability with identity;Uses 'character' and 'local';Mentions rent policy
+rubric|es|Contrasta uniformidad y carácter;Usa 'character' y 'local';Alude al alquiler
+rubric|fr|Oppose chaînes et identité ;Utilise « character » et « local » ;Évoque les loyers
+rubric|de|Stellt Ketten gegen Eigenart;Nutzt „character“ und „local“;Nennt Mietentlastung
+rubric|pt|Contrasta redes e identidade;Usa 'character' e 'local';Cita política de aluguel
+
+
+@ en-wrt-transit-w-v2-3
+banner|both
+kind|guided
+title|id|Opini transportasi umum gratis
+title|en|Opinion on low-fare transit
+title|es|Opinión sobre transporte público
+title|fr|Avis sur les transports publics
+title|de|Meinung zum Nahverkehr
+title|pt|Opinião sobre transporte público
+prompt|id|Write 40–90 words weighing the benefits of affordable city buses using 'however' and 'commuters'.
+prompt|en|Write 40–90 words weighing the benefits of affordable city buses using 'however' and 'commuters'.
+prompt|es|Write 40–90 words weighing the benefits of affordable city buses using 'however' and 'commuters'.
+prompt|fr|Write 40–90 words weighing the benefits of affordable city buses using ’however’ and ’commuters’.
+prompt|de|Write 40–90 words weighing the benefits of affordable city buses using 'however' and 'commuters'.
+prompt|pt|Write 40–90 words weighing the benefits of affordable city buses using 'however' and 'commuters'.
+must|min=35|max=105|kw=however|kw=commuters
+model|Affordable public buses help daily commuters save money while cutting downtown traffic sharply. However, lower fares alone cannot succeed unless cities also invest in punctual routes and clean waiting shelters. When reliability improves alongside price, even longtime drivers willingly switch to transit.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ en-wrt-library-w-v2-3
+banner|toefl
+kind|guided
+title|id|Peran perpustakaan umum modern
+title|en|Role of modern public libraries
+title|es|Papel de las bibliotecas públicas
+title|fr|Rôle des bibliothèques publiques
+title|de|Rolle öffentlicher Bibliotheken
+title|pt|Papel das bibliotecas públicas
+prompt|id|Write 40–90 words defending public libraries in a digital era using 'community' and 'although'.
+prompt|en|Write 40–90 words defending public libraries in a digital era using 'community' and 'although'.
+prompt|es|Write 40–90 words defending public libraries in a digital era using 'community' and 'although'.
+prompt|fr|Write 40–90 words defending public libraries in a digital era using ’community’ and ’although’.
+prompt|de|Write 40–90 words defending public libraries in a digital era using 'community' and 'although'.
+prompt|pt|Write 40–90 words defending public libraries in a digital era using 'community' and 'although'.
+must|min=35|max=105|kw=community|kw=although
+model|Although digital articles are easy to find online, public libraries remain irreplaceable civic anchors for every community. They provide quiet study tables, reliable internet, and welcoming workshops without asking visitors to pay a fee. Preserving these shared rooms protects equal opportunity across generations.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

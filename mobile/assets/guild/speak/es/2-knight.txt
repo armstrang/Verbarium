@@ -1,0 +1,146 @@
+# Guild speak · es · 2-knight
+
+@ es-spk-plazo-2
+banner|both
+mode|respond
+title|id|Meminta perpanjangan tenggat laporan
+title|en|Requesting an extra weekend on a report
+title|es|Pedir prórroga hasta el lunes
+title|fr|Demander un délai jusqu’à lundi
+title|de|Um Verlängerung bis Montag bitten
+title|pt|Pedir extensão até segunda
+prompt|id|Jelaskan bahwa angka lab masih diperiksa ulang.
+prompt|en|Explain that lab measurements still need verification.
+prompt|es|Explica que faltan datos verificados del taller.
+prompt|fr|Explique qu’il manque encore des mesures.
+prompt|de|Erkläre kurz die noch fehlenden Messdaten.
+prompt|pt|Explique que ainda faltam medições.
+say|¿Sería posible entregar el informe el lunes para completar los datos?
+accept|sería posible entregar el informe el lunes para completar los datos|podemos entregar el informe el lunes
+tip|id|Frasa pembuka '¿Sería posible...?' berguna di tempat kerja maupun kampus.
+tip|en|'¿Sería posible...?' fits both work and school.
+tip|es|'¿Sería posible...?' vale en oficina y clase.
+tip|fr|« ¿Sería posible…? » sert partout.
+tip|de|„¿Sería posible…?“ passt überall.
+tip|pt|'¿Sería posible...?' cabe no trabalho e estudo.
+
+@ es-spk-bici-2
+banner|both
+mode|read_aloud
+title|id|Manfaat pergi bersepeda di pagi hari
+title|en|Benefits of cycling to class
+title|es|Ventajas de ir en bici
+title|fr|Atouts du vélo quotidien
+title|de|Vorteile des Radfahrens
+title|pt|Benefícios de pedalar cedo
+prompt|id|Baca dengan intonasi naik ringan sebelum kata 'porque'.
+prompt|en|Keep voice balanced up to 'porque'.
+prompt|es|Mantén ritmo fluido hasta 'porque'.
+prompt|fr|Garde un flux régulier jusqu’à « porque ».
+prompt|de|Halte flüssigen Ton bis „porque“.
+prompt|pt|Mantenha o ritmo fluido até 'porque'.
+say|Prefiero ir en bicicleta cada mañana porque llego despejado a clase.
+accept|prefiero ir en bicicleta cada mañana porque llego despejado a clase
+tip|id|Kata 'despejado' menggambarkan pikiran segar dan terjaga.
+tip|en|'Despejado' means alert and clear-headed.
+tip|es|'Despejado' expresa mente lúcida.
+tip|fr|« Despejado » veut dire esprit clair.
+tip|de|„Despejado“ meint einen wachen Kopf.
+tip|pt|'Despejado' significa mente desperta.
+
+@ es-spk-tiempo-2
+banner|both
+mode|respond
+title|id|Membandingkan dua rencana akhir pekan
+title|en|Comparing mountain hike vs museum visit
+title|es|Comparar excursión o museo
+title|fr|Comparer randonnée et musée
+title|de|Wanderung oder Museum abwägen
+title|pt|Comparar trilha e museu
+prompt|id|Pilih rute gunung karena ramalan cuaca tampak cerah.
+prompt|en|Pick the mountain walk because the forecast looks sunny.
+prompt|es|Elige la montaña porque anuncia buen tiempo.
+prompt|fr|Choisis la montagne grâce au beau temps.
+prompt|de|Wähle die Bergtour wegen des sonnigen Wetters.
+prompt|pt|Escolha a serra por causa da previsão ensolarada.
+say|Aunque el museo suena bien, prefiero caminar por la sierra si hace sol.
+accept|aunque el museo suena bien prefiero caminar por la sierra si hace sol
+tip|id|'Aunque + indikatif' menyatakan pengakuan fakta nyata sebelum pilihanmu.
+tip|en|'Aunque + indicative' concedes a real merit first.
+tip|es|'Aunque' con indicativo concede antes de elegir.
+tip|fr|« Aunque » avec l’indicatif concède d’abord.
+tip|de|„Aunque“ mit Indikativ wägt ab.
+tip|pt|'Aunque' com indicativo pondera bem.
+
+@ es-spk-lluvia-2
+banner|both
+mode|read_aloud
+title|id|Menceritakan kejadian hujan mendadak
+title|en|Narrating a sudden downpour
+title|es|Narrar una lluvia repentina
+title|fr|Raconter une averse soudaine
+title|de|Einen Regenschauer erzählen
+title|pt|Contar uma chuva repentina
+prompt|id|Bedakan bentuk imperfek 'llovía' dan preterit 'decidimos'.
+prompt|en|Contrast background 'llovía' with finished 'decidimos'.
+prompt|es|Distingue el fondo 'llovía' del hecho 'decidimos'.
+prompt|fr|Distingue l’arrière-plan « llovía » de « decidimos ».
+prompt|de|Trenne Hintergrund „llovía“ von „decidimos“.
+prompt|pt|Distinga 'llovía' (fundo) de 'decidimos' (ação).
+say|Como llovía con fuerza sobre la plaza, decidimos esperar bajo los arcos.
+accept|como llovía con fuerza sobre la plaza decidimos esperar bajo los arcos
+tip|id|'Como' di awal kalimat menunjukkan alasan langsung.
+tip|en|Opening 'Como' cleanly presents the cause.
+tip|es|'Como' al inicio introduce la causa.
+tip|fr|« Como » initial pose directement la cause.
+tip|de|„Como“ am Anfang nennt direkt den Grund.
+tip|pt|'Como' inicial indica a causa direto.
+
+
+@ es-spk-reunion-v2-2
+banner|both
+mode|respond
+title|id|Mengubah jadwal rapat
+title|en|Rescheduling a meeting
+title|es|Reprogramar reunión
+title|fr|Décaler une réunion
+title|de|Treffen verschieben
+title|pt|Remarcar reunião
+prompt|id|Usulkan pemindahan jadwal ke Kamis pagi.
+prompt|en|Propose moving the review to Thursday morning.
+prompt|es|Propón mover la reunión al jueves.
+prompt|fr|Propose de décaler au jeudi.
+prompt|de|Schlage Donnerstagmorgen vor.
+prompt|pt|Proponha mudar para quinta.
+say|¿Podríamos pasar la revisión de la tarde al jueves por la mañana para que todos se preparen bien?
+accept|podriamos pasar la revision de la tarde al jueves por la manana para que todos se preparen bien
+tip|id|Tekankan 'jueves por la mañana'.
+tip|en|Emphasize 'jueves por la mañana'.
+tip|es|Enfatiza 'jueves por la mañana'.
+tip|fr|Insiste sur « jueves por la mañana ».
+tip|de|Betone „jueves por la mañana“.
+tip|pt|Enfatize 'jueves por la mañana'.
+
+@ es-spk-taller-v2-2
+banner|both
+mode|read_aloud
+title|id|Masukan untuk lokakarya
+title|en|Workshop feedback
+title|es|Opinión del taller
+title|fr|Retour sur l’atelier
+title|de|Feedback zum Workshop
+title|pt|Retorno sobre a oficina
+prompt|id|Berikan pujian sekaligus saran praktis.
+prompt|en|Give praise and a practical suggestion.
+prompt|es|Combina elogio y mejora.
+prompt|fr|Allie compliment et conseil.
+prompt|de|Verbinde Lob und Tipp.
+prompt|pt|Una elogio e dica.
+say|El taller resultó muy práctico, aunque unas hojas impresas ayudarían a los principiantes a seguir mejor.
+accept|el taller resulto muy practico aunque unas hojas impresas ayudarian a los principiantes a seguir mejor
+tip|id|Beri jeda ringan sebelum 'aunque'.
+tip|en|Pause lightly before 'aunque'.
+tip|es|Pausa suave antes de 'aunque'.
+tip|fr|Pause douce avant « aunque ».
+tip|de|Kurze Pause vor „aunque“.
+tip|pt|Pausa leve antes de 'aunque'.

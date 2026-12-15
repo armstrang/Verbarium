@@ -1,0 +1,117 @@
+# Guild listen · es · 4-count
+
+@ es-lis-esponja-4
+banner|both
+rate|0.85|1.0
+title|id|Konsep kota spons menyerap hujan lebat
+title|en|Sponge cities absorbing heavy storms
+title|es|Ciudades esponja ante tormentas
+title|fr|Villes éponges face aux averses
+title|de|Schwammstädte bei Starkregen
+title|pt|Cidades-esponja contra enchentes
+audio|En vez de acelerar el agua por tubos estrechos, las aceras permeables absorben las tormentas poco a poco hacia depósitos subterráneos limpios.
+ex|fill|Las aceras permeables alimentan depósitos [subterráneos].|ubicación
+ex|choose|¿Qué ventaja sustituye a los tubos estrechos?|Absorber el agua gradualmente.|Bloquear el acceso a puentes.,Secar los parques públicos.,Elevar muros de ladrillo.
+note|id|Perhatikan ungkapan 'poco a poco' sebagai penanda kecepatan penyerapan alami.
+note|en|'Poco a poco' explains why flooding drops.
+note|es|'Poco a poco' explica la amortiguación.
+note|fr|« Poco a poco » explique le frein aux crues.
+note|de|„Poco a poco“ erklärt die Entlastung.
+note|pt|'Poco a poco' explica a contenção gradual.
+
+@ es-lis-octavo-4
+banner|both
+rate|0.85|1.0
+title|id|Kelahiran buku saku abad kelima belas
+title|en|How cheap rag paper birthed pocket books
+title|es|El papel barato y el formato portátil
+title|fr|Papier économique et livre de poche
+title|de|Billigeres Papier und Taschenbücher
+title|pt|Papel acessível e livros portáteis
+audio|Conforme bajó el precio del papel de trapo en el siglo quince, los impresores redujeron grandes tomos a ediciones portátiles para viajeros.
+ex|fill|Las ediciones portátiles iban destinadas a [viajeros].|lectores
+ex|choose|¿Qué abarató la impresión de libros?|El papel de trapo más económico.|La llegada del telégrafo.,La tinta sintética azul.,El hierro de las vías.
+note|id|Konjungsi 'Conforme...' berarti 'sejalan dengan turunnya harga'.
+note|en|'Conforme' signals parallel historical cause.
+note|es|'Conforme' marca progresión paralela.
+note|fr|« Conforme » indique un progrès parallèle.
+note|de|„Conforme“ zeigt parallele Entwicklung.
+note|pt|'Conforme' indica evolução paralela.
+
+@ es-lis-encuesta-4
+banner|both
+rate|0.85|1.0
+title|id|Debat metode survei sesaat vs panel sepuluh tahun
+title|en|Snapshot surveys vs decade-long panels
+title|es|Encuesta puntual frente a seguimiento
+title|fr|Enquête instantanée ou suivi long
+title|de|Momentaufnahme vs Langzeitpanel
+title|pt|Pesquisa pontual vs estudo longo
+audio|Un muestreo puntual fotografía hábitos amplios rápidamente, mientras seguir al mismo grupo diez años desvela cómo maduran opiniones dentro de cada persona.
+ex|fill|Seguir al mismo grupo desvela cómo maduran las [opiniones].|ideas
+ex|choose|¿Qué logra mejor el muestreo puntual?|Fotografía hábitos amplios rápido.|Demuestra causas genéticas.,Evita pérdidas de participantes.,Elimina errores estadísticos.
+note|id|Kata kerja 'desvela' (mengungkapkan tabir) cocok untuk konteks riset C1.
+note|en|'Desvela' means uncovers gradually.
+note|es|'Desvela' significa saca a la luz.
+note|fr|« Desvela » veut dire révèle clairement.
+note|de|„Desvela“ heißt ans Licht bringen.
+note|pt|'Desvela' significa revela com clareza.
+
+@ es-lis-farol-4
+banner|both
+rate|0.85|1.0
+title|id|Peralihan lampu jalan hangat dan kehidupan ngengat
+title|en|Amber streetlamps protecting night moths
+title|es|Farolas ámbar y fauna nocturna
+title|fr|Éclairage ambré et papillons
+title|de|Bernstein-Laternen schützen Nachtfalter
+title|pt|Postes âmbar e insetos noturnos
+audio|Sustituir focos blancos azulados por farolas ámbar redujo casi a la mitad el desconcierto de mariposas nocturnas sin restar visibilidad a los cruces peatonales.
+ex|fill|Las farolas ámbar redujeron el [desconcierto] de insectos.|confusión
+ex|choose|¿Qué quedó intacto tras el cambio de luz?|La visibilidad en los cruces.|El calor del asfalto.,El horario de autobuses.,La altura de los postes.
+note|id|Konstruksi 'sin restar...' menegaskan nol pengorbanan atas keselamatan jalan.
+note|en|'Sin restar' confirms safety stayed whole.
+note|es|'Sin restar' confirma que no hubo pérdida.
+note|fr|« Sin restar » garantit l’absence de perte.
+note|de|„Sin restar“ schließt Nachteile aus.
+note|pt|'Sin restar' garante segurança preservada.
+
+
+@ es-lis-wetland-v2-4
+banner|both
+rate|0.85|1.0
+title|id|Restorasi lahan basah pesisir
+title|en|Coastal wetland restoration
+title|es|Restauración de humedales
+title|fr|Restauration des zones humides
+title|de|Wiederherstellung von Feuchtgebieten
+title|pt|Restauração de zonas úmidas
+audio|Los humedales costeros restaurados absorben marejadas con menor costo que los muros de hormigón y recuperan hábitats de aves migratorias.
+ex|fill|Los humedales absorben [marejadas] a menor costo.|fenómeno
+ex|choose|¿Qué beneficio ecológico se menciona?|Recuperar hábitats de aves migratorias.|Generar viento.,Extraer sal.,Dragar canales.
+note|id|Observa la comparación frente al hormigón.
+note|en|Observa la comparación frente al hormigón.
+note|es|Observa la comparación frente al hormigón.
+note|fr|Observa la comparación frente al hormigón.
+note|de|Observa la comparación frente al hormigón.
+note|pt|Observa la comparación frente al hormigón.
+
+
+@ es-lis-sleep-v2-4
+banner|both
+rate|0.85|1.0
+title|id|Tidur dan konsolidasi memori
+title|en|Sleep and memory consolidation
+title|es|Sueño y memoria
+title|fr|Sommeil et mémoire
+title|de|Schlaf und Gedächtnis
+title|pt|Sono e memória
+audio|Estudios cognitivos indican que espaciar el repaso en tres noches supera al atracón porque el sueño profundo estabiliza el vocabulario nuevo.
+ex|fill|El sueño profundo estabiliza el [vocabulario].|concepto
+ex|choose|¿Por qué espaciar supera al atracón?|El sueño profundo fija la memoria.|Usa menos hojas.,Evita palabras largas.,Reduce lecturas.
+note|id|Capta el vínculo entre sueño profundo y memoria.
+note|en|Capta el vínculo entre sueño profundo y memoria.
+note|es|Capta el vínculo entre sueño profundo y memoria.
+note|fr|Capta el vínculo entre sueño profundo y memoria.
+note|de|Capta el vínculo entre sueño profundo y memoria.
+note|pt|Capta el vínculo entre sueño profundo y memoria.

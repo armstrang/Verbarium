@@ -1,0 +1,147 @@
+# Guild write · fr · 5-duke
+
+@ fr-wrt-capteur5-5
+banner|both
+kind|guided
+title|id|Privasi sensor lalu lintas tanpa pelacakan individu
+title|en|Civic sensors without individual tracking
+title|es|Sensores urbanos sin vigilancia individual
+title|fr|Capteurs urbains sans pistage des citoyens
+title|de|Anonyme Stadtsensoren ohne Überwachung
+title|pt|Sensores urbanos sem rastreio individual
+prompt|id|Tulis 55–120 kata mengenai perancangan penghitung lalu lintas yang melindungi privasi dari arsitekturnya memakai ’agrégé’ dan ’consentement’.
+prompt|en|Write 55–120 words on privacy-first traffic sensors using ’agrégé’ and ’consentement’.
+prompt|es|Escribe 55–120 palabras sobre sensores anónimos con ’agrégé’ y ’consentement’.
+prompt|fr|Écris 55 à 120 mots sur les capteurs anonymes avec « agrégé » et « consentement ».
+prompt|de|Schreibe 55–120 Wörter über anonyme Zählsensoren mit „agrégé“ und „consentement“.
+prompt|pt|Escreva 55–120 palavras sobre sensores anônimos com ’agrégé’ e ’consentement’.
+must|min=50|max=125|kw=agrégé,agrégés,agrege|kw=consentement
+model|Les ingénieurs urbains ont légitimement besoin de comptages fiables pour sécuriser les carrefours dangereux, mais déployer un pistage individuel continu sape la confiance civique. L’architecture technique doit elle-même garantir l’anonymat en traitant les signaux sur place pour n’exporter qu’un total agrégé purgé chaque jour. Dès qu’une donnée identifiable affleurerait, un consentement explicite et des audits publics s’imposent afin que l’efficacité ne glisse jamais vers la surveillance.
+rubric|id|Menghargai kebutuhan data tata jalan sebelum menuntut privasi;Memakai ’agrégé’ dan ’consentement’;Menjelaskan pemrosesan lokal & penghapusan harian
+rubric|en|Balances planning need and architectural privacy;Uses ’agrégé’ and ’consentement’;Specifies local aggregation
+rubric|es|Equilibra diseño vial y privacidad;Usa ’agrégé’ y ’consentement’;Cita cifrado local
+rubric|fr|Valide le besoin puis l’architecture ;Utilise « agrégé » et « consentement » ;Tri local cité
+rubric|de|Wägt Planung gegen Überwachung ab;Nutzt „agrégé“ und „consentement“;Löschfrist klar
+rubric|pt|Equilibra planejamento e privacidade;Usa ’agrégé’ e ’consentement’;Descarte local
+
+@ fr-wrt-nuance5-5
+banner|both
+kind|guided
+title|id|Mengomunikasikan batas kesalahan ilmiah kepada masyarakat
+title|en|Communicating scientific caveats openly
+title|es|Comunicar límites científicos con honestidad
+title|fr|Communiquer l’incertitude scientifique
+title|de|Offenheit über Forschungsunsicherheit
+title|pt|Comunicar margens de erro científico
+prompt|id|Tulis 55–120 kata mengapa menyembunyikan margin galat justru melemahkan wibawa riset memakai ’réserve’ dan ’réviser’.
+prompt|en|Write 55–120 words showing why open caveats build scientific credibility using ’réserve’ and ’réviser’.
+prompt|es|Escribe 55–120 palabras sobre rigor abierto con ’réserve’ y ’réviser’.
+prompt|fr|Écris 55 à 120 mots sur les marges scientifiques avec « réserve » et « réviser ».
+prompt|de|Schreibe 55–120 Wörter über Fehleroffenheit mit „réserve“ und „réviser“.
+prompt|pt|Escreva 55–120 palavras sobre transparência científica usando ’réserve’ e ’réviser’.
+must|min=50|max=125|kw=réserve,réserves,reserve|kw=réviser,reviser
+model|Sous l’urgence des crises publiques, les porte-parole cèdent volontiers à la tentation de figer des indices provisoires en dogmes absolus. Pourtant, taire toute réserve méthodologique laisse le public désemparé lorsque de nouvelles mesures contraignent les équipes à réviser leurs conseils initiaux. Présenter d’emblée les fourchettes de certitude montre l’autocorrection comme une marque de probité et prépare chacun à lire une science vivante sans cynisme.
+rubric|id|Menjelaskan tekanan penyederhanaan lalu risiko baliknya;Memakai ’réserve’ dan ’réviser’;Memandang koreksi diri sebagai integritas
+rubric|en|Explains simplification backlash;Uses ’réserve’ and ’réviser’;Frames revision as scientific rigor
+rubric|es|Explica el riesgo de absolutizar;Usa ’réserve’ y ’réviser’;Valora la autocorrección
+rubric|fr|Explique le piège simpliste ;Utilise « réserve » et « réviser » ;Prouve la probité
+rubric|de|Erklärt Fehleroffenheit stark;Nutzt „réserve“ und „réviser“;Korrektur als Stärke
+rubric|pt|Explica risco de certezas absolutas;Usa ’réserve’ e ’réviser’;Mostra revisão como rigor
+
+@ fr-wrt-reseau5-5
+banner|both
+kind|guided
+title|id|Menyelaraskan subsidi tenaga surya dan baterai jaringan
+title|en|Pairing solar incentives with grid batteries
+title|es|Coordinar energía solar y almacenamiento
+title|fr|Accorder solaire et stockage réseau
+title|de|Solarförderung mit Netzspeichern abstimmen
+title|pt|Alinhar energia solar com armazenamento
+prompt|id|Tulis 55–120 kata tentang hambatan gardu ketika pembangkit disubsidi tanpa penyimpan memakai ’goulot’ dan ’coordonner’.
+prompt|en|Write 55–120 words on preventing grid bottlenecks through coordinated storage using ’goulot’ and ’coordonner’.
+prompt|es|Escribe 55–120 palabras sobre cuello eléctrico con ’goulot’ y ’coordonner’.
+prompt|fr|Écris 55 à 120 mots sur le stockage réseau avec « goulot » et « coordonner ».
+prompt|de|Schreibe 55–120 Wörter über Netzausgleich mit „goulot“ und „coordonner“.
+prompt|pt|Escreva 55–120 palavras sobre gargalos elétricos usando ’goulot’ e ’coordonner’.
+must|min=50|max=125|kw=goulot|kw=coordonner
+model|Subventionner les panneaux solaires fait vite chuter le coût de fabrication des modules, mais injecter un pic de midi sans accumulateurs crée un coûteux goulot dans le réseau de distribution. Les gestionnaires doivent alors brider une électricité propre en plein soleil. Une transition réfléchie doit donc coordonner les aides à la production avec des batteries de quartier et des tarifs souples jusqu’au soir.
+rubric|id|Menghargai penurunan biaya panel sebelum masalah distribusi;Memakai ’goulot’ dan ’coordonner’;Solusi terpadu baterai lingkungan & tarif
+rubric|en|Notes cost drop before distribution strain;Uses ’goulot’ and ’coordonner’;Gives concrete storage fix
+rubric|es|Reconoce baja de coste antes del cuello;Usa ’goulot’ y ’coordonner’;Propone baterías y tarifas
+rubric|fr|Salue la baisse de coût puis le goulot ;Utilise « goulot » et « coordonner » ;Action coordonnée
+rubric|de|Nennt Kostensenkung vor Engpass;Nutzt „goulot“ und „coordonner“;Speicherlösung
+rubric|pt|Reconhece queda de custo antes do gargalo;Usa ’goulot’ e ’coordonner’;Propõe coordenação
+
+@ fr-wrt-calme5-5
+banner|both
+kind|guided
+title|id|Merawat kantong hening di kota berpenduduk padat
+title|en|Quiet courtyards within compact cities
+title|es|Oasis tranquilos en distritos densos
+title|fr|Îlots de calme en ville dense
+title|de|Ruheoasen in verdichteten Stadtteilen
+title|pt|Recantos calmos em bairros densos
+prompt|id|Tulis 55–120 kata mengenai pentingnya taman saku hening sebagai penyeimbang kota padat memakai ’apaisant’ dan ’densité’.
+prompt|en|Write 55–120 words arguing dense cities need tranquil courtyards using ’apaisant’ and ’densité’.
+prompt|es|Escribe 55–120 palabras sobre quietud urbana con ’apaisant’ y ’densité’.
+prompt|fr|Écris 55 à 120 mots sur les refuges calmes avec « apaisant » et « densité ».
+prompt|de|Schreibe 55–120 Wörter über stille Oasen mit „apaisant“ und „densité“.
+prompt|pt|Escreva 55–120 palavras sobre recantos calmos usando ’apaisant’ e ’densité’.
+must|min=50|max=125|kw=apaisant,apaisante|kw=densité,densite
+model|Une densité urbaine bien conçue rapproche emplois, écoles et trains fiables à distance de marche tout en limitant les dépenses énergétiques. Néanmoins, la rumeur incessante des boulevards fatigue les habitants privés de refuges gratuits hors du commerce. Aménager de petites cours arborées offre un cadre apaisant à deux pas des carrefours et rend la ville compacte durablement respirable.
+rubric|id|Menghargai efisiensi kepadatan kota secara adil;Memakai ’apaisant’ dan ’densité’;Penutup harmonis antara akses & hening
+rubric|en|Credits urban density first;Uses ’apaisant’ and ’densité’;Poised closing balance
+rubric|es|Valora la densidad eficiente;Usa ’apaisant’ y ’densité’;Cierre equilibrado
+rubric|fr|Salue d’abord la densité compacte ;Utilise « apaisant » et « densité » ;Équilibre réussi
+rubric|de|Erkennt Vorteile der Dichte an;Nutzt „apaisant“ und „densité“;Starker Schluss
+rubric|pt|Reconhece méritos da densidade;Usa ’apaisant’ e ’densité’;Fecho harmonioso
+
+
+@ fr-wrt-algorithm-w-v2-5
+banner|both
+kind|guided
+title|id|Akuntabilitas keputusan algoritmik
+title|en|Accountability in automated decisions
+title|es|Responsabilidad algorítmica
+title|fr|Responsabilité algorithmique
+title|de|Verantwortung bei Algorithmen
+title|pt|Responsabilidade algorítmica
+prompt|id|Écris 55 à 125 mots défendant l’audit des systèmes publics avec « transparence » et « néanmoins ».
+prompt|en|Écris 55 à 125 mots défendant l’audit des systèmes publics avec « transparence » et « néanmoins ».
+prompt|es|Écris 55 à 125 mots défendant l’audit des systèmes publics avec « transparence » et « néanmoins ».
+prompt|fr|Écris 55 à 125 mots défendant l’audit des systèmes publics avec « transparence » et « néanmoins ».
+prompt|de|Écris 55 à 125 mots défendant l’audit des systèmes publics avec « transparence » et « néanmoins ».
+prompt|pt|Écris 55 à 125 mots défendant l’audit des systèmes publics avec « transparence » et « néanmoins ».
+must|min=40|max=140|kw=transparence|kw=neanmoins,néanmoins
+model|Les outils automatisés accélèrent le traitement des dossiers dans des services saturés et résorbent utilement les retards courants. Néanmoins, la rapidité ne saurait justifier des décisions opaques lorsque le logement, le crédit ou les soins sont en jeu. Une transparence exigeante, appuyée sur des audits indépendants et un recours humain clair, protège les citoyens.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ fr-wrt-heritage-w-v2-5
+banner|both
+kind|guided
+title|id|Pelestarian bahasa daerah
+title|en|Safeguarding regional languages
+title|es|Preservar lenguas regionales
+title|fr|Préserver les langues régionales
+title|de|Regionalsprachen bewahren
+title|pt|Preservar línguas regionais
+prompt|id|Écris 55 à 125 mots expliquant pourquoi protéger les langues régionales importe avec « patrimoine » et « de plus ».
+prompt|en|Écris 55 à 125 mots expliquant pourquoi protéger les langues régionales importe avec « patrimoine » et « de plus ».
+prompt|es|Écris 55 à 125 mots expliquant pourquoi protéger les langues régionales importe avec « patrimoine » et « de plus ».
+prompt|fr|Écris 55 à 125 mots expliquant pourquoi protéger les langues régionales importe avec « patrimoine » et « de plus ».
+prompt|de|Écris 55 à 125 mots expliquant pourquoi protéger les langues régionales importe avec « patrimoine » et « de plus ».
+prompt|pt|Écris 55 à 125 mots expliquant pourquoi protéger les langues régionales importe avec « patrimoine » et « de plus ».
+must|min=40|max=140|kw=patrimoine|kw=de plus
+model|Chaque langue régionale renferme des siècles de savoirs écologiques, de récits oraux et un patrimoine vivant qu’aucune traduction ne restitue intact. De plus, l’école bilingue renforce la souplesse intellectuelle des élèves sans nuire à la maîtrise de la langue nationale. Soutenir ces classes garde la diversité linguistique bien vivante.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

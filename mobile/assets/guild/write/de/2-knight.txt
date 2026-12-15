@@ -1,0 +1,147 @@
+# Guild write · de · 2-knight
+
+@ de-wrt-rad2-2
+banner|both
+kind|guided
+title|id|Mengapa jalur sepeda butuh pembatas fisik
+title|en|Why bike lanes need stone curbs
+title|es|Por qué hace falta un bordillo ciclista
+title|fr|Pourquoi séparer les pistes cyclables
+title|de|Warum Radwege einen Bordstein brauchen
+title|pt|Por que ciclovias exigem guia física
+prompt|id|Tulis 40–75 kata menjelaskan mengapa pemisah fisik di jalur sepeda mendorong pekerja meninggalkan mobil memakai 'Schutz' dan 'Stau'.
+prompt|en|Write 40–75 words explaining how protected lanes reduce driving using 'Schutz' and 'Stau'.
+prompt|es|Escribe 40–75 palabras sobre carriles protegidos con 'Schutz' y 'Stau'.
+prompt|fr|Écris 40 à 75 mots sur les pistes protégées avec « Schutz » et « Stau ».
+prompt|de|Schreibe 40–75 Wörter über geschützte Radwege mit „Schutz“ und „Stau“.
+prompt|pt|Escreva 40–75 palavras sobre ciclovias seguras com 'Schutz' e 'Stau'.
+must|min=36|max=85|kw=schutz|kw=stau,staus
+model|Aufgemalte weiße Linien neben schnellen Lieferwagen geben kaum echtes Vertrauen. Ein niedriger Steinrand bietet sichtbaren Schutz für Schüler und Pendler auf dem Weg zur Arbeit. Sobald mehr Menschen sicher auf das Fahrrad umsteigen, lässt der morgendliche Stau spürbar nach und die Luft wird ruhiger.
+rubric|id|Membandingkan garis cat dengan pembatas fisik;Memakai 'Schutz' dan 'Stau';Menghubungkan rasa aman dengan berkurangnya macet
+rubric|en|Contrasts paint with physical barrier;Uses 'Schutz' and 'Stau';Links safety to less congestion
+rubric|es|Contrasta pintura y bordillo;Usa 'Schutz' y 'Stau';Conecta seguridad y tráfico
+rubric|fr|Oppose peinture et bordure ;Utilise « Schutz » et « Stau » ;Relie sécurité et fluidité
+rubric|de|Vergleicht Farbe mit Schutzrand;Nutzt „Schutz“ und „Stau“;Kausalität klar
+rubric|pt|Contrasta tinta e guia física;Usa 'Schutz' e 'Stau';Conecta segurança ao trânsito
+
+@ de-wrt-bib2-2
+banner|both
+kind|guided
+title|id|Usulan memperpanjang jam buka ruang baca
+title|en|Proposing longer library hours
+title|es|Ampliar horario de lectura nocturna
+title|fr|Prolonger l’ouverture de la salle
+title|de|Längere Öffnung der Bibliothek
+title|pt|Propor mais horas na biblioteca
+prompt|id|Tulis 40–75 kata mengusulkan perpustakaan buka hingga pukul 21:00 memakai 'ruhig' dan 'Abend'.
+prompt|en|Write 40–75 words proposing library hours until 9 PM using 'ruhig' and 'Abend'.
+prompt|es|Escribe 40–75 palabras proponiendo abrir hasta las 21 h con 'ruhig' y 'Abend'.
+prompt|fr|Écris 40 à 75 mots proposant d’ouvrir le soir avec « ruhig » et « Abend ».
+prompt|de|Schreibe 40–75 Wörter für Abendöffnung mit „ruhig“ und „Abend“.
+prompt|pt|Escreva 40–75 palavras propondo abrir à noite com 'ruhig' e 'Abend'.
+must|min=36|max=85|kw=ruhig,ruhigen|kw=abend,abends
+model|Viele Berufstätige und Lernende finden in kleinen Wohnungen am Abend keinen ruhigen Arbeitsplatz. Wenn die Stadtbibliothek zweimal wöchentlich bis einundzwanzig Uhr offen bliebe, hätten alle verlässliches Licht und Konzentration. Dadurch bekäme das Viertel einen fairen Raum für Weiterbildung nach Feierabend.
+rubric|id|Menyebut kebutuhan pekerja dan pelajar;Memakai 'ruhig' dan 'Abend';Kalimat pengandaian 'Wenn ... bliebe' akurat
+rubric|en|Identifies evening learners' needs;Uses 'ruhig' and 'Abend';Accurate 'Wenn' clause
+rubric|es|Atiende necesidades nocturnas;Usa 'ruhig' y 'Abend';Condicional correcto
+rubric|fr|Cible les lecteurs du soir ;Utilise « ruhig » et « Abend » ;Conditionnel exact
+rubric|de|Nennt Zielgruppe am Abend;Nutzt „ruhig“ und „Abend“;Konjunktiv II korrekt
+rubric|pt|Cita trabalhadores e alunos;Usa 'ruhig' e 'Abend';Condicional correto
+
+@ de-wrt-park2-2
+banner|both
+kind|guided
+title|id|Pentingnya bangku teduh di alun-alun baru
+title|en|Need for shaded benches in squares
+title|es|Bancos con sombra en las plazas
+title|fr|Bancs ombragés sur les places
+title|de|Schattige Bänke auf Plätzen
+title|pt|Bancos sombreados nas praças
+prompt|id|Tulis 40–75 kata mengusulkan penambahan pohon peneduh dan bangku bagi warga lansia memakai 'Schatten' dan 'ältere'.
+prompt|en|Write 40–75 words advocating trees and benches for seniors using 'Schatten' and 'ältere'.
+prompt|es|Escribe 40–75 palabras pidiendo sombra y bancos con 'Schatten' y 'ältere'.
+prompt|fr|Écris 40 à 75 mots pour plus d’ombre avec « Schatten » et « ältere ».
+prompt|de|Schreibe 40–75 Wörter über schattige Sitzplätze mit „Schatten“ und „ältere“.
+prompt|pt|Escreva 40–75 palavras pedindo sombra e bancos com 'Schatten' e 'ältere'.
+must|min=36|max=85|kw=schatten|kw=ältere,aeltere,älteren
+model|Offene Steinplätze wirken auf Fotos modern, heizen sich im Juli aber gnadenlos auf. Mehr schattige Bäume neben stabilen Holzbänken laden ältere Nachbarn ein, mittags draußen zu verweilen statt allein im Zimmer zu bleiben. Schon wenige Kronen spenden Schatten und beleben das Gespräch im Viertel.
+rubric|id|Mengkritik lapangan batu tanpa naungan secara seimbang;Memakai 'Schatten' dan 'ältere';Menunjukkan dampak sosial bagi warga
+rubric|en|Balances plaza critique and social warmth;Uses 'Schatten' and 'ältere';Shows community benefit
+rubric|es|Critica plazas sin sombra;Usa 'Schatten' y 'ältere';Efecto vecinal claro
+rubric|fr|Critique les places minérales ;Utilise « Schatten » et « ältere » ;Effet social net
+rubric|de|Zeigt Hitzefolge kahler Plätze;Nutzt „Schatten“ und „ältere“;Sozialer Nutzen klar
+rubric|pt|Critica praças sem sombra;Usa 'Schatten' e 'ältere';Benefício social claro
+
+@ de-wrt-strom-2
+banner|both
+kind|guided
+title|id|Kebiasaan memperbaiki benda alih-alih langsung membuang
+title|en|Choosing repair over instant replacement
+title|es|Reparar antes de tirar a la basura
+title|fr|Réparer avant de jeter
+title|de|Reparieren statt sofort wegwerfen
+title|pt|Consertar antes de descartar
+prompt|id|Tulis 40–75 kata mengapa bengkel warga membantu menghemat uang dan bahan memakai 'reparieren' dan 'sparen'.
+prompt|en|Write 40–75 words on how repair workshops save money and materials using 'reparieren' and 'sparen'.
+prompt|es|Escribe 40–75 palabras sobre talleres de reparación con 'reparieren' y 'sparen'.
+prompt|fr|Écris 40 à 75 mots sur les ateliers de réparation avec « reparieren » et « sparen ».
+prompt|de|Schreibe 40–75 Wörter über Reparaturhilfe mit „reparieren“ und „sparen“.
+prompt|pt|Escreva 40–75 palavras sobre oficinas de conserto com 'reparieren' e 'sparen'.
+must|min=36|max=85|kw=reparieren|kw=sparen,spart
+model|Oft landet ein guter Wasserkocher im Müll, obwohl bloß ein kleines Kabel locker sitzt. Wenn Nachbarn gemeinsam in einem Werkstattcafé Geräte reparieren, sparen Haushalte spürbar Geld und wertvolle Rohstoffe. Gleichzeitig geben ältere Techniker praktisches Wissen lebendig an junge Besucher weiter.
+rubric|id|Menyebut penyebab pemborosan benda kecil;Memakai 'reparieren' dan 'sparen';Menambah manfaat sosial berbagi ilmu
+rubric|en|Highlights small fixable faults;Uses 'reparieren' and 'sparen';Adds intergenerational value
+rubric|es|Señala averías pequeñas;Usa 'reparieren' y 'sparen';Aporta vínculo intergeneracional
+rubric|fr|Montre la panne bénigne ;Utilise « reparieren » et « sparen » ;Transmission soulignée
+rubric|de|Nennt kleine Defekte;Nutzt „reparieren“ und „sparen“;Wissensaustausch erwähnt
+rubric|pt|Cita falhas simples;Usa 'reparieren' e 'sparen';Destaca troca de saberes
+
+
+@ de-wrt-email-w-v2-2
+banner|both
+kind|guided
+title|id|Surel konfirmasi jadwal
+title|en|Confirming a project timeline
+title|es|Confirmar un calendario
+title|fr|Confirmer un calendrier
+title|de|Zeitplan bestätigen
+title|pt|Confirmar cronograma
+prompt|id|Schreibe 30–75 Wörter zur höflichen Terminbestätigung mit „Zeitplan“ und „bestätigen“.
+prompt|en|Schreibe 30–75 Wörter zur höflichen Terminbestätigung mit „Zeitplan“ und „bestätigen“.
+prompt|es|Schreibe 30–75 Wörter zur höflichen Terminbestätigung mit „Zeitplan“ und „bestätigen“.
+prompt|fr|Schreibe 30–75 Wörter zur höflichen Terminbestätigung mit „Zeitplan“ und „bestätigen“.
+prompt|de|Schreibe 30–75 Wörter zur höflichen Terminbestätigung mit „Zeitplan“ und „bestätigen“.
+prompt|pt|Schreibe 30–75 Wörter zur höflichen Terminbestätigung mit „Zeitplan“ und „bestätigen“.
+must|min=28|max=85|kw=zeitplan|kw=bestatigen,bestätigen,bestätige
+model|Vielen Dank für den aktualisierten Zeitplan von gestern. Ich möchte gern bestätigen, dass unser Team den überarbeiteten Entwurf am Mittwochmorgen liefert, damit alle die Zahlen vor dem Treffen am Freitag in Ruhe prüfen können.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ de-wrt-study-w-v2-2
+banner|both
+kind|guided
+title|id|Saran kebiasaan belajar konsisten
+title|en|Advice on steady study habits
+title|es|Consejo sobre hábitos de estudio
+title|fr|Conseil d’étude régulière
+title|de|Rat zu Lerngewohnheiten
+title|pt|Conselho de estudo constante
+prompt|id|Schreibe 30–75 Wörter darüber, warum kurzes tägliches Lernen besser ist mit „täglich“ und „Gedächtnis“.
+prompt|en|Schreibe 30–75 Wörter darüber, warum kurzes tägliches Lernen besser ist mit „täglich“ und „Gedächtnis“.
+prompt|es|Schreibe 30–75 Wörter darüber, warum kurzes tägliches Lernen besser ist mit „täglich“ und „Gedächtnis“.
+prompt|fr|Schreibe 30–75 Wörter darüber, warum kurzes tägliches Lernen besser ist mit „täglich“ und „Gedächtnis“.
+prompt|de|Schreibe 30–75 Wörter darüber, warum kurzes tägliches Lernen besser ist mit „täglich“ und „Gedächtnis“.
+prompt|pt|Schreibe 30–75 Wörter darüber, warum kurzes tägliches Lernen besser ist mit „täglich“ und „Gedächtnis“.
+must|min=28|max=85|kw=taglich,täglich,tägliches|kw=gedachtnis,gedächtnis
+model|Zwanzig konzentrierte Minuten täglich stärken das Gedächtnis deutlich mehr als vier erschöpfte Stunden kurz vor einer Prüfung. Regelmäßige Abstände helfen dem Kopf, schwierige Wörter ruhig zu wiederholen und in echte Sätze einzubinden.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
