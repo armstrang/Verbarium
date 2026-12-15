@@ -1,0 +1,93 @@
+# Guild read · es · 0-peasant
+
+@ es-read-mercado-0
+banner|both
+title|id|Belanja pagi di pasar kota
+title|en|Morning at the town market
+title|es|Mañana en el mercado
+title|fr|Matinée au marché
+title|de|Morgen auf dem Markt
+title|pt|Manhã na feira
+passage|Cada sábado, Sofía camina al pequeño [mercado] con su cesta azul. Saluda al agricultor y compra manzanas [frescas] antes del mediodía. Cuando hace calor, descansa bajo un árbol [alto].
+gloss|mercado|id=pasar|en=market|es=mercado|fr=marché|de=Markt|pt=mercado
+gloss|frescas|id=segar|en=fresh|es=frescas|fr=fraîches|de=frisch|pt=frescas
+gloss|alto|id=tinggi|en=tall|es=alto|fr=grand|de=hoch|pt=alto
+q|id|Kapan Sofía berjalan ke pasar?|en|When does Sofía walk to market?|es|¿Cuándo va Sofía al mercado?|fr|Quand Sofía va-t-elle au marché ?|de|Wann geht Sofía zum Markt?|pt|Quando Sofía vai ao mercado?|Cada sábado antes del mediodía.|Todos los lunes por la noche.,Solo en invierno.,Después de cenar.
+q|id|Apa yang dibawanya saat pergi belanja?|en|What does she carry to shop?|es|¿Qué lleva para comprar?|fr|Que prend-elle pour ses achats ?|de|Was nimmt sie mit?|pt|O que ela leva às compras?|Su cesta azul.|Una maleta negra.,Un paraguas rojo.,Dos libros grandes.
+
+@ es-read-postal-0
+banner|both
+title|id|Kartu pos dari kota pantai
+title|en|Postcard from the coast
+title|es|Postal desde la costa
+title|fr|Carte postale de la côte
+title|de|Postkarte von der Küste
+title|pt|Cartão-postal do litoral
+passage|Mateo vive cerca de un [puerto] tranquilo. Ayer escribió una postal verde a su [hermana] en la montaña. Contó que los barcos vuelven al [atardecer] y prometió visitarla pronto.
+gloss|puerto|id=pelabuhan|en=harbor|es=puerto|fr=port|de=Hafen|pt=porto
+gloss|hermana|id=saudara perempuan|en=sister|es=hermana|fr=sœur|de=Schwester|pt=irmã
+gloss|atardecer|id=senja|en=sunset|es=atardecer|fr=crépuscule|de=Abenddämmerung|pt=entardecer
+q|id|Di mana tinggalnya saudara perempuan Mateo?|en|Where does Mateo’s sister live?|es|¿Dónde vive su hermana?|fr|Où vit la sœur de Mateo ?|de|Wo wohnt Mateos Schwester?|pt|Onde mora a irmã de Mateo?|En la montaña.|En una isla lejana.,En un aeropuerto.,En el centro comercial.
+q|id|Apa warna kartu pos yang ia tulis?|en|What color was the postcard?|es|¿De qué color era la postal?|fr|De quelle couleur était la carte ?|de|Welche Farbe hatte die Karte?|pt|Qual era a cor do postal?|Verde.|Amarilla.,Naranja.,Negra.
+
+@ es-read-cafe-0
+banner|both
+title|id|Toko roti dekat stasiun
+title|en|Bakery across from the station
+title|es|Panadería frente a la estación
+title|fr|Boulangerie face à la gare
+title|de|Bäckerei am Bahnhof
+title|pt|Padaria em frente à estação
+passage|Muchos estudiantes desayunan en la pequeña [panadería] frente a la estación. Las mesas están siempre [limpias] y el té caliente cuesta poco [dinero]. Allí repasan sus apuntes antes de clase.
+gloss|panadería|id=toko roti|en=bakery|es=panadería|fr=boulangerie|de=Bäckerei|pt=padaria
+gloss|limpias|id=bersih|en=clean|es=limpias|fr=propres|de=sauber|pt=limpas
+gloss|dinero|id=uang / biaya|en=money|es=dinero|fr=argent|de=Geld|pt=dinheiro
+q|id|Apa yang dilakukan pelajar di toko roti itu?|en|What do students do in the bakery?|es|¿Qué hacen allí los estudiantes?|fr|Que font les étudiants sur place ?|de|Was machen Schüler dort?|pt|O que os estudantes fazem lá?|Desayunan y repasan apuntes.|Venden cuadernos viejos.,Reparan trenes nocturnos.,Pintan sillas altas.
+q|id|Di mana letak toko roti tersebut?|en|Where is the bakery located?|es|¿Dónde está la panadería?|fr|Où se situe la boulangerie ?|de|Wo liegt die Bäckerei?|pt|Onde fica a padaria?|Frente a la estación.|Detrás del hospital.,Sobre una colina.,Dentro del museo.
+
+@ es-read-huerta-0
+banner|both
+title|id|Kebun sayur bersama hari Minggu
+title|en|Sunday community garden
+title|es|Huerto comunitario del domingo
+title|fr|Jardin partagé du dimanche
+title|de|Gemeinschaftsgarten am Sonntag
+title|pt|Horta comunitária de domingo
+passage|Detrás de la escuela vieja, los vecinos cuidan una [huerta] compartida. Los niños riegan las [plantas] verdes mientras los abuelos recogen tomates en cestas de [madera].
+gloss|huerta|id=kebun sayur|en=vegetable garden|es=huerta|fr=potager|de=Gemüsegarten|pt=horta
+gloss|plantas|id=tanaman|en=plants|es=plantas|fr=plantes|de=Pflanzen|pt=plantas
+gloss|madera|id=kayu|en=wood|es=madera|fr=bois|de=Holz|pt=madeira
+q|id|Di mana letak kebun bersama ini?|en|Where is the garden located?|es|¿Dónde está el huerto?|fr|Où se trouve le potager ?|de|Wo liegt der Garten?|pt|Onde fica a horta?|Detrás de la escuela vieja.|Delante del puerto.,Encima del teatro.,Junto a la autopista.
+q|id|Apa yang dipetik oleh para kakek?|en|What do the grandparents gather?|es|¿Qué recogen los abuelos?|fr|Que récoltent les grands-parents ?|de|Was sammeln die Großeltern?|pt|O que os avós colhem?|Tomates.|Naranjas verdes.,Piedras grises.,Hojas secas.
+
+
+@ es-read-park-v2-0
+banner|both
+title|id|Sore tenang di taman kota
+title|en|Quiet afternoon in the park
+title|es|Tarde tranquila en el parque
+title|fr|Après-midi calme au parc
+title|de|Ruhiger Nachmittag im Park
+title|pt|Tarde calma no parque
+passage|Cada domingo, Leo lleva una [manta] verde al parque. Lee un [libro] breve mientras los patos nadan por el [estanque].
+gloss|manta|id=selimut|en=blanket|es=manta|fr=couverture|de=Decke|pt=cobertor
+gloss|libro|id=buku|en=book|es=libro|fr=livre|de=Buch|pt=livro
+gloss|estanque|id=kolam|en=pond|es=estanque|fr=étang|de=Teich|pt=lago
+q|id|¿Qué lleva Leo al parque?|en|¿Qué lleva Leo al parque?|es|¿Qué lleva Leo al parque?|fr|¿Qué lleva Leo al parque?|de|¿Qué lleva Leo al parque?|pt|¿Qué lleva Leo al parque?|Una manta verde.|Una bicicleta roja.,Un tambor.,Una lámpara.
+q|id|¿Qué hacen los patos?|en|¿Qué hacen los patos?|es|¿Qué hacen los patos?|fr|¿Qué hacen los patos?|de|¿Qué hacen los patos?|pt|¿Qué hacen los patos?|Nadan por el estanque.|Duermen.,Vuelan lejos.,Comen pan.
+
+
+@ es-read-kitchen-v2-0
+banner|both
+title|id|Resep sup hangat ibu
+title|en|Warm soup recipe at home
+title|es|Receta de sopa caliente
+title|fr|Recette de soupe chaude
+title|de|Warmes Suppenrezept
+title|pt|Receita de sopa quente
+passage|Antes de cenar, Nora lava [zanahorias] dulces y pica [cebollas] frescas. Las hierve despacio en una [olla] ancha durante veinte minutos.
+gloss|zanahorias|id=wortel|en=carrots|es=zanahorias|fr=carottes|de=Karotten|pt=cenouras
+gloss|cebollas|id=bawang|en=onions|es=cebollas|fr=oignons|de=Zwiebeln|pt=cebolas
+gloss|olla|id=panci|en=pot|es=olla|fr=marmite|de=Topf|pt=panela
+q|id|¿Cuánto tiempo hierve las verduras?|en|¿Cuánto tiempo hierve las verduras?|es|¿Cuánto tiempo hierve las verduras?|fr|¿Cuánto tiempo hierve las verduras?|de|¿Cuánto tiempo hierve las verduras?|pt|¿Cuánto tiempo hierve las verduras?|Veinte minutos.|Dos horas.,Cinco minutos.,Toda la noche.
+q|id|¿Qué lava Nora primero?|en|¿Qué lava Nora primero?|es|¿Qué lava Nora primero?|fr|¿Qué lava Nora primero?|de|¿Qué lava Nora primero?|pt|¿Qué lava Nora primero?|Zanahorias dulces.|Manzanas verdes.,Arroz blanco.,Frijoles.

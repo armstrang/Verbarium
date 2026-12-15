@@ -20,6 +20,8 @@
 ///   law    Hukum Negeri (engine/law_engine.dart): {decree id: memory as in mem, 'id#facet': the memory of one facet
 ///          (form, recognise, build, notice; missing in saves before them = the decree's own), '@' + tier: 1 once its
 ///          hearing is won}
+///   guild  Guild (engine/guild_engine.dart, optional): {'u': {unitId: memory as in mem}, '@': {wing:tier count},
+///          'ex': [exam records], 'doneDay': {yyyymmdd: count}}
 ///   realms {de, es, fr, pt: one kingdom of another language each, with the same keys again (mem, log, rank, ev,
 ///          game, …) but without set: the settings are shared}. English (Aldmere) keeps the top-level keys.
 library;
@@ -229,7 +231,7 @@ class Store {
       if (s is! Map<String, dynamic>) return null;
       final v = s['v'];
       if (v is! num || v > schema) return null;
-      if (s['set'] is! Map && s['mem'] is! Map && s['realms'] is! Map) return null;
+      if (s['set'] is! Map && s['mem'] is! Map && s['realms'] is! Map && s['guild'] is! Map) return null;
       migrate(s);
       return s;
     } catch (_) {

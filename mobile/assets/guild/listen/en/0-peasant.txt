@@ -1,0 +1,117 @@
+# Guild listen · en · 0-peasant
+
+@ en-lis-bus-0
+banner|both
+rate|0.85|1.0
+title|id|Jadwal bus pagi di terminal
+title|en|Morning bus schedule notice
+title|es|Horario del autobús matinal
+title|fr|Horaire du bus du matin
+title|de|Morgendlicher Busfahrplan
+title|pt|Horário do ônibus matinal
+audio|Attention passengers, bus twelve to North Station departs from gate four at seven fifteen.
+ex|fill|The bus leaves from gate [four].|number
+ex|choose|Where is bus twelve going?|To North Station.|To South Bridge.,To East Harbor.,To West Market.
+note|id|Simak pasangan angka kecil 'gate four' dan 'seven fifteen'.
+note|en|Listen carefully for small numbers: 'gate four' and 'seven fifteen'.
+note|es|Presta atención a los números: 'gate four' y 'seven fifteen'.
+note|fr|Repère bien les chiffres : « gate four » et « seven fifteen ».
+note|de|Achte auf die Zahlen „gate four“ und „seven fifteen“.
+note|pt|Repare nos números: 'gate four' e 'seven fifteen'.
+
+@ en-lis-shop-0
+banner|both
+rate|0.85|1.0
+title|id|Membeli buku catatan baru
+title|en|Buying a new notebook
+title|es|Comprar un cuaderno nuevo
+title|fr|Acheter un cahier neuf
+title|de|Ein neues Heft kaufen
+title|pt|Comprar um caderno novo
+audio|Hello, I need a blue notebook and two black pens for my English class today.
+ex|fill|The speaker wants a [blue] notebook.|color
+ex|choose|Why does the speaker need the items?|For an English class.|For a music concert.,For a cooking club.,For a bicycle trip.
+note|id|Kata sifat warna 'blue' dan 'black' mendahului benda yang dibeli.
+note|en|Adjectives like 'blue' come directly before the noun in English.
+note|es|Los adjetivos van delante del sustantivo en inglés.
+note|fr|Les adjectifs se placent avant le nom en anglais.
+note|de|Adjektive stehen im Englischen vor dem Nomen.
+note|pt|Adjetivos vêm antes do substantivo em inglês.
+
+@ en-lis-id-0
+banner|toefl
+rate|0.85|1.0
+title|id|Pengambilan kartu mahasiswa baru
+title|en|Picking up a student ID card
+title|es|Recoger el carné estudiantil
+title|fr|Retirer sa carte étudiante
+title|de|Studentenausweis abholen
+title|pt|Retirar carteira estudantil
+audio|Please bring your passport to desk two in the student center before noon.
+ex|fill|Bring your [passport] to desk two.|document
+ex|choose|When should students go to desk two?|Before noon.|After dinner.,At midnight.,On Sunday morning.
+note|id|'Student center' menggunakan ejaan Amerika Serikat sesuai Panji TOEFL.
+note|en|Notice 'center' (US spelling under TOEFL) and the deadline 'before noon'.
+note|es|Fíjate en 'center' y el plazo 'before noon'.
+note|fr|Remarque « center » (usage américain TOEFL) et « before noon ».
+note|de|Beachte „center“ und „before noon“.
+note|pt|Note 'center' (EUA TOEFL) e o prazo 'before noon'.
+
+@ en-lis-tea-0
+banner|ielts
+rate|0.85|1.0
+title|id|Istirahat teh di penginapan Inggris
+title|en|Tea break at a British guesthouse
+title|es|Pausa para el té en Inglaterra
+title|fr|Pause thé en maison d’hôtes
+title|de|Teepause im britischen Gästehaus
+title|pt|Pausa para o chá na pousada
+audio|Breakfast finishes at nine sharp, and fresh tea is served in the garden.
+ex|fill|Breakfast finishes at [nine] sharp.|hour
+ex|choose|Where is the fresh tea served?|In the garden.|In the basement.,On the roof.,Near the car park.
+note|id|'Sharp' sesudah jam berarti tepat waktu.
+note|en|'At nine sharp' means exactly at 9:00.
+note|es|'At nine sharp' significa a las nueve en punto.
+note|fr|« At nine sharp » signifie à neuf heures précises.
+note|de|„At nine sharp“ heißt Punkt neun Uhr.
+note|pt|'At nine sharp' significa exatamente às nove.
+
+
+@ en-lis-bakery-v2-0
+banner|both
+rate|0.85|1.0
+title|id|Pesanan roti pagi
+title|en|Morning bakery order
+title|es|Pedido en panadería
+title|fr|Commande à la boulangerie
+title|de|Bäckereibestellung
+title|pt|Pedido na padaria
+audio|Good morning, your three warm rolls and one apple tart are ready at counter two.
+ex|fill|Your order is ready at counter [two].|number
+ex|choose|What sweet item is included?|One apple tart.|Two lemon cakes.,A chocolate pie.,Fresh strawberries.
+note|id|Listen for both the item and the counter number.
+note|en|Listen for both the item and the counter number.
+note|es|Listen for both the item and the counter number.
+note|fr|Listen for both the item and the counter number.
+note|de|Listen for both the item and the counter number.
+note|pt|Listen for both the item and the counter number.
+
+
+@ en-lis-library-v2-0
+banner|ielts
+rate|0.85|1.0
+title|id|Jam tutup perpustakaan
+title|en|Library closing notice
+title|es|Aviso de cierre de biblioteca
+title|fr|Fermeture de la bibliothèque
+title|de|Schließzeit der Bibliothek
+title|pt|Aviso de fechamento da biblioteca
+audio|Attention visitors, the reading room closes in fifteen minutes; please return borrowed books to the front desk.
+ex|fill|The reading room closes in [fifteen] minutes.|time
+ex|choose|Where should visitors return books?|To the front desk.|To the garden gate.,To the third floor.,To the basement.
+note|id|Catch the remaining time and return location.
+note|en|Catch the remaining time and return location.
+note|es|Catch the remaining time and return location.
+note|fr|Catch the remaining time and return location.
+note|de|Catch the remaining time and return location.
+note|pt|Catch the remaining time and return location.

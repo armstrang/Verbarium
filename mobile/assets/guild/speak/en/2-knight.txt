@@ -1,0 +1,146 @@
+# Guild speak · en · 2-knight
+
+@ en-spk-office-2
+banner|both
+mode|respond
+title|id|Meminta perpanjangan tenggat proyek
+title|en|Requesting a project extension
+title|es|Pedir una prórroga del proyecto
+title|fr|Demander un délai supplémentaire
+title|de|Um Fristverlängerung bitten
+title|pt|Pedir extensão de prazo
+prompt|id|Beri alasan singkat bahwa data laboratorium belum lengkap.
+prompt|en|Explain briefly that laboratory figures are still incomplete.
+prompt|es|Explica brevemente que faltan datos del laboratorio.
+prompt|fr|Explique brièvement que les chiffres sont incomplets.
+prompt|de|Erkläre kurz, dass Labordaten noch fehlen.
+prompt|pt|Explique brevemente que faltam dados.
+say|Could we push the deadline to Monday so the data is complete?
+accept|could we push the deadline to monday so the data is complete|could we extend the deadline to monday
+tip|id|Nada tetap profesional, bukan terburu-buru.
+tip|en|Keep a calm, professional pace throughout.
+tip|es|Mantén un ritmo sereno y profesional.
+tip|fr|Garde un rythme posé et professionnel.
+tip|de|Sprich ruhig und sachlich.
+tip|pt|Mantenha um tom sereno e profissional.
+
+@ en-spk-travel-2
+banner|both
+mode|read_aloud
+title|id|Menceritakan keterlambatan kereta
+title|en|Explaining a train delay
+title|es|Explicar un retraso del tren
+title|fr|Expliquer un retard de train
+title|de|Eine Zugverspätung erklären
+title|pt|Explicar um atraso no trem
+prompt|id|Bacakan kalimat naratif lampau dengan jeda koma yang jelas.
+prompt|en|Read the past narrative respecting the comma pause.
+prompt|es|Lee la narración respetando la pausa.
+prompt|fr|Lis le récit en respectant la virgule.
+prompt|de|Lies die Erzählung mit Kommapause.
+prompt|pt|Leia a narrativa respeitando a vírgula.
+say|Because heavy rain flooded the tracks, the express train arrived late.
+accept|because heavy rain flooded the tracks the express train arrived late
+tip|id|Berhenti sepersekian detik setelah kata 'tracks'.
+tip|en|Pause briefly right after 'tracks'.
+tip|es|Haz una breve pausa después de 'tracks'.
+tip|fr|Marque une courte pause après « tracks ».
+tip|de|Halte nach „tracks“ kurz inne.
+tip|pt|Faça uma breve pausa após 'tracks'.
+
+@ en-spk-panel-2
+banner|toefl
+mode|respond
+title|id|Menyatakan pilihan kegiatan kampus
+title|en|Choosing between two campus events
+title|es|Elegir entre dos actos del campus
+title|fr|Choisir entre deux activités
+title|de|Zwischen Campus-Aktionen wählen
+title|pt|Escolher entre dois eventos
+prompt|id|Pilih lokakarya riset karena membantu tugas akhir.
+prompt|en|Choose the research workshop because it helps your capstone.
+prompt|es|Elige el taller de investigación por tu proyecto.
+prompt|fr|Choisis l’atelier de recherche pour ton mémoire.
+prompt|de|Wähle den Forschungsworkshop für deine Arbeit.
+prompt|pt|Escolha a oficina de pesquisa pelo seu trabalho.
+say|I prefer the research workshop because it prepares us for our thesis.
+accept|i prefer the research workshop because it prepares us for our thesis|i would pick the research workshop because it helps our thesis
+tip|id|Dalam latihan TOEFL, langsung nyatakan pilihan lalu alasan.
+tip|en|State your preference first, then give one crisp reason.
+tip|es|Da tu preferencia primero y luego un motivo claro.
+tip|fr|Annonce d’abord ton choix puis ta raison.
+tip|de|Nenne erst deine Wahl und dann den Grund.
+tip|pt|Diga sua escolha primeiro e logo o motivo.
+
+@ en-spk-hobby-2
+banner|ielts
+mode|respond
+title|id|Menjelaskan kebiasaan membaca akhir pekan
+title|en|Describing weekend reading habits
+title|es|Describir hábitos de lectura
+title|fr|Décrire ses lectures du week-end
+title|de|Wochenend-Lesegewohnheiten nennen
+title|pt|Descrever hábitos de leitura
+prompt|id|Jawab pertanyaan pewawancara tentang bacaan akhir pekanmu.
+prompt|en|Answer the examiner's question about your weekend reading.
+prompt|es|Responde al examinador sobre tus lecturas.
+prompt|fr|Réponds à l’examinateur sur tes lectures.
+prompt|de|Antworte dem Prüfer zu deiner Lektüre.
+prompt|pt|Responda ao examinador sobre sua leitura.
+say|I usually borrow essays from the local library on Saturday mornings.
+accept|i usually borrow essays from the local library on saturday mornings|on saturday mornings i borrow books from the local library
+tip|id|Sertakan penanda waktu seperti 'usually' agar kalimat terdengar alami.
+tip|en|Add frequency adverbs like 'usually' naturally.
+tip|es|Incluye adverbios de frecuencia con naturalidad.
+tip|fr|Ajoute un adverbe de fréquence avec naturel.
+tip|de|Nutze Häufigkeitsadverbien flüssig.
+tip|pt|Use advérbios de frequência naturalmente.
+
+
+@ en-spk-schedule-v2-2
+banner|toefl
+mode|respond
+title|id|Menyesuaikan jadwal rapat
+title|en|Rescheduling a team meeting
+title|es|Reprogramar una reunión
+title|fr|Décaler une réunion
+title|de|Besprechung verschieben
+title|pt|Remarcar uma reunião
+prompt|id|Usulkan perubahan jam rapat secara profesional.
+prompt|en|Propose moving a meeting professionally.
+prompt|es|Propón mover la reunión con cortesía.
+prompt|fr|Propose de déplacer la réunion poliment.
+prompt|de|Schlage höflich eine neue Zeit vor.
+prompt|pt|Proponha mudar o horário com cortesia.
+say|Could we move our afternoon review to Thursday morning so everyone can prepare thoroughly?
+accept|could we move our afternoon review to thursday morning so everyone can prepare thoroughly
+tip|id|Tekankan 'Thursday morning' sebagai inti usulan.
+tip|en|Emphasize 'Thursday morning' clearly.
+tip|es|Enfatiza 'Thursday morning'.
+tip|fr|Mets l’accent sur « Thursday morning ».
+tip|de|Betone „Thursday morning“ klar.
+tip|pt|Enfatize 'Thursday morning'.
+
+@ en-spk-feedback-v2-2
+banner|ielts
+mode|read_aloud
+title|id|Memberi masukan layanan
+title|en|Giving constructive service feedback
+title|es|Dar comentarios constructivos
+title|fr|Donner un retour constructif
+title|de|Konstruktives Feedback geben
+title|pt|Dar retorno construtivo
+prompt|id|Sampaikan pujian sekaligus saran perbaikan.
+prompt|en|Deliver balanced praise and a suggestion.
+prompt|es|Combina elogio y sugerencia.
+prompt|fr|Allie compliment et suggestion.
+prompt|de|Verbinde Lob und Verbesserungsvorschlag.
+prompt|pt|Una elogio e sugestão prática.
+say|The workshop was very practical, although having printed handouts would help beginners follow faster.
+accept|the workshop was very practical although having printed handouts would help beginners follow faster
+tip|id|Gunakan nada hangat pada 'although'.
+tip|en|Use a balanced tone on 'although'.
+tip|es|Mantén tono equilibrado en 'although'.
+tip|fr|Garde un ton posé sur « although ».
+tip|de|Bleibe ruhig bei „although“.
+tip|pt|Mantenha tom equilibrado em 'although'.

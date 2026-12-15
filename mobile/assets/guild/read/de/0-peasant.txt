@@ -1,0 +1,93 @@
+# Guild read · de · 0-peasant
+
+@ de-read-bäckerei-0
+banner|both
+title|id|Toko roti di sudut jalan
+title|en|The corner bakery
+title|es|La panadería de la esquina
+title|fr|La boulangerie du coin
+title|de|Die Bäckerei an der Ecke
+title|pt|A padaria da esquina
+passage|Jeden Morgen geht Anna zur kleinen [Bäckerei] an der Ecke. Sie kauft warmes [Brot] und grüßt die freundliche Verkäuferin. Auf dem Heimweg trinkt sie [Tee] am Tisch.
+gloss|Bäckerei|id=toko roti|en=bakery|es=panadería|fr=boulangerie|de=Bäckerei|pt=padaria
+gloss|Brot|id=roti|en=bread|es=pan|fr=pain|de=Brot|pt=pão
+gloss|Tee|id=teh|en=tea|es=té|fr=thé|de=Tee|pt=chá
+q|id|Kapan Anna pergi ke toko roti?|en|When does Anna go to the bakery?|es|¿Cuándo va Anna a la panadería?|fr|Quand Anna va-t-elle à la boulangerie ?|de|Wann geht Anna zur Bäckerei?|pt|Quando Anna vai à padaria?|Jeden Morgen.|Jeden Abend.,Nur am Sonntag.,In der Nacht.
+q|id|Apa yang ia minum di rumah?|en|What does she drink at home?|es|¿Qué bebe al volver?|fr|Que boit-elle chez elle ?|de|Was trinkt sie zu Hause?|pt|O que ela bebe em casa?|Tee.|Kaffee.,Milch.,Limonade.
+
+@ de-read-park-0
+banner|both
+title|id|Minggu siang di taman kota
+title|en|Sunday in the city park
+title|es|Domingo en el parque urbano
+title|fr|Dimanche au parc municipal
+title|de|Sonntag im Stadtpark
+title|pt|Domingo no parque
+passage|Im grünen [Stadtpark] spielen Kinder auf der Wiese. Ältere Nachbarn sitzen auf einer [Bank] unter einer Eiche. Gegen Abend wird der Weg [ruhig] und kühl.
+gloss|Stadtpark|id=taman kota|en=city park|es=parque urbano|fr=parc municipal|de=Stadtpark|pt=parque urbano
+gloss|Bank|id=bangku|en=bench|es=banco|fr=banc|de=Bank|pt=banco
+gloss|ruhig|id=tenang|en=quiet|es=tranquilo|fr=calme|de=ruhig|pt=calmo
+q|id|Di mana anak-anak bermain?|en|Where do children play?|es|¿Dónde juegan los niños?|fr|Où jouent les enfants ?|de|Wo spielen die Kinder?|pt|Onde as crianças brincam?|Auf der Wiese im Park.|Auf der Straße.,Im Kaufhaus.,Auf dem Bahnhof.
+q|id|Kapan jalan taman menjadi sejuk dan tenang?|en|When does the path turn quiet and cool?|es|¿Cuándo queda tranquilo el camino?|fr|Quand le chemin devient-il calme ?|de|Wann wird der Weg ruhig und kühl?|pt|Quando o caminho fica calmo e fresco?|Gegen Abend.|Um zwölf Uhr.,Am Montagmorgen.,Bei Sturm.
+
+@ de-read-zug0-0
+banner|both
+title|id|Perjalanan pendek ke danau
+title|en|Short train trip to the lake
+title|es|Viaje breve al lago
+title|fr|Court trajet vers le lac
+title|de|Kurze Zugfahrt zum See
+title|pt|Viagem curta ao lago
+passage|Am Samstag fährt Tim mit dem [Zug] an den See. In seinem Rucksack liegen Äpfel und ein [Buch]. Das Wasser ist klar und der [Himmel] bleibt blau.
+gloss|Zug|id=kereta api|en=train|es=tren|fr=train|de=Zug|pt=trem
+gloss|Buch|id=buku|en=book|es=libro|fr=livre|de=Buch|pt=livro
+gloss|Himmel|id=langit|en=sky|es=cielo|fr=ciel|de=Himmel|pt=céu
+q|id|Naik apa Tim ke danau?|en|How does Tim travel to the lake?|es|¿Cómo viaja Tim al lago?|fr|Comment Tim va-t-il au lac ?|de|Womit fährt Tim zum See?|pt|Como Tim vai ao lago?|Mit dem Zug.|Mit dem Flugzeug.,Mit dem Taxi.,Zu Fuß über den Berg.
+q|id|Apa yang ada di ranselnya?|en|What is in his backpack?|es|¿Qué lleva en la mochila?|fr|Qu’a-t-il dans son sac ?|de|Was liegt im Rucksack?|pt|O que há na mochila dele?|Äpfel und ein Buch.|Warme Suppe.,Ein neuer Drucker.,Zwei Kameras.
+
+@ de-read-katze-0
+banner|both
+title|id|Kucing abu-abu di jendela
+title|en|The grey cat at the window
+title|es|El gato gris en la ventana
+title|fr|Le chat gris à la fenêtre
+title|de|Die graue Katze am Fenster
+title|pt|O gato cinza na janela
+passage|Auf dem warmen [Fensterbrett] schläft eine kleine Katze. Sie mag die morgendliche [Sonne] und bewegt kaum ein Ohr. Erst mittags geht sie in die [Küche].
+gloss|Fensterbrett|id=ambang jendela|en=windowsill|es=alféizar|fr=rebord de fenêtre|de=Fensterbrett|pt=peitoril
+gloss|Sonne|id=matahari|en=sun|es=sol|fr=soleil|de=Sonne|pt=sol
+gloss|Küche|id=dapur|en=kitchen|es=cocina|fr=cuisine|de=Küche|pt=cozinha
+q|id|Di mana kucing itu tidur?|en|Where does the cat sleep?|es|¿Dónde duerme el gato?|fr|Où dort le chat ?|de|Wo schläft die Katze?|pt|Onde o gato dorme?|Auf dem Fensterbrett.|Im Keller.,Auf dem Dach.,Unter dem Auto.
+q|id|Kapan ia masuk ke dapur?|en|When does it go into the kitchen?|es|¿Cuándo entra en la cocina?|fr|Quand entre-t-il dans la cuisine ?|de|Wann geht sie in die Küche?|pt|Quando ele entra na cozinha?|Erst mittags.|Um fünf Uhr morgens.,Nach Mitternacht.,Nur im Winter.
+
+
+@ de-read-park-v2-0
+banner|both
+title|id|Sore tenang di taman kota
+title|en|Quiet afternoon in the park
+title|es|Tarde tranquila en el parque
+title|fr|Après-midi calme au parc
+title|de|Ruhiger Nachmittag im Park
+title|pt|Tarde calma no parque
+passage|Jeden Sonntag bringt Leo eine grüne [Decke] in den Park. Er liest ein kurzes [Buch], während Enten über den [Teich] schwimmen.
+gloss|Decke|id=selimut|en=blanket|es=manta|fr=couverture|de=Decke|pt=cobertor
+gloss|Buch|id=buku|en=book|es=libro|fr=livre|de=Buch|pt=livro
+gloss|Teich|id=kolam|en=pond|es=estanque|fr=étang|de=Teich|pt=lago
+q|id|Was bringt Leo in den Park mit?|en|Was bringt Leo in den Park mit?|es|Was bringt Leo in den Park mit?|fr|Was bringt Leo in den Park mit?|de|Was bringt Leo in den Park mit?|pt|Was bringt Leo in den Park mit?|Eine grüne Decke.|Ein rotes Fahrrad.,Eine Trommel.,Eine Lampe.
+q|id|Was machen die Enten?|en|Was machen die Enten?|es|Was machen die Enten?|fr|Was machen die Enten?|de|Was machen die Enten?|pt|Was machen die Enten?|Sie schwimmen über den Teich.|Sie schlafen.,Sie fliegen hoch.,Sie fressen Brot.
+
+
+@ de-read-kitchen-v2-0
+banner|both
+title|id|Resep sup hangat ibu
+title|en|Warm soup recipe at home
+title|es|Receta de sopa caliente
+title|fr|Recette de soupe chaude
+title|de|Warmes Suppenrezept
+title|pt|Receita de sopa quente
+passage|Vor dem Abendessen wäscht Nora süße [Karotten] und schneidet frische [Zwiebeln]. Sie kocht sie zwanzig Minuten langsam in einem großen [Topf].
+gloss|Karotten|id=wortel|en=carrots|es=zanahorias|fr=carottes|de=Karotten|pt=cenouras
+gloss|Zwiebeln|id=bawang|en=onions|es=cebollas|fr=oignons|de=Zwiebeln|pt=cebolas
+gloss|Topf|id=panci|en=pot|es=olla|fr=marmite|de=Topf|pt=panela
+q|id|Wie lange kocht Nora das Gemüse?|en|Wie lange kocht Nora das Gemüse?|es|Wie lange kocht Nora das Gemüse?|fr|Wie lange kocht Nora das Gemüse?|de|Wie lange kocht Nora das Gemüse?|pt|Wie lange kocht Nora das Gemüse?|Zwanzig Minuten.|Zwei Stunden.,Fünf Minuten.,Die ganze Nacht.
+q|id|Was wäscht Nora zuerst?|en|Was wäscht Nora zuerst?|es|Was wäscht Nora zuerst?|fr|Was wäscht Nora zuerst?|de|Was wäscht Nora zuerst?|pt|Was wäscht Nora zuerst?|Süße Karotten.|Grüne Äpfel.,Weißen Reis.,Braune Bohnen.

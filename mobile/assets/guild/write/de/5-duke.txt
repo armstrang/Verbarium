@@ -1,0 +1,147 @@
+# Guild write · de · 5-duke
+
+@ de-wrt-sensor-5
+banner|both
+kind|guided
+title|id|Arsitektur sensor kota tanpa pengawasan individu
+title|en|Anonymous civic sensors without surveillance
+title|es|Sensores urbanos sin rastreo personal
+title|fr|Capteurs publics sans pistage individuel
+title|de|Anonyme Stadtsensoren ohne Überwachung
+title|pt|Sensores urbanos sem vigilância pessoal
+prompt|id|Tulis 55–120 kata mengenai cara merancang pengukur lalu lintas yang tetap melindungi privasi memakai 'Summe' dan 'Einwilligung'.
+prompt|en|Write 55–120 words on privacy-first municipal sensors using 'Summe' and 'Einwilligung'.
+prompt|es|Escribe 55–120 palabras sobre sensores anónimos con 'Summe' y 'Einwilligung'.
+prompt|fr|Écris 55 à 120 mots sur les capteurs anonymes avec « Summe » et « Einwilligung ».
+prompt|de|Schreibe 55–120 Wörter über datensparsame Technik mit „Summe“ und „Einwilligung“.
+prompt|pt|Escreva 55–120 palavras sobre privacidade em sensores com 'Summe' e 'Einwilligung'.
+must|min=50|max=125|kw=summe,summen|kw=einwilligung
+model|Verkehrsplaner benötigen zweifellos verlässliche Zähldaten, bevor gefährliche Kreuzungen umgebaut werden; dennoch untergräbt lückenlose Dauererfassung das Vertrauen der Bürgerschaft. Datenschutz beginnt deshalb im technischen Aufbau selbst: Messgeräte verarbeiten Signale direkt lokal und geben ausschließlich gezählte Summen ohne Kennzeichen weiter. Wo je personenbezogene Spuren berührt würden, bleiben ausdrückliche Einwilligung und zeitliche Löschfristen unverzichtbar, damit Nützlichkeit nie schleichend zur Kontrolle wird.
+rubric|id|Menghargai tujuan perencanaan lalu lintas sebelum menuntut privasi teknis;Memakai 'Summe' dan 'Einwilligung';Menyebut pemrosesan tepi dan batas hapus
+rubric|en|Validates planning need first;Uses 'Summe' and 'Einwilligung';Names local processing & deletion
+rubric|es|Valora la planificación antes de exigir límite;Usa 'Summe' y 'Einwilligung';Cifra local y borrado
+rubric|fr|Valide le besoin puis l’architecture ;Utilise « Summe » et « Einwilligung » ;Traitement local
+rubric|de|Erkennt Bedarf an und fordert Technik-Schutz;Nutzt „Summe“ und „Einwilligung“;Löschfrist klar
+rubric|pt|Valida necessidade antes da defesa;Usa 'Summe' e 'Einwilligung';Cita limite de retenção
+
+@ de-wrt-irrtum-5
+banner|both
+kind|guided
+title|id|Menjelaskan batas kesalahan ilmiah secara jujur
+title|en|Explaining scientific margins transparently
+title|es|Comunicar márgenes científicos con honestidad
+title|fr|Expliquer les marges d’erreur sans peur
+title|de|Offenheit über wissenschaftliche Unsicherheit
+title|pt|Comunicar margens científicas com clareza
+prompt|id|Tulis 55–120 kata mengapa keterbukaan atas margin ketidakpastian justru memperkuat wibawa riset memakai 'Vorbehalt' dan 'korrigieren'.
+prompt|en|Write 55–120 words arguing open caveats strengthen public trust using 'Vorbehalt' and 'korrigieren'.
+prompt|es|Escribe 55–120 palabras sobre transparencia científica con 'Vorbehalt' y 'korrigieren'.
+prompt|fr|Écris 55 à 120 mots sur la transparence des marges avec « Vorbehalt » et « korrigieren ».
+prompt|de|Schreibe 55–120 Wörter über Fehleroffenheit mit „Vorbehalt“ und „korrigieren“.
+prompt|pt|Escreva 55–120 palavras sobre transparência científica com 'Vorbehalt' e 'korrigieren'.
+must|min=50|max=125|kw=vorbehalt,vorbehalte|kw=korrigieren
+model|In akuten Krisen verführt politischer Druck Sprecher häufig dazu, vorläufige Messwerte als unumstößliche Gewissheit zu verkünden. Wer jedoch jeden methodischen Vorbehalt verschweigt, macht die Bevölkerung fassungslos, sobald neue Messreihen Forscher zwingen, frühere Empfehlungen sachlich zu korrigieren. Ehrliche Bandbreiten von Beginn an zeigen Selbstkorrektur als Markenzeichen seriöser Methode statt als plötzliches Versagen und stärken langfristige Urteilsfähigkeit.
+rubric|id|Menjelaskan tekanan penyederhanaan lalu risiko kehilangan kepercayaan;Memakai 'Vorbehalt' dan 'korrigieren';Menonjolkan revisi sebagai keutamaan metode
+rubric|en|Explains simplification trap & backlash;Uses 'Vorbehalt' and 'korrigieren';Frames revision as rigor
+rubric|es|Explica la trampa de simplificar;Usa 'Vorbehalt' y 'korrigieren';Valora la autocorrección
+rubric|fr|Explique le piège simpliste ;Utilise « Vorbehalt » et « korrigieren » ;Valorise la révision
+rubric|de|Nennt Vereinfachungsfalle sauber;Nutzt „Vorbehalt“ und „korrigieren“;Korrektur als Stärke
+rubric|pt|Explica risco de simplificar;Usa 'Vorbehalt' e 'korrigieren';Mostra revisão como rigor
+
+@ de-wrt-strom5-5
+banner|both
+kind|guided
+title|id|Menyelaraskan pembangkit surya dan kapasitas penyimpanan
+title|en|Aligning solar growth with grid storage
+title|es|Alinear energía solar y almacenamiento
+title|fr|Accorder solaire et stockage réseau
+title|de|Solarförderung mit Netzspeichern koppeln
+title|pt|Alinhar energia solar e armazenamento
+prompt|id|Tulis 55–120 kata mengenai bahaya memberi subsidi pembangkit tanpa menambah penyimpanan gardu memakai 'Engpass' dan 'abstimmen'.
+prompt|en|Write 55–120 words on matching generation subsidies with storage capacity using 'Engpass' and 'abstimmen'.
+prompt|es|Escribe 55–120 palabras sobre cuello de botella eléctrico con 'Engpass' y 'abstimmen'.
+prompt|fr|Écris 55 à 120 mots sur le stockage réseau avec « Engpass » et « abstimmen ».
+prompt|de|Schreibe 55–120 Wörter über Netzausbau mit „Engpass“ und „abstimmen“.
+prompt|pt|Escreva 55–120 palavras sobre gargalos elétricos usando 'Engpass' e 'abstimmen'.
+must|min=50|max=125|kw=engpass|kw=abstimmen,abgestimmt
+model|Gezielte Zuschüsse senken zwar den Anschaffungspreis neuer Solardächer spürbar, doch ein ungesteuerter Mittagsüberschuss erzeugt rasch einen kostspieligen Engpass in den Ortsnetzen. Netzbetreiber regeln sauber erzeugten Strom oft genau zu Sonnenhöchstständen ab. Wirksame Energiepolitik muss Förderprogramme daher direkt auf örtliche Quartiersspeicher und flexible Tarife abstimmen, damit grüne Leistung verlässlich bis in die Abendstunden wirkt.
+rubric|id|Mengakui turunnya harga modul sebelum kendala gardu;Memakai 'Engpass' dan 'abstimmen';Solusi terpadu tarif dan baterai lingkungan
+rubric|en|Recognizes cost drop before bottleneck;Uses 'Engpass' and 'abstimmen';Names coordinated tariff/storage fix
+rubric|es|Señala caída de coste antes del cuello;Usa 'Engpass' y 'abstimmen';Propone tarifas y baterías
+rubric|fr|Salue la baisse de coût puis le goulot ;Utilise « Engpass » et « abstimmen » ;Solution coordonnée
+rubric|de|Nennt Kostensenkung vor Netzproblem;Nutzt „Engpass“ und „abstimmen“;Speicherlösung konkret
+rubric|pt|Reconhece queda de custo antes do gargalo;Usa 'Engpass' e 'abstimmen';Solução coordenada
+
+@ de-wrt-stille5-5
+banner|both
+kind|guided
+title|id|Menjaga oasis sunyi di tengah kepadatan kota
+title|en|Quiet green pockets in dense districts
+title|es|Oasis de silencio en barrios densos
+title|fr|Îlots de calme en ville dense
+title|de|Ruheoasen im verdichteten Stadtteil
+title|pt|Oásis silenciosos em bairros densos
+prompt|id|Tulis 55–120 kata mengenai pentingnya taman saku hening sebagai penyeimbang kepadatan tinggi memakai 'Erholung' dan 'Dichte'.
+prompt|en|Write 55–120 words arguing dense neighborhoods need calm pocket parks using 'Erholung' and 'Dichte'.
+prompt|es|Escribe 55–120 palabras defendiendo parques calmos en alta densidad con 'Erholung' y 'Dichte'.
+prompt|fr|Écris 55 à 120 mots sur les refuges calmes en densité avec « Erholung » et « Dichte ».
+prompt|de|Schreibe 55–120 Wörter über kleine Ruheräume bei Dichte mit „Erholung“ und „Dichte“.
+prompt|pt|Escreva 55–120 palavras sobre recantos calmos na alta densidade com 'Erholung' e 'Dichte'.
+must|min=50|max=125|kw=erholung|kw=dichte
+model|Kompakte städtische Dichte hält Alltagswege kurz, schont Ackerland am Stadtrand und trägt schnelle Schienennetze wirtschaftlich. Dennoch zehrt fortwährender Straßenlärm auf Dauer an Bewohnern, denen ruhige Ausweichorte ohne Kaufzwang fehlen. Kleine begrünte Innenhöfe mit Hecken und leisen Brunnen schenken spürbare Erholung mitten im Häuserblock und machen verdichtetes Wohnen erst auf lange Sicht menschlich und lebenswert.
+rubric|id|Mengakui nilai efisiensi tata kota padat;Memakai 'Erholung' dan 'Dichte';Kalimat penutup merangkum kualitas hidup
+rubric|en|Credits urban density benefits honestly;Uses 'Erholung' and 'Dichte';Crisp closing synthesis
+rubric|es|Valora la densidad urbana;Usa 'Erholung' y 'Dichte';Cierre sintético sólido
+rubric|fr|Salue d’abord la densité compacte ;Utilise « Erholung » et « Dichte » ;Synthèse claire
+rubric|de|Erkennt Vorteile der Dichte an;Nutzt „Erholung“ und „Dichte“;Starkes Schlusswort
+rubric|pt|Reconhece méritos da densidade;Usa 'Erholung' e 'Dichte';Fecho claro
+
+
+@ de-wrt-algorithm-w-v2-5
+banner|both
+kind|guided
+title|id|Akuntabilitas keputusan algoritmik
+title|en|Accountability in automated decisions
+title|es|Responsabilidad algorítmica
+title|fr|Responsabilité algorithmique
+title|de|Verantwortung bei Algorithmen
+title|pt|Responsabilidade algorítmica
+prompt|id|Schreibe 55–125 Wörter über Prüfbarkeit automatisierter Behörden mit „Transparenz“ und „dennoch“.
+prompt|en|Schreibe 55–125 Wörter über Prüfbarkeit automatisierter Behörden mit „Transparenz“ und „dennoch“.
+prompt|es|Schreibe 55–125 Wörter über Prüfbarkeit automatisierter Behörden mit „Transparenz“ und „dennoch“.
+prompt|fr|Schreibe 55–125 Wörter über Prüfbarkeit automatisierter Behörden mit „Transparenz“ und „dennoch“.
+prompt|de|Schreibe 55–125 Wörter über Prüfbarkeit automatisierter Behörden mit „Transparenz“ und „dennoch“.
+prompt|pt|Schreibe 55–125 Wörter über Prüfbarkeit automatisierter Behörden mit „Transparenz“ und „dennoch“.
+must|min=40|max=140|kw=transparenz|kw=dennoch
+model|Automatisierte Prüfprogramme versprechen schnellere Abläufe in überlasteten Behörden und bauen Routine-Rückstände spürbar ab. Dennoch rechtfertigt bloße Effizienz keine undurchsichtigen Bescheide, sobald Wohnraum, Kredite oder Gesundheitsleistungen betroffen sind. Verbindliche Transparenz mit unabhängigen Kontrollen und klarem Widerspruchsrecht schützt Bürger vor stillen Fehlern und wahrt das Vertrauen in die Verwaltung.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ de-wrt-heritage-w-v2-5
+banner|both
+kind|guided
+title|id|Pelestarian bahasa daerah
+title|en|Safeguarding regional languages
+title|es|Preservar lenguas regionales
+title|fr|Préserver les langues régionales
+title|de|Regionalsprachen bewahren
+title|pt|Preservar línguas regionais
+prompt|id|Schreibe 55–125 Wörter über den Schutz von Minderheitensprachen mit „Erbe“ und „außerdem“.
+prompt|en|Schreibe 55–125 Wörter über den Schutz von Minderheitensprachen mit „Erbe“ und „außerdem“.
+prompt|es|Schreibe 55–125 Wörter über den Schutz von Minderheitensprachen mit „Erbe“ und „außerdem“.
+prompt|fr|Schreibe 55–125 Wörter über den Schutz von Minderheitensprachen mit „Erbe“ und „außerdem“.
+prompt|de|Schreibe 55–125 Wörter über den Schutz von Minderheitensprachen mit „Erbe“ und „außerdem“.
+prompt|pt|Schreibe 55–125 Wörter über den Schutz von Minderheitensprachen mit „Erbe“ und „außerdem“.
+must|min=40|max=140|kw=erbe|kw=ausserdem,außerdem
+model|Jede Regionalsprache bewahrt jahrhundertealte Naturbeobachtungen, mündliche Dichtung und kulturelles Erbe, das keine Übersetzung vollständig ersetzt. Außerdem fördert zweisprachiger Unterricht die geistige Beweglichkeit junger Lernender, ohne die Landessprache zu schwächen. Wer Erzählungen Älterer dokumentiert und lokale Klassen stärkt, erhält sprachliche Vielfalt als lebendige Kraft.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

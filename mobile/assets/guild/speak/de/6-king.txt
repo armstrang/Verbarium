@@ -1,0 +1,146 @@
+# Guild speak · de · 6-king
+
+@ de-spk-rhet-6
+banner|both
+mode|read_aloud
+title|id|Membaca tesis filsafat kamus dan bahasa
+title|en|Reading a C2 statement on dictionaries
+title|es|Leer una tesis sobre los diccionarios
+title|fr|Lire une thèse sur les dictionnaires
+title|de|Sprachphilosophische These vorlesen
+title|pt|Ler tese sobre dicionários
+prompt|id|Sampaikan kedua sisi kalimat C2 ini dengan wibawa tenang.
+prompt|en|Deliver both sides of this C2 claim smoothly.
+prompt|es|Equilibra ambas mitades con serenidad C2.
+prompt|fr|Équilibre les deux volets à l’oral C2.
+prompt|de|Sprich beide Satzhälften ruhig und präzise.
+prompt|pt|Equilibre as duas metades em tom C2.
+say|Wörterbücher dokumentieren den lebendigen Sprachwandel, entbinden uns jedoch nicht von präziser Klarheit.
+accept|wörterbücher dokumentieren den lebendigen sprachwandel entbinden uns jedoch nicht von präziser klarheit
+tip|id|Jeda pendek sebelum 'entbinden' menjaga ritme nafas.
+tip|en|Take a poised breath right before 'entbinden'.
+tip|es|Respira breve antes de 'entbinden'.
+tip|fr|Respire brièvement avant « entbinden ».
+tip|de|Atme kurz vor „entbinden“ ein.
+tip|pt|Respire breve antes de 'entbinden'.
+
+@ de-spk-stat-6
+banner|both
+mode|respond
+title|id|Mengkritisi ilusi angka desimal berlebih
+title|en|Critiquing false statistical precision
+title|es|Criticar la falsa precisión estadística
+title|fr|Critiquer la fausse précision chiffrée
+title|de|Scheingenauigkeit bei Statistiken prüfen
+title|pt|Criticar falsa precisão numérica
+prompt|id|Nyatakan bagaimana angka rinci berlebihan dapat menutup kerentanan model.
+prompt|en|Explain how excess decimals mask fragile underlying models.
+prompt|es|Explica cómo demasiados decimales ocultan modelos débiles.
+prompt|fr|Explique comment trop de décimales masquent la fragilité.
+prompt|de|Erkläre, wie übertriebene Dezimalen Unsicherheit verbergen.
+prompt|pt|Explique como decimais excessivos ocultam fragilidade.
+say|Übertriebene Nachkommastellen täuschen oft Sicherheit vor, wo die Grundannahmen brüchig bleiben.
+accept|übertriebene nachkommastellen täuschen oft sicherheit vor wo die grundannahmen brüchig bleiben
+tip|id|Pisahkan kata kerja terpisah 'täuschen ... vor' secara jernih.
+tip|en|Keep 'täuschen ... vor' connected across the object.
+tip|es|Mantén unido 'täuschen ... vor'.
+tip|fr|Garde le lien « täuschen … vor ».
+tip|de|Verbinde „täuschen“ hörbar mit „vor“.
+tip|pt|Mantenha a ligação entre 'täuschen' e 'vor'.
+
+@ de-spk-trans-6
+banner|both
+mode|respond
+title|id|Mengapa karya klasik selalu diterjemahkan ulang
+title|en|Why classics require fresh translations
+title|es|Por qué se retraducen los clásicos
+title|fr|Pourquoi retraduire les grands textes
+title|de|Warum Klassiker neu übersetzt werden
+title|pt|Por que clássicos são retraduzidos
+prompt|id|Jelaskan alasan C2 bahwa bahasa pembaca selalu bergeser tiap generasi.
+prompt|en|Articulate why each generation listens through new idioms.
+prompt|es|Explica por qué cada época escucha con idioma nuevo.
+prompt|fr|Explique pourquoi chaque époque lit autrement.
+prompt|de|Erkläre, warum jede Generation neu hört.
+prompt|pt|Explique por que cada geração lê com outros ecos.
+say|Jede Neuübersetzung holt eine alte Frage in das lebendige Sprachgefühl unserer Gegenwart zurück.
+accept|jede neuübersetzung holt eine alte frage in das lebendige sprachgefühl unserer gegenwart zurück
+tip|id|Kata kerja terpisah 'holt ... zurück' mengunci bingkai kalimat C2.
+tip|en|Land firmly on 'zurück' at the end.
+tip|es|Aterriza con firmeza en 'zurück'.
+tip|fr|Pose clairement la voix sur « zurück ».
+tip|de|Schließe bestimmt auf „zurück“.
+tip|pt|Feche com firmeza em 'zurück'.
+
+@ de-spk-civ6-6
+banner|both
+mode|respond
+title|id|Membela infrastruktur perawatan jangka panjang
+title|en|Defending quiet civic maintenance
+title|es|Defender el mantenimiento cívico
+title|fr|Défendre l’entretien public
+title|de|Fürsorge für stille Infrastruktur
+title|pt|Defender a manutenção pública
+prompt|id|Ucapkan kesimpulan tentang perawatan infrastruktur melebihi proyek pencitraan.
+prompt|en|Defend unglamorous maintenance over fleeting monuments.
+prompt|es|Defiende el mantenimiento frente a obras vistosas.
+prompt|fr|Défends l’entretien durable face aux gestes spectaculaires.
+prompt|de|Verteidige leise Instandhaltung gegen Prestigeprojekte.
+prompt|pt|Defenda manutenção duradoura frente a obras vistosas.
+say|Verantwortung zeigt sich weniger im feierlichen Spatenstich als in der stillen Pflege über Jahrzehnte.
+accept|verantwortung zeigt sich weniger im feierlichen spatenstich als in der stillen pflege über jahrzehnte
+tip|id|Perbandingan 'weniger ... als ...' memberikan nada negarawan.
+tip|en|'Weniger ... als ...' carries calm rhetorical weight.
+tip|es|'Weniger ... als ...' aporta peso retórico.
+tip|fr|« Weniger … als … » donne une belle ampleur.
+tip|de|„Weniger … als …“ klingt gediegen und klar.
+tip|pt|'Weniger ... als ...' dá peso retórico.
+
+
+@ de-spk-recht-v2-6
+banner|both
+mode|read_aloud
+title|id|Kepastian hukum dan keadilan
+title|en|Legal certainty and justice
+title|es|Seguridad jurídica
+title|fr|Sécurité juridique
+title|de|Rechtssicherheit und Gerechtigkeit
+title|pt|Segurança jurídica
+prompt|id|Sampaikan pernyataan C2 dengan tenang.
+prompt|en|Deliver a measured C2 legal reflection.
+prompt|es|Expón esta reflexión C2.
+prompt|fr|Prononce cette réflexion C2.
+prompt|de|Trage die C2-Reflexion ruhig vor.
+prompt|pt|Faça a reflexão C2 com calma.
+say|Beständige Rechtsprechung verbindet Treue zur Tradition mit dem Mut, veraltete Regeln im Sinne der Gerechtigkeit zu erneuern.
+accept|bestandige rechtsprechung verbindet treue zur tradition mit dem mut veraltete regeln im sinne der gerechtigkeit zu erneuern
+tip|id|Jaga kejelasan intonasi pada 'im Sinne der Gerechtigkeit'.
+tip|en|Keep calm clarity on 'im Sinne der Gerechtigkeit'.
+tip|es|Claridad en 'im Sinne der Gerechtigkeit'.
+tip|fr|Clarté sur « im Sinne der Gerechtigkeit ».
+tip|de|Ruhige Betonung am Satzende.
+tip|pt|Clareza em 'im Sinne der Gerechtigkeit'.
+
+@ de-spk-uebersetzung-v2-6
+banner|both
+mode|respond
+title|id|Seni terjemahan sastra
+title|en|Literary translation
+title|es|Traducción literaria
+title|fr|Traduction littéraire
+title|de|Literarische Übersetzung
+title|pt|Tradução literária
+prompt|id|Jelaskan perbedaan terjemahan harfiah dan nada asli.
+prompt|en|Contrast literal rendering with authentic tone.
+prompt|es|Contrasta literalidad y tono.
+prompt|fr|Oppose littéralité et tonalité.
+prompt|de|Vergleiche Worttreue und Tonfall.
+prompt|pt|Contraste literalidade e tom.
+say|Eine gelungene Übersetzung kopiert selten jeden Satzbau wörtlich; vielmehr lässt sie den stillen Klang des Originals neu aufleben.
+accept|eine gelungene ubersetzung kopiert selten jeden satzbau wortlich vielmehr lasst sie den stillen klang des originals neu aufleben
+tip|id|Gunakan jeda mantap pada 'vielmehr'.
+tip|en|Use a deliberate pause before 'vielmehr'.
+tip|es|Pausa firme antes de 'vielmehr'.
+tip|fr|Pause posée avant « vielmehr ».
+tip|de|Bewusste Pause vor „vielmehr“.
+tip|pt|Pausa firme antes de 'vielmehr'.

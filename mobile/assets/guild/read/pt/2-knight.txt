@@ -1,0 +1,93 @@
+# Guild read · pt · 2-knight
+
+@ pt-read-trem2-2
+banner|both
+title|id|Kembalinya kereta malam lintas kota
+title|en|Return of regional sleeper trains
+title|es|Vuelta de trenes nocturnos
+title|fr|Le retour des trains de nuit
+title|de|Rückkehr der Nachtzüge
+title|pt|Retorno dos trens noturnos
+passage|Viajantes interessados em poluir menos escolhem novamente trens noturnos entre grandes cidades. Embarcar à noite permite [acordar] descansado já perto do destino sem desperdiçar horas em [filas] lentas de aeroportos nem pagar diárias [extras] de hotel.
+gloss|acordar|id=bangun|en=wake up|es=despertar|fr=se réveiller|de=aufwachen|pt=acordar
+gloss|filas|id=antrean|en=queues|es=colas|fr=files|de=Schlangen|pt=filas
+gloss|extras|id=tambahan|en=extra|es=adicionales|fr=supplémentaires|de=zusätzliche|pt=extras
+q|id|Keuntungan praktis apa yang dirasakan penumpang?|en|What practical savings do sleeper passengers get?|es|¿Qué ahorro práctico logran?|fr|Quel avantage pratique y a-t-il ?|de|Welche Ersparnis bringt der Nachtzug?|pt|Que economia prática esse trem traz?|Evitam filas lentas e diárias extras de hotel.|Viajam em dez minutos.,Ganham bicicletas grátis.,Evitam estações centrais.
+q|id|Mengapa kereta malam kembali diminati?|en|Why are night trains growing popular again?|es|¿Por qué vuelven a tener éxito?|fr|Pourquoi reviennent-ils à la mode ?|de|Warum gewinnen Nachtzüge wieder?|pt|Por que voltaram a crescer?|Muitos buscam poluir menos.|Aeroportos fecharam domingo.,Estradas viraram rios.,Hotéis proibiram malas.
+
+@ pt-read-movel2-2
+banner|both
+title|id|Bengkel restorasi perabot kayu keluarga
+title|en|Neighborhood wooden chair restorer
+title|es|Taller de restauración de sillas
+title|fr|Atelier de restauration de meubles
+title|de|Möbelreparatur im Viertel
+title|pt|Oficina de restauro de móveis
+passage|Em vez de descartar cadeiras bambas, moradores levam peças herdadas à oficina do senhor Bento. Com paciência e formões manuais, ele [refaz] os encaixes gastos e preserva os veios naturais para que as memórias sigam [íntegras] por muitas [gerações].
+gloss|refaz|id=membuat ulang / memperbaiki|en=rebuilds|es=rehace|fr=refait|de=erneuert|pt=refaz
+gloss|íntegras|id=utuh terjaga|en=intact|es=íntegras|fr=intactes|de=unversehrt|pt=íntegras
+gloss|gerações|id=generasi|en=generations|es=generaciones|fr=générations|de=Generationen|pt=gerações
+q|id|Bagaimana Tuan Bento memperbaiki kursi tua?|en|How does Mr. Bento fix worn chairs?|es|¿Cómo arregla el Sr. Bento las sillas?|fr|Comment M. Bento répare-t-il les chaises ?|de|Wie arbeitet Herr Bento?|pt|Como o Sr. Bento conserta as cadeiras?|Com paciência e formões manuais.|Com tinta plástica espessa.,Trocando tudo por alumínio.,Usando prensas industriais.
+q|id|Apa yang tetap dijaga dari kayu aslinya?|en|What wood quality is carefully preserved?|es|¿Qué cualidad de la madera conserva?|fr|Qu’est-ce qui est préservé sur le bois ?|de|Was bleibt vom Holz erhalten?|pt|O que se preserva na madeira?|Os veios naturais.|Os rótulos de preço.,Os pregos enferrujados.,O verniz rachado.
+
+@ pt-read-abelha2-2
+banner|both
+title|id|Taman atap bagi lebah penyendiri kota
+title|en|Rooftop wildflowers for wild bees
+title|es|Azoteas verdes para abejas solitárias
+title|fr|Des toits fleuris pour abeilles sauvages
+title|de|Dachbeete für Wildbienen
+title|pt|Terraços floridos para abelhas
+passage|Até bairros compactos podem [abrigar] polinizadores silvestres se terraços cultivarem flores nativas. Diferente das colmeias comerciais, abelhas solitárias raramente picam e precisam apenas de talos ocos onde [criar] a próxima [ninhada].
+gloss|abrigar|id=melindungi / menaungi|en=shelter|es=albergar|fr=abriter|de=beherbergen|pt=abrigar
+gloss|criar|id=membesarkan|en=raise|es=criar|fr=élever|de=aufziehen|pt=criar
+gloss|ninhada|id=keturunan|en=brood|es=cría|fr=nichée|de=Brut|pt=ninhada
+q|id|Mengapa lebah penyendiri aman di dekat warga kota?|en|Why are solitary bees safe around neighbors?|es|¿Por qué son seguras en la ciudad?|fr|Pourquoi gênent-elles si peu ?|de|Warum sind Wildbienen unproblematisch?|pt|Por que abelhas solitárias são seguras?|Raramente picam.|Dormem durante todo o ano.,Produzem só cera preta.,Moram no fundo dos rios.
+q|id|Tempat bersarang apa yang mereka butuhkan?|en|What do they need for nesting?|es|¿Qué buscan para anidar?|fr|De quoi ont-elles besoin pour nicher ?|de|Was brauchen sie zum Nisten?|pt|Do que precisam para fazer ninho?|Talos ocos.|Caixas de aço grandes.,Telhas esmaltadas.,Pneus pintados.
+
+@ pt-read-piscina2-2
+banner|both
+title|id|Perenang air dingin pagi hari
+title|en|Early morning cold-water swimmers
+title|es|Nadadores de agua fría al alba
+title|fr|Nageurs matinaux en eau fraîche
+title|de|Frühschwimmen im kalten Wasser
+title|pt|Nadadores matinais em água fria
+passage|Em várias cidades, voluntários reabriram antigas piscinas abertas para treinos bem cedo. Participantes [garantem] que poucos minutos na água fria clareiam a [mente] e fortalecem [laços] de amizade antes do expediente.
+gloss|garantem|id=meyakinkan / memastikan|en=insist / affirm|es=aseguran|fr=assurent|de=versichern|pt=garantem
+gloss|mente|id=pikiran|en=mind|es=mente|fr=esprit|de=Geist|pt=mente
+gloss|laços|id=ikatan|en=bonds|es=lazos|fr=liens|de=Bindungen|pt=laços
+q|id|Apa dua manfaat yang diceritakan peserta?|en|What two benefits do swimmers report?|es|¿Qué dos beneficios cuentan?|fr|Quels deux bienfaits citent-ils ?|de|Welche zwei Vorteile nennen sie?|pt|Que dois benefícios destacam?|Mente clara e laços de amizade.|Menor gasto com sapatos e chuva.,Sono mais tarde e café doce.,Cabelos brancos e voz grave.
+q|id|Siapa yang menghidupkan kembali kolam tersebut?|en|Who reopened the historic pools?|es|¿Quién reabrió las piscinas?|fr|Qui a rouvert ces bassins ?|de|Wer öffnete die Bäder wieder?|pt|Quem reabriu as piscinas?|Voluntários locais.|Bancos centrais.,Companhias aéreas.,Fábricas de vidros.
+
+
+@ pt-read-seed-v2-2
+banner|both
+title|id|Perpustakaan benih lokal
+title|en|A neighborhood seed library
+title|es|Biblioteca vecinal de semillas
+title|fr|Grainothèque de quartier
+title|de|Saatgutbibliothek im Viertel
+title|pt|Biblioteca comunitária de sementes
+passage|Na biblioteca da cidade, um [armário] de madeira guarda envelopes de sementes tradicionais em vez de livros. Moradores plantam as [sementes] na primavera e devolvem nova [colheita] no outono.
+gloss|armário|id=lemari|en=cabinet|es=armario|fr=armoire|de=Schrank|pt=armário
+gloss|sementes|id=benih|en=seeds|es=semillas|fr=graines|de=Samen|pt=sementes
+gloss|colheita|id=panen|en=harvest|es=cosecha|fr=récolte|de=Ernte|pt=colheita
+q|id|O que o armário de madeira guarda?|en|O que o armário de madeira guarda?|es|O que o armário de madeira guarda?|fr|O que o armário de madeira guarda?|de|O que o armário de madeira guarda?|pt|O que o armário de madeira guarda?|Envelopes de sementes tradicionais.|Moedas de prata.,Ingressos.,Violinos velhos.
+q|id|O que os moradores devolvem no outono?|en|O que os moradores devolvem no outono?|es|O que os moradores devolvem no outono?|fr|O que os moradores devolvem no outono?|de|O que os moradores devolvem no outono?|pt|O que os moradores devolvem no outono?|Uma nova colheita de sementes.|Um ensaio.,Um balde.,Duas carteiras.
+
+
+@ pt-read-mentorship-v2-2
+banner|both
+title|id|Program mentor mahasiswa baru
+title|en|Peer mentoring for freshmen
+title|es|Mentoría entre estudiantes
+title|fr|Tutorat étudiant
+title|de|Mentoring für Erstsemester
+title|pt|Mentoria entre estudantes
+passage|Universidades que ligam calouros a [mentores] veteranos registram maior presença nas provas. Os [encontros] semanais resolvem [obstáculos] de estudo antes que o estresse cresça.
+gloss|mentores|id=mentor|en=mentors|es=mentores|fr=mentors|de=Mentoren|pt=mentores
+gloss|encontros|id=pertemuan|en=meetings|es=reuniones|fr=rencontres|de=Treffen|pt=encontros
+gloss|obstáculos|id=hambatan|en=obstacles|es=obstáculos|fr=obstacles|de=Hürden|pt=obstáculos
+q|id|Que resultado esses programas registram?|en|Que resultado esses programas registram?|es|Que resultado esses programas registram?|fr|Que resultado esses programas registram?|de|Que resultado esses programas registram?|pt|Que resultado esses programas registram?|Maior presença nas provas.|Férias curtas.,Almoço grátis.,Salas maiores.
+q|id|Como ajudam os encontros semanais?|en|Como ajudam os encontros semanais?|es|Como ajudam os encontros semanais?|fr|Como ajudam os encontros semanais?|de|Como ajudam os encontros semanais?|pt|Como ajudam os encontros semanais?|Resolvem obstáculos cedo.|Cancelam provas.,Cobram taxas.,Fecham laboratórios.

@@ -1,0 +1,117 @@
+# Guild listen · pt · 3-baron
+
+@ pt-lis-sono-3
+banner|both
+rate|0.85|1.0
+title|id|Tidur nyenyak dan pematangan memori
+title|en|Deep sleep consolidating daily memory
+title|es|Sueño profundo y memoria estable
+title|fr|Sommeil profond et mémoire durable
+title|de|Tiefschlaf und Gedächtnisfestigung
+title|pt|Sono profundo e memória estável
+audio|Durante o sono profundo, circuitos cerebrais repetem experiências do dia e transferem lembranças frágeis para arquivos estáveis.
+ex|fill|Lembranças frágeis vão para arquivos [estáveis].|tipo
+ex|choose|Quando o cérebro repete essas experiências?|Durante o sono profundo.|Logo após correr.,Antes de ler notícias.,Ao beber café quente.
+note|id|Kata 'lembranças' dan 'arquivos' menggambarkan perpindahan ingatan secara metaforis.
+note|en|Follow the shift from fragile memories to stable storage.
+note|es|Sigue el paso a memoria estable.
+note|fr|Suis le passage vers la mémoire stable.
+note|de|Verfolge den Übergang ins Langzeitgedächtnis.
+note|pt|Acompanhe a transferência para memória estável.
+
+@ pt-lis-solo-3
+banner|both
+rate|0.85|1.0
+title|id|Pertanian tanpa bajak dalam menjaga kelembapan
+title|en|No-till farming retaining soil moisture
+title|es|Siembra directa y humedad
+title|fr|Non-labour et rétention d’eau
+title|de|Direktsaat schützt Bodenfeuchte
+title|pt|Plantio direto e umidade do solo
+audio|Manter a palhada seca sobre o terreno protege o solo fértil contra vento árido e preserva umidade útil nos meses de estiagem.
+ex|fill|A palhada protege o solo contra o [vento] árido.|clima
+ex|choose|O que a cobertura vegetal ajuda a preservar na seca?|A umidade útil do solo.|As pedras grandes da cerca.,Os tratores antigos.,A tinta dos celeiros.
+note|id|Istilah 'estiagem' merupakan kata baku Portugis untuk musim kemarau panjang.
+note|en|'Estiagem' means seasonal drought period.
+note|es|'Estiagem' designa sequía prolongada.
+note|fr|« Estiagem » signifie saison sèche.
+note|de|„Estiagem“ meint Trockenzeit.
+note|pt|'Estiagem' designa período seco.
+
+@ pt-lis-musgo-3
+banner|both
+rate|0.85|1.0
+title|id|Lumut tembok sebagai penunjuk debu kota
+title|en|Moss revealing airborne dust levels
+title|es|Musgo urbano como sensor natural
+title|fr|La mousse urbaine révèle la poussière
+title|de|Stadtmoos als Staubanzeiger
+title|pt|Musgo urbano como indicador
+audio|Ao contrário de árvores profundas, o musgo absorve nutrientes direto da chuva e acusa rápido níveis de poeira no ar urbano.
+ex|fill|O musgo absorve nutrientes direto da [chuva].|água
+ex|choose|O que o musgo revela aos pesquisadores?|Níveis de poeira no ar urbano.|Profundidade do oceano.,Idade de pontes.,Velocidade dos ônibus.
+note|id|'Acusa' di konteks ilmiah berarti mendeteksi / menyingkap angka ukur.
+note|en|'Acusa' translates as 'registers/detects' in science.
+note|es|'Acusa' equivale a revela o marca.
+note|fr|« Acusa » signifie détecte nettement.
+note|de|„Acusa“ heißt deutlich anzeigen.
+note|pt|'Acusa' significa detecta com clareza.
+
+@ pt-lis-som-3
+banner|both
+rate|0.85|1.0
+title|id|Arsip suara lonceng daerah bagi ahli dialek
+title|en|Volunteer bell tapes aiding dialect linguists
+title|es|Cintas locales útiles a lingüistas
+title|fr|Archives sonores et parlers locaux
+title|de|Klangarchiv hilft Dialektforschern
+title|pt|Arquivo sonoro para linguistas
+audio|No começo moradores gravavam sinos antigos por nostalgia, mas hoje linguistas estudam essas fitas para recuperar sotaques desaparecidos.
+ex|fill|Linguistas recuperam nas fitas [sotaques] desaparecidos.|fala
+ex|choose|Por que moradores gravaram as fitas no início?|Por nostalgia.|Para vender discos caros.,Para medir trânsito.,Para aulas de música.
+note|id|Perhatikan kontras waktu 'No começo..., mas hoje...'.
+note|en|Track shift from past nostalgia to modern science.
+note|es|Distingue motivo inicial y uso actual.
+note|fr|Repère l’écart entre l’origine et aujourd’hui.
+note|de|Beachte den Wandel von damals zu heute.
+note|pt|Note a virada de motivação no tempo.
+
+
+@ pt-lis-solar-v2-3
+banner|both
+rate|0.85|1.0
+title|id|Laporan panel surya sekolah
+title|en|School solar panel report
+title|es|Informe solar escolar
+title|fr|Bilan solaire scolaire
+title|de|Solarbericht der Schule
+title|pt|Relatório solar escolar
+audio|Em seu primeiro ano completo, o telhado solar reduziu a conta de luz da escola em trinta e oito por cento e abasteceu todos os laboratórios.
+ex|fill|A conta caiu trinta e [oito] por cento.|número
+ex|choose|O que os painéis também abasteceram?|Todos os laboratórios.|O estádio.,A estação.,Fazendas vizinhas.
+note|id|Guarde a porcentagem e o segundo benefício.
+note|en|Guarde a porcentagem e o segundo benefício.
+note|es|Guarde a porcentagem e o segundo benefício.
+note|fr|Guarde a porcentagem e o segundo benefício.
+note|de|Guarde a porcentagem e o segundo benefício.
+note|pt|Guarde a porcentagem e o segundo benefício.
+
+
+@ pt-lis-archive-v2-3
+banner|both
+rate|0.85|1.0
+title|id|Digitalisasi arsip sejarah
+title|en|Digitizing historical archives
+title|es|Digitalización de archivos
+title|fr|Numérisation d’archives
+title|de|Archivdigitalisierung
+title|pt|Digitalização de arquivos
+audio|Arquivistas fotografam cartas frágeis sob lâmpadas LED frias para que estudantes do mundo todo as consultem sem tocar a tinta.
+ex|fill|As cartas são fotografadas sob lâmpadas [LED] frias.|método
+ex|choose|Por que digitalizam as cartas?|Para consultá-las sem tocar a tinta.|Para vender cópias.,Para esvaziar estantes.,Para pintar capas.
+note|id|Observe a finalidade após para que.
+note|en|Observe a finalidade após para que.
+note|es|Observe a finalidade após para que.
+note|fr|Observe a finalidade após para que.
+note|de|Observe a finalidade após para que.
+note|pt|Observe a finalidade após para que.

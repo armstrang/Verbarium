@@ -39,6 +39,27 @@ flutter:
     - assets/crest/es/
     - assets/crest/fr/
     - assets/crest/pt/
+    - assets/guild/speak/en/
+    - assets/guild/speak/de/
+    - assets/guild/speak/es/
+    - assets/guild/speak/fr/
+    - assets/guild/speak/pt/
+    - assets/guild/listen/en/
+    - assets/guild/listen/de/
+    - assets/guild/listen/es/
+    - assets/guild/listen/fr/
+    - assets/guild/listen/pt/
+    - assets/guild/read/en/
+    - assets/guild/read/de/
+    - assets/guild/read/es/
+    - assets/guild/read/fr/
+    - assets/guild/read/pt/
+    - assets/guild/write/en/
+    - assets/guild/write/de/
+    - assets/guild/write/es/
+    - assets/guild/write/fr/
+    - assets/guild/write/pt/
+    - assets/guild/exam/
   fonts:
     - family: Fell
       fonts:

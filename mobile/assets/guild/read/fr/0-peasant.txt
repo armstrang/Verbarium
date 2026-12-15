@@ -1,0 +1,93 @@
+# Guild read · fr · 0-peasant
+
+@ fr-read-marche0-0
+banner|both
+title|id|Pagi hari di pasar buah
+title|en|Saturday morning fruit stall
+title|es|Mañana en el mercado
+title|fr|Matinée au marché aux fruits
+title|de|Morgen am Obststand
+title|pt|Manhã na feira de frutas
+passage|Chaque samedi, Léa marche jusqu’au petit [marché] avec son panier en osier. Elle salue le fermier et achète des poires [mûres] avant midi. Quand il fait chaud, elle lit sous un grand [chêne].
+gloss|marché|id=pasar|en=market|es=mercado|fr=marché|de=Markt|pt=mercado
+gloss|mûres|id=matang|en=ripe|es=maduras|fr=mûres|de=reif|pt=maduras
+gloss|chêne|id=pohon ek|en=oak tree|es=roble|fr=chêne|de=Eiche|pt=carvalho
+q|id|Kapan Léa berjalan ke pasar?|en|When does Léa go to the market?|es|¿Cuándo va Léa al mercado?|fr|Quand Léa va-t-elle au marché ?|de|Wann geht Léa zum Markt?|pt|Quando Léa vai ao mercado?|Chaque samedi avant midi.|Chaque lundi soir.,Seulement en décembre.,À minuit.
+q|id|Di mana ia membaca saat cuaca hangat?|en|Where does she read when warm?|es|¿Dónde lee cuando hace calor?|fr|Où lit-elle quand il fait chaud ?|de|Wo liest sie bei Wärme?|pt|Onde ela lê quando esquenta?|Sous un grand chêne.|Dans le métro.,À la poste.,Sur un bateau.
+
+@ fr-read-carte0-0
+banner|both
+title|id|Kartu pos dari pelabuhan kecil
+title|en|Postcard from a quiet harbor
+title|es|Postal desde el puerto
+title|fr|Une carte postale du port
+title|de|Postkarte vom kleinen Hafen
+title|pt|Cartão-postal do porto
+passage|Paul habite près d’un petit [port] calme. Hier, il a envoyé une carte bleue à sa [cousine] dans les montagnes. Il écrit que les voiliers rentrent le [soir] sous un ciel clair.
+gloss|port|id=pelabuhan|en=harbor|es=puerto|fr=port|de=Hafen|pt=porto
+gloss|cousine|id=sepupu|en=cousin|es=prima|fr=cousine|de=Cousine|pt=prima
+gloss|soir|id=petang|en=evening|es=tarde|fr=soir|de=Abend|pt=noite
+q|id|Untuk siapa kartu pos itu dikirim?|en|Who did Paul write to?|es|¿A quién escribió Paul?|fr|À qui Paul écrit-il ?|de|Wem schrieb Paul?|pt|Para quem Paul escreveu?|À sa cousine dans les montagnes.|À son professeur à Paris.,À un chauffeur de bus.,À son médecin.
+q|id|Apa warna kartu pos Paul?|en|What color was Paul’s card?|es|¿De qué color era la postal?|fr|De quelle couleur était la carte ?|de|Welche Farbe hatte die Karte?|pt|Qual era a cor do postal?|Bleue.|Verte.,Grise.,Noire.
+
+@ fr-read-boul0-0
+banner|both
+title|id|Kedai roti dekat kampus
+title|en|Bakery near the campus
+title|es|Panadería junto al campus
+title|fr|La boulangerie du campus
+title|de|Bäckerei neben dem Campus
+title|pt|Padaria perto do campus
+passage|Les étudiants aiment la petite [boulangerie] en face du jardin. Les tables restent toujours [propres] le matin et le chocolat chaud coûte peu [cher]. Ils révisent là leurs fiches avant neuf heures.
+gloss|boulangerie|id=toko roti|en=bakery|es=panadería|fr=boulangerie|de=Bäckerei|pt=padaria
+gloss|propres|id=bersih|en=clean|es=limpias|fr=propres|de=sauber|pt=limpas
+gloss|cher|id=mahal|en=expensive|es=caro|fr=cher|de=teuer|pt=caro
+q|id|Apa yang dilakukan mahasiswa sebelum pukul sembilan?|en|What do students do before nine?|es|¿Qué hacen allí antes de las nueve?|fr|Que font les étudiants avant neuf heures ?|de|Was machen Studierende dort?|pt|O que estudantes fazem antes das nove?|Ils révisent leurs fiches.|Ils réparent des vélos.,Ils peignent le mur.,Ils prennent le train.
+q|id|Di mana letak toko roti itu?|en|Where is the bakery?|es|¿Dónde está la panadería?|fr|Où se trouve la boulangerie ?|de|Wo liegt die Bäckerei?|pt|Onde fica a padaria?|En face du jardin.|Derrière la gare nord.,Sous un pont.,Près du port.
+
+@ fr-read-pot0-0
+banner|both
+title|id|Kebun sayur hari Minggu
+title|en|Sunday shared vegetable plot
+title|es|Huerto vecinal del domingo
+title|fr|Le potager partagé
+title|de|Gemeinschaftsgarten am Sonntag
+title|pt|Horta compartilhada
+passage|Derrière la vieille école, les voisins cultivent un [potager] calme. Les enfants arrosent les herbes [fraîches] pendant que les grands-parents posent des tomates dans des paniers de [bois].
+gloss|potager|id=kebun sayur|en=vegetable garden|es=huerta|fr=potager|de=Gemüsegarten|pt=horta
+gloss|fraîches|id=segar|en=fresh|es=frescas|fr=fraîches|de=frisch|pt=frescas
+gloss|bois|id=kayu|en=wood|es=madera|fr=bois|de=Holz|pt=madeira
+q|id|Apa yang dilakukan anak-anak di kebun?|en|What do the children do in the plot?|es|¿Qué hacen allí los niños?|fr|Que font les enfants au jardin ?|de|Was tun die Kinder im Garten?|pt|O que as crianças fazem na horta?|Ils arrosent les herbes fraîches.|Ils réparent le toit.,Ils peignent la porte.,Ils comptent les voitures.
+q|id|Terbuat dari apa keranjang tomatnya?|en|What are the tomato baskets made of?|es|¿De qué son las cestas?|fr|En quoi sont les paniers ?|de|Woraus sind die Körbe?|pt|De que são os cestos?|De bois.|De plastique noir.,De verre bleu.,D’acier gris.
+
+
+@ fr-read-park-v2-0
+banner|both
+title|id|Sore tenang di taman kota
+title|en|Quiet afternoon in the park
+title|es|Tarde tranquila en el parque
+title|fr|Après-midi calme au parc
+title|de|Ruhiger Nachmittag im Park
+title|pt|Tarde calma no parque
+passage|Chaque dimanche, Léo apporte une [couverture] verte au parc. Il lit un petit [livre] pendant que les canards nagent sur l’[étang].
+gloss|couverture|id=selimut|en=blanket|es=manta|fr=couverture|de=Decke|pt=cobertor
+gloss|livre|id=buku|en=book|es=libro|fr=livre|de=Buch|pt=livro
+gloss|étang|id=kolam|en=pond|es=estanque|fr=étang|de=Teich|pt=lago
+q|id|Qu’apporte Léo au parc ?|en|Qu’apporte Léo au parc ?|es|Qu’apporte Léo au parc ?|fr|Qu’apporte Léo au parc ?|de|Qu’apporte Léo au parc ?|pt|Qu’apporte Léo au parc ?|Une couverture verte.|Un vélo rouge.,Un tambour.,Une lampe.
+q|id|Que font les canards ?|en|Que font les canards ?|es|Que font les canards ?|fr|Que font les canards ?|de|Que font les canards ?|pt|Que font les canards ?|Ils nagent sur l’étang.|Ils dorment.,Ils volent.,Ils mangent du pain.
+
+
+@ fr-read-kitchen-v2-0
+banner|both
+title|id|Resep sup hangat ibu
+title|en|Warm soup recipe at home
+title|es|Receta de sopa caliente
+title|fr|Recette de soupe chaude
+title|de|Warmes Suppenrezept
+title|pt|Receita de sopa quente
+passage|Avant le dîner, Nora lave des [carottes] douces et coupe des [oignons] frais. Elle les fait cuire vingt minutes dans une grande [marmite].
+gloss|carottes|id=wortel|en=carrots|es=zanahorias|fr=carottes|de=Karotten|pt=cenouras
+gloss|oignons|id=bawang|en=onions|es=cebollas|fr=oignons|de=Zwiebeln|pt=cebolas
+gloss|marmite|id=panci|en=pot|es=olla|fr=marmite|de=Topf|pt=panela
+q|id|Combien de temps cuisent les légumes ?|en|Combien de temps cuisent les légumes ?|es|Combien de temps cuisent les légumes ?|fr|Combien de temps cuisent les légumes ?|de|Combien de temps cuisent les légumes ?|pt|Combien de temps cuisent les légumes ?|Vingt minutes.|Deux heures.,Cinq minutes.,Toute la nuit.
+q|id|Que lave Nora en premier ?|en|Que lave Nora en premier ?|es|Que lave Nora en premier ?|fr|Que lave Nora en premier ?|de|Que lave Nora en premier ?|pt|Que lave Nora en premier ?|Des carottes douces.|Des pommes vertes.,Du riz blanc.,Des haricots.

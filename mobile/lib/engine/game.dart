@@ -785,6 +785,50 @@ class Game {
     return Reward(gain, combo, false, up, up ? [_levelNews] : const []);
   }
 
+  /// Guild wing completion (capped at 6 Build signals per study day so vocabulary stays primary).
+  Reward recordGuild(
+    String wing, {
+    required double score,
+    required int xp,
+    double? speed,
+    bool examDone = false,
+    String? examLabel,
+  }) {
+    final s = score.clamp(0.0, 100.0);
+    final day = Engine.studyDay(e.now());
+    final gDay = _g['gd'] as String?;
+    var gN = gDay == day ? (_g['gn'] as num?)?.toInt() ?? 0 : 0;
+    if (gN < 6) {
+      gN++;
+      _g['gd'] = day;
+      _g['gn'] = gN;
+      switch (wing) {
+        case 'law':
+          _sample('p', s, 0.7);
+        case 'write':
+          _sample('p', s, 0.7);
+          _sample('i', s, 0.6);
+        case 'speak':
+          _sample('p', s, 0.5);
+          _sample('s', (speed ?? s).clamp(0.0, 100.0), 0.7);
+        case 'listen':
+          _sample('s', (speed ?? s).clamp(0.0, 100.0), 0.6);
+          _sample('i', s, 0.6);
+        case 'read':
+          _sample('i', s, 0.8);
+        case 'exam':
+          _sample('e', s, 0.9);
+      }
+    }
+    if (examDone) {
+      e.note('guild_exam', e.rank, extra: {'s': s.round(), 'm': examLabel ?? 'exam'});
+    }
+    final bonus = (xp * (100 + perk('xpAll')) ~/ 100).clamp(0, 100);
+    final up = bonus > 0 && _gain(bonus);
+    store.touch();
+    return Reward(bonus, combo, false, up, up ? [_levelNews] : const []);
+  }
+
   String get _levelNews => tr(
     'Naik ke level $level',
     'Level $level reached',

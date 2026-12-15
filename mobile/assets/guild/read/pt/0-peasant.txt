@@ -1,0 +1,93 @@
+# Guild read · pt · 0-peasant
+
+@ pt-read-feira0-0
+banner|both
+title|id|Sabtu pagi di pasar buah
+title|en|Saturday morning fruit stall
+title|es|Mañana en el mercado
+title|fr|Matinée au marché
+title|de|Morgen am Obststand
+title|pt|Manhã na feira de frutas
+passage|Todo sábado, Beatriz caminha até a pequena [feira] com uma sacola de pano. Ela cumprimenta o produtor e compra mangas [doces] antes do meio-dia. Quando o sol esquenta, descansa sob uma [árvore] larga.
+gloss|feira|id=pasar terbuka|en=open market|es=mercadillo|fr=marché|de=Wochenmarkt|pt=feira
+gloss|doces|id=manis|en=sweet|es=dulces|fr=sucrées|de=süß|pt=doces
+gloss|árvore|id=pohon|en=tree|es=árbol|fr=arbre|de=Baum|pt=árvore
+q|id|Kapan Beatriz pergi ke pasar?|en|When does Beatriz go to the market?|es|¿Cuándo va Beatriz a la feria?|fr|Quand Beatriz va-t-elle au marché ?|de|Wann geht Beatriz zum Markt?|pt|Quando Beatriz vai à feira?|Todo sábado antes do meio-dia.|Toda segunda à noite.,Só no inverno.,Depois do jantar.
+q|id|Apa yang ia bawa saat berbelanja?|en|What bag does she bring?|es|¿Qué bolsa lleva?|fr|Que porte-t-elle pour acheter ?|de|Welche Tasche nimmt sie mit?|pt|O que ela leva às compras?|Uma sacola de pano.|Uma mala pesada.,Um guarda-chuva preto.,Três caixas grandes.
+
+@ pt-read-postal0-0
+banner|both
+title|id|Kartu pos dari pelabuhan tenang
+title|en|Postcard from a calm harbor
+title|es|Postal desde el puerto
+title|fr|Carte postale du port
+title|de|Postkarte vom ruhigen Hafen
+title|pt|Cartão-postal do porto
+passage|Lucas mora perto de um [porto] tranquilo. Ontem ele enviou um postal azul para a [irmã] no campo. Contou que os barcos chegam ao [entardecer] e prometeu visitá-la em abril.
+gloss|porto|id=pelabuhan|en=harbor|es=puerto|fr=port|de=Hafen|pt=porto
+gloss|irmã|id=saudara perempuan|en=sister|es=hermana|fr=sœur|de=Schwester|pt=irmã
+gloss|entardecer|id=menjelang petang|en=dusk|es=atardecer|fr=tombée du jour|de=Abend|pt=entardecer
+q|id|Untuk siapa kartu pos itu dikirim?|en|Who received Lucas’s card?|es|¿A quién escribió Lucas?|fr|À qui Lucas a-t-il écrit ?|de|Wem schrieb Lucas?|pt|Para quem Lucas escreveu?|Para a irmã no campo.|Para o vizinho da frente.,Para um colega de trem.,Para o médico.
+q|id|Kapan Lucas berjanji berkunjung?|en|When did he promise to visit?|es|¿Cuándo prometió ir?|fr|Quand a-t-il promis de venir ?|de|Wann versprach er den Besuch?|pt|Quando prometeu visitar?|Em abril.|Em dezembro.,Amanhã à noite.,No próximo sábado.
+
+@ pt-read-pada0-0
+banner|both
+title|id|Toko roti dekat stasiun
+title|en|Bakery across from the station
+title|es|Panadería junto a la estación
+title|fr|Boulangerie face à la gare
+title|de|Bäckerei am Bahnhof
+title|pt|Padaria em frente à estação
+passage|Muitos estudantes gostam da [padaria] simples em frente à estação. As mesas estão sempre [limpas] e o chá quente custa bem [barato]. Lá eles revisam suas anotações antes da aula.
+gloss|padaria|id=toko roti|en=bakery|es=panadería|fr=boulangerie|de=Bäckerei|pt=padaria
+gloss|limpas|id=bersih|en=clean|es=limpias|fr=propres|de=sauber|pt=limpas
+gloss|barato|id=murah|en=cheap|es=barato|fr=bon marché|de=günstig|pt=barato
+q|id|Apa yang dilakukan pelajar sebelum kelas?|en|What do students do before class?|es|¿Qué hacen allí antes de clase?|fr|Que font-ils avant le cours ?|de|Was machen Schüler dort vor dem Kurs?|pt|O que estudantes fazem antes da aula?|Revisam suas anotações.|Pintam mesas brancas.,Lavando bicicletas.,Dormem na porta.
+q|id|Di mana letak toko roti itu?|en|Where is the bakery?|es|¿Dónde está la panadería?|fr|Où se situe la boulangerie ?|de|Wo liegt die Bäckerei?|pt|Onde fica a padaria?|Em frente à estação.|Atrás do hospital.,No alto do morro.,Dentro do museu.
+
+@ pt-read-horta0-0
+banner|both
+title|id|Kebun komunitas hari Minggu
+title|en|Sunday shared vegetable plot
+title|es|Huerto comunitario del domingo
+title|fr|Jardin partagé du dimanche
+title|de|Gemeinschaftsgarten am Sonntag
+title|pt|Horta comunitária de domingo
+passage|Atrás da antiga escola, os vizinhos cuidam de uma [horta] comunitária. As crianças regam folhas [frescas] enquanto os avós enchem cestos de [madeira] com tomates maduros.
+gloss|horta|id=kebun sayur|en=vegetable garden|es=huerta|fr=potager|de=Gemüsegarten|pt=horta
+gloss|frescas|id=segar|en=fresh|es=frescas|fr=fraîches|de=frisch|pt=frescas
+gloss|madeira|id=kayu|en=wood|es=madera|fr=bois|de=Holz|pt=madeira
+q|id|Di mana kebun itu berada?|en|Where is the garden located?|es|¿Dónde está el huerto?|fr|Où se trouve le jardin ?|de|Wo liegt der Garten?|pt|Onde fica a horta?|Atrás da antiga escola.|Na frente do porto.,Dentro do metrô.,Perto do aeroporto.
+q|id|Apa isi keranjang kayu?|en|What fills the wooden baskets?|es|¿Qué llevan las cestas?|fr|Que mettent-ils dans les paniers ?|de|Was liegt in den Körben?|pt|O que há nos cestos de madeira?|Tomates maduros.|Maçãs verdes.,Pedras pequenas.,Livros velhos.
+
+
+@ pt-read-park-v2-0
+banner|both
+title|id|Sore tenang di taman kota
+title|en|Quiet afternoon in the park
+title|es|Tarde tranquila en el parque
+title|fr|Après-midi calme au parc
+title|de|Ruhiger Nachmittag im Park
+title|pt|Tarde calma no parque
+passage|Todo domingo, Leo leva um [cobertor] verde ao parque. Ele lê um [livro] curto enquanto patos nadam pelo [lago].
+gloss|cobertor|id=selimut|en=blanket|es=manta|fr=couverture|de=Decke|pt=cobertor
+gloss|livro|id=buku|en=book|es=libro|fr=livre|de=Buch|pt=livro
+gloss|lago|id=kolam|en=pond|es=estanque|fr=étang|de=Teich|pt=lago
+q|id|O que Leo leva ao parque?|en|O que Leo leva ao parque?|es|O que Leo leva ao parque?|fr|O que Leo leva ao parque?|de|O que Leo leva ao parque?|pt|O que Leo leva ao parque?|Um cobertor verde.|Uma bicicleta vermelha.,Um tambor.,Uma lâmpada.
+q|id|O que os patos fazem?|en|O que os patos fazem?|es|O que os patos fazem?|fr|O que os patos fazem?|de|O que os patos fazem?|pt|O que os patos fazem?|Nadam pelo lago.|Dormem.,Voam alto.,Comem pão.
+
+
+@ pt-read-kitchen-v2-0
+banner|both
+title|id|Resep sup hangat ibu
+title|en|Warm soup recipe at home
+title|es|Receta de sopa caliente
+title|fr|Recette de soupe chaude
+title|de|Warmes Suppenrezept
+title|pt|Receita de sopa quente
+passage|Antes do jantar, Nora lava [cenouras] doces e pica [cebolas] frescas. Ela cozinha tudo devagar numa [panela] larga por vinte minutos.
+gloss|cenouras|id=wortel|en=carrots|es=zanahorias|fr=carottes|de=Karotten|pt=cenouras
+gloss|cebolas|id=bawang|en=onions|es=cebollas|fr=oignons|de=Zwiebeln|pt=cebolas
+gloss|panela|id=panci|en=pot|es=olla|fr=marmite|de=Topf|pt=panela
+q|id|Por quanto tempo Nora cozinha os legumes?|en|Por quanto tempo Nora cozinha os legumes?|es|Por quanto tempo Nora cozinha os legumes?|fr|Por quanto tempo Nora cozinha os legumes?|de|Por quanto tempo Nora cozinha os legumes?|pt|Por quanto tempo Nora cozinha os legumes?|Vinte minutos.|Duas horas.,Cinco minutos.,A noite toda.
+q|id|O que Nora lava primeiro?|en|O que Nora lava primeiro?|es|O que Nora lava primeiro?|fr|O que Nora lava primeiro?|de|O que Nora lava primeiro?|pt|O que Nora lava primeiro?|Cenouras doces.|Maçãs verdes.,Arroz branco.,Feijão.

@@ -1,0 +1,146 @@
+# Guild speak · en · 6-king
+
+@ en-spk-rhet-6
+banner|both
+mode|read_aloud
+title|id|Menyampaikan argumen filsafat bahasa
+title|en|Delivering a linguistic argument
+title|es|Exponer una tesis lingüística
+title|fr|Exposer une thèse linguistique
+title|de|Eine Sprachthese vortragen
+title|pt|Apresentar uma tese linguística
+prompt|id|Bacakan kalimat C2 ini dengan intonasi berimbang pada kedua sisinya.
+prompt|en|Deliver both balanced halves of this C2 statement cleanly.
+prompt|es|Equilibra ambas mitades de esta tesis C2.
+prompt|fr|Équilibre les deux volets de cet énoncé C2.
+prompt|de|Betone beide Hälften dieser C2-These klar.
+prompt|pt|Equilibre as duas metades desta tese C2.
+say|Dictionaries chronicle usage rather than legislating it, yet clarity still demands stewardship.
+accept|dictionaries chronicle usage rather than legislating it yet clarity still demands stewardship
+tip|id|Pisahkan kontras 'chronicle' dan 'legislating' dengan nada tegas.
+tip|en|Separate 'chronicle' and 'legislating' deliberately.
+tip|es|Distingue con firmeza 'chronicle' y 'legislating'.
+tip|fr|Détache nettement « chronicle » de « legislating ».
+tip|de|Setze „chronicle“ klar gegen „legislating“ ab.
+tip|pt|Distinga com firmeza 'chronicle' e 'legislating'.
+
+@ en-spk-court-6
+banner|both
+mode|respond
+title|id|Menjawab pertanyaan krisis diplomatik
+title|en|Answering a tough press question
+title|es|Responder una pregunta difícil
+title|fr|Répondre à une question critique
+title|de|Auf eine kritische Frage antworten
+title|pt|Responder a uma pergunta difícil
+prompt|id|Akui ketidakpastian tanpa kehilangan ketenangan.
+prompt|en|Acknowledge uncertainty without losing poise.
+prompt|es|Reconoce la incertidumbre manteniendo la calma.
+prompt|fr|Reconnais l’incertitude sans perdre ton sang-froid.
+prompt|de|Räume Unsicherheit souverän ein.
+prompt|pt|Reconheça a incerteza mantendo a firmeza.
+say|We cannot foreclose every risk, though transparent benchmarks curtail needless speculation.
+accept|we cannot foreclose every risk though transparent benchmarks curtail needless speculation
+tip|id|Kata 'curtail' dan 'foreclose' menunjukkan kendali leksikal C2.
+tip|en|Steady pacing prevents complex verbs from blurring.
+tip|es|Un ritmo pausado evita tropezar en verbos densos.
+tip|fr|Un débit posé évite d’avaler les verbes soutenus.
+tip|de|Ruhiges Tempo schützt präzise Verben.
+tip|pt|Ritmo sereno valoriza vocabulário C2.
+
+@ en-spk-grant-6
+banner|toefl
+mode|respond
+title|id|Mempertahankan riset dasar murni
+title|en|Defending basic scientific inquiry
+title|es|Defender la investigación básica
+title|fr|Défendre la recherche fondamentale
+title|de|Grundlagenforschung verteidigen
+title|pt|Defender pesquisa de base
+prompt|id|Beri pembelaan atas penelitian yang belum langsung komersial.
+prompt|en|Defend inquiry whose practical value is not immediately commercial.
+prompt|es|Defiende la ciencia sin retorno comercial inmediato.
+prompt|fr|Défends la science sans rendement immédiat.
+prompt|de|Verteidige Forschung ohne sofortigen Profit.
+prompt|pt|Defenda pesquisa sem retorno imediato.
+say|Short-term utility rarely predicts which foundational discovery reshapes medicine next decade.
+accept|short term utility rarely predicts which foundational discovery reshapes medicine next decade
+tip|id|Jeda mikro sesudah 'predicts' membantu pendengar menyerap klausa benda.
+tip|en|A micro-pause after 'predicts' aids clarity.
+tip|es|Una micropausa tras 'predicts' mejora la escucha.
+tip|fr|Une micropause après « predicts » aide l’auditeur.
+tip|de|Eine kurze Pause nach „predicts“ hilft dem Zuhörer.
+tip|pt|Uma micropausa após 'predicts' dá clareza.
+
+@ en-spk-arts-6
+banner|ielts
+mode|respond
+title|id|Merumuskan peran sastra kontemporer
+title|en|Defining contemporary literature's role
+title|es|Definir el papel de la literatura
+title|fr|Définir le rôle de la littérature
+title|de|Rolle der Gegenwartsliteratur deuten
+title|pt|Definir o papel da literatura
+prompt|id|Ucapkan kesimpulan filosofis C2 dalam satu tarikan napas tenang.
+prompt|en|Synthesize a C2 literary perspective in one poised sentence.
+prompt|es|Sintetiza una postura literaria C2 con serenidad.
+prompt|fr|Synthétise une vue littéraire C2 avec justesse.
+prompt|de|Formuliere ein ruhiges C2-Literaturfazit.
+prompt|pt|Sintetize uma visão literária C2 com fluidez.
+say|Literature endures precisely because it resists simplifying contradictions into tidy slogans.
+accept|literature endures precisely because it resists simplifying contradictions into tidy slogans
+tip|id|Kata 'precisely' berfungsi sebagai penekanan retoris yang kuat.
+tip|en|Lean lightly into 'precisely' to anchor your stance.
+tip|es|Apóyate ligeramente en 'precisely'.
+tip|fr|Appuie légèrement sur « precisely ».
+tip|de|Betone „precisely“ leicht als Anker.
+tip|pt|Apoie levemente em 'precisely'.
+
+
+@ en-spk-juris-v2-6
+banner|both
+mode|read_aloud
+title|id|Preseden dan kepastian hukum
+title|en|Precedent and legal certainty
+title|es|Precedente y seguridad jurídica
+title|fr|Précédent et sécurité juridique
+title|de|Präzedenz und Rechtssicherheit
+title|pt|Precedente e segurança jurídica
+prompt|id|Sampaikan pidato singkat tingkat C2 dengan wibawa tenang.
+prompt|en|Deliver a measured C2 address with poise.
+prompt|es|Pronuncia un discurso C2 con aplomo.
+prompt|fr|Prononce une allocution C2 avec calme.
+prompt|de|Halte eine ruhige C2-Rede mit Klarheit.
+prompt|pt|Faça um discurso C2 com serenidade.
+say|Enduring jurisprudence reconciles fidelity to precedent with the moral courage to revise rules that no longer serve justice.
+accept|enduring jurisprudence reconciles fidelity to precedent with the moral courage to revise rules that no longer serve justice
+tip|id|Jaga cadence pada 'reconciles fidelity to precedent'.
+tip|en|Keep steady cadence on 'reconciles fidelity to precedent'.
+tip|es|Mantén cadencia en 'reconciles fidelity to precedent'.
+tip|fr|Garde un rythme sûr sur « reconciles fidelity to precedent ».
+tip|de|Halte ruhigen Takt bei „reconciles fidelity to precedent“.
+tip|pt|Mantenha cadência em 'reconciles fidelity to precedent'.
+
+@ en-spk-critique-v2-6
+banner|toefl
+mode|respond
+title|id|Kritik terjemahan sastra
+title|en|Critiquing literary translation
+title|es|Crítica de traducción literaria
+title|fr|Critique de traduction littéraire
+title|de|Literarische Übersetzungskritik
+title|pt|Crítica de tradução literária
+prompt|id|Uraikan ketegangan antara kesetiaan literal dan irama bahasa.
+prompt|en|Articulate the tension between literal accuracy and cadence.
+prompt|es|Explica la tensión entre literalidad y cadencia.
+prompt|fr|Décris la tension entre fidélité et cadence.
+prompt|de|Beschreibe das Spannungsfeld von Treue und Klang.
+prompt|pt|Explique a tensão entre literalidade e ritmo.
+say|A distinguished translation rarely mirrors syntax word for word; rather, it recreates the original voice's quiet gravity.
+accept|a distinguished translation rarely mirrors syntax word for word rather it recreates the original voice s quiet gravity
+tip|id|Beri jeda retoris setelah 'word for word'.
+tip|en|Hold a brief rhetorical pause after 'word for word'.
+tip|es|Pausa retórica tras 'word for word'.
+tip|fr|Pause rhétorique après « word for word ».
+tip|de|Kurze rhetorische Pause nach „word for word“.
+tip|pt|Faça pausa retórica após 'word for word'.

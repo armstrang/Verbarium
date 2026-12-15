@@ -1,0 +1,117 @@
+# Guild listen · fr · 2-knight
+
+@ fr-lis-salle-2
+banner|both
+rate|0.85|1.0
+title|id|Perpanjangan jam ruang baca saat ujian
+title|en|Extended reading room during finals
+title|es|Horario amplio de sala en junio
+title|fr|Ouverture prolongée en juin
+title|de|Längere Öffnung im Prüfungsmonat
+title|pt|Abertura estendida em provas
+audio|En juin pendant les examens, la salle calme restera ouverte jusqu’à minuit, bien que les boissons sucrées y restent interdites.
+ex|fill|La salle reste ouverte jusqu’à [minuit].|heure
+ex|choose|Qu’est-ce qui reste interdit dans la salle ?|Les boissons sucrées.|Les dictionnaires papier.,Les sacs en toile.,Les crayons noirs.
+note|id|Ungkapan ’bien que’ memicu subjungtif ’restent’ dan menandai larangan.
+note|en|’Bien que’ highlights the key restriction.
+note|es|’Bien que’ señala la prohibición.
+note|fr|« Bien que » introduit la limite importante.
+note|de|„Bien que“ markiert die Ausnahme.
+note|pt|’Bien que’ destaca a restrição.
+
+@ fr-lis-basil-2
+banner|both
+rate|0.85|1.0
+title|id|Cara menyiram herba balkon di musim panas
+title|en|Morning watering for balcony herbs
+title|es|Riego matinal de hierbas
+title|fr|Arrosage des herbes en été
+title|de|Kräuter im Sommer gießen
+title|pt|Rega matinal das ervas
+audio|Arrosez le basilic tôt le matin tant que la terre reste fraîche, afin que l’eau nourrisse bien les racines sans s’évaporer vite.
+ex|fill|Arrosez quand la terre reste [fraîche].|état
+ex|choose|Quel défaut évite l’arrosage du matin ?|L’évaporation rapide de l’eau.|Le gel nocturne.,La visite d’abeilles.,Le bruit de la rue.
+note|id|Konjungsi ’afin que + subjonctif’ (’nourrisse’) menyatakan tujuan tindakan.
+note|en|’Afin que’ introduces purpose cleanly.
+note|es|’Afin que’ indica finalidad clara.
+note|fr|« Afin que » annonce le but précis.
+note|de|„Afin que“ drückt das Ziel aus.
+note|pt|’Afin que’ indica a finalidade.
+
+@ fr-lis-carton-2
+banner|both
+rate|0.85|1.0
+title|id|Saran mengepak buku berat waktu pindahan
+title|en|Packing books safely for narrow stairs
+title|es|Embalar libros para escalera estrecha
+title|fr|Emballer des livres pour le déménagement
+title|de|Bücher sicher verpacken
+title|pt|Embalar livros pesados com segurança
+audio|Range les romans épais dans de petits cartons, sinon le fond cédera sûrement au milieu de l’escalier en colimaçon.
+ex|fill|Utilise de petits [cartons] pour les gros livres.|contenant
+ex|choose|Que risque un grand carton trop lourd ?|Que son fond cède dans l’escalier.|Que le papier jaunisse vite.,Que le portail ferme à clé.,Que la pluie mouille les vitres.
+note|id|Kata ’sinon’ menghubungkan saran dengan risiko nyata apabila diabaikan.
+note|en|’Sinon’ states the practical risk concisely.
+note|es|’Sinon’ expresa la advertencia directa.
+note|fr|« Sinon » avertit du risque concret.
+note|de|„Sinon“ warnt direkt vor der Folge.
+note|pt|’Sinon’ alerta sobre o risco concreto.
+
+@ fr-lis-rep-2
+banner|both
+rate|0.85|1.0
+title|id|Lokakarya perbaikan warga di balai distrik
+title|en|Volunteer repair sessions at the town hall
+title|es|Taller gratuito de reparación vecinal
+title|fr|Atelier gratuit de réparation
+title|de|Freiwillige Reparaturhilfe
+title|pt|Oficina gratuita de consertos
+audio|Chaque premier samedi, des artisans retraités réparent lampes et grilles dans la maison commune sans facturer aucun tarif.
+ex|fill|Les artisans réparent des objets dans la maison [commune].|bâtiment
+ex|choose|Combien coûte l’intervention des artisans ?|Rien du tout.|Vingt euros par heure.,Le prix d’un billet de train.,La moitié d’un appareil neuf.
+note|id|’Sans facturer aucun tarif’ menegaskan nol biaya jasa.
+note|en|’Aucun tarif’ reinforces complete free help.
+note|es|’Aucun tarif’ confirma gratuidad total.
+note|fr|« Sans facturer aucun tarif » confirme la gratuité.
+note|de|„Sans facturer“ bedeutet kostenlos.
+note|pt|’Sans facturer aucun tarif’ confirma gratuidade.
+
+
+@ fr-lis-workshop-v2-2
+banner|both
+rate|0.85|1.0
+title|id|Ringkasan jadwal lokakarya
+title|en|Workshop schedule update
+title|es|Cambio de taller
+title|fr|Programme de l’atelier
+title|de|Workshop-Programm
+title|pt|Mudança na oficina
+audio|Comme le projecteur de la salle B est en réparation, l’atelier de design passe au studio vitré après le déjeuner.
+ex|fill|L’atelier passe au studio [vitré].|salle
+ex|choose|Pourquoi la salle change-t-elle ?|Le projecteur est en réparation.|Le toit fuit.,L’orateur est absent.,La porte est bloquée.
+note|id|Repère la cause annoncée par comme.
+note|en|Repère la cause annoncée par comme.
+note|es|Repère la cause annoncée par comme.
+note|fr|Repère la cause annoncée par comme.
+note|de|Repère la cause annoncée par comme.
+note|pt|Repère la cause annoncée par comme.
+
+
+@ fr-lis-volunteer-v2-2
+banner|both
+rate|0.85|1.0
+title|id|Koordinasi relawan taman
+title|en|Park volunteer briefing
+title|es|Reunión de voluntarios
+title|fr|Briefing des bénévoles
+title|de|Freiwilligen-Briefing
+title|pt|Orientação de voluntários
+audio|Les bénévoles qui plantent des chênes doivent prendre des gants près de l’abri avant de former des équipes de quatre.
+ex|fill|Ils doivent prendre des [gants] près de l’abri.|matériel
+ex|choose|Combien de personnes forment une équipe ?|Quatre personnes.|Deux personnes.,Huit personnes.,Dix personnes.
+note|id|Suis la chronologie introduite par avant de.
+note|en|Suis la chronologie introduite par avant de.
+note|es|Suis la chronologie introduite par avant de.
+note|fr|Suis la chronologie introduite par avant de.
+note|de|Suis la chronologie introduite par avant de.
+note|pt|Suis la chronologie introduite par avant de.

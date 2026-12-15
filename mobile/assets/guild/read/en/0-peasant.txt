@@ -1,0 +1,93 @@
+# Guild read · en · 0-peasant
+
+@ en-read-market-0
+banner|both
+title|id|Pagi hari di pasar buah
+title|en|Morning at the fruit stall
+title|es|Mañana en el mercado de fruta
+title|fr|Matinée au marché aux fruits
+title|de|Morgen am Obststand
+title|pt|Manhã na feira de frutas
+passage|Every Saturday, Maya walks to the corner [market] with a cloth bag. She greets the farmer and buys [fresh] apples before noon. When the sun gets [bright], she rests under a wide oak tree.
+gloss|market|id=pasar|en=market|es=mercado|fr=marché|de=Markt|pt=mercado
+gloss|fresh|id=segar|en=fresh|es=fresco|fr=frais|de=frisch|pt=fresco
+gloss|bright|id=terik / cerah|en=bright|es=luminoso|fr=éclatant|de=hell|pt=forte
+q|id|Kapan Maya pergi ke pasar?|en|When does Maya go to the market?|es|¿Cuándo va Maya al mercado?|fr|Quand Maya va-t-elle au marché ?|de|Wann geht Maya auf den Markt?|pt|Quando Maya vai ao mercado?|Every Saturday before noon.|Every Monday evening.,Only in winter.,Late at night.
+q|id|Di mana ia beristirahat saat matahari terik?|en|Where does she rest when it gets sunny?|es|¿Dónde descansa cuando brilla el sol?|fr|Où se repose-t-elle au soleil ?|de|Wo ruht sie sich in der Sonne aus?|pt|Onde ela descansa sob o sol?|Under a wide oak tree.|Inside a bakery.,At the bus station.,Near the river dock.
+
+@ en-read-letter-0
+banner|both
+title|id|Surat pendek dari sepupu
+title|en|A short postcard from a cousin
+title|es|Una postal breve de un primo
+title|fr|Une courte carte postale
+title|de|Eine kurze Postkarte
+title|pt|Um cartão-postal curto
+passage|Sam lives by a small [harbor]. Yesterday he sent a blue [postcard] to his sister in the hills. He wrote that the boats were [quiet] after dinner and promised to visit in spring.
+gloss|harbor|id=pelabuhan|en=harbor|es=puerto|fr=port|de=Hafen|pt=porto
+gloss|postcard|id=kartu pos|en=postcard|es=postal|fr=carte postale|de=Postkarte|pt=cartão-postal
+gloss|quiet|id=tenang|en=quiet|es=tranquilo|fr=calme|de=ruhig|pt=calmo
+q|id|Untuk siapa kartu pos itu dikirim?|en|Who received Sam’s postcard?|es|¿Quién recibió la postal de Sam?|fr|Qui a reçu la carte de Sam ?|de|Wer bekam Sams Postkarte?|pt|Quem recebeu o postal de Sam?|His sister in the hills.|His uncle at sea.,His friend at school.,His teacher downtown.
+q|id|Kapan Sam berjanji berkunjung?|en|When did Sam promise to visit?|es|¿Cuándo prometió visitar?|fr|Quand a-t-il promis de venir ?|de|Wann versprach er den Besuch?|pt|Quando ele prometeu visitar?|In the spring.|This Friday.,Before lunch.,Next Tuesday.
+
+@ en-read-cafe-0
+banner|toefl
+title|id|Kafe belajar dekat kampus
+title|en|Study spot near campus
+title|es|Cafetería de estudio cercana
+title|fr|Café d’étude près du campus
+title|de|Lerncafé beim Campus
+title|pt|Café de estudo no campus
+passage|Students love the brick [bakery] across from the science building. Tables stay [clean] all morning, and warm tea costs two [dollars]. Many friends meet there to check homework before class.
+gloss|bakery|id=toko roti|en=bakery|es=panadería|fr=boulangerie|de=Bäckerei|pt=padaria
+gloss|clean|id=bersih|en=clean|es=limpio|fr=propre|de=sauber|pt=limpo
+gloss|dollars|id=dolar|en=dollars|es=dólares|fr=dollars|de=Dollar|pt=dólares
+q|id|Mengapa mahasiswa suka datang ke tempat ini?|en|Why do students visit this bakery?|es|¿Por qué acuden los estudiantes allí?|fr|Pourquoi les étudiants y viennent-ils ?|de|Warum kommen Studierende dorthin?|pt|Por que estudantes vão lá?|To check homework before class.|To borrow heavy textbooks.,To repair broken bikes.,To print graduation photos.
+q|id|Berapa harga teh hangat di sana?|en|How much does warm tea cost there?|es|¿Cuánto cuesta el té caliente?|fr|Combien coûte le thé chaud ?|de|Was kostet warmer Tee dort?|pt|Quanto custa o chá quente?|Two dollars.|Five dollars.,Ten dollars.,Free of charge.
+
+@ en-read-garden-0
+banner|ielts
+title|id|Kebun komunitas hari Minggu
+title|en|Sunday village garden
+title|es|Huerto vecinal del domingo
+title|fr|Jardin commun le dimanche
+title|de|Gemeinschaftsgarten am Sonntag
+title|pt|Horta comunitária de domingo
+passage|Behind the stone church, villagers share a [tidy] vegetable garden. Children water green [herbs] while older neighbors carry [baskets] of carrots to the bench.
+gloss|tidy|id=rapi|en=tidy|es=ordenado|fr=soigné|de=ordentlich|pt=organizado
+gloss|herbs|id=tanaman bumbu|en=herbs|es=hierbas|fr=herbes|de=Kräuter|pt=ervas
+gloss|baskets|id=keranjang|en=baskets|es=cestas|fr=paniers|de=Körbe|pt=cestos
+q|id|Apa yang disiram anak-anak?|en|What do the children water?|es|¿Qué riegan los niños?|fr|Qu’arrosent les enfants ?|de|Was gießen die Kinder?|pt|O que as crianças regam?|Green herbs.|Stone benches.,Red roofs.,Oak fences.
+q|id|Di mana letak kebun ini?|en|Where is the garden located?|es|¿Dónde está situado el huerto?|fr|Où se trouve le jardin ?|de|Wo liegt der Garten?|pt|Onde fica a horta?|Behind the stone church.|Beside the railway track.,Above a busy road.,Next to the airport.
+
+
+@ en-read-park-v2-0
+banner|both
+title|id|Sore tenang di taman kota
+title|en|Quiet afternoon in the park
+title|es|Tarde tranquila en el parque
+title|fr|Après-midi calme au parc
+title|de|Ruhiger Nachmittag im Park
+title|pt|Tarde calma no parque
+passage|Every Sunday, Leo brings a green [blanket] to the park. He reads a short [book] while ducks swim across the [pond].
+gloss|blanket|id=selimut|en=blanket|es=manta|fr=couverture|de=Decke|pt=cobertor
+gloss|book|id=buku|en=book|es=libro|fr=livre|de=Buch|pt=livro
+gloss|pond|id=kolam|en=pond|es=estanque|fr=étang|de=Teich|pt=lago
+q|id|What does Leo bring to the park?|en|What does Leo bring to the park?|es|What does Leo bring to the park?|fr|What does Leo bring to the park?|de|What does Leo bring to the park?|pt|What does Leo bring to the park?|A green blanket.|A red bicycle.,A heavy drum.,A silver lamp.
+q|id|What are the ducks doing?|en|What are the ducks doing?|es|What are the ducks doing?|fr|What are the ducks doing?|de|What are the ducks doing?|pt|What are the ducks doing?|Swimming across the pond.|Sleeping on a bench.,Flying over roofs.,Eating dry bread.
+
+
+@ en-read-kitchen-v2-0
+banner|toefl
+title|id|Resep sup hangat ibu
+title|en|Warm soup recipe at home
+title|es|Receta de sopa caliente
+title|fr|Recette de soupe chaude
+title|de|Warmes Suppenrezept
+title|pt|Receita de sopa quente
+passage|Before dinner, Nora washes sweet [carrots] and chops fresh [onions]. She boils them slowly in a wide [pot] for twenty minutes.
+gloss|carrots|id=wortel|en=carrots|es=zanahorias|fr=carottes|de=Karotten|pt=cenouras
+gloss|onions|id=bawang|en=onions|es=cebollas|fr=oignons|de=Zwiebeln|pt=cebolas
+gloss|pot|id=panci|en=pot|es=olla|fr=marmite|de=Topf|pt=panela
+q|id|How long does Nora boil the vegetables?|en|How long does Nora boil the vegetables?|es|How long does Nora boil the vegetables?|fr|How long does Nora boil the vegetables?|de|How long does Nora boil the vegetables?|pt|How long does Nora boil the vegetables?|For twenty minutes.|For two hours.,For five minutes.,All night.
+q|id|What does Nora wash first?|en|What does Nora wash first?|es|What does Nora wash first?|fr|What does Nora wash first?|de|What does Nora wash first?|pt|What does Nora wash first?|Sweet carrots.|Green apples.,White rice.,Brown beans.

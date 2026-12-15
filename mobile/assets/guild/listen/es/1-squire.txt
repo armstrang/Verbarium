@@ -1,0 +1,117 @@
+# Guild listen · es · 1-squire
+
+@ es-lis-cine-1
+banner|both
+rate|0.85|1.0
+title|id|Ajakan menonton dokumenter alam
+title|en|Friend proposing a film outing
+title|es|Invitación a ver un documental
+title|fr|Invitation à un documentaire
+title|de|Einladung ins Kino
+title|pt|Convite para um documentário
+audio|Este viernes estrenan un documental sobre ríos en el cine antiguo. ¿Compramos entradas para la sesión de las siete?
+ex|fill|La película trata sobre [ríos].|naturaleza
+ex|choose|¿Qué propone quien habla?|Comprar entradas para las siete.|Cenar antes en el puerto.,Viajar en tren mañana.,Alquilar bicicletas azules.
+note|id|Bentuk '¿Compramos...?' langsung mengajak lawan bicara memutuskan bersama.
+note|en|'¿Compramos...?' serves as 'Shall we buy...?'
+note|es|'¿Compramos...?' propone acción compartida.
+note|fr|« ¿Compramos…? » invite à agir ensemble.
+note|de|„¿Compramos…?“ lädt gemeinsam ein.
+note|pt|'¿Compramos...?' sugere ação conjunta.
+
+@ es-lis-gafas-1
+banner|both
+rate|0.85|1.0
+title|id|Laporan barang ditemukan di museum
+title|en|Found notebook at the museum
+title|es|Cuaderno hallado en el museo
+title|fr|Carnet trouvé au musée
+title|de|Gefundenes Heft im Museum
+title|pt|Caderno achado no museu
+audio|Ayer por la tarde alguien encontró un cuaderno verde junto a la fuente del patio y lo dejó en recepción.
+ex|fill|El cuaderno estaba junto a la [fuente] del patio.|lugar
+ex|choose|¿Dónde puede recogerlo su dueño?|En recepción.|En el tejado.,En la estación.,En una librería.
+note|id|Perhatikan urutan waktu preterit: 'encontró' lalu 'dejó'.
+note|en|Track completed past actions 'encontró' and 'dejó'.
+note|es|Sigue las acciones pasadas 'encontró' y 'dejó'.
+note|fr|Repère les passés « encontró » puis « dejó ».
+note|de|Beachte die Verbkette „encontró“ und „dejó“.
+note|pt|Observe os pretéritos 'encontró' e 'dejó'.
+
+@ es-lis-bici1-1
+banner|both
+rate|0.85|1.0
+title|id|Aturan parkir sepeda sewaan
+title|en|Shared bike return rule
+title|es|Norma de devolución de bicicletas
+title|fr|Règle de retour des vélos
+title|de|Rückgaberegel für Leihräder
+title|pt|Regra de devolução de bikes
+audio|Al terminar su paseo por el río, deje la bicicleta en el soporte naranja y entregue la llave en la caseta.
+ex|fill|Deje la bicicleta en el soporte [naranja].|color
+ex|choose|¿Dónde se entrega la llave?|En la caseta.|En la panadería.,Dentro del autobús.,Debajo de un banco.
+note|id|Dua perintah sopan 'usted': 'deje' dan 'entregue' dengan pergantian akhiran -e.
+note|en|Formal commands use '-e' endings on '-ar' verbs.
+note|es|El imperativo formal cambia '-ar' a '-e'.
+note|fr|L’impératif de politesse passe à « -e ».
+note|de|Höflicher Imperativ nutzt „deje“ und „entregue“.
+note|pt|O imperativo formal troca '-ar' por '-e'.
+
+@ es-lis-med-1
+banner|both
+rate|0.85|1.0
+title|id|Pembaruan jadwal pemeriksaan klinik
+title|en|Clinic reschedule notice
+title|es|Aviso de cambio en la consulta
+title|fr|Report de rendez-vous médical
+title|de|Verlegung eines Kliniktermins
+title|pt|Remarcação de consulta
+audio|Señor Ruiz, su cita del miércoles con la doctora Ortega pasa por una urgencia de las diez a las once menos cuarto.
+ex|fill|La nueva hora es las once menos [cuarto].|minutos
+ex|choose|¿Por qué se cambió la hora?|Por una urgencia.|Por cierre festivo.,Por falta de luz.,Por obras en la calle.
+note|id|Ungkapan 'las once menos cuarto' selalu berarti 10:45.
+note|en|'Menos cuarto' means fifteen minutes before the hour (10:45).
+note|es|'Menos cuarto' marca 45 minutos de la hora previa.
+note|fr|« Menos cuarto » signifie moins le quart (10 h 45).
+note|de|„Menos cuarto“ meint Viertel vor elf (10:45).
+note|pt|'Menos cuarto' significa quinze para as onze (10h45).
+
+
+@ es-lis-ferry-v2-1
+banner|both
+rate|0.85|1.0
+title|id|Pengumuman feri pelabuhan
+title|en|Harbor ferry announcement
+title|es|Anuncio del ferri
+title|fr|Annonce du ferry
+title|de|Fährdurchsage im Hafen
+title|pt|Aviso da balsa no porto
+audio|Pasajeros hacia Isla Verde, el embarque comienza en el muelle seis porque el viento fuerte retrasó el muelle tres.
+ex|fill|El embarque empieza en el muelle [seis].|muelle
+ex|choose|¿Por qué cambió el muelle?|Por el viento fuerte.|Por la nieve.,Por un desfile.,Por obras viales.
+note|id|Identifica la causa tras porque.
+note|en|Identifica la causa tras porque.
+note|es|Identifica la causa tras porque.
+note|fr|Identifica la causa tras porque.
+note|de|Identifica la causa tras porque.
+note|pt|Identifica la causa tras porque.
+
+
+@ es-lis-museum-v2-1
+banner|both
+rate|0.85|1.0
+title|id|Tur berpemandu museum
+title|en|Museum guided tour
+title|es|Visita guiada al museo
+title|fr|Visite guidée du musée
+title|de|Museumsführung
+title|pt|Visita guiada ao museu
+audio|Nuestra visita guiada gratuita empieza junto a la fuente de bronce a las dos y media y dura cuarenta minutos.
+ex|fill|El grupo se reúne junto a la fuente de [bronce].|lugar
+ex|choose|¿Cuánto dura la visita?|Cuarenta minutos.|Diez minutos.,Dos horas.,Toda la noche.
+note|id|Retén el punto de encuentro y la duración.
+note|en|Retén el punto de encuentro y la duración.
+note|es|Retén el punto de encuentro y la duración.
+note|fr|Retén el punto de encuentro y la duración.
+note|de|Retén el punto de encuentro y la duración.
+note|pt|Retén el punto de encuentro y la duración.

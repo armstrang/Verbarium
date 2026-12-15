@@ -1,0 +1,93 @@
+# Guild read · en · 4-count
+
+@ en-read-map-4
+banner|both
+title|id|Ketepatan peta memengaruhi batas wilayah
+title|en|Cartographic conventions and territory
+title|es|Cartografía y fronteras históricas
+title|fr|Cartographie et tracés frontaliers
+title|de|Kartenkunst und Grenzziehung
+title|pt|Cartografia e fronteiras históricas
+passage|Every world map [embodies] quiet choices because flattening a curved globe inevitably stretches some regions while compressing others. Yet once standardized classroom atlases [cement] a familiar silhouette in public memory, diplomatic debates often inherit the mapmaker’s silent [assumptions].
+gloss|embodies|id=mewujudkan / mengandung|en=embodies|es=encarna|fr=incarne|de=verkörpert|pt=incorpora
+gloss|cement|id=mengukuhkan|en=cement|es=consolidan|fr=figent|de=verfestigen|pt=consolidam
+gloss|assumptions|id=asumsi tak terucap|en=assumptions|es=supuestos|fr=hypothèses|de=Annahmen|pt=pressupostos
+q|id|Mengapa setiap peta datar selalu melibatkan pilihan subjektif?|en|Why does every flat map reflect deliberate choices?|es|¿Por qué todo mapa plano elige?|fr|Pourquoi toute carte fait-elle des choix ?|de|Warum trifft jede flache Karte Wahlen?|pt|Por que todo mapa plano faz escolhas?|Projecting a sphere stretches or shrinks regions.|Printers only stock blue ink.,Ocean depths change every hour.,Satellites hide winter clouds.
+q|id|Apa akibat pembakuan satu proyeksi atlas di sekolah?|en|What can standard classroom atlases leave behind?|es|¿Qué efecto dejan los atlas escolares?|fr|Quel legs laissent les atlas figés ?|de|Was hinterlassen starre Schulatlanten?|pt|Que efeito deixam atlas padronizados?|Unnoticed distortion shapes later policy views.|Students forget coastal capitals.,Ships sail slightly slower.,Borders erase every autumn.
+
+@ en-read-antibio-4
+banner|both
+title|id|Batas penggunaan antibiotik pencegahan
+title|en|Stewardship in veterinary medicine
+title|es|Control veterinario de antibióticos
+title|fr|Usage raisonné en médecine vétérinaire
+title|de|Antibiotika-Kontrolle in der Tierhaltung
+title|pt|Uso responsável na veterinária
+passage|Routine antibiotic dosing once looked like cheap insurance in crowded barns, until resistant strains crossed back into hospital wards. Nations that tightened veterinary [prescriptions] paired with cleaner airflow demonstrated that farm [yields] need not [collapse] when hygiene replaces chemical shortcuts.
+gloss|prescriptions|id=resep medis resmi|en=prescriptions|es=recetas|fr=ordonnances|de=Verschreibungen|pt=prescrições
+gloss|yields|id=hasil panen/ternak|en=yields|es=rendimientos|fr=rendements|de=Erträge|pt=produtividade
+gloss|collapse|id=merosot drastis|en=collapse|es=desplomarse|fr=s’effondrer|de=einbrechen|pt=desabar
+q|id|Apa kekhawatiran kesehatan masyarakat di balik dosis rutin?|en|What public health risk emerged from routine dosing?|es|¿Qué riesgo sanitario surgió?|fr|Quel risque sanitaire est apparu ?|de|Welches Risiko entstand durch Routinegaben?|pt|Que risco surgiu das doses rotineiras?|Resistant microbes reached human hospitals.|Milk turned bitter within hours.,Barns warmed beyond winter limits.,Grain prices doubled overnight.
+q|id|Apa bukti negara yang memperketat aturan resep?|en|What did tighter veterinary rules prove?|es|¿Qué probaron las normas estrictas?|fr|Qu’ont montré les règles strictes ?|de|Was zeigten strengere Vorschriften?|pt|O que mostraram regras mais rígidas?|Clean hygiene kept farm output steady.|Farms closed within two years.,Cows grew twice as tall.,Airflow froze drinking troughs.
+
+@ en-read-glacier-4
+banner|toefl
+title|id|Arsip debu di inti es pegunungan
+title|en|Atmospheric history in alpine ice
+title|es|Historia atmosférica en hielo alpino
+title|fr|Histoire climatique des carottes glaciaires
+title|de|Klimageschichte im Gletschereis
+title|pt|História climática em núcleos de gelo
+passage|High-altitude glaciers [preserve] annual snowfall compressed into glassy bands that trap volcanic ash and windblown pollen. By sampling millimeter layers downward, researchers reconstruct past droughts with [precision] impossible from scattered written [chronicles].
+gloss|preserve|id=mengawetkan|en=preserve|es=conservan|fr=préservent|de=konservieren|pt=preservam
+gloss|precision|id=ketelitian|en=precision|es=precisión|fr=précision|de=Präzision|pt=precisão
+gloss|chronicles|id=catatan sejarah|en=chronicles|es=crónicas|fr=chroniques|de=Chroniken|pt=crônicas
+q|id|Material apa saja yang terperangkap di lapisan es?|en|What material gets trapped inside alpine ice?|es|¿Qué queda atrapado en el hielo?|fr|Qu’emprisonnent les couches de glace ?|de|Was wird im Gletschereis eingeschlossen?|pt|O que fica preso no gelo alpino?|Volcanic ash and windblown pollen.|Iron ships and copper coins.,Saltwater fish and shells.,Fresh oak leaves only.
+q|id|Mengapa sampel inti es melampaui kronik tertulis?|en|Why do ice cores improve on old chronicles?|es|¿Por qué superan a las crónicas?|fr|Pourquoi complètent-elles les chroniques ?|de|Warum übertreffen Eisbohrkerne Chroniken?|pt|Por que superam crônicas escritas?|Continuous layers fill gaps left by writers.|Ice melts cleanly before study.,Dates are stamped onto dust.,Poets avoid mentioning rain.
+
+@ en-read-museum-4
+banner|ielts
+title|id|Etika pemulangan artefak kolonial
+title|en|Restitution and shared curation
+title|es|Restitución y conservación compartida
+title|fr|Restitution et conservation partagée
+title|de|Rückgabe und gemeinsame Pflege
+title|pt|Restituição e curadoria partilhada
+passage|Debates over returning contested artifacts increasingly reject a rigid binary between locking objects away or leaving distant capitals empty. Pilot partnerships [circulate] royal regalia on long loans alongside digital scans, [enabling] source communities to lead conservation while [sustaining] scholarship abroad.
+gloss|circulate|id=mengedarkan bergilir|en=circulate|es=hacen circular|fr=font circuler|de=verleihen im Wechsel|pt=circulam
+gloss|enabling|id=memungkinkan|en=enabling|es=permitiendo|fr=permettant|de=ermöglichend|pt=permitindo
+gloss|sustaining|id=memelihara keberlanjutan|en=sustaining|es=sosteniendo|fr=soutenant|de=erhaltend|pt=sustentando
+q|id|Jalan tengah apa yang ditawarkan kemitraan museum baru?|en|What middle path do pilot partnerships explore?|es|¿Qué vía intermedia proponen?|fr|Quelle voie médiane proposent-elles ?|de|Welchen Mittelweg gehen Pilotprojekte?|pt|Que meio-termo as parcerias propõem?|Shared curation with local authority and loans.|Permanent secret storage vaults.,Selling originals to private banks.,Banning foreign visitors altogether.
+q|id|Siapa yang memimpin pelestarian dalam model ini?|en|Who leads conservation under this model?|es|¿Quién lidera la conservación?|fr|Qui dirige la conservation ?|de|Wer leitet hierbei die Konservierung?|pt|Quem lidera a conservação nesse modelo?|The source communities themselves.|Insurance lawyers.,Shipping companies.,Hotel associations.
+
+
+@ en-read-aquifer-v2-4
+banner|both
+title|id|Pengisian ulang akuifer bawah tanah
+title|en|Recharging underground aquifers
+title|es|Recarga de acuíferos
+title|fr|Recharge des nappes phréatiques
+title|de|Grundwasser-Anreicherung
+title|pt|Recarga de aquíferos
+passage|Rather than channeling winter rain straight into concrete drains, several dry regions now divert runoff into permeable [basins]. Filtered slowly through gravel, the water replenishes [aquifers] that sustain farms during summer [droughts].
+gloss|basins|id=cekungan resapan|en=basins|es=cuencas|fr=bassins|de=Becken|pt=bacias
+gloss|aquifers|id=akuifer|en=aquifers|es=acuíferos|fr=nappes|de=Grundwasserleiter|pt=aquíferos
+gloss|droughts|id=kekeringan|en=droughts|es=sequías|fr=sécheresses|de=Dürren|pt=secas
+q|id|How is winter rain captured now?|en|How is winter rain captured now?|es|How is winter rain captured now?|fr|How is winter rain captured now?|de|How is winter rain captured now?|pt|How is winter rain captured now?|Diverted into permeable gravel basins.|Boiled in steel tanks.,Pumped to the sea.,Frozen in towers.
+q|id|When does the stored water prove vital?|en|When does the stored water prove vital?|es|When does the stored water prove vital?|fr|When does the stored water prove vital?|de|When does the stored water prove vital?|pt|When does the stored water prove vital?|During summer droughts.|During winter floods.,During spring storms.,During autumn winds.
+
+
+@ en-read-bilingual-v2-4
+banner|toefl
+title|id|Fleksibilitas kognitif dwibahasa
+title|en|Cognitive flexibility in bilinguals
+title|es|Flexibilidad cognitiva bilingüe
+title|fr|Souplesse cognitive bilingue
+title|de|Kognitive Flexibilität
+title|pt|Flexibilidade cognitiva bilíngue
+passage|Managing two linguistic systems trains the brain to inhibit irrelevant [cues] while switching contexts cleanly. Researchers observe that active [retrieval], rather than passive exposure, drives this executive [agility].
+gloss|cues|id=isyarat|en=cues|es=señales|fr=indices|de=Reize|pt=sinais
+gloss|retrieval|id=penarikan memori|en=retrieval|es=recuperación|fr=rappel|de=Abruf|pt=recuperação
+gloss|agility|id=kelincahan|en=agility|es=agilidad|fr=agilité|de=Flexibilität|pt=agilidade
+q|id|What drives executive agility most strongly?|en|What drives executive agility most strongly?|es|What drives executive agility most strongly?|fr|What drives executive agility most strongly?|de|What drives executive agility most strongly?|pt|What drives executive agility most strongly?|Active retrieval of language.|Passive background radio.,Memorizing page numbers.,Avoiding difficult grammar.
+q|id|What does managing two languages train?|en|What does managing two languages train?|es|What does managing two languages train?|fr|What does managing two languages train?|de|What does managing two languages train?|pt|What does managing two languages train?|Inhibiting irrelevant cues cleanly.|Reading without glasses.,Typing with one hand.,Speaking louder.

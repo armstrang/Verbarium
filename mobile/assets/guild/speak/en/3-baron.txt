@@ -1,0 +1,146 @@
+# Guild speak · en · 3-baron
+
+@ en-spk-city-3
+banner|both
+mode|respond
+title|id|Mengusulkan taman kota bebas kendaraan
+title|en|Proposing a car-free city park
+title|es|Proponer un parque sin coches
+title|fr|Proposer un parc sans voitures
+title|de|Einen autofreien Park vorschlagen
+title|pt|Propor um parque sem carros
+prompt|id|Beri argumen singkat mengapa ruang hijau publik layak diperluas.
+prompt|en|Give a concise argument for expanding green public spaces.
+prompt|es|Da un argumento breve a favor de ampliar zonas verdes.
+prompt|fr|Donne un bref argument pour agrandir les espaces verts.
+prompt|de|Begründe kurz den Ausbau öffentlicher Grünflächen.
+prompt|pt|Dê um argumento curto a favor de áreas verdes.
+say|Expanding green spaces lowers summer heat and brings neighbors together.
+accept|expanding green spaces lowers summer heat and brings neighbors together|more green parks reduce heat and connect residents
+tip|id|Subjek gerund 'Expanding...' menguatkan gaya presentasi.
+tip|en|Opening with 'Expanding...' creates an authoritative rhythm.
+tip|es|Empezar con un gerundio da fuerza al argumento.
+tip|fr|Commencer par un gérondif donne de la tenue.
+tip|de|Der Beginn mit „Expanding“ klingt überzeugend.
+tip|pt|Iniciar com 'Expanding...' dá firmeza.
+
+@ en-spk-news-3
+banner|both
+mode|read_aloud
+title|id|Membaca laporan tren energi surya
+title|en|Reading a solar energy report
+title|es|Leer un informe de energía solar
+title|fr|Lire un rapport d’énergie solaire
+title|de|Einen Solarbericht vorlesen
+title|pt|Ler um relatório de energia solar
+prompt|id|Bacakan kutipan berita ini dengan artikulasi angka dan jeda rapi.
+prompt|en|Read this news excerpt articulating the comparison cleanly.
+prompt|es|Lee este extracto marcando bien la comparación.
+prompt|fr|Lis cet extrait en articulant bien la comparaison.
+prompt|de|Lies diesen Bericht mit klarer Betonung.
+prompt|pt|Leia este trecho marcando a comparação.
+say|Although solar panels demand an upfront cost, households recover it within years.
+accept|although solar panels demand an upfront cost households recover it within years
+tip|id|Angkat sedikit nada di 'cost' karena masih ada klausa utama sesudahnya.
+tip|en|Keep rising intonation slightly on 'cost' before the main clause.
+tip|es|Mantén el tono suspensivo en 'cost'.
+tip|fr|Garde une légère montée sur « cost ».
+tip|de|Halte den Ton bei „cost“ noch offen.
+tip|pt|Mantenha o tom suspenso em 'cost'.
+
+@ en-spk-lecture-3
+banner|toefl
+mode|respond
+title|id|Merangkum pendapat pembicara kuliah
+title|en|Summarizing a lecturer's point
+title|es|Resumir la postura del profesor
+title|fr|Résumer le point d’un cours
+title|de|Einen Vortragspunkt zusammenfassen
+title|pt|Resumir o argumento da aula
+prompt|id|Jelaskan bahwa dosen meragukan efektivitas subsidi singkat.
+prompt|en|Explain that the professor doubts short-term subsidies will suffice.
+prompt|es|Explica que el profesor duda de los subsidios breves.
+prompt|fr|Explique que le professeur doute des aides courtes.
+prompt|de|Erkläre, dass der Dozent kurze Zuschüsse bezweifelt.
+prompt|pt|Explique que o professor duvida de subsídios curtos.
+say|The professor argues that temporary subsidies fail without grid upgrades.
+accept|the professor argues that temporary subsidies fail without grid upgrades|the lecturer doubts temporary subsidies work without infrastructure
+tip|id|Kata kerja pelapor seperti 'argues that' ideal untuk ringkasan TOEFL.
+tip|en|Reporting verbs like 'argues that' anchor TOEFL responses.
+tip|es|Verbos como 'argues that' ordenan el resumen.
+tip|fr|Les verbes introducteurs structurent la synthèse.
+tip|de|Verben wie „argues that“ geben Struktur.
+tip|pt|Verbos como 'argues that' dão estrutura.
+
+@ en-spk-muse-3
+banner|ielts
+mode|respond
+title|id|Menilai manfaat museum gratis
+title|en|Evaluating free museum admission
+title|es|Evaluar el acceso gratuito al museo
+title|fr|Évaluer la gratuité des musées
+title|de|Freien Museumseintritt bewerten
+title|pt|Avaliar museus gratuitos
+prompt|id|Bandingkan akses merata dengan biaya perawatan gedung bersejarah.
+prompt|en|Balance equal access against maintaining historic buildings.
+prompt|es|Equilibra el acceso público con el mantenimiento.
+prompt|fr|Compare l’accès public et les frais d’entretien.
+prompt|de|Wäge freien Zugang gegen Wartungskosten ab.
+prompt|pt|Equilibre acesso amplo e custo de manutenção.
+say|Free admission widens access, yet museums still need steady public funding.
+accept|free admission widens access yet museums still need steady public funding|removing tickets improves access though funding remains vital
+tip|id|Kata penghubung 'yet' menunjukkan pandangan seimbang khas IELTS Part 3.
+tip|en|Use 'yet' to signal balanced Part 3 evaluation.
+tip|es|Usa 'yet' para mostrar equilibrio de ideas.
+tip|fr|Emploie « yet » pour nuancer le propos.
+tip|de|Nutze „yet“ für eine ausgewogene Abwägung.
+tip|pt|Use 'yet' para mostrar equilíbrio.
+
+
+@ en-spk-transit-v2-3
+banner|both
+mode|read_aloud
+title|id|Transportasi kota ramah lingkungan
+title|en|Advocating green city transit
+title|es|Defender el transporte verde
+title|fr|Défendre le transport vert
+title|de|Grünen Nahverkehr fördern
+title|pt|Defender transporte verde
+prompt|id|Bacakan argumen jalur sepeda dengan mantap.
+prompt|en|Deliver a clear argument for protected bike lanes.
+prompt|es|Expón un argumento claro por carriles bici.
+prompt|fr|Présente un argument clair pour les pistes cyclables.
+prompt|de|Trage das Argument für Radwege klar vor.
+prompt|pt|Apresente argumento claro por ciclovias.
+say|Expanding protected bicycle lanes reduces congestion while making daily commuting safer for families.
+accept|expanding protected bicycle lanes reduces congestion while making daily commuting safer for families
+tip|id|Jaga artikulasi 'congestion' dan 'commuting'.
+tip|en|Articulate 'congestion' and 'commuting' distinctly.
+tip|es|Articula bien 'congestion' y 'commuting'.
+tip|fr|Articule bien « congestion » et « commuting ».
+tip|de|Sprich „congestion“ und „commuting“ klar aus.
+tip|pt|Articule bem 'congestion' e 'commuting'.
+
+@ en-spk-remote-v2-3
+banner|ielts
+mode|respond
+title|id|Kebijakan kerja hibrida
+title|en|Discussing hybrid work policy
+title|es|Debatir el trabajo híbrido
+title|fr|Discuter du travail hybride
+title|de|Hybrides Arbeiten erörtern
+title|pt|Debater trabalho híbrido
+prompt|id|Seimbangkan fleksibilitas dan kolaborasi tim.
+prompt|en|Balance flexibility with in-person collaboration.
+prompt|es|Equilibra flexibilidad y colaboración.
+prompt|fr|Équilibre souplesse et collaboration.
+prompt|de|Bringe Flexibilität und Zusammenarbeit in Einklang.
+prompt|pt|Equilibre flexibilidade e colaboração.
+say|Hybrid schedules boost deep focus at home, provided teams still reserve two days for shared planning.
+accept|hybrid schedules boost deep focus at home provided teams still reserve two days for shared planning
+tip|id|Beri penekanan logis pada 'provided'.
+tip|en|Highlight 'provided' to signal the condition.
+tip|es|Resalta 'provided' como condición.
+tip|fr|Souligne « provided » pour la condition.
+tip|de|Hebe „provided“ als Bedingung hervor.
+tip|pt|Destaque 'provided' como condição.

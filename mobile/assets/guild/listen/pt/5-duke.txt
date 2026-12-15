@@ -1,0 +1,117 @@
+# Guild listen · pt · 5-duke
+
+@ pt-lis-cliques-5
+banner|both
+rate|0.85|1.0
+title|id|Mengapa data klik gagal membaca maksud pembaca
+title|en|Why raw click logs miss reader intent
+title|es|Por qué los clics ocultan motivos
+title|fr|Pourquoi les clics cachent l’intention
+title|de|Warum Klickdaten Motive verfehlen
+title|pt|Por que cliques não revelam intenção
+audio|Registros de cliques mostram onde leitores hesitam na página, porém apenas entrevistas revelam se a pausa vem de dúvida ou reflexão genuína.
+ex|fill|Apenas entrevistas revelam se a pausa vem de [reflexão] genuína.|pensamento
+ex|choose|O que mostram sozinhos os registros de cliques?|Onde o leitor hesita na página.|Por que fechou o livro.,Qual idioma prefere.,Quantos anos tem.
+note|id|Perhatikan kontras tajam antara 'dúvida' (bingung) dan 'reflexão genuína' (merenung).
+note|en|Separate 'dúvida' from 'reflexão genuína'.
+note|es|Distingue duda y reflexión genuina.
+note|fr|Sépare confusion et réflexion féconde.
+note|de|Trenne Ratlosigkeit von Nachdenken.
+note|pt|Separe confusão de reflexão genuína.
+
+@ pt-lis-aneis-5
+banner|both
+rate|0.85|1.0
+title|id|Membaca kekeringan masa lalu lewat cincin pohon
+title|en|Testing tree-ring drought with isotopes
+title|es|Anillos de árboles e isótopos
+title|fr|Cernes et vérification isotopique
+title|de|Jahrringe mit Isotopen gegenprüfen
+title|pt|Anéis de árvores e isótopos
+audio|Anéis estreitos sozinhos podem enganar pesquisadores a menos que sejam cruzados com razões isotópicas capazes de separar geadas severas de secas longas.
+ex|fill|Isótopos separam geadas severas de [secas] longas.|clima
+ex|choose|Por que anéis estreitos sozinhos enganam?|Tanto frio quanto seca estreitam os anéis.|Aves apagam as marcas.,Vento derruba a casca.,Neve queima as folhas.
+note|id|Ungkapan 'a menos que sejam cruzados' mensyaratkan verifikasi ilmiah tambahan.
+note|en|'A menos que' states the necessary cross-check.
+note|es|'A menos que' exige verificación doble.
+note|fr|« A menos que » pose la condition d’analyse.
+note|de|„A menos que“ verlangt Gegenprüfung.
+note|pt|'A menos que' impõe a checagem dupla.
+
+@ pt-lis-verso-5
+banner|both
+rate|0.85|1.0
+title|id|Menimbang rima kaku dan kejut puisi
+title|en|Meter fidelity vs fresh poetic voice
+title|es|Métrica fiel y sorpresa poética
+title|fr|Traduire le mètre sans figer l’élan
+title|de|Metrum vs Überraschung im Gedicht
+title|pt|Métrica fiel vs vigor poético
+audio|Forçar métrica rígida em outra língua costuma apagar a surpresa, razão pela qual tradutores equilibram fidelidade sonora diante de vigor idiomático vivo.
+ex|fill|Tradutores equilibram som diante de [vigor] idiomático.|força
+ex|choose|Que dano causa forçar métrica rígida?|Apaga a surpresa poética.|Dobra o preço do livro.,Altera o nome do autor.,Apaga notas históricas.
+note|id|Frasa 'razão pela qual' mengaitkan masalah teknis dengan keputusan penerjemah.
+note|en|'Razão pela qual' connects cause smoothly.
+note|es|'Razão pela qual' enlaza causa y criterio.
+note|fr|« Razão pela qual » relie cause et choix.
+note|de|„Razão pela qual“ verknüpft elegant.
+note|pt|'Razão pela qual' liga causa e decisão.
+
+@ pt-lis-valv-5
+banner|both
+rate|0.85|1.0
+title|id|Kerentanan pasokan tanpa persediaan penyangga
+title|en|Vulnerability of zero-margin logistics
+title|es|Cadenas vulnerables por una pieza
+title|fr|Vulnérabilité du flux trop tendu
+title|de|Verwundbarkeit knapper Lieferketten
+title|pt|Vulnerabilidade sem estoque reserva
+audio|Galpões enxutos economizam aluguel em anos calmos, todavia um único canal interditado imobiliza fábricas inteiras esperando uma válvula específica no mar.
+ex|fill|Um único [canal] interditado imobiliza fábricas.|via
+ex|choose|Quando galpões enxutos funcionam bem?|Em anos calmos sem bloqueios.|Durante tempestades portuárias.,Quando sobem tarifas de aço.,Em invernos rigorosos.
+note|id|Kata penghubung 'todavia' bernilai gaya tinggi untuk menyatakan kontras.
+note|en|'Todavia' acts as polished 'nevertheless'.
+note|es|'Todavia' aporta transición culta.
+note|fr|« Todavia » équivaut au « toutefois » soutenu.
+note|de|„Todavia“ drückt gehobenes „dennoch“ aus.
+note|pt|'Todavia' funciona como transição culta.
+
+
+@ pt-lis-supply-v2-5
+banner|both
+rate|0.85|1.0
+title|id|Ketahanan rantai pasok pangan
+title|en|Food supply resilience
+title|es|Resiliencia alimentaria
+title|fr|Résilience alimentaire
+title|de|Lebensmittel-Resilienz
+title|pt|Resiliência alimentar
+audio|Depender de um único fornecedor distante reduz custos em tempos calmos, mas torna os mercados vulneráveis quando rotas marítimas param.
+ex|fill|Um só fornecedor deixa mercados [vulneráveis].|risco
+ex|choose|Qual dilema é descrito?|Custos menores versus risco de ruptura.|Salários versus jornada.,Impostos versus turismo.,Rodovias versus trens.
+note|id|Perceba o contraste entre calma e ruptura.
+note|en|Perceba o contraste entre calma e ruptura.
+note|es|Perceba o contraste entre calma e ruptura.
+note|fr|Perceba o contraste entre calma e ruptura.
+note|de|Perceba o contraste entre calma e ruptura.
+note|pt|Perceba o contraste entre calma e ruptura.
+
+
+@ pt-lis-privacy-v2-5
+banner|both
+rate|0.85|1.0
+title|id|Desain perangkat lunak tanpa pelacakan
+title|en|Privacy-by-design software
+title|es|Privacidad desde el diseño
+title|fr|Confidentialité dès la conception
+title|de|Datenschutz durch Technik
+title|pt|Privacidade desde o desenho
+audio|Manter o histórico apenas no aparelho elimina vazamentos na raiz em vez de prometer proteger servidores remotos depois.
+ex|fill|O armazenamento local evita [vazamentos] na raiz.|princípio
+ex|choose|Como o armazenamento local protege?|Nunca envia dados a servidores remotos.|Criptografa anúncios.,Troca senhas na nuvem.,Oculta menus.
+note|id|Repare no contraste em vez de.
+note|en|Repare no contraste em vez de.
+note|es|Repare no contraste em vez de.
+note|fr|Repare no contraste em vez de.
+note|de|Repare no contraste em vez de.
+note|pt|Repare no contraste em vez de.

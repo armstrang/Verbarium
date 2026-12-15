@@ -1,0 +1,146 @@
+# Guild speak · fr · 0-peasant
+
+@ fr-spk-greet-0
+banner|both
+mode|read_aloud
+title|id|Salam pagi di toko roti
+title|en|Morning greeting at a French bakery
+title|es|Saludo en la panadería
+title|fr|Salutation à la boulangerie
+title|de|Morgengruß in der Bäckerei
+title|pt|Saudação na padaria
+prompt|id|Baca keras dengan sapaan sopan wajib ’Bonjour’ sebelum memesan.
+prompt|en|Read aloud opening with polite ’Bonjour’ first.
+prompt|es|Lee en voz alta abriendo con ’Bonjour’.
+prompt|fr|Lis à haute voix en ouvrant par « Bonjour ».
+prompt|de|Lies laut vor und beginne höflich mit „Bonjour“.
+prompt|pt|Leia em voz alta abrindo com ’Bonjour’.
+say|Bonjour, je voudrais deux croissants chauds s’il vous plaît.
+accept|bonjour je voudrais deux croissants chauds s’il vous plaît|bonjour je voudrais deux croissants
+tip|id|Selalu awali permintaan di Prancis dengan ’Bonjour’.
+tip|en|Always lead with ’Bonjour’ before any order.
+tip|es|Empieza siempre con ’Bonjour’.
+tip|fr|Commence toujours par « Bonjour ».
+tip|de|Beginne jede Bitte mit „Bonjour“.
+tip|pt|Sempre comece com ’Bonjour’.
+
+@ fr-spk-name-0
+banner|both
+mode|respond
+title|id|Memperkenalkan nama dan kota
+title|en|Introducing name and hometown
+title|es|Presentar nombre y ciudad
+title|fr|Présenter son nom et sa ville
+title|de|Name und Herkunft nennen
+title|pt|Dizer nome e cidade
+prompt|id|Sebutkan nama dan kota tempat tinggalmu dengan jelas.
+prompt|en|Reply with your name and city smoothly.
+prompt|es|Di tu nombre y tu ciudad con claridad.
+prompt|fr|Donne ton prénom et ta ville clairement.
+prompt|de|Nenne deinen Namen und deine Stadt.
+prompt|pt|Diga seu nome e sua cidade.
+say|Bonjour, je m’appelle Camille et j’habite à Nantes.
+accept|bonjour je m’appelle camille et j’habite à nantes|je m’appelle camille de nantes
+tip|id|Hubungkan bunyi ’je m’appelle’ dan ’j’habite’ tanpa terputus.
+tip|en|Glide cleanly over the elisions in ’m’appelle’ and ’j’habite’.
+tip|es|Enlaza con suavidad las elisiones.
+tip|fr|Laisse glisser les élisions « m’appelle » et « j’habite ».
+tip|de|Binde „m’appelle“ und „j’habite“ weich.
+tip|pt|Ligue suavemente ’m’appelle’ e ’j’habite’.
+
+@ fr-spk-gare-0
+banner|both
+mode|respond
+title|id|Menanyakan arah ke stasiun kereta
+title|en|Asking the way to the station
+title|es|Preguntar hacia la estación
+title|fr|Demander le chemin de la gare
+title|de|Nach dem Weg zum Bahnhof fragen
+title|pt|Perguntar o caminho da estação
+prompt|id|Tanyakan di persimpangan apakah stasiun kereta dekat.
+prompt|en|Ask politely if the railway station is nearby.
+prompt|es|Pregunta si la estación está cerca.
+prompt|fr|Demande poliment si la gare est proche.
+prompt|de|Frage höflich nach dem Bahnhof.
+prompt|pt|Pergunte com educação se a estação é perto.
+say|Excusez-moi, est-ce que la gare est tout près d’ici ?
+accept|excusez-moi est-ce que la gare est tout près d’ici|pardon la gare est près d’ici
+tip|id|Bunyikan sambungan tipis ’tout près d’ici’ secara rata.
+tip|en|Link ’est-ce que’ as a single soft beat.
+tip|es|Pronuncia ’est-ce que’ como un bloque breve.
+tip|fr|Prononce « est-ce que » d’un seul trait léger.
+tip|de|Sprich „est-ce que“ als weiche Einheit.
+tip|pt|Pronuncie ’est-ce que’ em bloco leve.
+
+@ fr-spk-cafe-0
+banner|both
+mode|read_aloud
+title|id|Memesan air putih di bistro
+title|en|Ordering water at a bistro
+title|es|Pedir una jarra de agua
+title|fr|Commander une carafe d’eau
+title|de|Leitungswasser im Bistro bestellen
+title|pt|Pedir uma jarra de água
+prompt|id|Ucapkan pesanan dengan irama datar khas Prancis.
+prompt|en|Speak evenly with calm French phrasing.
+prompt|es|Lee con ritmo francés pausado.
+prompt|fr|Lis avec une cadence régulière.
+prompt|de|Lies in ruhigem französischem Fluss.
+prompt|pt|Leia com cadência regular.
+say|Pour moi, une carafe d’eau fraîche et un thé chaud, merci.
+accept|pour moi une carafe d’eau fraîche et un thé chaud merci
+tip|id|Di Prancis ’carafe d’eau’ meminta air putih meja gratis.
+tip|en|’Carafe d’eau’ brings complimentary tap water.
+tip|es|’Carafe d’eau’ pide agua gratuita de mesa.
+tip|fr|« Carafe d’eau » désigne l’eau offerte à table.
+tip|de|„Carafe d’eau“ bestellt kostenloses Tischwasser.
+tip|pt|’Carafe d’eau’ traz água da casa gratuita.
+
+
+@ fr-spk-pharmacie-v2-0
+banner|both
+mode|read_aloud
+title|id|Bertanya di apotek
+title|en|Asking at the pharmacy
+title|es|En la farmacia
+title|fr|Demander à la pharmacie
+title|de|In der Apotheke
+title|pt|Na farmácia
+prompt|id|Baca dengan jelas untuk meminta madu.
+prompt|en|Read clearly to ask for honey or tea.
+prompt|es|Lee claro para pedir miel.
+prompt|fr|Lis clairement pour demander du miel.
+prompt|de|Lies klar, um Honig zu erbitten.
+prompt|pt|Leia claro para pedir mel.
+say|Excusez-moi, avez-vous du thé chaud ou du miel pour la gorge ?
+accept|excusez moi avez vous du the chaud ou du miel pour la gorge
+tip|id|Jaga liaison pada ’avez-vous’.
+tip|en|Keep ’avez-vous’ crisp and polite.
+tip|es|Pronuncia claro ’avez-vous’.
+tip|fr|Garde un ton doux sur « avez-vous ».
+tip|de|Sprich „avez-vous“ sauber.
+tip|pt|Fale ’avez-vous’ com clareza.
+
+@ fr-spk-meteo-v2-0
+banner|both
+mode|respond
+title|id|Menanyakan cuaca sore
+title|en|Afternoon weather
+title|es|El clima hoy
+title|fr|La météo de l’après-midi
+title|de|Wetter heute
+title|pt|Clima hoje
+prompt|id|Ingatkan teman untuk membawa payung.
+prompt|en|Remind a friend to bring an umbrella.
+prompt|es|Recuerda llevar paraguas.
+prompt|fr|Rappelle de prendre un parapluie.
+prompt|de|Erinnere an den Schirm.
+prompt|pt|Lembre do guarda-chuva.
+say|Oui, prends un petit parapluie car des nuages sombres arrivent.
+accept|oui prends un petit parapluie car des nuages sombres arrivent
+tip|id|Ucapkan ’parapluie’ dengan vokal jelas.
+tip|en|Articulate ’parapluie’ cleanly.
+tip|es|Articula bien ’parapluie’.
+tip|fr|Articule bien « parapluie ».
+tip|de|Sprich „parapluie“ klar aus.
+tip|pt|Articule bem ’parapluie’.

@@ -4,6 +4,7 @@ library;
 import 'package:flutter/material.dart';
 
 import '../app/lang.dart';
+import 'icons.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -32,7 +33,11 @@ class SourcesPage extends StatelessWidget {
               Press(
                 onTap: () => Navigator.of(context).pop(),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
+                child: SizedBox(
+                  width: 48,
+                  height: 48,
+                  child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
+                ),
               ),
               Expanded(
                 child: Text(

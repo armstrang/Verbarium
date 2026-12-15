@@ -9,6 +9,7 @@ import 'package:flutter/services.dart';
 import '../app/app.dart';
 import '../app/lang.dart';
 import '../data/deck.dart';
+import 'icons.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -63,10 +64,27 @@ class _HikayatPageState extends State<HikayatPage> {
   List<Tale> _tales = const [];
   int? _open;
 
+  static const _realmNames = {
+    'en': 'Aldmere',
+    'fr': 'Beaumarais',
+    'de': 'Grauwacht',
+    'es': 'Valdoro',
+    'pt': 'Alvamar',
+  };
+
+  static String _langLabel(String realm) => switch (realm) {
+    'fr' => tr('Prancis', 'French', 'francés', 'français', 'Französisch', 'francês'),
+    'de' => tr('Jerman', 'German', 'alemán', 'allemand', 'Deutsch', 'alemão'),
+    'es' => tr('Spanyol', 'Spanish', 'español', 'espagnol', 'Spanisch', 'espanhol'),
+    'pt' => tr('Portugis', 'Portuguese', 'portugués', 'portugais', 'Portugiesisch', 'português'),
+    _ => tr('Inggris', 'English', 'inglés', 'anglais', 'Englisch', 'inglês'),
+  };
+
   @override
   void initState() {
     super.initState();
-    rootBundle.loadString('assets/hikayat/en.txt').then((t) {
+    final realm = App.I.realm;
+    rootBundle.loadString('assets/hikayat/$realm.txt').catchError((_) => rootBundle.loadString('assets/hikayat/en.txt')).then((t) {
       if (mounted) setState(() => _tales = Tale.parse(t));
     });
   }
@@ -74,6 +92,9 @@ class _HikayatPageState extends State<HikayatPage> {
   @override
   Widget build(BuildContext context) {
     final pal = Look.of(context).pal;
+    final realm = App.I.realm;
+    final realmTitle = _realmNames[realm] ?? 'Aldmere';
+    final langName = _langLabel(realm);
     final rank = App.I.engine.rank;
     final tale = _open == null ? null : _tales[_open!];
     return Leaf(
@@ -86,9 +107,13 @@ class _HikayatPageState extends State<HikayatPage> {
               Press(
                 onTap: () => tale == null ? Navigator.of(context).pop() : setState(() => _open = null),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
+                child: SizedBox(
+                  width: 48,
+                  height: 48,
+                  child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
+                ),
               ),
-              Expanded(child: Text(tale?.title ?? 'Hikayat Aldmere', style: T.display(25, pal.ink))),
+              Expanded(child: Text(tale?.title ?? 'Hikayat $realmTitle', style: T.display(25, pal.ink))),
             ],
           ),
           Expanded(
@@ -98,12 +123,12 @@ class _HikayatPageState extends State<HikayatPage> {
                     children: [
                       Text(
                         tr(
-                          'Satu kisah untuk tiap gelar, dalam bahasa Inggris setingkat gelarnya. Kisah terbuka saat gelarnya kamu pegang. Kata yang sudah kamu temui bergaris bawah: ketuk untuk melihat artinya.',
-                          'One tale for each title, in English at that title\'s level. A tale opens once you hold its title. Words you have met are underlined: tap one to see its meaning.',
-                          'Un relato por cada título, en inglés del nivel de ese título. Se abre cuando tienes el título. Las palabras que ya viste están subrayadas: toca una para ver su significado.',
-                          'Un récit pour chaque titre, en anglais du niveau de ce titre. Il s’ouvre quand tu détiens le titre. Les mots déjà rencontrés sont soulignés : touche-en un pour voir son sens.',
-                          'Eine Erzählung für jeden Titel, auf Englisch im Niveau dieses Titels. Sie öffnet sich, sobald du den Titel trägst. Wörter, die du schon kennst, sind unterstrichen: tipp eines an, um seine Bedeutung zu sehen.',
-                          'Uma história para cada título, em inglês do nível desse título. Ela abre quando você tem o título. As palavras que você já viu estão sublinhadas: toque numa para ver o sentido.',
+                          'Satu kisah untuk tiap gelar, dalam bahasa $langName setingkat gelarnya. Kisah terbuka saat gelarnya kamu pegang. Kata yang sudah kamu temui bergaris bawah: ketuk untuk melihat artinya.',
+                          'One tale for each title, in $langName at that title\'s level. A tale opens once you hold its title. Words you have met are underlined: tap one to see its meaning.',
+                          'Un relato por cada título, en $langName del nivel de ese título. Se abre cuando tienes el título. Las palabras que ya viste están subrayadas: toca una para ver su significado.',
+                          'Un récit pour chaque titre, en $langName du niveau de ce titre. Il s’ouvre quand tu détiens le titre. Les mots déjà rencontrés sont soulignés : touche-en un pour voir son sens.',
+                          'Eine Erzählung für jeden Titel, auf $langName im Niveau dieses Titels. Sie öffnet sich, sobald du den Titel trägst. Wörter, die du schon kennst, sind unterstrichen: tipp eines an, um seine Bedeutung zu sehen.',
+                          'Uma história para cada título, em $langName do nível desse título. Ela abre quando você tem o título. As palavras que você já viu estão sublinhadas: toque numa para ver o sentido.',
                         ),
                         style: T.body(15, pal.muted, height: 1.45),
                       ),
@@ -130,7 +155,7 @@ class _HikayatPageState extends State<HikayatPage> {
                                     ],
                                   ),
                                 ),
-                                if (_tales[i].rank > rank) Icon(Icons.lock_outline, color: pal.muted, size: 20),
+                                if (_tales[i].rank > rank) CodexIcon(Glyph.padlock, color: pal.muted, size: 20),
                               ],
                             ),
                           ),
@@ -169,7 +194,7 @@ class _TaleTextState extends State<_TaleText> {
   List<InlineSpan> _spans(String p, Pal pal) {
     final out = <InlineSpan>[];
     final e = App.I.engine;
-    final re = RegExp(r"[A-Za-z]+(?:[’'][a-z]+)?");
+    final re = RegExp(r"[A-Za-zÀ-ÖØ-öø-ÿŒœß]+(?:[’'\-][A-Za-zÀ-ÖØ-öø-ÿŒœß]+)*");
     var at = 0;
     for (final m in re.allMatches(p)) {
       if (m.start > at) out.add(TextSpan(text: p.substring(at, m.start)));

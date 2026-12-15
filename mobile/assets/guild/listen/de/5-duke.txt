@@ -1,0 +1,117 @@
+# Guild listen · de · 5-duke
+
+@ de-lis-daten-5
+banner|both
+rate|0.85|1.0
+title|id|Mengapa data klik tidak cukup membaca niat
+title|en|Why click metrics miss real intent
+title|es|Por qué el clic no basta
+title|fr|Pourquoi les clics ne suffisent pas
+title|de|Warum Klickdaten Motive verfehlen
+title|pt|Por que cliques não revelam intenção
+audio|Klickprotokolle zeigen exakt, wo Leser auf einer Seite zögern; doch erst tiefgehende Gespräche klären, ob das Zögern aus Ratlosigkeit oder echtem Nachdenken erwächst.
+ex|fill|Zögern kann aus echtem [Nachdenken] entstehen.|Überlegen
+ex|choose|Was leisten Klickprotokolle allein nicht?|Sie nennen nicht den inneren Grund des Zögerns.|Sie messen keine Sekunde.,Sie zählen keine Seitenaufrufe.,Sie laden keine Schriftarten.
+note|id|Perhatikan pasangan kata abstrak: 'Ratlosigkeit' (kebingungan) vs 'Nachdenken' (perenungan).
+note|en|Distinguish 'Ratlosigkeit' from 'Nachdenken'.
+note|es|Distingue 'Ratlosigkeit' de 'Nachdenken'.
+note|fr|Distingue « Ratlosigkeit » et « Nachdenken ».
+note|de|Unterscheide „Ratlosigkeit“ von „Nachdenken“.
+note|pt|Diferencie 'Ratlosigkeit' de 'Nachdenken'.
+
+@ de-lis-klima-5
+banner|both
+rate|0.85|1.0
+title|id|Rekonstruksi kekeringan lewat lingkaran pohon
+title|en|Tree rings and isotope checks
+title|es|Anillos de árboles e isótopos
+title|fr|Cernes d’arbres et isotopes
+title|de|Jahrringe und Isotopenprüfung
+title|pt|Anéis de árvores e isótopos
+audio|Schmale Jahresringe allein können Klimaforscher täuschen, sofern sie nicht durch Isotopenverhältnisse geprüft werden, die Spätfrost sauber von Sommerdürre trennen.
+ex|fill|Isotope trennen harten Spätfrost von langer [Sommerdürre].|Trockenheit
+ex|choose|Warum reichen schmale Ringe allein nicht?|Sowohl Frost als auch Dürre verengen Ringe.|Alte Bäume tragen keine Rinde.,Käfer malen neue Kreise.,Schnee schmilzt im Januar nie.
+note|id|Konjungsi syarat ilmiah 'sofern ... nicht' membatasi validitas bukti tunggal.
+note|en|'Sofern ... nicht' restricts inference until verified.
+note|es|'Sofern ... nicht' restringe la conclusión.
+note|fr|« Sofern … nicht » pose la condition de preuve.
+note|de|„Sofern … nicht“ markiert eine wissenschaftliche Vorbedingung.
+note|pt|'Sofern ... nicht' define a condição científica.
+
+@ de-lis-poesie-5
+banner|both
+rate|0.85|1.0
+title|id|Dilema kesetiaan bunyi dalam menerjemahkan puisi
+title|en|Translating verse meter vs surprise
+title|es|El dilema al traducir versos
+title|fr|Traduire le mètre ou l’élan
+title|de|Grenzen starrer Versübersetzung
+title|pt|Dilema de traduzir métrica
+audio|Wer ein strenges Versmaß sklavisch in eine fremde Sprache zwängt, opfert oft die lebendige Überraschung, weshalb Übersetzer Klangtreue gegen idiomatische Kraft abwägen.
+ex|fill|Übersetzer wägen Klangtreue gegen idiomatische [Kraft] ab.|Wirkung
+ex|choose|Was leidet unter sklavischem Zwang zum Metrum?|Die lebendige Überraschung.|Der Buchpreis im Handel.,Die Anzahl der Kapitel.,Die Größe der Überschrift.
+note|id|Verba majemuk 'abwägen gegen' sering muncul di bagian analisis esai Goethe C1.
+note|en|'Abwägen gegen' frames balanced aesthetic judgment.
+note|es|'Abwägen gegen' expresa ponderación.
+note|fr|« Abwägen gegen » traduit l’arbitrage délicat.
+note|de|„Abwägen gegen“ kennzeichnet behutsames Abwägen.
+note|pt|'Abwägen gegen' exprime ponderação estética.
+
+@ de-lis-liefer-5
+banner|both
+rate|0.85|1.0
+title|id|Kerapuhan gudang tanpa cadangan suku cadang
+title|en|Supply shocks in hyper-lean logistics
+title|es|Fragilidad de almacenes sin margen
+title|fr|Fragilité du stock zéro
+title|de|Risiko fehlender Lagerpuffer
+title|pt|Fragilidade sem estoque reserva
+audio|Minimal gefüllte Lager sparen in ruhigen Jahren Miete, doch ein einziger blockierter Kanal legt ganze Werke lahm, solange ein Spezialventil auf See wartet.
+ex|fill|Ein einziger blockierter [Kanal] legt Werke lahm.|Seeweg
+ex|choose|Worauf warten die stillstehenden Fabriken?|Auf ein fehlendes Spezialventil.|Auf billigeren Stromtarif.,Auf neue Dachfenster.,Auf Regen im Sommer.
+note|id|Bentuk 'lahmlegen' terpisah menjadi 'legt ... lahm' = melumpuhkan produksi.
+note|en|Track separated verb 'legt ... lahm'.
+note|es|Capta el verbo separado 'legt ... lahm'.
+note|fr|Repère « legt … lahm ».
+note|de|Erkenne „legt … lahm“ (= stilllegen).
+note|pt|Note o verbo separado 'legt ... lahm'.
+
+
+@ de-lis-supply-v2-5
+banner|both
+rate|0.85|1.0
+title|id|Ketahanan rantai pasok pangan
+title|en|Food supply resilience
+title|es|Resiliencia alimentaria
+title|fr|Résilience alimentaire
+title|de|Lebensmittel-Resilienz
+title|pt|Resiliência alimentar
+audio|Die Abhängigkeit von einem fernen Lieferanten senkt zwar Preise in ruhigen Zeiten, macht regionale Märkte jedoch bei Lieferstörungen verwundbar.
+ex|fill|Einzelbezug macht Märkte [verwundbar].|Risiko
+ex|choose|Welcher Zielkonflikt wird beschrieben?|Günstige Preise gegen Ausfallrisiko.|Höhere Löhne gegen Freizeit.,Steuern gegen Tourismus.,Straßen gegen Schienen.
+note|id|Erkenne den Gegensatz zwar ... jedoch.
+note|en|Erkenne den Gegensatz zwar ... jedoch.
+note|es|Erkenne den Gegensatz zwar ... jedoch.
+note|fr|Erkenne den Gegensatz zwar ... jedoch.
+note|de|Erkenne den Gegensatz zwar ... jedoch.
+note|pt|Erkenne den Gegensatz zwar ... jedoch.
+
+
+@ de-lis-privacy-v2-5
+banner|both
+rate|0.85|1.0
+title|id|Desain perangkat lunak tanpa pelacakan
+title|en|Privacy-by-design software
+title|es|Privacidad desde el diseño
+title|fr|Confidentialité dès la conception
+title|de|Datenschutz durch Technik
+title|pt|Privacidade desde o desenho
+audio|Lerndaten streng auf dem eigenen Gerät zu halten, verhindert Datenlecks an der Wurzel, statt bloß entfernte Server zu versprechen.
+ex|fill|Lokale Speicherung verhindert [Datenlecks] an der Wurzel.|Prinzip
+ex|choose|Wie schützt lokale Speicherung?|Daten verlassen das Gerät nie.|Durch Werbeprofile.,Durch Cloud-Passwörter.,Durch versteckte Menüs.
+note|id|Achte auf den Kontrast mit statt.
+note|en|Achte auf den Kontrast mit statt.
+note|es|Achte auf den Kontrast mit statt.
+note|fr|Achte auf den Kontrast mit statt.
+note|de|Achte auf den Kontrast mit statt.
+note|pt|Achte auf den Kontrast mit statt.

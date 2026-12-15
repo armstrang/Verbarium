@@ -1,0 +1,147 @@
+# Guild write · es · 5-duke
+
+@ es-wrt-sensor-5
+banner|both
+kind|guided
+title|id|Privasi sensor lalu lintas tanpa pelacakan warga
+title|en|Traffic sensors without citizen tracking
+title|es|Sensores urbanos sin rastreo ciudadano
+title|fr|Capteurs urbains sans surveillance
+title|de|Datensparsame Stadtsensoren
+title|pt|Sensores urbanos sem rastreio cidadão
+prompt|id|Tulis 55–120 kata mengenai perancangan pengukur jalan yang menjaga privasi sejak arsitektur memakai 'agregado' dan 'consentimiento'.
+prompt|en|Write 55–120 words on edge-anonymous civic traffic counters using 'agregado' and 'consentimiento'.
+prompt|es|Escribe 55–120 palabras sobre sensores anónimos con 'agregado' y 'consentimiento'.
+prompt|fr|Écris 55 à 120 mots sur les capteurs anonymes avec « agregado » et « consentimiento ».
+prompt|de|Schreibe 55–120 Wörter über anonyme Zählsensoren mit „agregado“ und „consentimiento“.
+prompt|pt|Escreva 55–120 palavras sobre sensores anônimos usando 'agregado' e 'consentimiento'.
+must|min=50|max=125|kw=agregado,agregados|kw=consentimiento
+model|Los urbanistas precisan recuentos fiables de paso antes de rediseñar cruces peligrosos, aunque instalar vigilancia identificable en cada esquina erosiona la confianza cívica. La propia arquitectura técnica debe proteger la privacidad procesando señales localmente y enviando solo un recuento agregado sin matrículas ni rostros. Cuando exista cualquier rastro individual posible, el consentimiento explícito y los plazos breves de borrado resultan irrenunciables para evitar controles encubiertos.
+rubric|id|Menyeimbangkan kebutuhan perencanaan jalan dengan privasi desain;Memakai 'agregado' dan 'consentimiento';Menyebut pemrosesan lokal & penghapusan berkala
+rubric|en|Balances traffic planning with privacy-by-design;Uses 'agregado' and 'consentimiento';Specifies edge deletion
+rubric|es|Equilibra diseño vial y privacidad;Usa 'agregado' y 'consentimiento';Cita borrado local
+rubric|fr|Équilibre besoin urbain et vie privée ;Utilise « agregado » et « consentimiento » ;Tri local cité
+rubric|de|Wägt Planung und Datenschutz ab;Nutzt „agregado“ und „consentimiento“;Löschfrist klar
+rubric|pt|Equilibra planejamento e privacidade;Usa 'agregado' e 'consentimiento';Cita descarte local
+
+@ es-wrt-matiz-5
+banner|both
+kind|guided
+title|id|Mengomunikasikan ketidakpastian riset secara terbuka
+title|en|Honest error margins in science reporting
+title|es|Comunicar márgenes de incertidumbre científica
+title|fr|Partager les marges d’incertitude
+title|de|Offenheit über Forschungsunsicherheit
+title|pt|Comunicar incertezas científicas
+prompt|id|Tulis 55–120 kata mengapa menyembunyikan catatan batas penelitian justru memicu ketidakpercayaan publik memakai 'salvedad' dan 'corregir'.
+prompt|en|Write 55–120 words arguing transparent caveats build scientific trust using 'salvedad' and 'corregir'.
+prompt|es|Escribe 55–120 palabras sobre rigor científico abierto con 'salvedad' y 'corregir'.
+prompt|fr|Écris 55 à 120 mots sur la transparence scientifique avec « salvedad » et « corregir ».
+prompt|de|Schreibe 55–120 Wörter über Fehleroffenheit mit „salvedad“ und „corregir“.
+prompt|pt|Escreva 55–120 palavras sobre transparência científica com 'salvedad' e 'corregir'.
+must|min=50|max=125|kw=salvedad,salvedades|kw=corregir
+model|Durante emergencias públicas apremia la tentación de simplificar hallazgos iniciales en certezas absolutas. Sin embargo, omitir toda salvedad metodológica desconcierta a la sociedad cuando nuevos datos obligan al equipo a corregir recomendaciones previas. Explicar franjas de probabilidad desde el principio presenta la autocorrección como señal de honestidad intelectual y prepara al público para leer evidencia en evolución sin cinismo.
+rubric|id|Menunjukkan godaan menyederhanakan dan dampaknya;Memakai 'salvedad' dan 'corregir';Memposisikan revisi sebagai kekuatan ilmiah
+rubric|en|Shows backlash from false certainty;Uses 'salvedad' and 'corregir';Frames revision as rigor
+rubric|es|Explica el riesgo de absolutizar;Usa 'salvedad' y 'corregir';Valora la autocorrección
+rubric|fr|Explique le piège simpliste ;Utilise « salvedad » et « corregir » ;Valorise l’autocorrection
+rubric|de|Erklärt Fehleroffenheit stark;Nutzt „salvedad“ und „corregir“;Korrektur als Stärke
+rubric|pt|Explica risco de certezas absolutas;Usa 'salvedad' e 'corregir';Mostra revisão como rigor
+
+@ es-wrt-red5-5
+banner|both
+kind|guided
+title|id|Menyelaraskan subsidi panel surya dengan kapasitas jaringan
+title|en|Matching solar incentives with grid batteries
+title|es|Alinear subsidios solares con baterías de red
+title|fr|Accorder aides solaires et stockage
+title|de|Solarförderung mit Netzspeichern abstimmen
+title|pt|Alinhar energia solar com armazenamento
+prompt|id|Tulis 55–120 kata tentang risiko hambatan jaringan bila pembangkit disubsidi tanpa penyimpan gardu memakai 'cuello' dan 'coordinar'.
+prompt|en|Write 55–120 words on matching generation subsidies with storage using 'cuello' and 'coordinar'.
+prompt|es|Escribe 55–120 palabras sobre red eléctrica con 'cuello' y 'coordinar'.
+prompt|fr|Écris 55 à 120 mots sur le réseau électrique avec « cuello » et « coordinar ».
+prompt|de|Schreibe 55–120 Wörter über Netzausgleich mit „cuello“ und „coordinar“.
+prompt|pt|Escreva 55–120 palavras sobre rede elétrica com 'cuello' e 'coordinar'.
+must|min=50|max=125|kw=cuello|kw=coordinar
+model|Subvencionar paneles domésticos abarata rápidamente la fabricación modular, pero volcar energía solar al mediodía sin baterías en subestaciones genera un costoso cuello de botella en la distribución. Los operadores acaban recortando megavatios limpios justo bajo máximo sol. Una transición eficaz debe coordinar ayudas de generación con almacenamiento vecinal y tarifas flexibles hasta el anochecer.
+rubric|id|Mengakui penurunan harga sebelum masalah distribusi;Memakai 'cuello' dan 'coordinar';Menawarkan sinergi baterai dan tarif
+rubric|en|Credits panel cost drop first;Uses 'cuello' and 'coordinar';Proposes storage-tariff coordination
+rubric|es|Reconoce baja de coste antes del cuello;Usa 'cuello' y 'coordinar';Propone baterías y tarifas
+rubric|fr|Salue la baisse de coût puis le goulot ;Utilise « cuello » et « coordinar » ;Action coordonnée
+rubric|de|Nennt Kostensenkung vor Engpass;Nutzt „cuello“ und „coordinar“;Lösung präzise
+rubric|pt|Reconhece queda de custo antes do gargalo;Usa 'cuello' e 'coordinar';Propõe coordenação
+
+@ es-wrt-dens5-5
+banner|both
+kind|guided
+title|id|Menjaga oasis hening di kota berpenduduk padat
+title|en|Quiet courtyards inside compact districts
+title|es|Oasis serenos en barrios densos
+title|fr|Îlots de calme en haute densité
+title|de|Ruheoasen in dichten Vierteln
+title|pt|Oásis calmos em cidades densas
+prompt|id|Tulis 55–120 kata mengenai pentingnya taman saku tenang bagi kota padat memakai 'descanso' dan 'densidad'.
+prompt|en|Write 55–120 words arguing dense districts require quiet retreats using 'descanso' and 'densidad'.
+prompt|es|Escribe 55–120 palabras sobre quietud urbana con 'descanso' y 'densidad'.
+prompt|fr|Écris 55 à 120 mots sur le calme urbain avec « descanso » et « densidad ».
+prompt|de|Schreibe 55–120 Wörter über Ruhe in dichten Städten mit „descanso“ und „densidad“.
+prompt|pt|Escreva 55–120 palavras sobre recantos calmos com 'descanso' e 'densidad'.
+must|min=50|max=125|kw=descanso|kw=densidad
+model|La densidad urbana bien trazada acerca trabajos, escuelas y ferrocarril limpio a distancias caminables, reduciendo mucho consumo doméstico. Aun así, el roce acústico constante agota a quienes no hallan rincones gratuitos sin anuncios ni tráfico. Abrir pequeños patios con setos verdes regala verdadero descanso a pocos minutos de las avenidas y vuelve habitable la compacidad urbana.
+rubric|id|Menghargai efisiensi kepadatan kota dengan adil;Memakai 'descanso' dan 'densidad';Nada seimbang antara akses dan ketenangan
+rubric|en|Credits compact density fairly;Uses 'descanso' and 'densidad';Evocative C1 conclusion
+rubric|es|Valora la densidad eficiente;Usa 'descanso' y 'densidad';Cierre equilibrado
+rubric|fr|Salue d’abord la densité compacte ;Utilise « descanso » et « densidad » ;Synthèse claire
+rubric|de|Erkennt Vorteile der Dichte an;Nutzt „descanso“ und „densidad“;Starker Schluss
+rubric|pt|Reconhece méritos da densidade;Usa 'descanso' e 'densidad';Fecho claro
+
+
+@ es-wrt-algorithm-w-v2-5
+banner|both
+kind|guided
+title|id|Akuntabilitas keputusan algoritmik
+title|en|Accountability in automated decisions
+title|es|Responsabilidad algorítmica
+title|fr|Responsabilité algorithmique
+title|de|Verantwortung bei Algorithmen
+title|pt|Responsabilidade algorítmica
+prompt|id|Escribe 55–125 palabras defendiendo la auditoría de sistemas públicos con 'transparencia' y 'no obstante'.
+prompt|en|Escribe 55–125 palabras defendiendo la auditoría de sistemas públicos con 'transparencia' y 'no obstante'.
+prompt|es|Escribe 55–125 palabras defendiendo la auditoría de sistemas públicos con 'transparencia' y 'no obstante'.
+prompt|fr|Escribe 55–125 palabras defendiendo la auditoría de sistemas públicos con ’transparencia’ y ’no obstante’.
+prompt|de|Escribe 55–125 palabras defendiendo la auditoría de sistemas públicos con 'transparencia' y 'no obstante'.
+prompt|pt|Escribe 55–125 palabras defendiendo la auditoría de sistemas públicos con 'transparencia' y 'no obstante'.
+must|min=40|max=140|kw=transparencia|kw=no obstante
+model|Las herramientas automáticas agilizan trámites en oficinas saturadas y reducen retrasos rutinarios con eficacia. No obstante, la rapidez jamás justifica fallos opacos cuando están en juego vivienda, crédito o salud. Exigir transparencia mediante auditorías independientes y apelación humana clara protege a la ciudadanía frente a sesgos ocultos y sostiene la confianza pública.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ es-wrt-heritage-w-v2-5
+banner|both
+kind|guided
+title|id|Pelestarian bahasa daerah
+title|en|Safeguarding regional languages
+title|es|Preservar lenguas regionales
+title|fr|Préserver les langues régionales
+title|de|Regionalsprachen bewahren
+title|pt|Preservar línguas regionais
+prompt|id|Escribe 55–125 palabras sobre la protección de lenguas minoritarias con 'patrimonio' y 'además'.
+prompt|en|Escribe 55–125 palabras sobre la protección de lenguas minoritarias con 'patrimonio' y 'además'.
+prompt|es|Escribe 55–125 palabras sobre la protección de lenguas minoritarias con 'patrimonio' y 'además'.
+prompt|fr|Escribe 55–125 palabras sobre la protección de lenguas minoritarias con ’patrimonio’ y ’además’.
+prompt|de|Escribe 55–125 palabras sobre la protección de lenguas minoritarias con 'patrimonio' y 'además'.
+prompt|pt|Escribe 55–125 palabras sobre la protección de lenguas minoritarias con 'patrimonio' y 'además'.
+must|min=40|max=140|kw=patrimonio|kw=ademas,además
+model|Cada lengua regional guarda siglos de saberes ecológicos, literatura oral y patrimonio comunitario que ninguna traducción logra trasladar por completo. Además, la enseñanza bilingüe fortalece la flexibilidad analítica del alumnado sin frenar el dominio del idioma nacional. Documentar relatos de mayores y apoyar aulas locales mantiene viva esa riqueza.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

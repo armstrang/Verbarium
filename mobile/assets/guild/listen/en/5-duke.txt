@@ -1,0 +1,117 @@
+# Guild listen · en · 5-duke
+
+@ en-lis-law-5
+banner|both
+rate|0.85|1.0
+title|id|Mengapa data mentah bukan wawasan
+title|en|Why raw metrics rarely explain motive
+title|es|Por qué los datos no bastan
+title|fr|Pourquoi les chiffres seuls trompent
+title|de|Warum Rohdaten Motive nicht zeigen
+title|pt|Por que métricas brutas não bastam
+audio|Click logs reveal where readers hesitate on a page, yet only structured interviews uncover whether hesitation stems from confusion or genuine reflection.
+ex|fill|Hesitation can stem from genuine [reflection].|thought
+ex|choose|What tool uncovers readers' real motives?|Structured interviews.|Larger server racks.,Faster page fonts.,Brighter ad banners.
+note|id|Dengarkan pembeda dua kemungkinan ('whether... confusion or... reflection').
+note|en|Notice the paired contrast inside 'whether A or B'.
+note|es|Observa el contraste interno 'whether A or B'.
+note|fr|Repère l’alternative « whether A or B ».
+note|de|Achte auf die Alternative „whether A or B“.
+note|pt|Note a alternativa interna 'whether A or B'.
+
+@ en-lis-trade-5
+banner|both
+rate|0.85|1.0
+title|id|Ketahanan rantai pasok versus efisiensi
+title|en|Supply resilience vs lean margins
+title|es|Resiliencia frente a eficiencia justa
+title|fr|Résilience ou flux tendu
+title|de|Lieferresilienz gegen Effizienz
+title|pt|Resiliência vs margem enxuta
+audio|Hyper-optimized warehouses trim holding fees in calm years, yet a single closed canal can idle factories waiting for one specialized valve.
+ex|fill|Lean storage trims fees in [calm] years.|stable
+ex|choose|What vulnerability does the speaker warn about?|One choke point halts production.|Workers dislike night shifts.,Copper prices drop rapidly.,Ships sail too slowly everywhere.
+note|id|Metafora nyata ('one specialized valve') mengilustrasikan kerapuhan rantai pasok.
+note|en|Notice how concrete examples illustrate abstract systemic risk.
+note|es|Un ejemplo concreto ilustra un riesgo sistémico.
+note|fr|Un exemple concret illustre un risque global.
+note|de|Ein konkretes Beispiel zeigt ein systemisches Risiko.
+note|pt|Um exemplo concreto ilustra o risco sistêmico.
+
+@ en-lis-geo-5
+banner|toefl
+rate|0.85|1.0
+title|id|Seminar rekonstruksi iklim dari cincin pohon
+title|en|Reconstructing drought from tree rings
+title|es|Reconstruir sequías mediante anillos
+title|fr|Dater la sécheresse par les cernes
+title|de|Dürreforschung über Baumringe
+title|pt|Reconstruir secas pelos anéis
+audio|Narrow rings alone can mislead climatologists unless cross-checked against isotope ratios that distinguish severe frost from summer drought.
+ex|fill|Scientists check [isotope] ratios too.|chemical
+ex|choose|Why can narrow rings alone mislead researchers?|Frost and drought both narrow rings.|Bark falls off old trees.,Beetles color the wood.,Winter snow melts early.
+note|id|Klausa bersyarat negatif 'unless...' menunjukkan langkah verifikasi ilmiah.
+note|en|'Unless' pinpoints the necessary scientific check.
+note|es|'Unless' precisa la verificación imprescindible.
+note|fr|« Unless » marque le contrôle scientifique requis.
+note|de|„Unless“ benennt die nötige Gegenprüfung.
+note|pt|'Unless' aponta a verificação científica exigida.
+
+@ en-lis-phil-5
+banner|ielts
+rate|0.85|1.0
+title|id|Diskusi batas terjemahan puisi
+title|en|Limits of translating verse
+title|es|Límites al traducir poesía
+title|fr|Limites de la traduction poétique
+title|de|Grenzen der Lyrikübersetzung
+title|pt|Limites ao traduzir poesia
+audio|Rendering strict meter in another tongue often flattens surprise, so translators weigh acoustic fidelity against lived idiomatic resonance.
+ex|fill|Translators balance acoustic [fidelity].|sound match
+ex|choose|What risk comes from forcing strict meter?|Flattening poetic surprise.|Losing the author's name.,Printing thicker margins.,Forgetting page numbers.
+note|id|Pasangan istilah abstrak 'acoustic fidelity' vs 'idiomatic resonance' khas band 8.
+note|en|Follow abstract trade-offs cleanly.
+note|es|Sigue con claridad el dilema estético.
+note|fr|Suis les dilemmes stylistiques avec clarté.
+note|de|Verfolge den ästhetischen Zielkonflikt präzise.
+note|pt|Acompanhe o dilema estético com clareza.
+
+
+@ en-lis-supply-v2-5
+banner|both
+rate|0.85|1.0
+title|id|Ketahanan rantai pasok pangan
+title|en|Food supply resilience
+title|es|Resiliencia alimentaria
+title|fr|Résilience alimentaire
+title|de|Lebensmittel-Resilienz
+title|pt|Resiliência alimentar
+audio|Relying on a single distant supplier lowers unit prices in calm seasons, yet leaves regional markets vulnerable whenever shipping corridors stall.
+ex|fill|Single-source supply leaves markets [vulnerable] in disruptions.|risk
+ex|choose|What is the tradeoff described?|Lower calm-season prices versus disruption risk.|Higher wages versus shorter hours.,Local taxes versus tourism.,New roads versus railways.
+note|id|Identify the contrast between calm seasons and disruptions.
+note|en|Identify the contrast between calm seasons and disruptions.
+note|es|Identify the contrast between calm seasons and disruptions.
+note|fr|Identify the contrast between calm seasons and disruptions.
+note|de|Identify the contrast between calm seasons and disruptions.
+note|pt|Identify the contrast between calm seasons and disruptions.
+
+
+@ en-lis-privacy-v2-5
+banner|toefl
+rate|0.85|1.0
+title|id|Desain perangkat lunak tanpa pelacakan
+title|en|Privacy-by-design software
+title|es|Privacidad desde el diseño
+title|fr|Confidentialité dès la conception
+title|de|Datenschutz durch Technik
+title|pt|Privacidade desde o desenho
+audio|Keeping study records strictly on the learner's device eliminates data breaches at the root rather than promising to guard remote servers later.
+ex|fill|Local-only storage eliminates [breaches] at the root.|principle
+ex|choose|How does local storage protect learners?|By never sending records to remote servers.|By encrypting ad profiles.,By rotating cloud passwords.,By hiding account menus.
+note|id|Listen for the contrast 'rather than'.
+note|en|Listen for the contrast 'rather than'.
+note|es|Listen for the contrast 'rather than'.
+note|fr|Listen for the contrast ’rather than’.
+note|de|Listen for the contrast 'rather than'.
+note|pt|Listen for the contrast 'rather than'.

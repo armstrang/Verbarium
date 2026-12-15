@@ -1,12 +1,13 @@
-// How pages come and go. Paper is laid on the desk (it rises a little as it appears); a book's page is turned. With
-// calm motion either one simply fades in. Leaving is quicker than arriving.
+// How pages come and go. Paper is laid on the desk (it rises gently with subtle depth); a book's page is turned with
+// a soft spine shadow and vellum sheen. Bottom tabs glide directionally. With calm motion every transition simplifies
+// to a quiet fade or instant switch. Leaving is quicker than arriving.
 import 'dart:math';
 
 import 'package:flutter/material.dart';
 
 import 'theme.dart';
 
-/// A page laid on the desk: it rises 24 px while it appears, and the page under it dims a little.
+/// A page laid on the desk: it lifts 18 px while settling from 0.986 → 1.0, and the page beneath dims softly.
 Route<R> paperRoute<R>(BuildContext context, Widget page) {
   final calm = Look.of(context).calm;
   return PageRouteBuilder<R>(
@@ -19,7 +20,14 @@ Route<R> paperRoute<R>(BuildContext context, Widget page) {
       if (!calm) {
         out = AnimatedBuilder(
           animation: c,
-          builder: (_, child) => Transform.translate(offset: Offset(0, 24 * (1 - c.value)), child: child),
+          builder: (_, child) {
+            final t = c.value;
+            final scale = 0.986 + 0.014 * t;
+            return Transform.translate(
+              offset: Offset(0, 18 * (1 - t)),
+              child: Transform.scale(scale: scale, child: child),
+            );
+          },
           child: out,
         );
       }
@@ -28,8 +36,8 @@ Route<R> paperRoute<R>(BuildContext context, Widget page) {
   );
 }
 
-/// A page of a book turned: it swings in on its left edge, a shadow lifting off it as it lies flat.
-/// For the Chronicle's tales, the Hikayat and the book of words.
+/// A page of a book turned: it swings in on its left spine, a soft crease shadow lifting off and a faint vellum sheen
+/// passing across the sheet as it lies flat. For the Hall of Laws, Reading Hall, Chronicle, Hikayat and Codex.
 Route<R> pageTurnRoute<R>(BuildContext context, Widget page) {
   final calm = Look.of(context).calm;
   if (calm) return paperRoute<R>(context, page);
@@ -46,38 +54,96 @@ Route<R> pageTurnRoute<R>(BuildContext context, Widget page) {
           animation: c,
           builder: (_, child) {
             final t = c.value;
+            final sheen = sin(t * pi) * 0.14;
             return Transform(
               alignment: Alignment.centerLeft,
               transform: Matrix4.identity()
-                ..setEntry(3, 2, 0.0012)
-                ..rotateY(-(1 - t) * pi * 0.48),
+                ..setEntry(3, 2, 0.0011)
+                ..rotateY(-(1 - t) * pi * 0.44),
               child: Stack(
                 fit: StackFit.passthrough,
                 children: [
                   child!,
                   IgnorePointer(
                     child: Opacity(
-                      opacity: (1 - t) * 0.5,
+                      opacity: (1 - t) * 0.42,
                       child: const DecoratedBox(
                         decoration: BoxDecoration(
-                          gradient: LinearGradient(colors: [Color(0xFF1C1B19), Color(0x001C1B19)], stops: [0, .45]),
+                          gradient: LinearGradient(
+                            colors: [Color(0xFF1C1B19), Color(0x221C1B19), Color(0x001C1B19)],
+                            stops: [0.0, 0.18, 0.48],
+                          ),
                         ),
                         child: SizedBox.expand(),
                       ),
                     ),
                   ),
+                  if (sheen > 0.005)
+                    IgnorePointer(
+                      child: Opacity(
+                        opacity: sheen,
+                        child: const DecoratedBox(
+                          decoration: BoxDecoration(
+                            gradient: LinearGradient(
+                              colors: [Color(0x00FFFDF8), Color(0xFFFFFDF8), Color(0x00FFFDF8)],
+                              stops: [0.25, 0.55, 0.85],
+                            ),
+                          ),
+                          child: SizedBox.expand(),
+                        ),
+                      ),
+                    ),
                 ],
               ),
             );
           },
-          child: child,
+          child: RepaintBoundary(child: child),
         ),
       );
     },
   );
 }
 
-/// the page underneath dims by 8 % while another lies over it
+/// Directional cross-fade + subtle 16 px folio glide for switching top-level tabs or Guild sub-tabs.
+class TabSlideTransition extends StatelessWidget {
+  final int index;
+  final int previousIndex;
+  final Widget child;
+  const TabSlideTransition({
+    super.key,
+    required this.index,
+    required this.previousIndex,
+    required this.child,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final calm = Look.of(context).calm;
+    final dir = index >= previousIndex ? 1.0 : -1.0;
+    return AnimatedSwitcher(
+      duration: Dur.of(Dur.enter, calm),
+      reverseDuration: Dur.of(Dur.out, calm),
+      switchInCurve: Ease.ink,
+      switchOutCurve: Ease.out,
+      transitionBuilder: (child, anim) {
+        if (calm) return FadeTransition(opacity: anim, child: child);
+        final incoming = child.key == ValueKey(index);
+        final beginDx = incoming ? 16.0 * dir : -10.0 * dir;
+        return FadeTransition(
+          opacity: anim,
+          child: AnimatedBuilder(
+            animation: anim,
+            builder: (_, c) => Transform.translate(offset: Offset(beginDx * (1 - anim.value), 0), child: c),
+            child: child,
+          ),
+        );
+      },
+      child: KeyedSubtree(key: ValueKey(index), child: child),
+    );
+  }
+}
+
+/// the page underneath dims gently while another lies over it
 class _Dim extends StatelessWidget {
   final Animation<double> over;
   final bool calm;
@@ -96,7 +162,7 @@ class _Dim extends StatelessWidget {
             animation: over,
             builder: (_, _) => over.value == 0
                 ? const SizedBox.shrink()
-                : ColoredBox(color: Color.fromRGBO(0, 0, 0, 0.08 * over.value), child: const SizedBox.expand()),
+                : ColoredBox(color: Color.fromRGBO(20, 17, 14, 0.10 * over.value), child: const SizedBox.expand()),
           ),
         ),
       ],

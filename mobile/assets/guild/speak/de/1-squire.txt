@@ -1,0 +1,146 @@
+# Guild speak · de · 1-squire
+
+@ de-spk-termin-1
+banner|both
+mode|respond
+title|id|Membuat janji temu dokter
+title|en|Scheduling a doctor visit
+title|es|Pedir cita médica
+title|fr|Prendre rendez-vous chez le médecin
+title|de|Arzttermin vereinbaren
+title|pt|Marcar consulta médica
+prompt|id|Minta jadwal kosong pada Kamis pagi.
+prompt|en|Ask for an open slot on Thursday morning.
+prompt|es|Pide hora para el jueves por la mañana.
+prompt|fr|Demande un créneau jeudi matin.
+prompt|de|Frage nach einem Termin am Donnerstagmorgen.
+prompt|pt|Peça horário na quinta de manhã.
+say|Haben Sie am Donnerstagvormittag noch einen Termin frei?
+accept|haben sie am donnerstagvormittag noch einen termin frei|gibt es am donnerstag noch einen termin
+tip|id|Gunakan sapaan hormat 'Sie' dan objek maskulin 'einen Termin'.
+tip|en|Keep 'Sie' capital polite and accusative 'einen Termin'.
+tip|es|Usa 'Sie' formal y 'einen Termin'.
+tip|fr|Garde le vouvoiement « Sie » et « einen Termin ».
+tip|de|Verwende „Sie“ und den Akkusativ „einen Termin“.
+tip|pt|Use 'Sie' formal e 'einen Termin'.
+
+@ de-spk-train-1
+banner|both
+mode|read_aloud
+title|id|Mengabarkan peron keberangkatan
+title|en|Reading platform change aloud
+title|es|Anunciar cambio de andén
+title|fr|Annoncer un changement de quai
+title|de|Gleisänderung vorlesen
+title|pt|Ler mudança de plataforma
+prompt|id|Bacakan kalimat pengumuman stasiun dengan angka yang jelas.
+prompt|en|Read the platform notice pronouncing numbers clearly.
+prompt|es|Lee el aviso pronunciando bien los números.
+prompt|fr|Lis l’annonce en détachant bien les nombres.
+prompt|de|Lies die Durchsage mit klaren Zahlen.
+prompt|pt|Leia o aviso destacando os números.
+say|Der Regionalzug nach Bremen fährt heute von Gleis zwölf.
+accept|der regionalzug nach bremen fährt heute von gleis zwölf
+tip|id|Ingat 'ö' pada zwölf dan akhiran tajam 'f'.
+tip|en|Pronounce 'zwölf' cleanly without dropping the 'f'.
+tip|es|Pronuncia clara la 'f' final de 'zwölf'.
+tip|fr|Articule bien le « ö » et le « f » de « zwölf ».
+tip|de|Sprich das „f“ am Ende von „zwölf“ deutlich.
+tip|pt|Articule o 'ö' e o 'f' em 'zwölf'.
+
+@ de-spk-desk-1
+banner|both
+mode|respond
+title|id|Menanyakan buku di perpustakaan
+title|en|Asking library staff for a book
+title|es|Pedir ayuda en la biblioteca
+title|fr|Demander un livre à la bibliothèque
+title|de|In der Bibliothek nach einem Buch fragen
+title|pt|Pedir ajuda na biblioteca
+prompt|id|Tanyakan di rak mana buku kamus sejarah diletakkan.
+prompt|en|Ask which shelf holds history dictionaries.
+prompt|es|Pregunta en qué estante están los diccionarios.
+prompt|fr|Demande sur quelle étagère se trouve le dictionnaire.
+prompt|de|Frage nach dem richtigen Regal.
+prompt|pt|Pergunte em qual estante fica o dicionário.
+say|Könnten Sie mir sagen, wo die Wörterbücher stehen?
+accept|könnten sie mir sagen wo die wörterbücher stehen
+tip|id|Subjungtif 'Könnten Sie' memperhalus pertanyaan langsung.
+tip|en|'Könnten Sie' makes the request polite.
+tip|es|'Könnten Sie' suaviza la petición.
+tip|fr|« Könnten Sie » adoucit la demande.
+tip|de|„Könnten Sie“ klingt besonders höflich.
+tip|pt|'Könnten Sie' torna o pedido polido.
+
+@ de-spk-late-1
+banner|both
+mode|read_aloud
+title|id|Memberi tahu keterlambatan singkat
+title|en|Texting about a short delay
+title|es|Avisar de un breve retraso
+title|fr|Prévenir d’un court retard
+title|de|Kurze Verspätung melden
+title|pt|Avisar sobre leve atraso
+prompt|id|Baca dengan intonasi tenang tanpa panik.
+prompt|en|Read in a calm, reassuring rhythm.
+prompt|es|Lee con tono sereno.
+prompt|fr|Lis d’un ton posé.
+prompt|de|Sprich ruhig und deutlich.
+prompt|pt|Leia em tom tranquilo.
+say|Mein Bus steht im Stau, deshalb komme ich zehn Minuten später.
+accept|mein bus steht im stau deshalb komme ich zehn minuten später
+tip|id|Sesudah kata 'deshalb', kata kerja 'komme' menempati posisi kedua.
+tip|en|Notice verb inversion right after 'deshalb'.
+tip|es|Observa la inversión verbal tras 'deshalb'.
+tip|fr|Repère l’inversion du verbe après « deshalb ».
+tip|de|Nach „deshalb“ folgt direkt das konjugierte Verb.
+tip|pt|Note a inversão verbal após 'deshalb'.
+
+
+@ de-spk-bahn-v2-1
+banner|both
+mode|read_aloud
+title|id|Memesan tiket kereta
+title|en|Booking a train ticket
+title|es|Billete de tren
+title|fr|Billet de train
+title|de|Fahrkarte kaufen
+title|pt|Passagem de trem
+prompt|id|Pesan tiket pulang-pergi dengan sopan.
+prompt|en|Request a return ticket politely.
+prompt|es|Pide ida y vuelta con cortesía.
+prompt|fr|Demande un aller-retour poliment.
+prompt|de|Bitte höflich um eine Rückfahrkarte.
+prompt|pt|Peça ida e volta com cortesia.
+say|Ich möchte bitte eine Rückfahrkarte nach Hamburg für den Zug um neun Uhr.
+accept|ich mochte bitte eine ruckfahrkarte nach hamburg fur den zug um neun uhr
+tip|id|Jaga vokal umlaut pada 'möchte' dan 'Rückfahrkarte'.
+tip|en|Round the umlauts in 'möchte' and 'Rückfahrkarte'.
+tip|es|Cuida las diéresis en 'möchte'.
+tip|fr|Soigne les trémas dans « möchte ».
+tip|de|Sprich die Umlaute sauber.
+tip|pt|Cuide dos tremas em 'möchte'.
+
+@ de-spk-wochenende-v2-1
+banner|both
+mode|respond
+title|id|Rencana akhir pekan
+title|en|Weekend plans
+title|es|Planes de fin de semana
+title|fr|Projets du week-end
+title|de|Pläne fürs Wochenende
+title|pt|Planos do fim de semana
+prompt|id|Ceritakan rencana belajar lalu berjalan di taman.
+prompt|en|Share your study and park walk plan.
+prompt|es|Cuenta tu plan de estudio y paseo.
+prompt|fr|Partage ton plan d’étude et promenade.
+prompt|de|Erzähle von deinem Samstagsplan.
+prompt|pt|Conte seu plano de sábado.
+say|Am Samstagmorgen lerne ich in der Bibliothek und gehe danach im Park spazieren.
+accept|am samstagmorgen lerne ich in der bibliothek und gehe danach im park spazieren
+tip|id|Perhatikan urutan kata kerja di posisi kedua.
+tip|en|Keep the verb cleanly in second position.
+tip|es|Mantén el verbo en segunda posición.
+tip|fr|Garde le verbe en deuxième position.
+tip|de|Verb klar an zweiter Stelle.
+tip|pt|Mantenha o verbo na segunda posição.

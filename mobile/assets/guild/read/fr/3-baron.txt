@@ -1,0 +1,93 @@
+# Guild read · fr · 3-baron
+
+@ fr-read-bib3-3
+banner|both
+title|id|Perpustakaan sebagai bengkel bersama kota
+title|en|Libraries evolving into civic workshops
+title|es|Bibliotecas como talleres comunes
+title|fr|La bibliothèque atelier de quartier
+title|de|Bibliotheken als offene Werkstätten
+title|pt|Bibliotecas como oficinas cívicas
+passage|Les médiathèques municipales ont [évolué] du dépôt silencieux vers l’atelier partagé où l’on emprunte outils et manuels aux côtés des romans. En offrant des tables gratuites d’entraide, ces lieux [tissent] des liens entre générations que les commerces tendent parfois à [cloisonner].
+gloss|évolué|id=berevolusi|en=evolved|es=evolucionado|fr=évolué|de=entwickelt|pt=evoluído
+gloss|tissent|id=merajut|en=weave|es=tejen|fr=tissent|de=knüpfen|pt=tecem
+gloss|cloisonner|id=menyekat-nyekat|en=divide|es=aislar|fr=cloisonner|de=trennen|pt=compartimentar
+q|id|Apa yang kini dapat dipinjam selain buku?|en|What can residents borrow alongside novels?|es|¿Qué se presta además de novelas?|fr|Qu’emprunte-t-on avec les romans ?|de|Was leiht man außer Romanen?|pt|O que se empresta além de livros?|Des outils et manuels pratiques.|Des voitures familiales.,Des valises de luxe.,Des manteaux de théâtre.
+q|id|Peran sosial apa yang dicapai meja perbaikan gratis?|en|What social effect do shared tables achieve?|es|¿Qué logro social consiguen?|fr|Quel effet social produisent-elles ?|de|Welche soziale Wirkung entsteht?|pt|Que efeito social produzem?|Relier plusieurs générations ensemble.|Fermer les quartiers calmes.,Interdire les lectures longues.,Tripler les impôts.
+
+@ fr-read-main3-3
+banner|both
+title|id|Menulis tangan vs mengetik cepat di perkuliahan
+title|en|Handwritten notes vs laptop transcription
+title|es|Apuntes manuscritos frente al teclado
+title|fr|Notes à la main et compréhension
+title|de|Handschrift fördert tiefes Lernen
+title|pt|Notas à mão vs digitação literal
+passage|Les sciences cognitives [montrent] que copier un cours mot pour mot au clavier maintient souvent la pensée en surface. Écrire plus lentement à la main force l’élève à [condenser] l’idée directrice dans ses propres termes, [assurant] une maîtrise bien plus ferme lors des épreuves ultérieures.
+gloss|montrent|id=menunjukkan|en=show|es=muestran|fr=montrent|de=zeigen|pt=mostram
+gloss|condenser|id=memadatkan inti|en=condense|es=condensar|fr=condenser|de=verdichten|pt=condensar
+gloss|assurant|id=memastikan|en=ensuring|es=asegurando|fr=assurant|de=sichernd|pt=assegurando
+q|id|Apa risiko mengetik kuliah kata demi kata?|en|What weakness comes from verbatim laptop typing?|es|¿Qué límite tiene copiar literal?|fr|Quel écueil guette la frappe littérale ?|de|Wo liegt das Problem beim Mittippen?|pt|Qual a falha de digitar palavra por palavra?|L’esprit traite le cours en surface.|Le clavier casse en hiver.,L’écran s’éteint toutes les minutes.,Le bruit couvre les voix.
+q|id|Mengapa menulis lebih pelan dengan pena justru membantu?|en|Why does slower pen speed aid retention?|es|¿Por qué ayuda ir más despacio?|fr|Pourquoi la lenteur manuelle aide-t-elle ?|de|Warum hilft das langsamere Schreiben?|pt|Por que escrever mais devagar ajuda?|Elle oblige à condenser les idées directrices.|Elle évite de regarder le tableau.,Elle raccourcit la pause déjeuner.,Elle économise l’encre.
+
+@ fr-read-patio3-3
+banner|both
+title|id|Pendinginan alami pada arsitektur berhalaman
+title|en|Passive cooling in old courtyard houses
+title|es|Climatización pasiva en patios
+title|fr|Fraîcheur passive des maisons anciennes
+title|de|Natürliche Kühlung alter Hofhäuser
+title|pt|Resfriamento passivo tradicional
+passage|Longtemps avant la climatisation mécanique, l’habitat des pays chauds [exploitait] l’inertie des murs épais et la fraîcheur des patios. Le jour, la terre crue [absorbe] lentement la chaleur, puis la nuit de hautes ouvertures [évacuent] l’air tiède vers le ciel.
+gloss|exploitait|id=memanfaatkan|en=harnessed|es=aprovechaba|fr=exploitait|de=nutzte|pt=aproveitava
+gloss|absorbe|id=menyerap|en=absorbs|es=absorbe|fr=absorbe|de=nimmt auf|pt=absorve
+gloss|évacuent|id=mengalirkan keluar|en=vent out|es=evacuan|fr=évacuent|de=leiten ab|pt=dissipam
+q|id|Kapan bukaan tinggi melepaskan udara hangat keluar?|en|When do high vents release warm air?|es|¿Cuándo sale el aire tibio?|fr|Quand l’air tiède s’échappe-t-il ?|de|Wann entweicht die warme Luft?|pt|Quando o ar morno sai?|Pendant la nuit fraîche.|À midi en plein été.,Avant l’aube hivernale.,Uniquement par grand vent.
+q|id|Apa fungsi dinding tanah yang tebal pada siang hari?|en|What do thick earthen walls do by day?|es|¿Qué hacen los muros gruesos de día?|fr|Que font les murs épais le jour ?|de|Was leisten dicke Lehmwände tagsüber?|pt|O que fazem paredes grossas de dia?|Ils absorbent lentement la chaleur.|Ils reflètent la neige.,Ils filtrent la pluie.,Ils produisent du courant.
+
+@ fr-read-marais3-3
+banner|both
+title|id|Rawa bakau sebagai penahan gelombang badai
+title|en|Coastal marshes absorbing storm energy
+title|es|Marismas costeras frente a temporales
+title|fr|Les marais côtiers face aux tempêtes
+title|de|Salzmarschen als Sturmbremsen
+title|pt|Manguezais como barreira natural
+passage|Les anciens ingénieurs asséchaient volontiers les marais maritimes, mais les relevés actuels [confirment] que les roselières absorbent la houle bien plus économiquement que le béton rigide. En outre, ce tapis vivant [piège] les alluvions et [grandit] doucement avec le niveau marin.
+gloss|confirment|id=mengonfirmasi|en=confirm|es=confirman|fr=confirment|de=bestätigen|pt=confirmam
+gloss|piège|id=menjebak / menampung|en=traps|es=atrapa|fr=piège|de=fängt auf|pt=retém
+gloss|grandit|id=bertumbuh naik|en=grows|es=crece|fr=grandit|de=wächst|pt=cresce
+q|id|Mengapa vegetasi rawa unggul melawan kenaikan muka laut?|en|Why can marshes adapt to sea level shifts?|es|¿Por qué se adaptan mejor al mar?|fr|Pourquoi s’adaptent-ils mieux au niveau marin ?|de|Warum wachsen Marschen besser mit?|pt|Por que marismas acompanham o nível do mar?|Ils piègent les alluvions et grandissent doucement.|Ils gèlent l’eau salée en hiver.,Ils coûtent plus cher que le marbre.,Ils repoussent tous les poissons.
+q|id|Apa praktik insinyur lama sebelum bukti satelit muncul?|en|What did earlier engineers do to wetlands?|es|¿Qué hacían antes los ingenieros?|fr|Que faisaient jadis les ingénieurs ?|de|Was taten frühere Ingenieure?|pt|O que engenheiros faziam antes?|Ils asséchaient les marais.|Ils peignaient les digues en bleu.,Ils creusaient des tunnels de verre.,Ils fermaient les ports.
+
+
+@ fr-read-shade-v2-3
+banner|both
+title|id|Koridor pohon peneduh kota
+title|en|Urban tree-canopy corridors
+title|es|Corredores de sombra urbana
+title|fr|Corridors d’arbres urbains
+title|de|Städtische Schattenkorridore
+title|pt|Corredores de sombra urbana
+passage|Planter des arbres indigènes le long des avenues abaisse la température de la [chaussée] jusqu’à six degrés en été. Des trottoirs plus frais incitent les [piétons] à marcher et réduisent les [émissions].
+gloss|chaussée|id=trotoar / aspal|en=pavement|es=pavimento|fr=chaussée|de=Belag|pt=pavimento
+gloss|piétons|id=pejalan kaki|en=pedestrians|es=peatones|fr=piétons|de=Fußgänger|pt=pedestres
+gloss|émissions|id=emisi|en=emissions|es=emisiones|fr=émissions|de=Emissionen|pt=emissões
+q|id|De combien les arbres rafraîchissent-ils la chaussée ?|en|De combien les arbres rafraîchissent-ils la chaussée ?|es|De combien les arbres rafraîchissent-ils la chaussée ?|fr|De combien les arbres rafraîchissent-ils la chaussée ?|de|De combien les arbres rafraîchissent-ils la chaussée ?|pt|De combien les arbres rafraîchissent-ils la chaussée ?|Jusqu’à six degrés.|Vingt degrés.,Un demi-degré.,Aucun effet.
+q|id|Comment les émissions baissent-elles ?|en|Comment les émissions baissent-elles ?|es|Comment les émissions baissent-elles ?|fr|Comment les émissions baissent-elles ?|de|Comment les émissions baissent-elles ?|pt|Comment les émissions baissent-elles ?|Plus d’habitants marchent.|Les voitures accélèrent.,Les bus s’arrêtent.,Les magasins ferment.
+
+
+@ fr-read-craft-v2-3
+banner|both
+title|id|Kebangkitan perbaikan barang
+title|en|The rise of repair cafés
+title|es|Auge de los cafés de reparación
+title|fr|Essor des cafés de réparation
+title|de|Aufschwung der Reparaturcafés
+title|pt|Alta dos cafés de reparo
+passage|Dans de nombreuses villes, les cafés de réparation réunissent des [techniciens] habiles et des habitants venus réparer grille-pain ou manteaux. En plus de réduire les [déchets], ils redonnent [confiance] dans les outils.
+gloss|techniciens|id=teknisi|en=technicians|es=técnicos|fr=techniciens|de=Techniker|pt=técnicos
+gloss|déchets|id=limbah|en=waste|es=residuos|fr=déchets|de=Abfall|pt=lixo
+gloss|confiance|id=percaya diri|en=confidence|es=confianza|fr=confiance|de=Vertrauen|pt=confiança
+q|id|Qui aide dans ces cafés ?|en|Qui aide dans ces cafés ?|es|Qui aide dans ces cafés ?|fr|Qui aide dans ces cafés ?|de|Qui aide dans ces cafés ?|pt|Qui aide dans ces cafés ?|Des techniciens habiles.|Des pilotes.,Des chanteurs.,Des auditeurs.
+q|id|Quel bénéfice s’ajoute à moins de déchets ?|en|Quel bénéfice s’ajoute à moins de déchets ?|es|Quel bénéfice s’ajoute à moins de déchets ?|fr|Quel bénéfice s’ajoute à moins de déchets ?|de|Quel bénéfice s’ajoute à moins de déchets ?|pt|Quel bénéfice s’ajoute à moins de déchets ?|La confiance pratique dans les outils.|Un réseau rapide.,Des vols moins chers.,Des horaires plus longs.

@@ -8,6 +8,7 @@ import '../app/app.dart';
 import '../app/lang.dart';
 import '../engine/jobs.dart';
 import '../engine/lore.dart';
+import 'icons.dart';
 import 'pixel.dart';
 import 'run.dart' show runRoute;
 import 'theme.dart';
@@ -24,7 +25,7 @@ Widget _figure(BuildContext context, Job job, {double size = 132, HeroPose pose 
     decoration: BoxDecoration(
       color: pal.field,
       border: Border.all(color: pal.ink, width: 1.5),
-      borderRadius: BorderRadius.circular(3),
+      borderRadius: BorderRadius.circular(Rad.folio),
     ),
     child: HeroSprite(
       garb: job.garb,
@@ -158,7 +159,7 @@ class LorePage extends StatelessWidget {
               Press(
                 onTap: () => Navigator.of(context).pop(),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
+                child: SizedBox(width: 48, height: 48, child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink))),
               ),
               Expanded(
                 child: Text(

@@ -1,0 +1,117 @@
+# Guild listen · fr · 6-king
+
+@ fr-lis-fisc-6
+banner|both
+rate|0.85|1.0
+title|id|Arsip pajak negara versus nyanyian lisan rakyat
+title|en|State ledgers vs folk songs in history
+title|es|Registros fiscales y cantos orales
+title|fr|Registres fiscaux et chants populaires
+title|de|Steuerbücher vs mündliche Lieder
+title|pt|Registros fiscais vs cantos orais
+audio|Les registres fiscaux gardent la rigueur des comptes tout en gommant la discorde ; les chants oraux, inversement, sauvent le grain sensible d’une époque même quand les dates s’estompent.
+ex|fill|Les registres gomment souvent la [discorde] sociale.|conflit
+ex|choose|Quelle faiblesse ont les chants oraux pour dater un fait ?|Les dates exactes s’y estompent.|Ils taisent toute émotion.,Ils ont été corrigés à l’encre rouge.,Ils ne citent que des chiffres.
+note|id|Kata ’inversement’ membangun keseimbangan retoris C2 yang presisi.
+note|en|’Inversement’ balances dual critique cleanly.
+note|es|’Inversement’ opone dos límites claros.
+note|fr|« Inversement » dresse un parallèle C2 exact.
+note|de|„Inversement“ setzt den C2-Gegensatz sauber.
+note|pt|’Inversement’ cria simetria C2 precisa.
+
+@ fr-lis-decim-6
+banner|both
+rate|0.85|1.0
+title|id|Kepastian palsu angka perkiraan terperinci
+title|en|False security in extra decimal digits
+title|es|Falsa precisión en cálculos inciertos
+title|fr|Fausse précision des prévisions
+title|de|Scheingenauigkeit von Prognosen
+title|pt|Ilusão de exatidão decimal
+audio|Présenter une estimation fragile à la décimale près berce l’auditoire dans une fausse assurance quant aux hypothèses sous-jacentes.
+ex|fill|L’excès de décimales berce l’auditoire d’une fausse [assurance].|sentiment
+ex|choose|Que dissimulent pourtant ces chiffres précis ?|Des hypothèses sous-jacentes fragiles.|Des pannes d’imprimerie.,Des cartes géographiques.,Des horaires d’hiver.
+note|id|Kiasan ’bercer dans une fausse assurance’ bernilai leksikal DALF C2.
+note|en|’Bercer ... assurance’ delivers sharp C2 nuance.
+note|es|’Bercer’ captura el engaño sutil.
+note|fr|« Bercer » exprime une illusion rassurante.
+note|de|„Bercer“ entspricht trügerischem Wiegen.
+note|pt|’Bercer’ traduz a ilusão suave.
+
+@ fr-lis-jevons-6
+banner|both
+rate|0.85|1.0
+title|id|Paradoks kenaikan konsumsi setelah penghematan mesin
+title|en|Energy rebound paradox in policy
+title|es|Paradoja del rebote energético
+title|fr|Le paradoxe du rebond énergétique
+title|de|Rebound-Effekt bei Effizienz
+title|pt|Paradoxo do rebote energético
+audio|Dès que des moteurs consomment bien moins par trajet, la demande globale rebondit fréquemment sauf si une tarification nette encadre l’usage libéré.
+ex|fill|La demande globale [rebondit] sans encadrement.|hausse
+ex|choose|Qu’est-ce qui évite cette hausse inattendue ?|Une tarification nette sur l’usage libéré.|Des usines peintes en blanc.,Des cartes plus grandes.,La fermeture des ports.
+note|id|Kata ’dès que’ menandai pemicu langsung fenomena ekonomi.
+note|en|’Dès que’ shows immediate causal trigger.
+note|es|’Dès que’ indica desencadenante rápido.
+note|fr|« Dès que » marque le déclencheur immédiat.
+note|de|„Dès que“ nennt den Auslöser sofort.
+note|pt|’Dès que’ marca o gatilho imediato.
+
+@ fr-lis-halle6-6
+banner|both
+rate|0.85|1.0
+title|id|Monumen megah versus rumah warga yang adaptif
+title|en|Showpiece monuments vs modest community halls
+title|es|Monumentos vistosos frente a salas locales
+title|fr|Monuments d’apparat et salles locales
+title|de|Prunkbauten vs anpassungsfähige Bürgerhäuser
+title|pt|Monumentos vs centros de bairro
+audio|Les monuments d’apparat flattent les mécènes le jour du discours, tandis que de modestes salles de quartier conquièrent l’attachement par des décennies d’usages improvisés.
+ex|fill|De modestes salles gagnent l’[attachement] par l’usage.|lien
+ex|choose|À qui plaisent d’abord les grands monuments ?|Aux mécènes le jour d’ouverture.|Aux conducteurs nocturnes.,Aux bibliothécaires.,Aux facteurs.
+note|id|Ekspresi ’usages improvisés’ menggambarkan keluwesan ruang warga.
+note|en|’Usages improvisés’ captures living civic adaptability.
+note|es|’Usages improvisés’ muestra vida cotidiana.
+note|fr|« Usages improvisés » peint la vitalité vécue.
+note|de|„Usages improvisés“ zeigt gelebte Offenheit.
+note|pt|’Usages improvisés’ retrata uso vivo.
+
+
+@ fr-lis-rhetoric-v2-6
+banner|both
+rate|0.85|1.0
+title|id|Retorika kebijakan publik
+title|en|Rhetoric of public policy
+title|es|Retórica de políticas públicas
+title|fr|Rhétorique publique
+title|de|Rhetorik öffentlicher Debatten
+title|pt|Retórica de políticas públicas
+audio|Lorsque le débat public réduit des arbitrages complexes à des slogans, les citoyens perdent le vocabulaire requis pour exiger des résultats mesurables.
+ex|fill|Les slogans privent d’un vocabulaire pour des résultats [mesurables].|nuance
+ex|choose|Quel est le danger des slogans ?|On ne peut plus évaluer les résultats mesurables.|Les discours s’allongent.,Les journaux diminuent.,Les séances avancent.
+note|id|Saisis le lien entre précision lexicale et responsabilité.
+note|en|Saisis le lien entre précision lexicale et responsabilité.
+note|es|Saisis le lien entre précision lexicale et responsabilité.
+note|fr|Saisis le lien entre précision lexicale et responsabilité.
+note|de|Saisis le lien entre précision lexicale et responsabilité.
+note|pt|Saisis le lien entre précision lexicale et responsabilité.
+
+
+@ fr-lis-historiography-v2-6
+banner|both
+rate|0.85|1.0
+title|id|Bias sumber sejarah primer
+title|en|Primary source historiography
+title|es|Historiografía de fuentes
+title|fr|Critique des sources historiques
+title|de|Quellenkritik in der Geschichte
+title|pt|Crítica de fontes históricas
+audio|Les historiens rigoureux lisent les chroniques royales à côté des registres fiscaux, car ce qu’un récit officiel omet révèle autant que ce qu’il célèbre.
+ex|fill|On croise chroniques et registres [fiscaux].|source
+ex|choose|Pourquoi croiser ces deux sources ?|Les omissions révèlent autant que les éloges.|L’encre est plus claire.,Les chroniques manquent.,Les registres sont courts.
+note|id|Repère l’antithèse entre omettre et célébrer.
+note|en|Repère l’antithèse entre omettre et célébrer.
+note|es|Repère l’antithèse entre omettre et célébrer.
+note|fr|Repère l’antithèse entre omettre et célébrer.
+note|de|Repère l’antithèse entre omettre et célébrer.
+note|pt|Repère l’antithèse entre omettre et célébrer.

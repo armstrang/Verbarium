@@ -1,0 +1,146 @@
+# Guild speak · es · 4-count
+
+@ es-spk-tele-4
+banner|both
+mode|respond
+title|id|Menganalisis dampak kerja jarak jauh pada junior
+title|en|Remote work effects on trainees
+title|es|Teletrabajo y aprendices jóvenes
+title|fr|Télétravail et jeunes recrues
+title|de|Homeoffice und Nachwuchs
+title|pt|Trabalho remoto e iniciantes
+prompt|id|Kontraskan hemat waktu perjalanan dengan hilangnya bimbingan spontan.
+prompt|en|Contrast commute savings with lost informal coaching.
+prompt|es|Contrasta ahorro horario y aprendizaje informal.
+prompt|fr|Oppose gain de trajet et mentorat informel.
+prompt|de|Vergleiche Zeitersparnis mit fehlendem Austausch.
+prompt|pt|Contraste economia de trajeto e mentoria informal.
+say|Mientras los veteranos ganan horas sin tráfico, los novatos pierden consejos informales valiosos.
+accept|mientras los veteranos ganan horas sin tráfico los novatos pierden consejos informales valiosos
+tip|id|Struktur kontras 'Mientras..., ...' sangat efektif untuk C1.
+tip|en|'Mientras...' frames clear C1 symmetry.
+tip|es|'Mientras...' crea una simetría C1 clara.
+tip|fr|« Mientras… » donne une symétrie C1 nette.
+tip|de|„Mientras…“ baut klaren C1-Kontrast.
+tip|pt|'Mientras...' cria simetria C1 clara.
+
+@ es-spk-oficio-4
+banner|both
+mode|read_aloud
+title|id|Membaca kritik desain serba sekali pakai
+title|en|Reading critique of throwaway design
+title|es|Leer crítica a la cultura desechable
+title|fr|Lire une critique du tout-jetable
+title|de|Kritik an Wegwerfkultur vorlesen
+title|pt|Ler crítica à cultura descartável
+prompt|id|Baca dengan artikulasi rapi pada 'durabilidad' dan 'atención'.
+prompt|en|Articulate 'durabilidad' and 'atención' crisply.
+prompt|es|Pronuncia con claridad 'durabilidad' y 'atención'.
+prompt|fr|Articule clairement « durabilidad » et « atención ».
+prompt|de|Sprich „durabilidad“ und „atención“ deutlich.
+prompt|pt|Articule 'durabilidad' e 'atención' com nitidez.
+say|La maestría artesanal resiste la prisa porque privilegia reparación paciente y durabilidad honesta.
+accept|la maestría artesanal resiste la prisa porque privilegia reparación paciente y durabilidad honesta
+tip|id|Pertahankan lafal jernih pada pasangan akhir kalimat.
+tip|en|Keep the closing noun pair evenly balanced.
+tip|es|Equilibra la pareja final de sustantivos.
+tip|fr|Équilibre le binôme final.
+tip|de|Schließe mit ruhigem Gleichgewicht.
+tip|pt|Equilibre os dois substantivos finais.
+
+@ es-spk-alg-4
+banner|both
+mode|respond
+title|id|Menuntut keterbukaan kriteria algoritma publik
+title|en|Requiring transparency in public algorithms
+title|es|Transparencia en decisiones automáticas
+title|fr|Transparence des décisions automatiques
+title|de|Transparenz automatischer Auswahl
+title|pt|Transparência em decisões automáticas
+prompt|id|Jelaskan mengapa keputusan otomatis yang memengaruhi warga harus bisa diaudit.
+prompt|en|Explain why public-impact scoring must allow scrutiny.
+prompt|es|Explica por qué toda evaluación pública debe ser auditable.
+prompt|fr|Explique pourquoi tout tri public doit rester vérifiable.
+prompt|de|Erkläre, warum öffentliche Scores prüfbar sein müssen.
+prompt|pt|Explique por que avaliações públicas devem ser auditáveis.
+say|Ningún filtro automático resulta legítimo mientras los afectados ignoren qué criterios aplicó.
+accept|ningún filtro automático resulta legítimo mientras los afectados ignoren qué criterios aplicó
+tip|id|Subjuntif 'ignoren' sesudah 'mientras' menandakan syarat umum C1.
+tip|en|Notice subjunctive 'ignoren' under open condition.
+tip|es|El subjuntivo 'ignoren' marca condición abierta.
+tip|fr|Le subjonctif « ignoren » exprime la condition.
+tip|de|Der Konjunktiv „ignoren“ zeigt Niveau C1.
+tip|pt|O subjuntivo 'ignoren' marca condição aberta.
+
+@ es-spk-museo-4
+banner|both
+mode|respond
+title|id|Membela gratis tiket museum umum
+title|en|Advocating free civic museum entry
+title|es|Defender acceso gratuito a museos
+title|fr|Défendre la gratuité des musées
+title|de|Freier Museumseintritt für Bürger
+title|pt|Defender entrada gratuita em museus
+prompt|id|Jelaskan perubahan persepsi dari barang mewah menjadi ruang belajar warga.
+prompt|en|Argue free access turns museums into shared learning halls.
+prompt|es|Defiende el paso de lujo a espacio común.
+prompt|fr|Explique le passage de privilège à bien commun.
+prompt|de|Erkläre den Wandel zum offenen Lernort.
+prompt|pt|Defenda museus como bem comum educativo.
+say|Suprimir la entrada convierte el museo en plaza cultural abierta en vez de privilegio cerrado.
+accept|suprimir la entrada convierte el museo en plaza cultural abierta en vez de privilegio cerrado
+tip|id|Konstruksi 'en vez de...' mengakhiri argumen dengan kontras tajam.
+tip|en|'En vez de...' delivers a crisp closing contrast.
+tip|es|'En vez de...' aporta un cierre contundente.
+tip|fr|« En vez de… » conclut avec force.
+tip|de|„En vez de…“ liefert einen starken Schluss.
+tip|pt|'En vez de...' conclui com contraste nítido.
+
+
+@ es-spk-muestra-v2-4
+banner|both
+mode|read_aloud
+title|id|Menilai bukti riset
+title|en|Evaluating research
+title|es|Evaluar evidencia
+title|fr|Évaluer des preuves
+title|de|Forschung bewerten
+title|pt|Avaliar evidências
+prompt|id|Sampaikan evaluasi sampel secara akademis.
+prompt|en|Deliver an academic sample evaluation.
+prompt|es|Expón la crítica académica.
+prompt|fr|Présente l’évaluation académique.
+prompt|de|Trage die Bewertung vor.
+prompt|pt|Apresente a avaliação.
+say|Aunque la encuesta inicial parece prometedora, se necesita una muestra más amplia antes de generalizar.
+accept|aunque la encuesta inicial parece prometedora se necesita una muestra mas amplia antes de generalizar
+tip|id|Artikulasikan 'generalizar' dengan jelas.
+tip|en|Articulate 'generalizar' clearly.
+tip|es|Articula bien 'generalizar'.
+tip|fr|Articule bien « generalizar ».
+tip|de|Sprich „generalizar“ klar aus.
+tip|pt|Articule bem 'generalizar'.
+
+@ es-spk-agua-v2-4
+banner|both
+mode|respond
+title|id|Merawat jaringan air
+title|en|Water infrastructure
+title|es|Redes de agua
+title|fr|Réseaux d’eau
+title|de|Wassernetze
+title|pt|Redes de água
+prompt|id|Bela perawatan jangka panjang.
+prompt|en|Defend preventive maintenance.
+prompt|es|Defiende el mantenimiento preventivo.
+prompt|fr|Défends l’entretien préventif.
+prompt|de|Verteidige Wartung.
+prompt|pt|Defenda manutenção preventiva.
+say|Mantener las redes de agua existentes evita averías costosas y garantiza un servicio estable para todos los vecinos.
+accept|mantener las redes de agua existentes evita averias costosas y garantiza un servicio estable para todos los vecinos
+tip|id|Tutup tegas pada 'todos los vecinos'.
+tip|en|Close firmly on 'todos los vecinos'.
+tip|es|Cierra firme en 'todos los vecinos'.
+tip|fr|Termine fermement sur la fin.
+tip|de|Schließe bestimmt ab.
+tip|pt|Feche com firmeza.

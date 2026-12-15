@@ -1,0 +1,146 @@
+# Guild speak · fr · 2-knight
+
+@ fr-spk-market-2
+banner|both
+mode|respond
+title|id|Menanyakan jadwal kereta di loket
+title|en|Asking train schedule at the ticket desk
+title|es|Preguntar horario de tren en taquilla
+title|fr|Demander l’horaire du train au guichet
+title|de|Nach der Zugabfahrt am Schalter fragen
+title|pt|Perguntar o horário do trem no guichê
+prompt|id|Petugas bertanya tujuanmu. Ucapkan pertanyaan sopan menanyakan kereta berikutnya ke Lyon.
+prompt|en|The clerk asks your destination. Politely ask for the next train to Lyon.
+prompt|es|El empleado pregunta tu destino. Pide el próximo tren a Lyon.
+prompt|fr|L’employé te demande ta destination. Demande poliment le prochain train pour Lyon.
+prompt|de|Der Beamte fragt nach deinem Ziel. Frag höflich nach dem nächsten Zug nach Lyon.
+prompt|pt|O atendente pergunta o destino. Peça o próximo trem para Lyon.
+say|Bonjour, à quelle heure part le prochain train pour Lyon, s’il vous plaît ?
+accept|à quelle heure part le prochain train pour lyon|quel est l’horaire du prochain train pour lyon|bonjour à quelle heure part le prochain train pour lyon s’il vous plaît
+tip|id|Tekankan ’s’il vous plaît’ di akhir agar terdengar wajar dan sopan.
+tip|en|Stress ’s’il vous plaît’ cleanly at the end.
+tip|es|Remarca ’s’il vous plaît’ al final.
+tip|fr|Appuie sur « s’il vous plaît » à la fin.
+tip|de|Betone „s’il vous plaît“ ruhig am Ende.
+tip|pt|Destaque ’s’il vous plaît’ no final.
+
+@ fr-spk-velo-2
+banner|both
+mode|read_aloud
+title|id|Mengapa bersepeda pagi terasa segar
+title|en|Benefits of morning cycling
+title|es|Beneficios de la bici por la mañana
+title|fr|Bienfaits du vélo matinal
+title|de|Vorteile des morgendlichen Radfahrens
+title|pt|Vantagens da bike matinal
+prompt|id|Baca dengan jeda ringan sebelum kata ’parce que’.
+prompt|en|Pause lightly right before ’parce que’.
+prompt|es|Pausa suave antes de ’parce que’.
+prompt|fr|Marque une légère pause avant « parce que ».
+prompt|de|Halte vor „parce que“ kurz inne.
+prompt|pt|Pausa leve antes de ’parce que’.
+say|Je viens à vélo chaque matin parce que l’air calme réveille l’esprit.
+accept|je viens à vélo chaque matin parce que l’air calme réveille l’esprit
+tip|id|Ingat ’à vélo’ dipakai untuk sarana beroda dua.
+tip|en|’À vélo’ is standard French idiom.
+tip|es|’À vélo’ es la preposición natural.
+tip|fr|On dit bien « à vélo » pour deux-roues.
+tip|de|Man sagt „à vélo“.
+tip|pt|Usa-se ’à vélo’ naturalmente.
+
+@ fr-spk-delai-2
+banner|both
+mode|respond
+title|id|Meminta perpanjangan laporan proyek
+title|en|Asking for extra days on a report
+title|es|Pedir aplazamiento del informe
+title|fr|Demander un délai pour le dossier
+title|de|Um Fristverlängerung bitten
+title|pt|Pedir mais prazo no relatório
+prompt|id|Jelaskan bahwa angka laboratorium baru siap besok sore.
+prompt|en|Explain that final laboratory counts finish tomorrow afternoon.
+prompt|es|Explica que los datos terminan mañana.
+prompt|fr|Explique que les relevés finissent demain.
+prompt|de|Erkläre kurz, dass Daten erst morgen vorliegen.
+prompt|pt|Explique que os dados ficam prontos amanhã.
+say|Serait-il possible de rendre le dossier lundi afin de vérifier nos relevés ?
+accept|serait-il possible de rendre le dossier lundi afin de vérifier nos relevés|pouvons-nous rendre le dossier lundi
+tip|id|Konstruksi ’afin de + infinitif’ rapi dan akademis untuk tingkat B1.
+tip|en|’Afin de’ reads crisper than ’pour’ at B1.
+tip|es|’Afin de’ suena más cuidado que ’pour’.
+tip|fr|« Afin de » soigne le style B1.
+tip|de|„Afin de“ klingt präziser am Arbeitsplatz.
+tip|pt|’Afin de’ eleva o estilo profissional.
+
+@ fr-spk-pluie-2
+banner|both
+mode|read_aloud
+title|id|Menghadapi hujan deras di tengah alun-alun
+title|en|Taking shelter during a downpour
+title|es|Refugiarse bajo los soportales
+title|fr|S’abriter d’une averse sous les arcades
+title|de|Unter Bögen vor Regen schützen
+title|pt|Abrigar-se da chuva nos pórticos
+prompt|id|Bedakan nada latar ’tombait’ dengan tindakan ’sommes réfugiés’.
+prompt|en|Differentiate ongoing ’tombait’ from finished action.
+prompt|es|Distingue la acción continua del hecho puntual.
+prompt|fr|Distingue l’imparfait « tombait » du passé composé.
+prompt|de|Trenne Zustand „tombait“ von der Handlung.
+prompt|pt|Distinga ’tombait’ da ação concluída.
+say|Comme la pluie tombait fort sur la place, nous nous sommes abrités sous les arcades.
+accept|comme la pluie tombait fort sur la place nous nous sommes abrités sous les arcades
+tip|id|Pastikan bunyi ’nous nous’ tidak hilang saat membaca cepat.
+tip|en|Articulate both ’nous’ pronouns calmly.
+tip|es|Pronuncia claros ambos ’nous’.
+tip|fr|Fais entendre les deux « nous ».
+tip|de|Sprich beide „nous“ sauber aus.
+tip|pt|Articule os dois ’nous’ com calma.
+
+
+@ fr-spk-reunion-v2-2
+banner|both
+mode|respond
+title|id|Menggeser jadwal rapat
+title|en|Rescheduling a meeting
+title|es|Mover una reunión
+title|fr|Décaler une réunion
+title|de|Meeting verschieben
+title|pt|Remarcar reunião
+prompt|id|Usulkan waktu baru dengan bahasa sopan.
+prompt|en|Propose a new time politely.
+prompt|es|Propón otro horario.
+prompt|fr|Propose un nouvel horaire.
+prompt|de|Schlage eine neue Zeit vor.
+prompt|pt|Proponha novo horário.
+say|Pourrions-nous déplacer la réunion à jeudi matin afin que chacun puisse bien se préparer ?
+accept|pourrions nous deplacer la reunion a jeudi matin afin que chacun puisse bien se preparer
+tip|id|Gunakan kondisional sopan ’Pourrions-nous’.
+tip|en|Keep ’Pourrions-nous’ warm and polite.
+tip|es|Tono cortés en ’Pourrions-nous’.
+tip|fr|Ton courtois sur « Pourrions-nous ».
+tip|de|Höflicher Ton bei „Pourrions-nous“.
+tip|pt|Tom cortês em ’Pourrions-nous’.
+
+@ fr-spk-atelier-v2-2
+banner|both
+mode|read_aloud
+title|id|Masukan lokakarya
+title|en|Workshop feedback
+title|es|Retorno del taller
+title|fr|Retour sur l’atelier
+title|de|Workshop-Feedback
+title|pt|Retorno da oficina
+prompt|id|Gabungkan apresiasi dan saran.
+prompt|en|Combine praise with a suggestion.
+prompt|es|Combina elogio y mejora.
+prompt|fr|Allie compliment et suggestion.
+prompt|de|Verbinde Lob und Tipp.
+prompt|pt|Combine elogio e dica.
+say|L’atelier était très concret, bien que des fiches imprimées aident les débutants à suivre plus vite.
+accept|l atelier etait tres concret bien que des fiches imprimees aident les debutants a suivre plus vite
+tip|id|Beri jeda halus sebelum ’bien que’.
+tip|en|Pause lightly before ’bien que’.
+tip|es|Pausa antes de ’bien que’.
+tip|fr|Pause légère avant « bien que ».
+tip|de|Kurze Pause vor „bien que“.
+tip|pt|Pausa leve antes de ’bien que’.

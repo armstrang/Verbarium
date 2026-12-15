@@ -1,0 +1,117 @@
+# Guild listen · fr · 0-peasant
+
+@ fr-lis-marche-0
+banner|both
+rate|0.85|1.0
+title|id|Pesanan pagi di toko roti
+title|en|Morning order at the bakery
+title|es|Pedido en la panadería
+title|fr|Commande à la boulangerie
+title|de|Einkauf beim Bäcker
+title|pt|Pedido na padaria
+audio|Bonjour madame, je voudrais trois pommes rouges et une petite baguette bien cuite.
+ex|fill|Le client achète trois [pommes] rouges.|fruit
+ex|choose|Que demande-t-il en plus ?|Une petite baguette.|Deux bouteilles de jus.,Un gros melon vert.,Quatre cahiers bleus.
+note|id|’Bien cuite’ berarti matang garing, istilah klasik saat membeli baguette.
+note|en|’Bien cuite’ asks for a crisp golden crust.
+note|es|’Bien cuite’ pide corteza bien dorada.
+note|fr|« Bien cuite » demande une croûte dorée et ferme.
+note|de|„Bien cuite“ meint knusprig gebacken.
+note|pt|’Bien cuite’ pede casca dourada e firme.
+
+@ fr-lis-bus-0
+banner|both
+rate|0.85|1.0
+title|id|Pengumuman bus menuju pelabuhan
+title|en|Port bus departure update
+title|es|Salida del bus hacia el puerto
+title|fr|Départ du bus pour le port
+title|de|Busabfahrt zum Hafen
+title|pt|Saída do ônibus para o porto
+audio|Attention voyageurs : le bus numéro huit pour le port partira du quai quatre à neuf heures et demie.
+ex|fill|Le bus part du quai [quatre].|numéro
+ex|choose|Où va le bus numéro huit ?|Au port.|À l’aéroport.,À la montagne.,Au stade.
+note|id|Ingat ’et demie’ berarti setengah jam lewat (09:30).
+note|en|’Et demie’ means half past nine (9:30).
+note|es|’Et demie’ equivale a y media.
+note|fr|« Et demie » indique la demi-heure (9 h 30).
+note|de|„Et demie“ heißt halb zehn (9:30).
+note|pt|’Et demie’ indica meia hora (9h30).
+
+@ fr-lis-cours-0
+banner|both
+rate|0.85|1.0
+title|id|Informasi ruang kelas hari Selasa
+title|en|Tuesday class room update
+title|es|Aula de clase del martes
+title|fr|Salle du cours du mardi
+title|de|Kursraum am Dienstag
+title|pt|Sala da aula de terça
+audio|Notre cours de français de mardi commence à dix heures dans la salle six au premier étage.
+ex|fill|Le cours a lieu dans la salle [six].|numéro
+ex|choose|Quand commence le cours ?|À dix heures.|À huit heures.,À midi.,À quinze heures.
+note|id|Di Prancis ’au premier étage’ setingkat di atas lantai dasar (’rez-de-chaussée’).
+note|en|’Premier étage’ is one level above ground.
+note|es|’Premier étage’ es la primera planta.
+note|fr|Le « premier étage » est au-dessus du rez-de-chaussée.
+note|de|„Premier étage“ liegt über dem Erdgeschoss.
+note|pt|’Premier étage’ fica acima do térreo.
+
+@ fr-lis-meteo-0
+banner|both
+rate|0.85|1.0
+title|id|Prakiraan cuaca akhir pekan
+title|en|Weekend weather report
+title|es|Previsión del fin de semana
+title|fr|Bulletin météo du week-end
+title|de|Wochenendwetterbericht
+title|pt|Boletim do tempo
+audio|Samedi le ciel restera bleu toute la journée, mais dimanche le vent apportera une petite pluie fraîche.
+ex|fill|Dimanche apportera une petite [pluie] fraîche.|temps
+ex|choose|Quel temps fera-t-il samedi ?|Un ciel bleu toute la journée.|De la neige abondante.,Un orage violent.,Un brouillard épais.
+note|id|Kata ’mais’ membalik situasi dari Sabtu cerah ke Minggu gerimis.
+note|en|’Mais’ turns sunny Saturday to rainy Sunday.
+note|es|’Mais’ separa sábado claro y domingo lluvioso.
+note|fr|« Mais » oppose samedi bleu et dimanche pluvieux.
+note|de|„Mais“ trennt Samstag von Sonntag.
+note|pt|’Mais’ contrasta sábado azul e domingo chuvoso.
+
+
+@ fr-lis-bakery-v2-0
+banner|both
+rate|0.85|1.0
+title|id|Pesanan roti pagi
+title|en|Morning bakery order
+title|es|Pedido en panadería
+title|fr|Commande à la boulangerie
+title|de|Bäckereibestellung
+title|pt|Pedido na padaria
+audio|Bonjour, vos trois pains chauds et votre tarte aux pommes sont prêts au comptoir deux.
+ex|fill|La commande est prête au comptoir [deux].|nombre
+ex|choose|Quel dessert accompagne les pains ?|Une tarte aux pommes.|Deux gâteaux au citron.,Une soupe froide.,Des fraises fraîches.
+note|id|Repère le dessert et le numéro du comptoir.
+note|en|Repère le dessert et le numéro du comptoir.
+note|es|Repère le dessert et le numéro du comptoir.
+note|fr|Repère le dessert et le numéro du comptoir.
+note|de|Repère le dessert et le numéro du comptoir.
+note|pt|Repère le dessert et le numéro du comptoir.
+
+
+@ fr-lis-library-v2-0
+banner|both
+rate|0.85|1.0
+title|id|Jam tutup perpustakaan
+title|en|Library closing notice
+title|es|Aviso de cierre de biblioteca
+title|fr|Fermeture de la bibliothèque
+title|de|Schließzeit der Bibliothek
+title|pt|Aviso de fechamento da biblioteca
+audio|Attention visiteurs, la salle de lecture ferme dans quinze minutes ; merci de rendre les livres à l’accueil.
+ex|fill|La salle ferme dans [quinze] minutes.|temps
+ex|choose|Où faut-il rendre les livres ?|À l’accueil.|À la grille du jardin.,Au troisième étage.,Au sous-sol.
+note|id|Repère le délai restant et le lieu de retour.
+note|en|Repère le délai restant et le lieu de retour.
+note|es|Repère le délai restant et le lieu de retour.
+note|fr|Repère le délai restant et le lieu de retour.
+note|de|Repère le délai restant et le lieu de retour.
+note|pt|Repère le délai restant et le lieu de retour.

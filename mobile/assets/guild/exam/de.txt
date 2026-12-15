@@ -1,0 +1,58 @@
+# Guild exam blueprints · de
+
+@ de-exam-goethe-quick
+mode|quick
+banner|all
+minutes|10
+name|id|Uji Cepat Goethe-Zertifikat
+name|en|Goethe-Zertifikat Quick Check
+name|es|Prueba rápida Goethe-Zertifikat
+name|fr|Test rapide Goethe-Zertifikat
+name|de|Goethe-Zertifikat Kurzcheck
+name|pt|Teste rápido Goethe-Zertifikat
+desc|id|16 butir kilat standar Goethe-Institut: Lesen, Hören teliti, Sprachbausteine Hukum, serta ucapan cepat.
+desc|en|16 quick Goethe-aligned items across Lesen, Hören, Law grammar, Cloze, and Sprechen.
+desc|es|16 ítems rápidos al estilo Goethe: lectura, escucha, gramática y expresión oral.
+desc|fr|16 épreuves rapides au format Goethe : lecture, écoute, grammaire et oral.
+desc|de|16 kompakte Aufgaben im Goethe-Format: Lesen, Hören, Sprachbausteine und Sprechen.
+desc|pt|16 itens rápidos no estilo Goethe: leitura, escuta, gramática e fala.
+disclaimer|id|Indikator kesiapan latihan Verbarium (setara GER/CEFR gelar aktif), bukan ujian resmi Goethe-Institut.
+disclaimer|en|Verbarium practice readiness indicator (CEFR-aligned), not an official Goethe-Institut certificate.
+disclaimer|es|Indicador orientativo de práctica (MCER), no certificado oficial del Goethe-Institut.
+disclaimer|fr|Indicateur d’entraînement (CECR), non un diplôme officiel du Goethe-Institut.
+disclaimer|de|Übungsindikator nach GER, kein offizielles Zertifikat des Goethe-Instituts.
+disclaimer|pt|Indicador de prontidão de treino (QCER), não certificado oficial Goethe.
+section|vocab|5|Wortschatz
+section|law|4|Sprachbausteine
+section|read|3|Lesen
+section|listen|3|Hören
+section|speak|1|Sprechen
+
+@ de-exam-goethe-full
+mode|full
+banner|all
+minutes|25
+name|id|Simulasi Penuh Goethe-Zertifikat
+name|en|Goethe-Zertifikat Full Simulation
+name|es|Simulacro completo Goethe-Zertifikat
+name|fr|Simulation complète Goethe-Zertifikat
+name|de|Goethe-Zertifikat Gesamtsimulation
+name|pt|Simulado completo Goethe-Zertifikat
+desc|id|Latihan lengkap 5 modul Goethe: Lesen mendalam, Hören wacana, tata bahasa kasus & verba, Schreiben, dan Sprechen.
+desc|en|Full 5-module Goethe workout: Lesen, Hören, cases & verbs, Schreiben, and Sprechen.
+desc|es|Simulacro completo de 5 módulos Goethe: lectura, escucha, casos, escritura y habla.
+desc|fr|Simulation complète des 5 modules Goethe : lecture, écoute, cas, écrit et oral.
+desc|de|Vollständige 5-Modul-Simulation im Goethe-Format: Lesen, Hören, Grammatik, Schreiben, Sprechen.
+desc|pt|Simulação completa em 5 módulos Goethe: leitura, escuta, gramática, escrita e fala.
+disclaimer|id|Indikator kesiapan latihan Verbarium (setara GER/CEFR gelar aktif), bukan ujian resmi Goethe-Institut.
+disclaimer|en|Verbarium practice readiness indicator (CEFR-aligned), not an official Goethe-Institut certificate.
+disclaimer|es|Indicador orientativo de práctica (MCER), no certificado oficial del Goethe-Institut.
+disclaimer|fr|Indicateur d’entraînement (CECR), non un diplôme officiel du Goethe-Institut.
+disclaimer|de|Übungsindikator nach GER, kein offizielles Zertifikat des Goethe-Instituts.
+disclaimer|pt|Indicador de prontidão de treino (QCER), não certificado oficial Goethe.
+section|read|6|Lesen
+section|listen|4|Hören
+section|vocab|6|Wortschatz
+section|law|4|Sprachbausteine
+section|write|1|Schreiben
+section|speak|1|Sprechen

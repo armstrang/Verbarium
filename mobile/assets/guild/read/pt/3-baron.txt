@@ -1,0 +1,93 @@
+# Guild read · pt · 3-baron
+
+@ pt-read-bib3-3
+banner|both
+title|id|Perpustakaan umum sebagai bengkel sosial kota
+title|en|Libraries evolving into civic workshops
+title|es|Bibliotecas como talleres sociales
+title|fr|Bibliothèques comme ateliers partagés
+title|de|Bibliotheken als offene Werkstätten
+title|pt|Bibliotecas como oficinas cívicas
+passage|As bibliotecas públicas [evoluíram] de depósitos silenciosos para oficinas comunitárias onde moradores emprestam ferramentas ao lado de romances. Oferecendo mesas gratuitas de conserto, essas casas [aproximam] faixas etárias que o consumo comercial costuma [afastar].
+gloss|evoluíram|id=berevolusi|en=evolved|es=evolucionaron|fr=ont évolué|de=entwickelten sich|pt=evoluíram
+gloss|aproximam|id=mendekatkan|en=bring closer|es=acercan|fr=rapprochent|de=bringen zusammen|pt=aproximam
+gloss|afastar|id=menjauhkan|en=push apart|es=separar|fr=éloigner|de=trennen|pt=afastar
+q|id|Benda apa selain buku yang dipinjamkan warga?|en|What non-book items can patrons borrow?|es|¿Qué más prestan las bibliotecas?|fr|Qu’emprunte-t-on hors des livres ?|de|Was leiht man außer Büchern?|pt|O que mais se empresta lá?|Ferramentas úteis.|Automóveis elétricos.,Roupas de gala.,Passagens aéreas.
+q|id|Fungsi sosial apa yang muncul dari ruang perbaikan bersama?|en|What social effect do repair tables foster?|es|¿Qué efecto social generan?|fr|Quel lien social produisent-elles ?|de|Welche soziale Wirkung entsteht?|pt|Que efeito social elas geram?|Aproximam diferentes faixas etárias.|Fecham praças públicas.,Dobram taxas locais.,Proíbem conversas calmas.
+
+@ pt-read-mao3-3
+banner|both
+title|id|Mencatat dengan tangan versus mengetik verbatim
+title|en|Longhand note-taking vs verbatim typing
+title|es|Apuntes manuales frente a teclado
+title|fr|Notes à la main et compréhension
+title|de|Handschrift vs schnelles Mittippen
+title|pt|Notas à mão vs digitação literal
+passage|Pesquisas de cognição [indicam] que digitar aulas palavra por palavra no teclado mantém o pensamento apenas na superfície. Escrever mais devagar à mão obriga o aluno a [condensar] argumentos essenciais em ordem própria, [garantindo] melhor desempenho em provas conceituais.
+gloss|indicam|id=menunjukkan|en=indicate|es=indican|fr=indiquent|de=zeigen|pt=indicam
+gloss|condensar|id=memadatkan inti|en=condense|es=condensar|fr=condenser|de=verdichten|pt=condensar
+gloss|garantindo|id=menjamin|en=ensuring|es=garantizando|fr=garantissant|de=sichernd|pt=garantindo
+q|id|Apa kelemahan mengetik persis semua ucapan dosen?|en|What drawback comes from verbatim typing?|es|¿Qué fallo tiene teclear literal?|fr|Quel défaut a la frappe littérale ?|de|Was ist das Problem beim Mittippen?|pt|Qual a falha de digitar tudo literal?|O raciocínio permanece superficial.|Os teclados estragam rápido.,As telas apagam todo minuto.,Os professores falam baixo demais.
+q|id|Mengapa kecepatan pena yang lambat justru berguna?|en|How does slower handwriting help learners?|es|¿Por qué ayuda ir más lento a mano?|fr|Pourquoi écrire moins vite aide-t-il ?|de|Warum hilft das langsamere Schreiben?|pt|Como escrever mais devagar ajuda?|Obriga a condensar argumentos essenciais.|Permite desenhar margens largas.,Economiza bateria elétrica.,Evita ler textos longos.
+
+@ pt-read-patio3-3
+banner|both
+title|id|Pendinginan alami pada arsitektur berpintu angin
+title|en|Passive cooling in courtyard architecture
+title|es|Frescor pasivo en casas de patio
+title|fr|Fraîcheur passive de l’habitat ancien
+title|de|Passive Kühlung alter Hofhäuser
+title|pt|Resfriamento passivo tradicional
+passage|Séculos antes do ar condicionado mecânico, casas antigas em regiões quentes [aproveitavam] paredes espessas e pátios sombreados. Durante o dia a terra crua [absorve] calor aos poucos, e de madrugada janelas altas [dissipam] o ar morno para fora sem gasto elétrico.
+gloss|aproveitavam|id=memanfaatkan|en=harnessed|es=aprovechaban|fr=exploitaient|de=nutzten|pt=aproveitavam
+gloss|absorve|id=menyerap|en=absorbs|es=absorbe|fr=absorbe|de=nimmt auf|pt=absorve
+gloss|dissipam|id=mengalirkan keluar|en=vent / dissipate|es=disipan|fr=évacuent|de=leiten ab|pt=dissipam
+q|id|Kapan udara hangat dialirkan keluar lewat jendela tinggi?|en|When do high openings vent warm air?|es|¿Cuándo sale el aire tibio?|fr|Quand l’air tiède s’évacue-t-il ?|de|Wann entweicht die warme Luft?|pt|Quando o ar morno sai?|De madrugada.|Ao meio-dia forte.,Apenas sob chuva pesada.,Com todas janelas fechadas.
+q|id|Bagaimana sifat dinding tanah tebal pada siang hari?|en|How do thick earthen walls act by day?|es|¿Cómo actúan los muros de día?|fr|Quel rôle jouent les murs épais le jour ?|de|Was tun dicke Lehmwände tagsüber?|pt|O que fazem paredes grossas de dia?|Absorvem calor aos poucos.|Geram vento artificial.,Refletem neve branca.,Armazenam água salgada.
+
+@ pt-read-mangue3-3
+banner|both
+title|id|Hutan bakau sebagai pelindung garis pantai
+title|en|Coastal mangroves buffering storm surges
+title|es|Manglares como escudo costeiro
+title|fr|Mangroves contre les tempêtes
+title|de|Küstenwälder gegen Sturmfluten
+title|pt|Manguezais como barreira natural
+passage|Antigamente engenheiros drenavam manguezais para expandir cais secos, porém medições atuais [comprovam] que raízes vivas amortecem ressacas muito mais barato que muros rígidos. Além disso, o mangue [retém] sedimentos e [cresce] junto com lentas altas do mar.
+gloss|comprovam|id=membuktikan|en=prove|es=comprueban|fr=prouvent|de=belegen|pt=comprovam
+gloss|retém|id=menahan|en=traps|es=retiene|fr=retient|de=hält zurück|pt=retém
+gloss|cresce|id=tumbuh ikut naik|en=grows|es=crece|fr=pousse|de=wächst|pt=cresce
+q|id|Mengapa bakau alami lebih tangguh melawan kenaikan muka laut?|en|Why can mangroves outlast concrete seawalls?|es|¿Por qué superan al hormigón?|fr|Pourquoi s’adaptent-ils mieux que le béton ?|de|Warum übertreffen Mangroven Beton?|pt|Por que manguezais superam muros rígidos?|Retêm sedimentos e acompanham lentas altas do mar.|Custam o triplo de aço.,Congelam ondas noturnas.,Bloqueiam barcos pequenos.
+q|id|Kesalahan proyek masa lampau apa yang ditinggalkan?|en|What past engineering habit was reversed?|es|¿Qué hábito antiguo se corrigió?|fr|Quelle erreur passée est abandonnée ?|de|Was taten frühere Ingenieure falsch?|pt|Que erro antigo foi corrigido?|Drenar manguezais para ganhar cais secos.|Medir marés por satélite.,Pintar bóias de amarelo.,Plantar coqueiros nas praças.
+
+
+@ pt-read-shade-v2-3
+banner|both
+title|id|Koridor pohon peneduh kota
+title|en|Urban tree-canopy corridors
+title|es|Corredores de sombra urbana
+title|fr|Corridors d’arbres urbains
+title|de|Städtische Schattenkorridore
+title|pt|Corredores de sombra urbana
+passage|Plantar árvores nativas em avenidas asfaltadas reduz a temperatura do [pavimento] em até seis graus no verão. Calçadas mais frescas incentivam [pedestres] a caminhar e reduzem [emissões].
+gloss|pavimento|id=trotoar / aspal|en=pavement|es=pavimento|fr=chaussée|de=Belag|pt=pavimento
+gloss|pedestres|id=pejalan kaki|en=pedestrians|es=peatones|fr=piétons|de=Fußgänger|pt=pedestres
+gloss|emissões|id=emisi|en=emissions|es=emisiones|fr=émissions|de=Emissionen|pt=emissões
+q|id|Quanto as árvores resfriam o pavimento?|en|Quanto as árvores resfriam o pavimento?|es|Quanto as árvores resfriam o pavimento?|fr|Quanto as árvores resfriam o pavimento?|de|Quanto as árvores resfriam o pavimento?|pt|Quanto as árvores resfriam o pavimento?|Até seis graus.|Até vinte graus.,Meio grau.,Nada.
+q|id|Como as emissões diminuem?|en|Como as emissões diminuem?|es|Como as emissões diminuem?|fr|Como as emissões diminuem?|de|Como as emissões diminuem?|pt|Como as emissões diminuem?|Mais pessoas caminham curtas distâncias.|Carros correm mais.,Ônibus param.,Lojas fecham.
+
+
+@ pt-read-craft-v2-3
+banner|both
+title|id|Kebangkitan perbaikan barang
+title|en|The rise of repair cafés
+title|es|Auge de los cafés de reparación
+title|fr|Essor des cafés de réparation
+title|de|Aufschwung der Reparaturcafés
+title|pt|Alta dos cafés de reparo
+passage|Em várias cidades, cafés de reparo reúnem [técnicos] experientes e moradores com torradeiras ou casacos rasgados. Além de reduzir [lixo], devolvem [confiança] prática no uso de ferramentas.
+gloss|técnicos|id=teknisi|en=technicians|es=técnicos|fr=techniciens|de=Techniker|pt=técnicos
+gloss|lixo|id=limbah|en=waste|es=residuos|fr=déchets|de=Abfall|pt=lixo
+gloss|confiança|id=percaya diri|en=confidence|es=confianza|fr=confiance|de=Vertrauen|pt=confiança
+q|id|Quem ajuda nesses cafés?|en|Quem ajuda nesses cafés?|es|Quem ajuda nesses cafés?|fr|Quem ajuda nesses cafés?|de|Quem ajuda nesses cafés?|pt|Quem ajuda nesses cafés?|Técnicos experientes.|Pilotos.,Cantores.,Auditores.
+q|id|Qual benefício extra é destacado?|en|Qual benefício extra é destacado?|es|Qual benefício extra é destacado?|fr|Qual benefício extra é destacado?|de|Qual benefício extra é destacado?|pt|Qual benefício extra é destacado?|Confiança prática com ferramentas.|Internet rápida.,Voos baratos.,Mais expediente.

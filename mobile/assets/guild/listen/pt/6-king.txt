@@ -1,0 +1,117 @@
+# Guild listen · pt · 6-king
+
+@ pt-lis-fisco-6
+banner|both
+rate|0.85|1.0
+title|id|Arsip resmi pajak vs nyanyian lisan rakyat
+title|en|State ledgers vs folk songs as sources
+title|es|Registros fiscales frente a coplas
+title|fr|Registres fiscaux et chants oraux
+title|de|Steuerbücher vs Volkslieder
+title|pt|Registros fiscais vs cantos orais
+audio|Livros fiscais preservam contas rigorosas enquanto apagam protestos; cantigas populares, inversamente, guardam textura afetiva mesmo quando datas precisas se apagam.
+ex|fill|Livros fiscais costumam apagar [protestos].|conflito
+ex|choose|Qual limitação têm as cantigas populares?|Datas precisas costumam se apagar.|Escondem emoções humanas.,Mudam valores de impostos.,Usam apenas cifras secas.
+note|id|Kontras simetris 'enquanto ...; ..., inversamente, ...' sangat khas tingkat C2.
+note|en|'Inversamente' draws exact symmetrical balance.
+note|es|'Inversamente' equilibra dos límites.
+note|fr|« Inversamente » oppose avec justesse C2.
+note|de|„Inversamente“ setzt C2-Symmetrie.
+note|pt|'Inversamente' equilibra os dois limites C2.
+
+@ pt-lis-dec-6
+banner|both
+rate|0.85|1.0
+title|id|Kepastian semu angka perkiraan desimal
+title|en|Illusion of decimal certainty in forecasts
+title|es|Falsa exactitud en pronósticos
+title|fr|Fausse précision des prévisions
+title|de|Scheingenauigkeit von Prognosen
+title|pt|Falsa exatidão em previsões
+audio|Divulgar previsão incerta como setenta e dois vírgula quatro por cento embala o público em falsa segurança sobre premissas frágeis.
+ex|fill|O excesso de decimais gera falsa [segurança].|ilusão
+ex|choose|O que permanece escondido sob os décimos exatos?|Premissas frágeis do modelo.|Erros gráficos de cor.,Horários de verão.,Taxas postais.
+note|id|Kata kerja 'embala' (menimang/meninabobokan) membawa kritik retoris halus C2.
+note|en|'Embala em falsa segurança' captures subtle C2 critique.
+note|es|'Embala' transmite ilusión sutil.
+note|fr|« Embala » rend l’illusion apaisante.
+note|de|„Embala“ meint trügerisches Wiegen.
+note|pt|'Embala' traduz a ilusão suave C2.
+
+@ pt-lis-jevons-6
+banner|both
+rate|0.85|1.0
+title|id|Paradoks kenaikan konsumsi saat mesin kian hemat
+title|en|Energy rebound paradox in policy
+title|es|Paradoja del rebote energético
+title|fr|Paradoxe du rebond énergétique
+title|de|Rebound-Effekt bei Energieeinsparung
+title|pt|Paradoxo do rebote energético
+audio|Sempre que motores passam a gastar menos por viagem, o consumo total frequentemente retorna a subir salvo se regras tarifárias limitarem a folga poupada.
+ex|fill|O consumo total volta a [subir] sem regras.|efeito
+ex|choose|O que impede esse repique inesperado?|Regras tarifárias sobre a folga poupada.|Pintar fábricas de branco.,Fechar estações de trem.,Cortar mapas escolares.
+note|id|Konjungsi bersyarat 'salvo se' menuntut futuro do subjuntivo ('limitarem').
+note|en|'Salvo se + limitarem' uses future subjunctive cleanly.
+note|es|'Salvo se' marca condición restrictiva.
+note|fr|« Salvo se » pose la condition politique clé.
+note|de|„Salvo se“ nennt die Gegenbedingung.
+note|pt|'Salvo se' pede futuro do subjuntivo ('limitarem').
+
+@ pt-lis-monu-6
+banner|both
+rate|0.85|1.0
+title|id|Monumen megah vs balai warga yang adaptif
+title|en|Grand monuments vs adaptable town halls
+title|es|Monumentos vistosos frente a centros locales
+title|fr|Monuments d’apparat et salles locales
+title|de|Prunkbauten vs anpassungsfähige Bürgerhäuser
+title|pt|Monumentos vs centros comunitários vivos
+audio|Monumentos grandiosos lisonjeiam doadores na abertura oficial, enquanto modestas casas de bairro conquistam afeto por décadas de adaptação improvisada.
+ex|fill|Casas de bairro ganham afeto pela [adaptação] cotidiana.|uso
+ex|choose|A quem agradam antes os monumentos grandiosos?|Aos doadores na abertura.|Aos técnicos noturnos.,Aos carteiros rurais.,Aos jardineiros voluntários.
+note|id|Kata 'lisonjeiam' memberi sentuhan kritik lembut atas pamer sesaat.
+note|en|'Lisonjeiam' subtly critiques ceremonial vanity.
+note|es|'Lisonjeiam' ironiza sobre halagos breves.
+note|fr|« Lisonjeiam » critique la vanité d’apparat.
+note|de|„Lisonjeiam“ deckt Eitelkeit sanft auf.
+note|pt|'Lisonjeiam' critica com leveza a vaidade.
+
+
+@ pt-lis-rhetoric-v2-6
+banner|both
+rate|0.85|1.0
+title|id|Retorika kebijakan publik
+title|en|Rhetoric of public policy
+title|es|Retórica de políticas públicas
+title|fr|Rhétorique publique
+title|de|Rhetorik öffentlicher Debatten
+title|pt|Retórica de políticas públicas
+audio|Quando o debate público reduz dilemas complexos a slogans, os cidadãos perdem o vocabulário necessário para cobrar resultados mensuráveis.
+ex|fill|Slogans reduzem o vocabulário para cobrar resultados [mensuráveis].|nuance
+ex|choose|Qual é o perigo dos slogans?|Impedem cobrar resultados mensuráveis.|Alongam discursos.,Cortam gráficos.,Antecipam reuniões.
+note|id|Perceba o vínculo entre vocabulário e prestação de contas.
+note|en|Perceba o vínculo entre vocabulário e prestação de contas.
+note|es|Perceba o vínculo entre vocabulário e prestação de contas.
+note|fr|Perceba o vínculo entre vocabulário e prestação de contas.
+note|de|Perceba o vínculo entre vocabulário e prestação de contas.
+note|pt|Perceba o vínculo entre vocabulário e prestação de contas.
+
+
+@ pt-lis-historiography-v2-6
+banner|both
+rate|0.85|1.0
+title|id|Bias sumber sejarah primer
+title|en|Primary source historiography
+title|es|Historiografía de fuentes
+title|fr|Critique des sources historiques
+title|de|Quellenkritik in der Geschichte
+title|pt|Crítica de fontes históricas
+audio|Historiadores rigorosos leem crônicas reais ao lado de livros fiscais, pois o que a narrativa oficial omite revela tanto quanto o que celebra.
+ex|fill|Crônicas são lidas com livros [fiscais].|fonte
+ex|choose|Por que cruzar crônicas e livros fiscais?|Omissões revelam tanto quanto elogios.|A tinta é mais viva.,Crônicas somem.,Livros são curtos.
+note|id|Observe a antítese entre omitir e celebrar.
+note|en|Observe a antítese entre omitir e celebrar.
+note|es|Observe a antítese entre omitir e celebrar.
+note|fr|Observe a antítese entre omitir e celebrar.
+note|de|Observe a antítese entre omitir e celebrar.
+note|pt|Observe a antítese entre omitir e celebrar.

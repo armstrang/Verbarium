@@ -1,0 +1,147 @@
+# Guild write · pt · 3-baron
+
+@ pt-wrt-report-3
+banner|both
+kind|guided
+title|id|Ringkasan tren jalur bus khusus kota
+title|en|Summary of urban transit trends
+title|es|Resumen de tendencias de transporte urbano
+title|fr|Résumé des tendances de transport urbain
+title|de|Zusammenfassung der Stadtverkehrstrends
+title|pt|Resumo das tendências de transporte urbano
+prompt|id|Tulis 35–70 kata dalam Bahasa Portugis menjelaskan mengapa jalur bus khusus mengurangi kemacetan, gunakan kata 'corredor' dan 'reduzir'.
+prompt|en|Write 35–70 words explaining why dedicated bus lanes ease congestion using 'corredor' and 'reduzir'.
+prompt|es|Escribe 35–70 palabras explicando por qué los carriles bus reducen el atasco con 'corredor' y 'reduzir'.
+prompt|fr|Écris 35 à 70 mots expliquant pourquoi les voies de bus réduisent les embouteillages avec « corredor » et « reduzir ».
+prompt|de|Schreibe 35–70 Wörter darüber, wie Busspuren Staus verringern, mit „corredor“ und „reduzir“.
+prompt|pt|Escreva 35 a 70 palavras explicando por que faixas exclusivas diminuem o trânsito usando 'corredor' e 'reduzir'.
+must|min=38|max=95|kw=corredor|kw=reduz,reduzir
+model|A criação de um corredor exclusivo para ônibus permite que o transporte público mantenha velocidade constante nos horários de pico. Como consequência, mais moradores escolhem deixar o carro em casa, o que ajuda a reduzir os congestionamentos nas avenidas principais e diminui o tempo médio de deslocamento.
+rubric|id|Menjelaskan sebab-akibat jalur khusus terhadap lalu lintas;Memakai kata 'corredor' dan bentuk 'reduzir' dengan tepat;Kalimat memakai kata hubung yang runtut
+rubric|en|Explains cause and effect on congestion;Uses 'corredor' and 'reduzir';Connects ideas smoothly
+rubric|es|Explica causa y efecto en tráfico;Usa 'corredor' y 'reduzir';Nexos claros
+rubric|fr|Explique le lien sur le trafic ;Utilise « corredor » et « reduzir » ;Connecteurs clairs
+rubric|de|Erklärt Wirkung der Busspur;Nutzt „corredor“ und „reduzir“;Klare Konnektoren
+rubric|pt|Explica causa e efeito no trânsito;Usa 'corredor' e 'reduzir';Liga ideias com clareza
+
+@ pt-wrt-papel3-3
+banner|both
+kind|guided
+title|id|Membaca mendalam: kertas cetak vs layar
+title|en|Long-form reading: print vs screens
+title|es|Papel frente a pantalla en lectura larga
+title|fr|Papier ou écran en lecture longue
+title|de|Papier gegen Bildschirm beim tiefen Lesen
+title|pt|Papel vs tela na leitura densa
+prompt|id|Tulis 40–90 kata mengulas keunggulan kertas cetak dalam menyerap struktur esai panjang memakai 'foco' dan 'memória'.
+prompt|en|Write 40–90 words explaining why print aids deep focus and memory using 'foco' and 'memória'.
+prompt|es|Escribe 40–90 palabras sobre ventajas del papel con 'foco' y 'memória'.
+prompt|fr|Écris 40 à 90 mots sur l’atout du papier avec « foco » et « memória ».
+prompt|de|Schreibe 40–90 Wörter über gedruckte Texte mit „foco“ und „memória“.
+prompt|pt|Escreva 40–90 palavras sobre leitura impressa com 'foco' e 'memória'.
+must|min=38|max=95|kw=foco|kw=memória,memoria
+model|Arquivos digitais facilitam muito buscas rápidas, mas rolar telas contínuas enfraquece nossa memória espacial de onde cada argumento ficava na página. Folhas impressas fixam ideias em cantos visíveis e afastam alertas constantes. Consequentemente, muitos estudantes sustentam melhor o foco ao examinar ensaios longos.
+rubric|id|Menghargai keunggulan pencarian digital terlebih dahulu;Memakai 'foco' dan 'memória';Konektor logis ('Consequentemente') akurat
+rubric|en|Credits quick digital search before drawback;Uses 'foco' and 'memória';Clean B2 connectors
+rubric|es|Cita mérito digital antes del límite;Usa 'foco' y 'memória';Conectores B2 sólidos
+rubric|fr|Note l’atout numérique puis sa limite ;Utilise « foco » et « memória » ;Cohésion B2
+rubric|de|Nennt Vorteil vor Kritik;Nutzt „foco“ und „memória“;B2-Aufbau sauber
+rubric|pt|Cita mérito digital antes da falha;Usa 'foco' e 'memória';Conectivos B2
+
+@ pt-wrt-pecas3-3
+banner|both
+kind|guided
+title|id|Kewajiban suku cadang untuk elektronik rumah tangga
+title|en|Standard spare parts for home devices
+title|es|Repuestos obligatorios para aparatos
+title|fr|Pièces détachées obligatoires
+title|de|Pflicht zu Ersatzteilen
+title|pt|Peças de reposição obrigatórias
+prompt|id|Tulis 40–90 kata mendukung kewajiban penyediaan suku cadang guna menekan limbah elektronik memakai 'lixo' dan 'peças'.
+prompt|en|Write 40–90 words backing spare-part laws to cut waste using 'lixo' and 'peças'.
+prompt|es|Escribe 40–90 palabras sobre repuestos con 'lixo' y 'peças'.
+prompt|fr|Écris 40 à 90 mots sur les pièces détachées avec « lixo » et « peças ».
+prompt|de|Schreibe 40–90 Wörter über Ersatzteile mit „lixo“ und „peças“.
+prompt|pt|Escreva 40–90 palavras defendendo peças de reposição com 'lixo' e 'peças'.
+must|min=38|max=95|kw=lixo|kw=peças,pecas
+model|Baterias coladas transformam desgastes simples em compras caras e multiplicam o lixo eletrônico evitável. Exigir dos fabricantes a venda de peças padronizadas permite que oficinas locais consertem aparelhos em minutos. Assim famílias economizam sem impedir nenhuma inovação tecnológica genuína.
+rubric|id|Menghubungkan desain tertutup dengan limbah elektronik;Memakai 'lixo' dan 'peças';Menanggapi kekhawatiran inovasi
+rubric|en|Links glued design to e-waste;Uses 'lixo' and 'peças';Handles innovation objection
+rubric|es|Asocia sellado con residuos;Usa 'lixo' y 'peças';Responde sobre innovación
+rubric|fr|Relie collage et rebuts ;Utilise « lixo » et « peças » ;Répond sur l’innovation
+rubric|de|Verbindet Verklebung mit Müll;Nutzt „lixo“ und „peças“;Innovationseinwand gelöst
+rubric|pt|Liga design selado ao lixo;Usa 'lixo' e 'peças';Responde sobre inovação
+
+@ pt-wrt-gap3-3
+banner|both
+kind|guided
+title|id|Menimbang tahun kerja terstruktur sebelum kuliah
+title|en|Gap year before college study
+title|es|Año laboral antes de la universidad
+title|fr|Année de césure avant l’université
+title|de|Zwischenjahr vor dem Studium
+title|pt|Ano prático antes da faculdade
+prompt|id|Tulis 40–90 kata membandingkan masuk universitas langsung dengan mengambil satu tahun kerja terencana memakai 'maturidade' dan 'rumo'.
+prompt|en|Write 40–90 words comparing direct university entry vs a structured work year using 'maturidade' and 'rumo'.
+prompt|es|Escribe 40–90 palabras sopesando un año previo laboral con 'maturidade' y 'rumo'.
+prompt|fr|Écris 40 à 90 mots sur une année de césure avec « maturidade » et « rumo ».
+prompt|de|Schreibe 40–90 Wörter über ein Praxisjahr vor dem Studium mit „maturidade“ und „rumo“.
+prompt|pt|Escreva 40–90 palavras avaliando ano prático pré-curso usando 'maturidade' e 'rumo'.
+must|min=38|max=95|kw=maturidade|kw=rumo
+model|Ingressar logo na faculdade mantém vivo o ritmo regular dos estudos escolares. Porém, dedicar doze meses planejados a um estágio ou projeto social constrói maturidade prática e esclarece o verdadeiro rumo acadêmico do jovem. Quem define metas concretas retorna com empenho renovado.
+rubric|id|Menimbang dua jalur secara berimbang;Memakai 'maturidade' dan 'rumo';Menambahkan syarat tujuan konkret
+rubric|en|Weighs both options fairly;Uses 'maturidade' and 'rumo';Notes concrete-goals rule
+rubric|es|Equilibra ambas vías;Usa 'maturidade' y 'rumo';Señala metas concretas
+rubric|fr|Pèse les deux voies ;Utilise « maturidade » et « rumo » ;Condition claire posée
+rubric|de|Wägt beide Wege ab;Nutzt „maturidade“ und „rumo“;Bedingung klar
+rubric|pt|Equilibra os dois caminhos;Usa 'maturidade' e 'rumo';Condição clara
+
+
+@ pt-wrt-transit-w-v2-3
+banner|both
+kind|guided
+title|id|Opini transportasi umum gratis
+title|en|Opinion on low-fare transit
+title|es|Opinión sobre transporte público
+title|fr|Avis sur les transports publics
+title|de|Meinung zum Nahverkehr
+title|pt|Opinião sobre transporte público
+prompt|id|Escreva 40–90 palavras avaliando o transporte acessível com 'no entanto' e 'passageiros'.
+prompt|en|Escreva 40–90 palavras avaliando o transporte acessível com 'no entanto' e 'passageiros'.
+prompt|es|Escreva 40–90 palavras avaliando o transporte acessível com 'no entanto' e 'passageiros'.
+prompt|fr|Escreva 40–90 palavras avaliando o transporte acessível com ’no entanto’ e ’passageiros’.
+prompt|de|Escreva 40–90 palavras avaliando o transporte acessível com 'no entanto' e 'passageiros'.
+prompt|pt|Escreva 40–90 palavras avaliando o transporte acessível com 'no entanto' e 'passageiros'.
+must|min=35|max=105|kw=no entanto|kw=passageiros
+model|Ônibus urbanos acessíveis ajudam passageiros diários a economizar enquanto reduzem o congestionamento no centro. No entanto, tarifas menores não bastam sem investimento em pontualidade e abrigos limpos. Quando a confiabilidade cresce junto com o preço justo, muitos motoristas migram com facilidade.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ pt-wrt-library-w-v2-3
+banner|both
+kind|guided
+title|id|Peran perpustakaan umum modern
+title|en|Role of modern public libraries
+title|es|Papel de las bibliotecas públicas
+title|fr|Rôle des bibliothèques publiques
+title|de|Rolle öffentlicher Bibliotheken
+title|pt|Papel das bibliotecas públicas
+prompt|id|Escreva 40–90 palavras defendendo bibliotecas públicas com 'comunidade' e 'embora'.
+prompt|en|Escreva 40–90 palavras defendendo bibliotecas públicas com 'comunidade' e 'embora'.
+prompt|es|Escreva 40–90 palavras defendendo bibliotecas públicas com 'comunidade' e 'embora'.
+prompt|fr|Escreva 40–90 palavras defendendo bibliotecas públicas com ’comunidade’ e ’embora’.
+prompt|de|Escreva 40–90 palavras defendendo bibliotecas públicas com 'comunidade' e 'embora'.
+prompt|pt|Escreva 40–90 palavras defendendo bibliotecas públicas com 'comunidade' e 'embora'.
+must|min=35|max=105|kw=comunidade|kw=embora
+model|Embora muitos textos digitais estejam disponíveis na rede, as bibliotecas públicas continuam sendo pilares insubstituíveis de cada comunidade. Elas oferecem mesas silenciosas, acesso confiável e oficinas gratuitas sem barreiras. Preservar esses espaços compartilhados protege a igualdade de oportunidades.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

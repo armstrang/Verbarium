@@ -1,0 +1,146 @@
+# Guild speak · de · 4-count
+
+@ de-spk-homeoffice-4
+banner|both
+mode|respond
+title|id|Menimbang kerja jarak jauh terhadap tim baru
+title|en|Impact of remote work on trainees
+title|es|Impacto del teletrabajo en novatos
+title|fr|Impact du télétravail sur les jeunes
+title|de|Homeoffice und Berufsanfänger
+title|pt|Home office e profissionais júnior
+prompt|id|Tekankan hilangnya belajar informal bagi staf muda.
+prompt|en|Highlight how young staff miss informal daily mentoring.
+prompt|es|Destaca la pérdida de mentoría informal.
+prompt|fr|Souligne la perte d’échange spontané.
+prompt|de|Betone fehlenden spontanen Austausch für Jüngere.
+prompt|pt|Destaque a perda de mentoria informal.
+say|Während erfahrene Kräfte Zeit sparen, fehlt Berufsanfängern der spontane Austausch vor Ort.
+accept|während erfahrene kräfte zeit sparen fehlt berufsanfängern der spontane austausch vor ort
+tip|id|Gunakan struktur kontras C1 'Während..., fehlt...'.
+tip|en|Anchor the C1 contrast with 'Während...'.
+tip|es|La conjunción 'Während' organiza el contraste C1.
+tip|fr|« Während » structure l’opposition C1.
+tip|de|„Während“ gliedert den C1-Gegensatz sauber.
+tip|pt|Use 'Während' para estruturar o contraste C1.
+
+@ de-spk-craft-4
+banner|both
+mode|read_aloud
+title|id|Membaca kutipan budaya kerajinan guild
+title|en|Reading about traditional guild craft
+title|es|Leer sobre cultura artesanal
+title|fr|Lire sur l’artisanat traditionnel
+title|de|Über Handwerkskultur lesen
+title|pt|Ler sobre tradição artesanal
+prompt|id|Baca dengan mantap, jaga panjang vokal 'ā' pada Maßstab.
+prompt|en|Maintain steady composure across longer compound nouns.
+prompt|es|Mantén serenidad con los nombres compuestos.
+prompt|fr|Garde un débit posé sur les noms composés.
+prompt|de|Lies lange Komposita ruhig durch.
+prompt|pt|Mantenha ritmo sereno em substantivos compostos.
+say|Sorgfältige Handarbeit widersteht der Eile und setzt auf reparierbare Beständigkeit.
+accept|sorgfältige handarbeit widersteht der eile und setzt auf reparierbare beständigkeit
+tip|id|Pisahkan tekanan jelas pada 'Hand-arbeit' dan 'Be-ständigkeit'.
+tip|en|Keep compound boundaries crisp.
+tip|es|Distingue con nitidez las partes del compuesto.
+tip|fr|Détache nettement les mots composés.
+tip|de|Artikuliere Wortteile sauber.
+tip|pt|Articule claramente as partes dos compostos.
+
+@ de-spk-ai-4
+banner|both
+mode|respond
+title|id|Menuntut transparansi seleksi otomatis
+title|en|Calling for audit transparency
+title|es|Exigir transparencia en algoritmos
+title|fr|Exiger la transparence algorithmique
+title|de|Transparenz bei Algorithmen fordern
+title|pt|Exigir transparência algorítmica
+prompt|id|Nyatakan mengapa sistem penilaian otomatis wajib bisa dijelaskan kepada warga.
+prompt|en|Explain why automated scoring must remain explainable.
+prompt|es|Explica por qué los criterios deben ser explicables.
+prompt|fr|Explique pourquoi tout tri automatique doit rester lisible.
+prompt|de|Erkläre, warum Systeme nachvollziehbar bleiben müssen.
+prompt|pt|Explique por que avaliações automáticas devem ser explicáveis.
+say|Automatisierte Auswahlverfahren bleiben fragwürdig, solange Betroffene die Kriterien nicht einsehen können.
+accept|automatisierte auswahlverfahren bleiben fragwürdig solange betroffene die kriterien nicht einsehen können
+tip|id|Klausa 'solange...' menyatakan syarat keberlanjutan secara tegas.
+tip|en|'Solange' pins down the accountability condition.
+tip|es|'Solange' fija la condición de transparencia.
+tip|fr|« Solange » fixe la condition d’équité.
+tip|de|„Solange“ formuliert die Kontrollbedingung klar.
+tip|pt|'Solange' define a condição de transparência.
+
+@ de-spk-art-4
+banner|both
+mode|respond
+title|id|Menilai museum masuk gratis bagi pelajar
+title|en|Supporting free entry to public collections
+title|es|Apoyar entrada gratuita para estudiantes
+title|fr|Défendre l’accès libre aux collections
+title|de|Freier Eintritt für Lernende
+title|pt|Apoiar entrada gratuita a acervos
+prompt|id|Jelaskan bahwa koleksi terbuka mengundang rasa ingin tahu lintas latar belakang.
+prompt|en|Argue that open galleries invite curiosity across backgrounds.
+prompt|es|Sostén que las salas abiertas despiertan vocaciones.
+prompt|fr|Affirme que l’accès libre éveille la curiosité.
+prompt|de|Erkläre, wie offene Museen Teilhabe ermöglichen.
+prompt|pt|Defenda que acervos abertos estimulam curiosidade.
+say|Ein freier Eintritt macht Kunst zu einem gemeinsamen Bildungsraum statt zu einem Luxusgut.
+accept|ein freier eintritt macht kunst zu einem gemeinsamen bildungsraum statt zu einem luxusgut
+tip|id|Kontras '...statt zu...' langsung terdengar persuasif.
+tip|en|'Statt zu...' creates a crisp rhetorical parallel.
+tip|es|'Statt zu...' construye un paralelo eficaz.
+tip|fr|« Statt zu… » crée un parallèle percutant.
+tip|de|„Statt zu…“ setzt ein klares Schlussbild.
+tip|pt|'Statt zu...' cria um paralelo persuasivo.
+
+
+@ de-spk-studie-v2-4
+banner|both
+mode|read_aloud
+title|id|Menilai data penelitian
+title|en|Evaluating study data
+title|es|Evaluar datos de estudio
+title|fr|Évaluer une étude
+title|de|Studiendaten bewerten
+title|pt|Avaliar dados de estudo
+prompt|id|Bacakan kesimpulan metodologis dengan tenang.
+prompt|en|Read a methodological critique calmly.
+prompt|es|Lee la crítica metodológica.
+prompt|fr|Lis la critique méthodologique.
+prompt|de|Lies die Methodenkritik sachlich.
+prompt|pt|Leia a crítica metodológica.
+say|Obwohl die erste Umfrage ermutigend wirkt, braucht es eine breitere Langzeitstudie für belastbare Schlüsse.
+accept|obwohl die erste umfrage ermutigend wirkt braucht es eine breitere langzeitstudie fur belastbare schlusse
+tip|id|Artikulasikan 'Langzeitstudie' dengan mantap.
+tip|en|Articulate 'Langzeitstudie' cleanly.
+tip|es|Articula bien 'Langzeitstudie'.
+tip|fr|Articule bien « Langzeitstudie ».
+tip|de|Sprich „Langzeitstudie“ klar aus.
+tip|pt|Articule bem 'Langzeitstudie'.
+
+@ de-spk-wasser-v2-4
+banner|both
+mode|respond
+title|id|Perawatan infrastruktur air
+title|en|Maintaining water networks
+title|es|Mantener redes de agua
+title|fr|Entretenir les réseaux d’eau
+title|de|Wassernetze erhalten
+title|pt|Manter redes de água
+prompt|id|Bela perawatan infrastruktur dasar.
+prompt|en|Defend preventive infrastructure maintenance.
+prompt|es|Defiende el mantenimiento preventivo.
+prompt|fr|Défends l’entretien préventif.
+prompt|de|Verteidige vorbeugende Wartung.
+prompt|pt|Defenda manutenção preventiva.
+say|Die laufende Wartung bestehender Leitungen verhindert teure Ausfälle und sichert die Versorgung aller Haushalte.
+accept|die laufende wartung bestehender leitungen verhindert teure ausfalle und sichert die versorgung aller haushalte
+tip|id|Jaga tekanan suara pada 'verhindert' dan 'sichert'.
+tip|en|Stress 'verhindert' and 'sichert'.
+tip|es|Enfatiza 'verhindert'.
+tip|fr|Appuie sur « verhindert ».
+tip|de|Betone „verhindert“ und „sichert“.
+tip|pt|Enfatize 'verhindert'.

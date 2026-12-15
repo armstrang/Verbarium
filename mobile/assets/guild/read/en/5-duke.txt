@@ -1,0 +1,93 @@
+# Guild read · en · 5-duke
+
+@ en-read-aiwork-5
+banner|both
+title|id|Otomasi tugas dan hilangnya magang junior
+title|en|Automation and the missing apprenticeship
+title|es|Automatización y crisis del aprendizaje
+title|fr|Automatisation et perte d’apprentissage
+title|de|Automation und fehlende Lehrjahre
+title|pt|Automação e a perda da base júnior
+passage|When software absorbs routine drafting, firms eagerly celebrate instant speed without noticing the hollowing of entry-level rungs. Senior mastery traditionally [ripened] through reviewing tedious early drafts; removing that [apprenticeship] risks leaving future directors without the judgment to spot subtle [flaws].
+gloss|ripened|id=matang terasah|en=ripened|es=maduraba|fr=mûrissait|de=reifte|pt=amadurecia
+gloss|apprenticeship|id=masa magang bimbingan|en=apprenticeship|es=aprendizaje|fr=apprentissage|de=Lehrzeit|pt=aprendizado prático
+gloss|flaws|id=cacat tersembunyi|en=flaws|es=fallos|fr=défauts|de=Mängel|pt=falhas
+q|id|Risiko jangka panjang apa yang sering terlewat dari kecepatan otomatis?|en|What long-term risk gets overlooked by instant automation?|es|¿Qué riesgo a largo plazo se ignora?|fr|Quel risque durable est négligé ?|de|Welches Langzeitrisiko wird übersehen?|pt|Que risco de longo prazo é ignorado?|Weakening how juniors develop critical judgment.|Slower printer ink drying.,Higher electricity voltage.,Noise in open offices.
+q|id|Bagaimana keahlian senior dulunya terbentuk?|en|How did senior mastery traditionally grow?|es|¿Cómo crecía la maestría sénior?|fr|Comment mûrissait l’expertise senior ?|de|Wie wuchs frühere Meisterschaft?|pt|Como crescia a maestria sênior?|Through hands-on practice on routine drafts.|From memorizing glossy brochures.,By skipping introductory courses.,During brief summer retreats.
+
+@ en-read-trust-5
+banner|both
+title|id|Mengapa kejelasan prosedur mengalahkan niat baik
+title|en|Procedural clarity in public trust
+title|es|Claridad procesal y confianza pública
+title|fr|Clarté des règles et confiance
+title|de|Verfahrensklarheit schafft Vertrauen
+title|pt|Clareza de rito e confiança pública
+passage|Public cynicism rarely springs solely from bad outcomes; often people lose faith when rules shift [opaquely] midstream. Transparent criteria cannot guarantee universal agreement, yet visible [recourse] persuades skeptics that decisions rest on steady principle rather than private [improvisation].
+gloss|opaquely|id=secara buram/tertutup|en=opaquely|es=opacamente|fr=opacément|de=undurchsichtig|pt=opacamente
+gloss|recourse|id=jalur keberatan sah|en=recourse|es=recurso|fr=recours|de=Rechtsmittel|pt=recurso formal
+gloss|improvisation|id=improvisasi sewenang-wenang|en=improvisation|es=improvisación|fr=improvisation|de=Willkür|pt=improviso arbitrário
+q|id|Kapan skeptis tetap percaya meski tidak setuju dengan hasil akhir?|en|What preserves trust even when outcomes disappoint?|es|¿Qué conserva la confianza pese al desacuerdo?|fr|Qu’est-ce qui garde la confiance ?|de|Was erhält Vertrauen trotz Gegenmeinung?|pt|O que preserva a confiança apesar do dissenso?|Consistent transparent rules and clear recourse.|Secret fast-track committees.,Frequent rule reversals.,Emotional press slogans.
+q|id|Apa penyebab umum sinisme publik menurut teks?|en|What triggers public cynicism besides poor outcomes?|es|¿Qué dispara el cinismo público?|fr|Qu’alimente le cynisme public ?|de|Was löst öffentlichen Zynismus aus?|pt|O que gera cinismo público além de maus resultados?|Rules changing opaquely halfway through.|Too many neighborhood gardens.,Written archival dates.,Public school holidays.
+
+@ en-read-darksky-5
+banner|toefl
+title|id|Kegelapan malam bagi migrasi burung
+title|en|Dark corridors for migrating birds
+title|es|Corredores oscuros para aves migratorias
+title|fr|Couloirs nocturnes pour oiseaux migrateurs
+title|de|Dunkle Zugkorridore für Vögel
+title|pt|Corredores escuros na migração de aves
+passage|Nocturnal songbirds navigate vast continents by starlight and geomagnetic cues, yet glowing office towers [disorient] weary flocks into circling glass walls until dawn exhaustion. Voluntary blackout pledges during peak migration weeks have slashed fatal collisions dramatically without [compromising] street-level [security].
+gloss|disorient|id=membingungkan arah|en=disorient|es=desorientan|fr=désorientent|de=verwirren|pt=desorientam
+gloss|compromising|id=mengorbankan|en=compromising|es=comprometer|fr=compromettre|de=gefährden|pt=comprometer
+gloss|security|id=keamanan jalan|en=security|es=seguridad|fr=sécurité|de=Sicherheit|pt=segurança
+q|id|Mengapa gedung perkantoran berisiko saat musim migrasi?|en|Why do lit glass towers threaten birds?|es|¿Por qué amenazan los edificios?|fr|Pourquoi les tours menacent-elles les oiseaux ?|de|Warum gefährden Glastürme Zugvögel?|pt|Por que torres de vidro ameaçam aves?|Bright glare traps birds circling near glass.|Roofs freeze earlier than fields.,Wind turbines stop spinning.,Street trees lose autumn seeds.
+q|id|Apakah pemadaman cahaya atas membuat jalan raya bahaya?|en|Did dimming upper towers hurt street security?|es|¿Afectó apagar pisos altos a la seguridad?|fr|L’extinction a-t-elle nui à la sûreté ?|de|Schadete das Abschalten der Sicherheit?|pt|Apagar andares altos prejudicou a segurança?|No; street-level safety stayed intact.|Yes; sidewalks closed completely.,Yes; buses doubled fares.,Yes; parks flooded daily.
+
+@ en-read-dial-5
+banner|ielts
+title|id|Standarisasi ejaan dan hilangnya dialek
+title|en|Standard spelling and regional nuance
+title|es|Ortografía estándar y matices locales
+title|fr|Orthographe standard et nuances locales
+title|de|Rechtschreibnorm und Mundart
+title|pt|Ortografia padrão e nuances regionais
+passage|Widespread print literacy forged shared civic debate across distant counties, yet uniform dictionaries quietly cast regional idioms as rustic errors. Modern archivists consequently treat nineteenth-century parish letters as precious [witnesses] to cadence and humor before national primers [leveled] spoken [variety].
+gloss|witnesses|id=saksi otentik|en=witnesses|es=testigos|fr=témoins|de=Zeugen|pt=testemunhas
+gloss|leveled|id=meratakan / menyeragamkan|en=leveled|es=allanaron|fr=nivelèrent|de=einebneten|pt=nivelaram
+gloss|variety|id=keragaman ragam tutur|en=variety|es=variedad|fr=variété|de=Vielfalt|pt=variedade
+q|id|Apa sisi ganda dari penyebaran kamus standar nasional?|en|What double effect did uniform print literacy bring?|es|¿Qué doble efecto trajo la norma?|fr|Quel double effet eut la norme ?|de|Welche Doppelwirkung hatte die Norm?|pt|Que efeito duplo trouxe a norma única?|Shared public debate alongside sidelining idioms.|Cheaper postage for islands.,Higher timber harvests.,Fewer coastal storms.
+q|id|Mengapa surat jemaat tua dihargai para pengarsip?|en|Why do archivists value parish letters?|es|¿Por qué valoran cartas antiguas?|fr|Pourquoi chérir ces lettres locales ?|de|Warum schätzen Archivare alte Briefe?|pt|Por que arquivistas prezam cartas locais?|They preserve authentic regional cadence.|They contain silver stamps.,They list royal tax tables.,They were bound in gold.
+
+
+@ en-read-metrics-v2-5
+banner|both
+title|id|Hukum Goodhart dalam metrik
+title|en|Goodhart's law in institutions
+title|es|La ley de Goodhart
+title|fr|La loi de Goodhart
+title|de|Goodharts Gesetz
+title|pt|A lei de Goodhart
+passage|Once a single numerical [proxy] becomes the sole target for funding, institutions predictably optimize the score rather than the underlying [mission]. Sound governance therefore pairs quantitative indicators with qualitative [audits].
+gloss|proxy|id=ukuran wakil|en=proxy|es=indicador|fr=indicateur|de=Kennzahl|pt=indicador
+gloss|mission|id=misi inti|en=mission|es=misión|fr=mission|de=Auftrag|pt=missão
+gloss|audits|id=audit mendalam|en=audits|es=auditorías|fr=audits|de=Prüfungen|pt=auditorias
+q|id|What happens when one metric becomes the sole target?|en|What happens when one metric becomes the sole target?|es|What happens when one metric becomes the sole target?|fr|What happens when one metric becomes the sole target?|de|What happens when one metric becomes the sole target?|pt|What happens when one metric becomes the sole target?|Institutions optimize the score over the mission.|Funding doubles automatically.,Staff stop measuring.,Quality rises effortlessly.
+q|id|How does sound governance counter this distortion?|en|How does sound governance counter this distortion?|es|How does sound governance counter this distortion?|fr|How does sound governance counter this distortion?|de|How does sound governance counter this distortion?|pt|How does sound governance counter this distortion?|By pairing numbers with qualitative audits.|By hiding all scores.,By removing budgets.,By shortening reports.
+
+
+@ en-read-architecture-v2-5
+banner|ielts
+title|id|Arsitektur adaptif iklim
+title|en|Passive climate architecture
+title|es|Arquitectura climática pasiva
+title|fr|Architecture climatique passive
+title|de|Passive Klimaarchitektur
+title|pt|Arquitetura climática passiva
+passage|Traditional courtyard houses achieved thermal [comfort] through cross-ventilation, thick lime walls, and recessed [shutters]. Modern designers increasingly revisit these vernacular [principles] to cut mechanical cooling loads.
+gloss|comfort|id=kenyamanan|en=comfort|es=confort|fr=confort|de=Komfort|pt=conforto
+gloss|shutters|id=daun jendela|en=shutters|es=contraventanas|fr=volets|de=Läden|pt=venezianas
+gloss|principles|id=prinsip|en=principles|es=principios|fr=principes|de=Prinzipien|pt=princípios
+q|id|How did courtyard houses stay cool?|en|How did courtyard houses stay cool?|es|How did courtyard houses stay cool?|fr|How did courtyard houses stay cool?|de|How did courtyard houses stay cool?|pt|How did courtyard houses stay cool?|Via cross-ventilation, thick walls, and shutters.|Via diesel generators.,Via glass towers.,Via underground fans.
+q|id|Why do modern architects revisit these principles?|en|Why do modern architects revisit these principles?|es|Why do modern architects revisit these principles?|fr|Why do modern architects revisit these principles?|de|Why do modern architects revisit these principles?|pt|Why do modern architects revisit these principles?|To reduce mechanical cooling loads.|To eliminate windows.,To ban stone walls.,To speed up elevators.

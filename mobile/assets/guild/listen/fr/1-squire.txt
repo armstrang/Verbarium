@@ -1,0 +1,117 @@
+# Guild listen · fr · 1-squire
+
+@ fr-lis-cine-1
+banner|both
+rate|0.85|1.0
+title|id|Ajakan menonton film dokumenter
+title|en|Friend proposing a documentary film
+title|es|Invitación a ver un documental
+title|fr|Invitation à un film documentaire
+title|de|Einladung zu einem Dokumentarfilm
+title|pt|Convite para documentário
+audio|Vendredi soir, le vieux cinéma passe un film sur les oiseaux migrateurs. On prend des billets pour dix-neuf heures ?
+ex|fill|Le film parle des oiseaux [migrateurs].|sujet
+ex|choose|À quelle heure commence la séance ?|À dix-neuf heures.|À quatorze heures.,À vingt-deux heures.,À seize heures.
+note|id|Dalam percakapan akrab, ’On prend...?’ digunakan seperti ’Bisa kita beli...?’.
+note|en|’On prend...?’ is everyday spoken ’Shall we grab...?’
+note|es|’On prend...?’ equivale a ’¿Compramos...?’.
+note|fr|« On prend… ? » est très naturel à l’oral.
+note|de|„On prend…?“ ersetzt mündlich „nous“.
+note|pt|’On prend...?’ soa muito natural na fala.
+
+@ fr-lis-objet-1
+banner|both
+rate|0.85|1.0
+title|id|Dompet ditemukan di taman kota
+title|en|Notebook found in the park
+title|es|Objeto encontrado en el parque
+title|fr|Carnet retrouvé au parc
+title|de|Gefundenes Heft im Park
+title|pt|Caderno encontrado no parque
+audio|Hier après-midi, un visiteur a trouvé un carnet vert près de la fontaine et l’a déposé à l’accueil du musée.
+ex|fill|Le carnet était près de la [fontaine].|lieu
+ex|choose|Où le propriétaire peut-il le récupérer ?|À l’accueil du musée.|À la gare centrale.,Dans une boulangerie.,Sur un banc jaune.
+note|id|Passé composé ’a trouvé’ dan ’a déposé’ merangkai peristiwa berurutan.
+note|en|Follow both passé composé steps smoothly.
+note|es|Sigue la secuencia en passé composé.
+note|fr|Suis les deux étapes au passé composé.
+note|de|Beachte die Abfolge im Passé composé.
+note|pt|Acompanhe os dois eventos no passé composé.
+
+@ fr-lis-velo1-1
+banner|both
+rate|0.85|1.0
+title|id|Aturan pengembalian sepeda sewaan
+title|en|Rental bicycle return notice
+title|es|Norma de devolución de bicicletas
+title|fr|Règle de retour des vélos
+title|de|Rückgabe von Leihrädern
+title|pt|Regra de devolução das bicicletas
+audio|Après votre promenade, attachez le vélo au support bleu devant le pont et rendez la clé au guichet jaune.
+ex|fill|Attachez le vélo au support [bleu].|couleur
+ex|choose|Où faut-il rendre la clé ?|Au guichet jaune.|Dans un panier rouge.,À la bibliothèque.,Sur le quai nord.
+note|id|Tangkap pasangan warna pembeda ’support bleu’ dan ’guichet jaune’.
+note|en|Track distinct color cues: blue rack, yellow booth.
+note|es|Distingue los colores: azul y amarillo.
+note|fr|Repère les couleurs distinctes : bleu puis jaune.
+note|de|Merke die Farben Blau und Gelb.
+note|pt|Note as cores distintas: azul e amarelo.
+
+@ fr-lis-med-1
+banner|both
+rate|0.85|1.0
+title|id|Perubahan jadwal periksa klinik
+title|en|Rescheduled clinic appointment
+title|es|Cambio en cita médica
+title|fr|Décalage de rendez-vous
+title|de|Verlegung eines Kliniktermins
+title|pt|Remarcação clínica
+audio|Monsieur Garnier, votre rendez-vous de mercredi avec le docteur Lemaire est déplacé par urgence à dix heures moins le quart.
+ex|fill|La nouvelle heure est dix heures moins le [quart].|horaire
+ex|choose|Pourquoi le rendez-vous change-t-il ?|Pour une urgence médicale.|Pour travaux routiers.,Pour jour férié.,Pour panne de train.
+note|id|Ingat! ’Dix heures moins le quart’ selalu berarti 09:45.
+note|en|Note well: ’dix heures moins le quart’ = 9:45!
+note|es|Recuerda: menos cuarto equivale a las 9:45.
+note|fr|« Dix heures moins le quart » signifie 9 h 45.
+note|de|„Moins le quart“ heißt Viertel vor (9:45).
+note|pt|’Moins le quart’ significa quinze para (9h45).
+
+
+@ fr-lis-ferry-v2-1
+banner|both
+rate|0.85|1.0
+title|id|Pengumuman feri pelabuhan
+title|en|Harbor ferry announcement
+title|es|Anuncio del ferri
+title|fr|Annonce du ferry
+title|de|Fährdurchsage im Hafen
+title|pt|Aviso da balsa no porto
+audio|Passagers pour l’Île Verte, l’embarquement commence au quai six car le vent fort a retardé le quai trois.
+ex|fill|L’embarquement commence au quai [six].|quai
+ex|choose|Pourquoi le quai a-t-il changé ?|À cause du vent fort.|À cause de la neige.,À cause d’un défilé.,À cause de travaux.
+note|id|Repère la cause introduite par car.
+note|en|Repère la cause introduite par car.
+note|es|Repère la cause introduite par car.
+note|fr|Repère la cause introduite par car.
+note|de|Repère la cause introduite par car.
+note|pt|Repère la cause introduite par car.
+
+
+@ fr-lis-museum-v2-1
+banner|both
+rate|0.85|1.0
+title|id|Tur berpemandu museum
+title|en|Museum guided tour
+title|es|Visita guiada al museo
+title|fr|Visite guidée du musée
+title|de|Museumsführung
+title|pt|Visita guiada ao museu
+audio|Notre visite guidée gratuite commence près de la fontaine en bronze à quatorze heures trente et dure quarante minutes.
+ex|fill|Le départ a lieu près de la fontaine en [bronze].|repère
+ex|choose|Combien de temps dure la visite ?|Quarante minutes.|Dix minutes.,Deux heures.,Toute la soirée.
+note|id|Retiens le point de repère et la durée.
+note|en|Retiens le point de repère et la durée.
+note|es|Retiens le point de repère et la durée.
+note|fr|Retiens le point de repère et la durée.
+note|de|Retiens le point de repère et la durée.
+note|pt|Retiens le point de repère et la durée.

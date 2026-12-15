@@ -1,0 +1,58 @@
+# Guild exam blueprints · fr
+
+@ fr-exam-delf-quick
+mode|quick
+banner|all
+minutes|10
+name|id|Uji Cepat DELF / DALF
+name|en|DELF / DALF Quick Check
+name|es|Prueba rápida DELF / DALF
+name|fr|Test rapide DELF / DALF
+name|de|DELF / DALF Kurzcheck
+name|pt|Teste rápido DELF / DALF
+desc|id|16 butir cepat sesuai kerangka Prancis: membaca, menyimak audio, tata bahasa Hukum, kosakata celah, dan tutur singkat.
+desc|en|16 quick DELF/DALF-style items across reading, listening, Law grammar, lexical cloze, and speaking.
+desc|es|16 ítems rápidos estilo DELF/DALF: lectura, escucha, gramática, léxico y oral.
+desc|fr|16 épreuves rapides au format DELF/DALF : lecture, écoute, structures, lexique et oral.
+desc|de|16 DELF/DALF-Aufgaben: Lesen, Hören, Grammatik, Wortschatz und Sprechen.
+desc|pt|16 itens rápidos DELF/DALF: leitura, escuta, gramática, léxico e fala.
+disclaimer|id|Indikator kesiapan latihan Verbarium (setara CECR/CEFR gelar aktif), bukan ijazah resmi France Éducation.
+disclaimer|en|Verbarium practice readiness indicator (CEFR-aligned), not an official France Éducation international diploma.
+disclaimer|es|Indicador orientativo de práctica (MCER), no diploma oficial DELF/DALF.
+disclaimer|fr|Indicateur d’entraînement (CECR), non un diplôme officiel France Éducation international.
+disclaimer|de|Übungsindikator (GER), kein offizielles DELF/DALF-Diplom.
+disclaimer|pt|Indicador de prontidão de treino (QCER), não diploma oficial DELF/DALF.
+section|vocab|5|Lexique en contexte
+section|law|4|Structures de la langue
+section|read|3|Compréhension des écrits
+section|listen|3|Compréhension orale
+section|speak|1|Production orale
+
+@ fr-exam-delf-full
+mode|full
+banner|all
+minutes|25
+name|id|Simulasi Penuh DELF / DALF
+name|en|DELF / DALF Full Simulation
+name|es|Simulacro completo DELF / DALF
+name|fr|Simulation complète DELF / DALF
+name|de|DELF / DALF Gesamtsimulation
+name|pt|Simulado completo DELF / DALF
+desc|id|Simulasi lengkap 5 komponen standar Prancis: bacaan panjang, audio menyimak, struktur Hukum, produksi tulis, dan produksi tutur.
+desc|en|Full 5-part French proficiency workout across Reading, Listening, Law structures, Writing, and Speaking.
+desc|es|Simulacro integral de 5 pruebas francesas: lectura, escucha, estructura, escritura y oral.
+desc|fr|Simulation complète en 5 volets : écrits, oral, structures, rédaction et prise de parole.
+desc|de|Vollständige 5-Teile-Simulation: Lesen, Hören, Strukturen, Schreiben, Sprechen.
+desc|pt|Simulação completa em 5 etapas: leitura, escuta, estruturas, redação e oral.
+disclaimer|id|Indikator kesiapan latihan Verbarium (setara CECR/CEFR gelar aktif), bukan ijazah resmi France Éducation.
+disclaimer|en|Verbarium practice readiness indicator (CEFR-aligned), not an official France Éducation international diploma.
+disclaimer|es|Indicador orientativo de práctica (MCER), no diploma oficial DELF/DALF.
+disclaimer|fr|Indicateur d’entraînement (CECR), non un diplôme officiel France Éducation international.
+disclaimer|de|Übungsindikator (GER), kein offizielles DELF/DALF-Diplom.
+disclaimer|pt|Indicador de prontidão de treino (QCER), não diploma oficial DELF/DALF.
+section|read|6|Compréhension des écrits
+section|listen|4|Compréhension de l’oral
+section|vocab|6|Maîtrise du lexique
+section|law|4|Structures grammaticales
+section|write|1|Production écrite
+section|speak|1|Production orale

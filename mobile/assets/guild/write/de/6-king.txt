@@ -1,0 +1,147 @@
+# Guild write · de · 6-king
+
+@ de-wrt-reibung6-6
+banner|both
+kind|guided
+title|id|Esai C2: Mengapa hilangnya gesekan berpikir berbahaya
+title|en|Essay: Why cognitive friction matters
+title|es|Ensayo: Valor de la fricción cognitiva
+title|fr|Essai : Valeur de la friction intellectuelle
+title|de|Essay: Produktive Reibung im Denken
+title|pt|Ensaio: O valor do atrito intelectual
+prompt|id|Tulis 55–140 kata menganalisis perbedaan antara hambatan birokrasi yang sia-sia dan 'gesekan produktif' dalam berpikir memakai 'Reibung' dan 'Urteil'.
+prompt|en|Write 55–140 words contrasting bureaucratic friction with productive cognitive friction using 'Reibung' and 'Urteil'.
+prompt|es|Escribe 55–140 palabras sobre fricción fértil y criterio con 'Reibung' y 'Urteil'.
+prompt|fr|Écris 55 à 140 mots sur l’effort intellectuel et le jugement avec « Reibung » et « Urteil ».
+prompt|de|Schreibe 55–140 Wörter über produktive Denk-Reibung mit „Reibung“ und „Urteil“.
+prompt|pt|Escreva 55–140 palavras sobre atrito produtivo e juízo usando 'Reibung' e 'Urteil'.
+must|min=52|max=145|kw=reibung|kw=urteil,urteilskraft
+model|Moderne Werkzeuge beseitigen mit Recht lästige Formulare im Alltag, doch völlige Mühelosigkeit wird im geistigen Arbeiten rasch trügerisch. Wer einen heiklen Aufsatz entwirft, fremde Lyrik überträgt oder alte Quellen prüft, begegnet fruchtbarer Reibung, die vorschnelle Behauptungen an harten Gegenfragen bricht. Wo jeder Widerstand fehlt, vervielfältigt Geschwindigkeit bloß gefällige Irrtümer ohne Halt. Das Bewahren bewusster Denkpausen schützt daher eigenes Urteil davor, feine Unterscheidungen zugunsten bequemer Routine preiszugeben.
+rubric|id|Membedakan hambatan administrasi dan gesekan kognitif bermakna;Memakai 'Reibung' dan 'Urteil';Bahasa esai C2 dengan kalimat akhir tajam
+rubric|en|Separates petty friction from deep reflection;Uses 'Reibung' and 'Urteil';Polished C2 conclusion
+rubric|es|Distingue traba trivial y reflexión;Usa 'Reibung' y 'Urteil';Cierre C2 elevado
+rubric|fr|Distingue gêne futile et effort fécond ;Utilise « Reibung » et « Urteil » ;Éloquence C2
+rubric|de|Trennt Bürokratie von Denk-Reibung;Nutzt „Reibung“ und „Urteil“;C2-Präzision
+rubric|pt|Separa burocracia e reflexão fértil;Usa 'Reibung' e 'Urteil';C2 refinado
+
+@ de-wrt-pflege6-6
+banner|both
+kind|guided
+title|id|Menjaga infrastruktur vital melampaui siklus pemilu
+title|en|Sustaining civic works past short terms
+title|es|Continuidad pública más allá de mandatos
+title|fr|Préserver les biens publics dans la durée
+title|de|Daseinsvorsorge jenseits kurzer Wahljahre
+title|pt|Zelar por obras além dos mandatos
+prompt|id|Tulis 55–140 kata tentang perlindungan anggaran perawatan air bersih dan arsip kota memakai 'Pflege' dan 'Generationen'.
+prompt|en|Write 55–140 words on protecting silent maintenance of waterworks and archives using 'Pflege' and 'Generationen'.
+prompt|es|Escribe 55–140 palabras sobre continuidad en mantenimiento con 'Pflege' y 'Generationen'.
+prompt|fr|Écris 55 à 140 mots sur l’entretien public durable avec « Pflege » et « Generationen ».
+prompt|de|Schreibe 55–140 Wörter über Verlässlichkeit über Wahlperioden mit „Pflege“ und „Generationen“.
+prompt|pt|Escreva 55–140 palavras sobre manutenção pública duradoura com 'Pflege' e 'Generationen'.
+must|min=52|max=145|kw=pflege|kw=generationen
+model|Jede blühende Gemeinde ruht auf stillen Wasserleitungen, geologischen Katastern und sauberen Archiven aus früheren Jahrzehnten. Weil unspektakuläre Wartung keine glänzenden Banddurchschnitte liefert, vertagen kurzfristige Haushalte nötige Kontrollen häufig zugunsten sichtbarer Neubauten. Verantwortliche Stadtpolitik begreift leise Pflege jedoch als unantastbares Gemeingut unter fachlicher Aufsicht und offener Berichtspflicht, sodass Lebensadern unbeschadet durch viele Generationen hindurch verlässlich tragen.
+rubric|id|Menyoroti ketegangan antara peresmian baru dan perawatan senyap;Memakai 'Pflege' dan 'Generationen';Mekanisme akuntabilitas publik jelas
+rubric|en|Exposes bias toward flashy openings;Uses 'Pflege' and 'Generationen';Names public audit control
+rubric|es|Opone obra vistosa y mantenimiento;Usa 'Pflege' y 'Generationen';Propone control técnico
+rubric|fr|Opone inauguration et entretien discret ;Utilise « Pflege » et « Generationen » ;Contrôle clair
+rubric|de|Kontrastiert Prunk und Wartung;Nutzt „Pflege“ und „Generationen“;Governance konkret
+rubric|pt|Contrasta vitrine e manutenção;Usa 'Pflege' e 'Generationen';Controle técnico claro
+
+@ de-wrt-markt6-6
+banner|both
+kind|guided
+title|id|Ekonomi kuantitatif dan sejarah lisan dalam tata pasar
+title|en|Quantification vs oral memory in urban markets
+title|es|Economía cuantitativa y memoria oral
+title|fr|Modèles chiffrés et mémoire marchande
+title|de|Zahlenmodelle und Ortsgedächtnis
+title|pt|Modelos numéricos e memória local
+prompt|id|Tulis 55–140 kata tentang perlunya menggabungkan angka perputaran dagang dengan pengamatan sosial memakai 'messen' dan 'ergänzen'.
+prompt|en|Write 55–140 words on pairing turnover figures with ethnography in market planning using 'messen' and 'ergänzen'.
+prompt|es|Escribe 55–140 palabras sobre unir cifras y etnografía con 'messen' y 'ergänzen'.
+prompt|fr|Écris 55 à 140 mots pour marier chiffres et récits avec « messen » et « ergänzen ».
+prompt|de|Schreibe 55–140 Wörter über Ökonomie und Ethnografie mit „messen“ und „ergänzen“.
+prompt|pt|Escreva 55–140 palavras unindo dados e etnografia usando 'messen' e 'ergänzen'.
+must|min=52|max=145|kw=messen|kw=ergänzen,ergaenzen
+model|Volkswirte stützen sich mit Recht auf einheitliche Preisreihen, weil diese Umsätze über große Bezirke hinweg sauber messen. Dennoch erfasst keine Tabelle allein, warum ältere Händlerinnen unter bestimmten Steingewölben gegenseitige Kinderaufsicht und informellen Kredit teilen. Erst wenn Zahlenmodelle qualitative Ortsgeschichte gleichberechtigt ergänzen, vermeiden Umbaupläne den folgenreichen Irrtum, gewachsene Nachbarschaftsnetze unter klinischem Beton spurlos wegzupflügen.
+rubric|id|Menghargai ketepatan ukuran ekonomi sekaligus menandai batasnya;Memakai 'messen' dan 'ergänzen';Metafora konkret & diksi C2 tajam
+rubric|en|Honors economic measurement before naming limits;Uses 'messen' and 'ergänzen';Rich C2 phrasing
+rubric|es|Valora las cifras antes de marcar límites;Usa 'messen' y 'ergänzen';Dicción C2 precisa
+rubric|fr|Salue les chiffres avant leurs angles morts ;Utilise « messen » et « ergänzen » ;Style C2 fin
+rubric|de|Schätzt Kennzahlen vor Kritik;Nutzt „messen“ und „ergänzen“;C2-Ausdruck
+rubric|pt|Valoriza medição antes das lacunas;Usa 'messen' e 'ergänzen';Dicção C2 firme
+
+@ de-wrt-wissenschaft6-6
+banner|both
+kind|guided
+title|id|Menimbang satu bahasa ilmiah global vs istilah lokal
+title|en|Weighing a single scientific tongue
+title|es|Lengua científica única y saber regional
+title|fr|Une langue unique face aux savoirs locaux
+title|de|Weltsprache der Forschung und Lokalwissen
+title|pt|Língua única da ciência vs saberes locais
+prompt|id|Tulis 55–140 kata mengevaluasi satu bahasa sains internasional di satu sisi dan hilangnya istilah ekologis lokal di sisi lain memakai 'Austausch' dan 'unersetzlich'.
+prompt|en|Write 55–140 words balancing global research speed against lost local knowledge using 'Austausch' and 'unersetzlich'.
+prompt|es|Escribe 55–140 palabras equilibrando ciencia global y saber local con 'Austausch' y 'unersetzlich'.
+prompt|fr|Écris 55 à 140 mots sur la langue scientifique unique avec « Austausch » et « unersetzlich ».
+prompt|de|Schreibe 55–140 Wörter über Einheitssprache vs regionale Begriffe mit „Austausch“ und „unersetzlich“.
+prompt|pt|Escreva 55–140 palavras avaliando língua científica única com 'Austausch' e 'unersetzlich'.
+must|min=52|max=145|kw=austausch|kw=unersetzlich,unersetzliche
+model|Eine gemeinsame Wissenschaftssprache hat den weltweiten Austausch zweifellos beschleunigt, sodass Forschungsgruppen quer über Kontinente dieselben Klimaergebnisse unmittelbar prüfen können. Verdrängt diese Bequemlichkeit jedoch regionale Pflanzen- und Gewässernamen in vergessene Fußnoten, reißt oft eine unersetzliche Verbindung zum Erfahrungswissen vor Ort ab. Zweisprachige Fachzeitschriften sichern daher globale Zugänglichkeit, ohne das feine Gedächtnis heimischer Landschaften auszutrocknen.
+rubric|id|Menyeimbangkan percepatan kolaborasi dan hilangnya pengetahuan lokal;Memakai 'Austausch' dan 'unersetzlich';Solusi penerbitan dwibahasa yang realistis
+rubric|en|Credits cross-border speed before loss;Uses 'Austausch' and 'unersetzlich';Bilingual journal fix
+rubric|es|Equilibra rapidez global y pérdida local;Usa 'Austausch' y 'unersetzlich';Solución bilingüe
+rubric|fr|Équilibre partage mondial et perte locale ;Utilise « Austausch » et « unersetzlich » ;Revues bilingues
+rubric|de|Wägt Tempo gegen Verlust ab;Nutzt „Austausch“ und „unersetzlich“;Zweisprachige Lösung
+rubric|pt|Equilibra troca global e perda local;Usa 'Austausch' e 'unersetzlich';Revistas bilíngues
+
+
+@ de-wrt-institutions-w-v2-6
+banner|both
+kind|guided
+title|id|Kepercayaan publik dan keteladanan lembaga
+title|en|Institutional legitimacy and trust
+title|es|Legitimidad institucional
+title|fr|Légitimité institutionnelle
+title|de|Institutionelle Legitimität
+title|pt|Legitimidade institucional
+prompt|id|Schreibe 65–145 Wörter über institutionelle Legitimität und Maßhalten mit „Legitimität“ und „folglich“.
+prompt|en|Schreibe 65–145 Wörter über institutionelle Legitimität und Maßhalten mit „Legitimität“ und „folglich“.
+prompt|es|Schreibe 65–145 Wörter über institutionelle Legitimität und Maßhalten mit „Legitimität“ und „folglich“.
+prompt|fr|Schreibe 65–145 Wörter über institutionelle Legitimität und Maßhalten mit „Legitimität“ und „folglich“.
+prompt|de|Schreibe 65–145 Wörter über institutionelle Legitimität und Maßhalten mit „Legitimität“ und „folglich“.
+prompt|pt|Schreibe 65–145 Wörter über institutionelle Legitimität und Maßhalten mit „Legitimität“ und „folglich“.
+must|min=46|max=160|kw=legitimitat,legitimität|kw=folglich
+model|Dauerhafte institutionelle Legitimität beruht selten allein auf formaler Macht; sie wächst aus sichtbarer Zurückhaltung, nachvollziehbarer Begründung und gleicher Rechtsanwendung, selbst wenn Entscheidungen für Verantwortliche unbequem ausfallen. Folglich zehrt jede Abkürzung im Namen der Eile jenen stillen Vertrauensvorrat auf, den Gemeinwesen in echten Krisen benötigen. Unabhängige Kontrolle und klare Rechenschaft bilden daher keine bürokratische Hürde, sondern das Fundament tragfähiger Ordnung.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ de-wrt-attention-w-v2-6
+banner|both
+kind|guided
+title|id|Ekologi perhatian di era digital
+title|en|Ecology of human attention
+title|es|Ecología de la atención
+title|fr|Écologie de l’attention
+title|de|Ökologie der Aufmerksamkeit
+title|pt|Ecologia da atenção
+prompt|id|Schreibe 65–145 Wörter über die Ökologie der Aufmerksamkeit mit „Aufmerksamkeit“ und „während“.
+prompt|en|Schreibe 65–145 Wörter über die Ökologie der Aufmerksamkeit mit „Aufmerksamkeit“ und „während“.
+prompt|es|Schreibe 65–145 Wörter über die Ökologie der Aufmerksamkeit mit „Aufmerksamkeit“ und „während“.
+prompt|fr|Schreibe 65–145 Wörter über die Ökologie der Aufmerksamkeit mit „Aufmerksamkeit“ und „während“.
+prompt|de|Schreibe 65–145 Wörter über die Ökologie der Aufmerksamkeit mit „Aufmerksamkeit“ und „während“.
+prompt|pt|Schreibe 65–145 Wörter über die Ökologie der Aufmerksamkeit mit „Aufmerksamkeit“ und „während“.
+must|min=46|max=160|kw=aufmerksamkeit|kw=wahrend,während
+model|Menschliche Aufmerksamkeit bildet ein begrenztes geistiges Gemeingut und keine endlose Handelsware. Während dauerhafte Benachrichtigungen flüchtiges Überfliegen und rasche Empörung belohnen, fördern ruhige Werkzeuge für bedachtes Lesen tiefes Verständnis und Urteilskraft. Wer ungestörte Konzentration zurückgewinnen will, braucht daher sowohl eigene Gewohnheiten als auch bewusste Gestaltung, die Stille achtet statt sie auszubeuten.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

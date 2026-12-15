@@ -1,0 +1,117 @@
+# Guild listen · en · 2-knight
+
+@ en-lis-repair-2
+banner|both
+rate|0.85|1.0
+title|id|Pemberitahuan perbaikan jembatan
+title|en|Bridge repair notice
+title|es|Aviso de reparación del puente
+title|fr|Travaux sur le pont
+title|de|Brückenreparatur
+title|pt|Aviso de reparo na ponte
+audio|Work on the old stone bridge starts on Monday and lasts three weeks, so cyclists should cross by ferry.
+ex|fill|Repairs will last three [weeks].|duration
+ex|choose|How should cyclists cross during repairs?|By ferry.|By tunnel.,By highway.,By cable car.
+note|id|Kata 'so' menandai solusi atau alternatif bagi pengguna jalan.
+note|en|'So' introduces the alternative route cleanly.
+note|es|'So' introduce la ruta alternativa.
+note|fr|« So » annonce l’itinéraire de remplacement.
+note|de|„So“ kündigt die Umleitung an.
+note|pt|'So' apresenta a rota alternativa.
+
+@ en-lis-bake-2
+banner|both
+rate|0.85|1.0
+title|id|Tips memanggang roti tradisional
+title|en|Traditional bread baking tip
+title|es|Consejo de panadería tradicional
+title|fr|Conseil pour cuire le pain
+title|de|Tipp zum Brotbacken
+title|pt|Dica de panificação
+audio|Letting dough rest overnight in a cool room develops deeper flavor without extra yeast.
+ex|fill|Cold resting develops deeper [flavor].|taste
+ex|choose|Where should the dough rest overnight?|In a cool room.|Near a hot oven.,Under bright lamps.,Inside a warm car.
+note|id|Frasa subjek 'Letting dough rest...' menekankan prosesnya.
+note|en|'Letting dough rest' summarizes the key technique.
+note|es|'Letting dough rest' resume la técnica clave.
+note|fr|« Letting dough rest » résume l’astuce.
+note|de|„Letting dough rest“ beschreibt die Technik.
+note|pt|'Letting dough rest' resume a técnica.
+
+@ en-lis-prof-2
+banner|toefl
+rate|0.85|1.0
+title|id|Konsultasi jam kantor dosen
+title|en|Professor office hours chat
+title|es|Consulta en horario de tutoría
+title|fr|Rendez-vous au bureau du professeur
+title|de|Sprechstunde beim Dozenten
+title|pt|Atendimento do professor
+audio|Your outline covers the history well, yet your thesis needs a clearer claim before you draft paragraph three.
+ex|fill|The thesis needs a clearer [claim].|main point
+ex|choose|What part does the professor praise?|The history background.|The final bibliography.,The chart colors.,The front cover.
+note|id|Perhatikan kata 'yet': kalimat sebelum 'yet' pujian, sesudah 'yet' saran.
+note|en|'Yet' separates praise from the requested revision.
+note|es|'Yet' separa el elogio de la corrección.
+note|fr|« Yet » sépare l’éloge du point à revoir.
+note|de|„Yet“ trennt Lob von Verbesserungsvorschlag.
+note|pt|'Yet' separa o elogio do ajuste pedido.
+
+@ en-lis-club-2
+banner|ielts
+rate|0.85|1.0
+title|id|Pendaftaran klub pendaki
+title|en|Joining the walking club
+title|es|Inscripción al club de senderismo
+title|fr|Adhésion au club de marche
+title|de|Anmeldung zum Wanderclub
+title|pt|Inscrição no clube de trilha
+audio|New members do not need expensive boots on day one, only waterproof jackets and a small flask of water.
+ex|fill|New members need waterproof [jackets].|clothing
+ex|choose|What is unnecessary on day one?|Expensive boots.|A water flask.,Warm gloves.,Train tickets.
+note|id|Waspadai pengecoh negatif ('do not need') sebelum item wajib.
+note|en|Watch the negative filter 'do not need' in IELTS listening.
+note|es|Cuidado con el filtro negativo 'do not need'.
+note|fr|Attention à la négation « do not need ».
+note|de|Achte auf die Verneinung „do not need“.
+note|pt|Atenção à negação 'do not need'.
+
+
+@ en-lis-workshop-v2-2
+banner|both
+rate|0.85|1.0
+title|id|Ringkasan jadwal lokakarya
+title|en|Workshop schedule update
+title|es|Cambio de taller
+title|fr|Programme de l’atelier
+title|de|Workshop-Programm
+title|pt|Mudança na oficina
+audio|Since the projector in room B is under repair, the design workshop will move to the glass studio after lunch.
+ex|fill|The workshop moves to the [glass] studio.|room
+ex|choose|Why is the room changing?|The projector is under repair.|The roof is leaking.,The speaker is late.,The room is locked.
+note|id|Notice the reason clause introduced by since.
+note|en|Notice the reason clause introduced by since.
+note|es|Notice the reason clause introduced by since.
+note|fr|Notice the reason clause introduced by since.
+note|de|Notice the reason clause introduced by since.
+note|pt|Notice the reason clause introduced by since.
+
+
+@ en-lis-volunteer-v2-2
+banner|ielts
+rate|0.85|1.0
+title|id|Koordinasi relawan taman
+title|en|Park volunteer briefing
+title|es|Reunión de voluntarios
+title|fr|Briefing des bénévoles
+title|de|Freiwilligen-Briefing
+title|pt|Orientação de voluntários
+audio|Volunteers planting oak saplings should collect gloves by the tool shed before pairing into teams of four.
+ex|fill|Volunteers should collect [gloves] by the shed.|gear
+ex|choose|How many people are in each team?|Four volunteers.|Two volunteers.,Eight volunteers.,Ten volunteers.
+note|id|Focus on the sequence before pairing up.
+note|en|Focus on the sequence before pairing up.
+note|es|Focus on the sequence before pairing up.
+note|fr|Focus on the sequence before pairing up.
+note|de|Focus on the sequence before pairing up.
+note|pt|Focus on the sequence before pairing up.

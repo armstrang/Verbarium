@@ -1,0 +1,93 @@
+# Guild read · de · 6-king
+
+@ de-read-recht-6
+banner|both
+title|id|Preseden hukum di tengah lonjakan teknologi
+title|en|Legal precedent amid technological rupture
+title|es|Precedente jurídico ante cambios técnicos
+title|fr|Jurisprudence et rupture technique
+title|de|Rechtsanalogie bei schnellem Wandel
+title|pt|Precedente jurídico em era disruptiva
+passage|Gerichte sichern wirtschaftliche Verlässlichkeit durch Analogien zu früheren Streitfällen, auch wenn Gesetze langsamer reifen. Sobald jedoch neuartige digitale Verträge wirtschaftlichen Nutzen vom rechtlichen Sitz [abkoppeln], drohen überdehnte Vergleiche [brüchige] Urteile zu erzeugen, sofern Gesetzgeber Grundpflichten nicht rasch neu [formulieren].
+gloss|abkoppeln|id=memisahkan ikatan|en=sever|es=desvinculan|fr=dissocient|de=abkoppeln|pt=separam
+gloss|brüchige|id=rapuh|en=brittle|es=quebradizas|fr=fragiles|de=brüchige|pt=frágeis
+gloss|formulieren|id=merumuskan ulang|en=restate|es=reformular|fr=reformuler|de=neu formulieren|pt=reformular
+q|id|Kapan penalaran hukum berbasis analogi berisiko rapuh?|en|When does legal analogy turn brittle?|es|¿Cuándo falla el razonamiento por analogía?|fr|Quand l’analogie juridique devient-elle fragile ?|de|Wann wird die Rechtsanalogie brüchig?|pt|Quando a analogia jurídica falha?|Wenn Nutzen vom rechtlichen Sitz abgekoppelt wird.|Wenn Urteile in kleiner Schrift erscheinen.,Wenn Gerichte im August pausieren.,Wenn Verträge auf blauem Papier stehen.
+q|id|Siapa yang bertanggung jawab menata ulang kewajiban dasar?|en|Who must restate foundational duties?|es|¿Quién debe redefinir los deberes?|fr|Qui doit réaffirmer les devoirs ?|de|Wer muss Grundpflichten neu fassen?|pt|Quem deve redefinir os deveres?|Die gewählten Gesetzgeber.|Private Immobilienmakler.,Sportkommentatoren.,Postboten.
+
+@ de-read-klassik-6
+banner|both
+title|id|Mengapa setiap generasi menerjemahkan ulang karya klasik
+title|en|Why classics get retranslated anew
+title|es|Por qué cada generación retraduce clásicos
+title|fr|Pourquoi retraduire les chefs-d’œuvre
+title|de|Warum Klassiker stets neu übersetzt werden
+title|pt|Por que clássicos são retraduzidos
+passage|Während das Original in festen Silben überdauert, altert jede Übersetzung unvermeidlich, weil sie heimlich vom Sprachklang ihrer eigenen Entstehungszeit zehrt. Einen antiken Text neu zu übersetzen korrigiert daher kaum frühere Schwächen, sondern [inszeniert] ein frisches Gespräch zwischen alter Frage und gegenwärtiger [Hörweite], damit er nicht zu [leblosem] Gips erstarrt.
+gloss|inszeniert|id=mementaskan kembali|en=stages|es=escenifica|fr=met en scène|de=inszeniert|pt=encena
+gloss|Hörweite|id=jangkauan dengar masa kini|en=present earshot|es=alcance actual|fr=portée d’écoute actuelle|de=Hörweite|pt=alcance atual
+gloss|leblosem|id=kaku tak bernyawa|en=lifeless|es=inerte|fr=inerte|de=leblosem|pt=sem vida
+q|id|Mengapa terjemahan menua sementara naskah asli bertahan utuh?|en|Why do translations age faster than original works?|es|¿Por qué envejece antes la traducción?|fr|Pourquoi la traduction vieillit-elle plus vite ?|de|Warum altern Übersetzungen rascher?|pt|Por que traduções envelhecem antes?|Sie atmen den zeitgebundenen Ton ihres Jahrzehnts.|Papier von Originalen ist dreimal dicker.,Autoren drucken heimlich neue Enden.,Bibliotheken löschen alte Bände.
+q|id|Apa fungsi sesungguhnya menerjemahkan ulang karya tua?|en|What genuine goal drives retranslation?|es|¿Qué objetivo anima la retraducción?|fr|Quel dessein porte la retraduction ?|de|Welchem Ziel dient eine Neuübersetzung?|pt|Que objetivo move a retradução?|Sie holt alte Fragen lebendig in die Gegenwart.|Sie korrigiert nur Tippfehler der Setzer.,Sie kürzt lange Kapitel um die Hälfte.,Sie ersetzt Verse durch Zahlen.
+
+@ de-read-basis-6
+banner|both
+title|id|Kelalaian laju dasar dalam pembacaan tes diagnostik
+title|en|Base-rate neglect in rare screenings
+title|es|Negligencia de tasa base en pruebas
+title|fr|Négligence du taux de base diagnostique
+title|de|Basisratenfehler in medizinischen Tests
+title|pt|Negligência da taxa base em exames
+passage|Selbst ein Test mit neunundneunzig Prozent Empfindlichkeit löst erstaunlich viele Fehlalarme aus, sobald die gesuchte Erkrankung in der untersuchten Bevölkerung äußerst [selten] auftritt. Wer den Vorhersagewert nicht an der tatsächlichen [Prävalenz] eicht, mutet Gesunden bange Nachuntersuchungen ohne echten [Erkenntnisgewinn] zu.
+gloss|selten|id=sangat langka|en=rare|es=rarísima|fr=rarissime|de=selten|pt=muito rara
+gloss|Prävalenz|id=tingkat kejadian dasar|en=prevalence|es=prevalencia|fr=prévalence|de=Prävalenz|pt=prevalência
+gloss|Erkenntnisgewinn|id=tambahan kejelasan bukti|en=diagnostic gain|es=claridad diagnóstica|fr=gain diagnostique|de=Erkenntnisgewinn|pt=ganho diagnóstico
+q|id|Mengapa tes akurat 99% bisa menghasilkan banyak alarm palsu?|en|Why do 99%-sensitive tests generate false alarms?|es|¿Por qué un test al 99 % da falsos positivos?|fr|Pourquoi un test à 99 % multiplie-t-il les faux positifs ?|de|Warum häufen sich bei seltenen Fällen Fehlalarme?|pt|Por que testes de 99% geram alarmes falsos?|Weil die Grundhäufigkeit der Erkrankung extrem gering ist.|Weil Uhren im Labor nachgehen.,Weil Ärzte ohne Licht lesen.,Weil Patienten zweimal frühstücken.
+q|id|Risiko apa yang menimpa peserta sehat jika prevalensi diabaikan?|en|What risk falls on healthy people if prevalence is ignored?|es|¿Qué riesgo sufren los sanos?|fr|Quel risque pèse sur les personnes saines ?|de|Was droht Gesunden ohne Basisratenblick?|pt|Que risco recai sobre saudáveis?|Angstvolle unnötige Folgeuntersuchungen.|Sofortiger Verlust des Passes.,Schließung aller Apotheken.,Verdoppelte Bahnpreise.
+
+@ de-read-handwerk-6
+banner|both
+title|id|Nilai keahlian tangan di zaman permukaan sempurna
+title|en|Craft discipline amid machine perfection
+title|es|Oficio manual frente a perfección fabril
+title|fr|Discipline artisanale face au fini parfait
+title|de|Handwerkliche Strenge in glatter Zeit
+title|pt|Disciplina artesanal na era do acabamento perfeito
+passage|Seit Maschinen makellose Oberflächen zu Spottpreisen liefern, schätzen Menschen wieder zarte Werkzeugspuren menschlicher Aufmerksamkeit. Doch eine rein romantische Verklärung übersieht die härtere [Disziplin] des Handwerks: Auge und Hand jahrelang an widerspenstigem Material zu schulen, bis ruhige Geduld eine ungeschönte [Wahrheit] der Form [freilegt].
+gloss|Disziplin|id=disiplin tempaan|en=discipline|es=disciplina|fr=discipline|de=Disziplin|pt=disciplina
+gloss|Wahrheit|id=kejujuran bentuk|en=truth|es=verdad|fr=vérité|de=Wahrheit|pt=verdade
+gloss|freilegt|id=mengungkapkan|en=uncovers|es=revela|fr=révèle|de=freilegt|pt=revela
+q|id|Apa yang terlewat ketika kerajinan hanya dipuji karena bentuk cantiknya?|en|What gets overlooked when craft is praised romantically?|es|¿Qué olvida la mirada romántica del oficio?|fr|Que méconnaît la vision romantique ?|de|Was übersieht bloße Verklärung?|pt|O que a visão romântica esquece?|Die lange harte Schulung an Material und Fehlschlägen.|Den Kauf teurer Goldrahmen.,Die Wahl heller Wandfarben.,Den schnellen Online-Versand.
+q|id|Mengapa bekas alat manusia justru kembali dicari?|en|Why are subtle tool marks sought out again?|es|¿Por qué reaparece el aprecio por las marcas?|fr|Pourquoi recherche-t-on les traces d’outil ?|de|Warum schätzt man feine Arbeitsspuren?|pt|Por que marcas manuais voltaram a ser valorizadas?|Sie zeugen von menschlicher Aufmerksamkeit jenseits makelloser Serie.|Sie machen Tische leichter tragbar.,Sie halten Regenwasser auf.,Sie verhindern Rost im Sommer.
+
+
+@ de-read-epistemology-v2-6
+banner|both
+title|id|Kerendahan hati epistemik
+title|en|Epistemic humility in science
+title|es|Humildad epistémica
+title|fr|Humilité épistémique
+title|de|Epistemische Bescheidenheit
+title|pt|Humildade epistêmica
+passage|Wissenschaftliche Autorität entsteht nicht aus [Unfehlbarkeit], sondern aus der Bereitschaft, Befunde zu prüfen, die herrschende [Paradigmen] erschüttern. Erstarrt Konsens zum Dogma, verliert Forschung ihre selbstkorrigierende [Vitalität].
+gloss|Unfehlbarkeit|id=ketakbersalahan|en=infallibility|es=infalibilidad|fr=infaillibilité|de=Unfehlbarkeit|pt=infalibilidade
+gloss|Paradigmen|id=paradigma|en=paradigms|es=paradigmas|fr=paradigmes|de=Paradigmen|pt=paradigmas
+gloss|Vitalität|id=daya hidup|en=vitality|es=vitalidad|fr=vitalité|de=Vitalität|pt=vitalidade
+q|id|Woraus erwächst wissenschaftliche Autorität?|en|Woraus erwächst wissenschaftliche Autorität?|es|Woraus erwächst wissenschaftliche Autorität?|fr|Woraus erwächst wissenschaftliche Autorität?|de|Woraus erwächst wissenschaftliche Autorität?|pt|Woraus erwächst wissenschaftliche Autorität?|Aus der Prüfung neuer Widersprüche.|Aus Unfehlbarkeit.,Aus Schweigen.,Aus Parolen.
+q|id|Was geschieht, wenn Konsens zum Dogma erstarrt?|en|Was geschieht, wenn Konsens zum Dogma erstarrt?|es|Was geschieht, wenn Konsens zum Dogma erstarrt?|fr|Was geschieht, wenn Konsens zum Dogma erstarrt?|de|Was geschieht, wenn Konsens zum Dogma erstarrt?|pt|Was geschieht, wenn Konsens zum Dogma erstarrt?|Forschung verliert ihre Selbstkorrektur.|Tests laufen schneller.,Daten verdoppeln sich.,Bücher schrumpfen.
+
+
+@ de-read-cartography-v2-6
+banner|both
+title|id|Peta sebagai argumen budaya
+title|en|Cartography as cultural argument
+title|es|La cartografía como argumento
+title|fr|La cartographie comme récit
+title|de|Kartografie als Kulturdeutung
+title|pt|Cartografia como argumento
+passage|Keine Karte ist ein neutraler [Spiegel]; jede Projektion wählt ein Zentrum und erzeugt am Rand [Verzerrung]. Kritische Lektüre historischer Atlanten achtet daher auf Gezeichnetes ebenso wie auf [Leerstellen].
+gloss|Spiegel|id=cermin|en=mirror|es=espejo|fr=miroir|de=Spiegel|pt=espelho
+gloss|Verzerrung|id=distorsi|en=distortion|es=distorsión|fr=distorsion|de=Verzerrung|pt=distorção
+gloss|Leerstellen|id=kebisuan / yang luput|en=silences|es=silencios|fr=silences|de=Leerstellen|pt=silêncios
+q|id|Warum ist keine Karte neutral?|en|Warum ist keine Karte neutral?|es|Warum ist keine Karte neutral?|fr|Warum ist keine Karte neutral?|de|Warum ist keine Karte neutral?|pt|Warum ist keine Karte neutral?|Jede Projektion wählt Zentrum und Verzerrung.|Zu viel Tinte.,Zu klein.,Alte Kompasse.
+q|id|Was verlangt kritische Atlaslektüre?|en|Was verlangt kritische Atlaslektüre?|es|Was verlangt kritische Atlaslektüre?|fr|Was verlangt kritische Atlaslektüre?|de|Was verlangt kritische Atlaslektüre?|pt|Was verlangt kritische Atlaslektüre?|Sowohl Gezeichnetes als auch Leerstellen beachten.|Nur Hauptstädte lernen.,Grenzen meiden.,Flüsse zählen.

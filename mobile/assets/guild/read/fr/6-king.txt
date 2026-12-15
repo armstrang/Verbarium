@@ -1,0 +1,93 @@
+# Guild read · fr · 6-king
+
+@ fr-read-droit6-6
+banner|both
+title|id|Penalaran analogi hukum di zaman lompatan teknis
+title|en|Legal precedent amid rapid technical shifts
+title|es|Analogía jurídica ante el cambio técnico
+title|fr|Analogie juridique et rupture technique
+title|de|Rechtsanalogie bei raschem Wandel
+title|pt|Analogia jurídica em era técnica
+passage|Les juridictions assurent la prévisibilité des échanges en raisonnant par analogie avec d’anciens litiges, alors même que la loi avance lentement. Toutefois, lorsque de nouveaux contrats numériques [dissocient] l’avantage économique du domicile légal, les métaphores étirées engendrent une doctrine [fragile] tant que le Parlement ne vient pas [reformuler] les devoirs premiers.
+gloss|dissocient|id=memutus ikatan|en=sever|es=disocian|fr=dissocient|de=trennen|pt=dissociam
+gloss|fragile|id=rapuh|en=brittle|es=frágil|fr=fragile|de=brüchig|pt=frágil
+gloss|reformuler|id=merumuskan ulang|en=restate|es=reformular|fr=reformuler|de=neu fassen|pt=reformular
+q|id|Kapan penalaran hukum berbasis preseden berisiko rapuh?|en|When does reasoning by analogy turn brittle?|es|¿Cuándo se torna frágil la analogía?|fr|Quand l’analogie devient-elle fragile ?|de|Wann wird Analogie im Recht brüchig?|pt|Quando a analogia fica frágil?|Quand les contrats séparent profit et domicile légal.|Quand les procès durent une heure.,Quand les juges écrivent à l’encre noire.,Quand les tribunaux ferment le dimanche.
+q|id|Siapa yang wajib turun tangan menegaskan kewajiban dasar?|en|Who must step in to restate core duties?|es|¿Quién debe reformular los deberes?|fr|Qui doit reformuler les devoirs premiers ?|de|Wer muss Grundpflichten neu fassen?|pt|Quem deve reformular deveres?|Le Parlement législateur.|Les éditeurs privés.,Les guides de musée.,Les assureurs.
+
+@ fr-read-class6-6
+banner|both
+title|id|Mengapa karya klasik selalu diterjemahkan ulang
+title|en|Why each era retranslates classics
+title|es|Por qué cada generación retraduce clásicos
+title|fr|Pourquoi retraduire toujours les classiques
+title|de|Warum jede Epoche neu übersetzt
+title|pt|Por que cada época retraduz clássicos
+passage|L’original demeure intact dans ses syllabes fixes tandis que toute traduction vieillit sûrement, nourrie des tournures et angoisses d’une seule décennie. Retraduire Homère ou Montaigne revient moins à corriger d’anciens faux pas qu’à [mettre en scène] une rencontre neuve avec l’oreille vivante, empêchant l’œuvre de se [pétrifier] en plâtre de [musée].
+gloss|mettre en scène|id=mementaskan kembali|en=stage|es=escenificar|fr=mettre en scène|de=inszenieren|pt=encenar
+gloss|pétrifier|id=membatu kaku|en=petrify|es=petrificar|fr=pétrifier|de=versteinern|pt=petrificar
+gloss|musée|id=museum beku|en=museum|es=museo|fr=musée|de=Museum|pt=museu
+q|id|Mengapa terjemahan menua sementara naskah asli bertahan segar?|en|Why do translations age while originals endure?|es|¿Por qué envejecen las traducciones?|fr|Pourquoi les traductions vieillissent-elles ?|de|Warum altern Übersetzungen rascher?|pt|Por que traduções envelhecem antes?|Elles portent l’empreinte d’une seule décennie.|Le papier moderne jaunit en un mois.,Les auteurs réécrivent les vers chaque hiver.,Les imprimeries effacent l’encre.
+q|id|Apa makna sesungguhnya menerjemahkan ulang karya agung?|en|What is the deeper aim of retranslation?|es|¿Cuál es el sentido de retraducir?|fr|Quel sens porte la retraduction ?|de|Was bezweckt eine Neuübersetzung?|pt|Qual o papel real de retraduzir?|Ouvrir une rencontre vive avec l’oreille présente.|Corriger les coquilles d’orthographe.,Supprimer les notes historiques.,Raccourcir de moitié les chapitres.
+
+@ fr-read-bayes6-6
+banner|both
+title|id|Mengabaikan laju dasar pada uji saring langka
+title|en|Base-rate neglect in rare screenings
+title|es|Sesgo de tasa base en pruebas raras
+title|fr|Négligence du taux de base diagnostique
+title|de|Basisratenfehler in seltenen Tests
+title|pt|Negligência da taxa base clínica
+passage|Même un test affichant quatre-vingt-dix-neuf pour cent de sensibilité multiplie de fausses alertes lorsqu’il vise une affection extrêmement [rarissime] dans la foule. Sans pondérer la probabilité finale selon la [prévalence] réelle, on soumet des gens sains à des prélèvements angoissants sans gain [diagnostique].
+gloss|rarissime|id=sangat langka|en=exceedingly rare|es=rarísima|fr=rarissime|de=selten|pt=raríssima
+gloss|prévalence|id=tingkat kejadian dasar|en=prevalence|es=prevalencia|fr=prévalence|de=Prävalenz|pt=prevalência
+gloss|diagnostique|id=kejelasan diagnostik|en=diagnostic|es=diagnóstica|fr=diagnostique|de=diagnostisch|pt=diagnóstica
+q|id|Mengapa tes sangat sensitif tetap menghasilkan banyak alarm palsu?|en|Why does a 99% test produce many false positives?|es|¿Por qué genera falsos positivos un test al 99 %?|fr|Pourquoi tant de faux positifs à 99 % ?|de|Warum liefert ein 99-%-Test Fehlalarme?|pt|Por que um teste de 99% gera falsos positivos?|Parce que l’affection est rarissime dans le groupe.|Parce que les lampes manquent d’électricité.,Parce que le papier se froisse.,Parce que les médecins courent trop vite.
+q|id|Apa kerugian pasien sehat jika angka dasar diabaikan?|en|What harm hits healthy participants when prevalence is ignored?|es|¿Qué riesgo amenaza a los sanos?|fr|Quel tort subissent les personnes saines ?|de|Was droht gesunden Teilnehmern?|pt|Que prejuízo afeta pessoas sãs?|Des prélèvements angoissants sans clarté utile.|Une hausse immédiate des billets de train.,La perte du passeport.,La fermeture des parcs.
+
+@ fr-read-main6-6
+banner|both
+title|id|Disiplin kerajinan tangan di zaman permukaan sempurna
+title|en|Handmade discipline amid flawless manufacture
+title|es|Disciplina manual ante la serie impecable
+title|fr|Patience artisanale et fini industriel
+title|de|Handwerkliche Strenge in glatter Moderne
+title|pt|Disciplina artesanal na era da perfeição
+passage|Alors que les machines livrent des surfaces sans défaut à vil prix, le regard revient aimer la trace discrète d’outil qui trahit l’attention humaine. Idéaliser le geste manuel comme pur décor oublie pourtant son âpre [discipline] : former l’œil et le poignet par d’obscurs échecs jusqu’à ce que la matière [cède] devant une [vérité] sobre et durable.
+gloss|discipline|id=disiplin tempaan keras|en=discipline|es=disciplina|fr=discipline|de=Disziplin|pt=disciplina
+gloss|cède|id=menyerah / luluh membentuk|en=yields|es=ceda|fr=cède|de=nachgibt|pt=ceda
+gloss|vérité|id=kejujuran bentuk|en=truth|es=verdad|fr=vérité|de=Wahrheit|pt=verdade
+q|id|Aspek kerajinan mana yang sering terlewat oleh pujian romantis?|en|What demanding side of craft do romantics forget?|es|¿Qué rigor del oficio se olvida?|fr|Qu’oublie la vision romantique du métier ?|de|Was übersieht Verklärung am Handwerk?|pt|O que a visão romântica ignora?|L’apprentissage patient à travers de longs échecs.|L’achat d’enseignes dorées.,La peinture rapide en usine.,La vente en vitrines luxueuses.
+q|id|Mengapa bekas pahat kecil kini kembali dihargai?|en|Why are faint tool marks cherished again?|es|¿Por qué regresan las huellas de herramienta?|fr|Pourquoi aime-t-on les traces d’outil ?|de|Warum schätzt man Werkzeugspuren neu?|pt|Por que marcas manuais ganharam valor?|Elles attestent une présence humaine attentive.|Elles allègent le bois l’hiver.,Elles empêchent la poussière.,Elles coûtent moins cher.
+
+
+@ fr-read-epistemology-v2-6
+banner|both
+title|id|Kerendahan hati epistemik
+title|en|Epistemic humility in science
+title|es|Humildad epistémica
+title|fr|Humilité épistémique
+title|de|Epistemische Bescheidenheit
+title|pt|Humildade epistêmica
+passage|L’autorité scientifique ne découle pas de l’[infaillibilité], mais de la volonté de publier des anomalies capables d’ébranler les [paradigmes]. Dès que le consensus fige en dogme, la recherche perd sa [vitalité] autocorrectrice.
+gloss|infaillibilité|id=ketakbersalahan|en=infallibility|es=infalibilidad|fr=infaillibilité|de=Unfehlbarkeit|pt=infalibilidade
+gloss|paradigmes|id=paradigma|en=paradigms|es=paradigmas|fr=paradigmes|de=Paradigmen|pt=paradigmas
+gloss|vitalité|id=daya hidup|en=vitality|es=vitalidad|fr=vitalité|de=Vitalität|pt=vitalidade
+q|id|D’où vient l’autorité scientifique ?|en|D’où vient l’autorité scientifique ?|es|D’où vient l’autorité scientifique ?|fr|D’où vient l’autorité scientifique ?|de|D’où vient l’autorité scientifique ?|pt|D’où vient l’autorité scientifique ?|De la volonté d’examiner les anomalies.|De l’infaillibilité.,Du silence.,Des slogans.
+q|id|Que se passe-t-il si le consensus devient dogme ?|en|Que se passe-t-il si le consensus devient dogme ?|es|Que se passe-t-il si le consensus devient dogme ?|fr|Que se passe-t-il si le consensus devient dogme ?|de|Que se passe-t-il si le consensus devient dogme ?|pt|Que se passe-t-il si le consensus devient dogme ?|La recherche perd sa vitalité autocorrectrice.|Les tests accélèrent.,Les revues ferment.,Les chiffres doublent.
+
+
+@ fr-read-cartography-v2-6
+banner|both
+title|id|Peta sebagai argumen budaya
+title|en|Cartography as cultural argument
+title|es|La cartografía como argumento
+title|fr|La cartographie comme récit
+title|de|Kartografie als Kulturdeutung
+title|pt|Cartografia como argumento
+passage|Aucune carte n’est un [miroir] neutre ; chaque projection choisit son centre et impose une [distorsion] aux marges. Lire un atlas ancien avec rigueur implique d’observer tant le tracé que les [silences].
+gloss|miroir|id=cermin|en=mirror|es=espejo|fr=miroir|de=Spiegel|pt=espelho
+gloss|distorsion|id=distorsi|en=distortion|es=distorsión|fr=distorsion|de=Verzerrung|pt=distorção
+gloss|silences|id=kebisuan / yang luput|en=silences|es=silencios|fr=silences|de=Leerstellen|pt=silêncios
+q|id|Pourquoi aucune carte n’est-elle neutre ?|en|Pourquoi aucune carte n’est-elle neutre ?|es|Pourquoi aucune carte n’est-elle neutre ?|fr|Pourquoi aucune carte n’est-elle neutre ?|de|Pourquoi aucune carte n’est-elle neutre ?|pt|Pourquoi aucune carte n’est-elle neutre ?|Chaque projection choisit un centre et déforme les marges.|Trop d’encre.,Trop petite.,Boussole fausse.
+q|id|Qu’exige la lecture critique d’un atlas ?|en|Qu’exige la lecture critique d’un atlas ?|es|Qu’exige la lecture critique d’un atlas ?|fr|Qu’exige la lecture critique d’un atlas ?|de|Qu’exige la lecture critique d’un atlas ?|pt|Qu’exige la lecture critique d’un atlas ?|Observer le tracé et les silences.|Apprendre les capitales.,Ignorer les frontières.,Compter les fleuves.

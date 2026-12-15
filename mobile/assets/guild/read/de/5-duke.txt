@@ -1,0 +1,93 @@
+# Guild read · de · 5-duke
+
+@ de-read-vertrauen-5
+banner|both
+title|id|Kejelasan prosedur melampaui janji baik
+title|en|Procedural predictability over good intent
+title|es|Claridad procesal y fe pública
+title|fr|Prévisibilité des règles et confiance
+title|de|Verlässliche Regeln als Vertrauensanker
+title|pt|Previsibilidade das regras e confiança
+passage|Gesellschaftlicher Zynismus entsteht selten allein wegen unliebsamer Ergebnisse; meist verliert die Öffentlichkeit Vertrauen, wenn Maßstäbe mitten im Verfahren [undurchsichtig] verschoben werden. Klare Kriterien verhindern zwar keinen Dissens, doch sichtbare Einspruchsmöglichkeiten [beweisen], dass Entscheidungen auf Prinzipien statt privater [Willkür] fußen.
+gloss|undurchsichtig|id=buram / tidak transparan|en=opaquely|es=opacamente|fr=opacément|de=undurchsichtig|pt=opacamente
+gloss|beweisen|id=membuktikan|en=prove|es=prueban|fr=prouvent|de=beweisen|pt=provam
+gloss|Willkür|id=kesewenang-wenangan|en=arbitrariness|es=arbitrariedad|fr=arbitraire|de=Willkür|pt=arbítrio
+q|id|Kapan masyarakat cenderung kehilangan kepercayaan secara tajam?|en|When does public cynicism deepen sharply?|es|¿Cuándo crece el cinismo ciudadano?|fr|Quand grandit le cynisme public ?|de|Wann wächst öffentliches Misstrauen besonders?|pt|Quando o cinismo público cresce mais?|Wenn Maßstäbe im laufenden Verfahren heimlich geändert werden.|Wenn Bürger verschiedene Meinungen haben.,Wenn Archive Papierakten ordnen.,Wenn Behörden lange Ferien haben.
+q|id|Apa fungsi jalur keberatan yang terbuka?|en|What do visible appeal paths prove?|es|¿Qué demuestra un recurso visible?|fr|Que prouve un recours transparent ?|de|Was zeigen sichtbare Einspruchswege?|pt|O que prova um recurso transparente?|Dass Entscheidungen auf verlässlichen Prinzipien ruhen.|Dass niemand jemals widerspricht.,Dass Akten automatisch gelöscht werden.,Dass Gebühren immer steigen.
+
+@ de-read-azubi-5
+banner|both
+title|id|Otomasi pekerjaan dasar dan krisis kaderisasi
+title|en|Entry-level automation and judgment loss
+title|es|Automatización y falta de aprendizaje
+title|fr|Automatisation et perte d’apprentissage
+title|de|Automation und fehlende Übungsstufen
+title|pt|Automação e perda de aprendizado prático
+passage|Wenn Software sämtliche Erstentwürfe übernimmt, jubeln Firmen rasch über Tempo, übersehen jedoch die Aushöhlung früher Lehrstufen. Erfahrene Urteilskraft [reifte] historisch gerade an mühsamer Detailkorrektur; fällt diese [Lehrzeit] weg, fehlen künftigen Leitern die Maßstäbe zum Erkennen leiser [Fehler].
+gloss|reifte|id=matang bertumbuh|en=matured|es=maduraba|fr=mûrissait|de=reifte|pt=amadurecia
+gloss|Lehrzeit|id=masa tempaan magang|en=apprenticeship|es=aprendizaje|fr=apprentissage|de=Lehrzeit|pt=aprendizado
+gloss|Fehler|id=cacat tersembunyi|en=flaws|es=errores sutiles|fr=failles subtiles|de=Fehler|pt=falhas
+q|id|Mengapa ketiadaan tugas dasar mengancam kualitas masa depan?|en|Why can erasing routine starter tasks hurt future leaders?|es|¿Por qué daña borrar tareas iniciales?|fr|Pourquoi l’absence de tâches initiales nuit-elle ?|de|Warum gefährdet das Wegfallen einfacher Aufgaben die Zukunft?|pt|Por que suprimir tarefas iniciais ameaça futuros líderes?|Künftige Leiter entwickeln keine geschulte Urteilskraft.|Computer drucken zu viel blaues Papier.,Bürostühle halten nicht lange genug.,Kaffeemaschinen brauchen häufiger Strom.
+q|id|Dari mana keahlian senior selama ini berasal?|en|How did senior mastery traditionally form?|es|¿Cómo nacía antes la pericia sénior?|fr|D’où venait l’expertise des aînés ?|de|Woraus reifte frühere Urteilskraft?|pt|De onde vinha o critério sênior?|Aus mühsamer eigener Arbeit an Erstentwürfen.|Aus teuren Wandkalender-Sprüchen.,Aus kurzen Videoclips.,Aus automatischen E-Mail-Vorlagen.
+
+@ de-read-nachtflug-5
+banner|both
+title|id|Langit gelap bagi migrasi burung penyanyi malam
+title|en|Dark skies protecting nocturnal birds
+title|es|Cielos oscuros para aves nocturnas
+title|fr|Ciels sombres pour oiseaux migrateurs
+title|de|Dunkle Korridore für Zugvögel
+title|pt|Céus escuros para aves noturnas
+passage|Nächtliche Zugvögel orientieren sich über tausende Kilometer an Sternenbildern und Magnetfeldern, doch hell angestrahlte Bürotürme [verwirren] müde Schwärme in tödlichen Kreisen vor Glasfassaden. Freiwillige Lichtabschaltungen in Hauptzugwochen senkten Abstürze drastisch, ohne die Sicherheit auf [Straßen] im Geringsten zu [gefährden].
+gloss|verwirren|id=membingungkan|en=disorient|es=desorientan|fr=désorientent|de=verwirren|pt=desorientam
+gloss|Straßen|id=jalanan bawah|en=streets|es=calles|fr=rues|de=Straßen|pt=ruas
+gloss|gefährden|id=membahayakan|en=endanger|es=comprometer|fr=compromettre|de=gefährden|pt=comprometer
+q|id|Apakah mematikan lampu gedung atas menurunkan keamanan pejalan kaki?|en|Did upper-floor light blackouts harm street safety?|es|¿Perjudicó apagar torres la seguridad vial?|fr|L’extinction a-t-elle réduit la sécurité des rues ?|de|Minderte das Abschalten die Straßensicherheit?|pt|Apagar andares altos reduziu a segurança?|Nein, die Sicherheit unten blieb völlig gewahrt.|Ja, alle Bürgersteige wurden gesperrt.,Ja, Busse fuhren dreimal langsamer.,Ja, Brücken verloren sofort ihren Halt.
+q|id|Apa yang membuat burung menabrak kaca bangunan?|en|What causes birds to hit lit office towers?|es|¿Qué provoca los choques con cristales?|fr|Pourquoi les oiseaux heurtent-ils les vitres ?|de|Warum prallen Vögel an Bürotürme?|pt|Por que aves colidem com torres iluminadas?|Grelles Licht lenkt sie von Sternen und Kurs ab.|Dächer sind im Mai zu warm.,Fenster stehen immer offen.,Parkbäume tragen keine Blätter.
+
+@ de-read-mundart-5
+banner|both
+title|id|Bahasa cetak baku versus kekayaan ragam daerah
+title|en|Standard print language and regional speech
+title|es|Lengua impresa estándar y habla local
+title|fr|Langue imprimée et parlers locaux
+title|de|Schriftsprache und regionale Vielfalt
+title|pt|Norma impressa e falares regionais
+passage|Eine einheitliche Schriftsprache schuf zwar den gemeinsamen Raum überregionaler Debatte, drängte aber zugleich lebendige Dorfredensarten oft als vermeintliche Fehler an den Rand. Sprachhistoriker schätzen daher alte Gemeindebriefe als kostbare [Zeugen] früher Sprachmelodie, bevor Schulbücher den Alltagston [glätteten] und lokale Bilder [verdrängten].
+gloss|Zeugen|id=saksi otentik|en=witnesses|es=testigos|fr=témoins|de=Zeugen|pt=testemunhas
+gloss|glätteten|id=meratakan seragam|en=leveled|es=allanaron|fr=lissèrent|de=glätteten|pt=nivelaram
+gloss|verdrängten|id=mendesak mundur|en=crowded out|es=desplazaron|fr=éclipsèrent|de=verdrängten|pt=suprimiram
+q|id|Dua dampak apa yang dibawa keseragaman bahasa cetak?|en|What dual impact came with standard print language?|es|¿Qué doble efecto tuvo la norma impresa?|fr|Quel double effet eut l’écrit unifié ?|de|Welche Doppelwirkung hatte die Schriftsprache?|pt|Que duplo efeito teve a escrita padrão?|Gemeinsame Debatte einerseits und Verlust lokaler Vielfalt andererseits.|Billigere Tinte und größere Bibliotheken.,Kürzere Briefe und schnellere Schiffe.,Weniger Wörterbücher und längere Tage.
+q|id|Mengapa surat jemaat abad ke-19 berharga bagi sejarawan?|en|Why are old parish letters valuable to linguists?|es|¿Por qué valen tanto las viejas cartas?|fr|Pourquoi ces lettres locales sont-elles précieuses ?|de|Warum sind alte Gemeindebriefe kostbar?|pt|Por que cartas locais antigas têm valor?|Sie bewahren frühe Sprachmelodie und Alltagsbilder.|Sie enthalten teure Goldmünzen.,Sie nennen geheime Zugfahrpläne.,Sie nutzen besonders dickes Glas.
+
+
+@ de-read-metrics-v2-5
+banner|both
+title|id|Hukum Goodhart dalam metrik
+title|en|Goodhart's law in institutions
+title|es|La ley de Goodhart
+title|fr|La loi de Goodhart
+title|de|Goodharts Gesetz
+title|pt|A lei de Goodhart
+passage|Sobald eine einzelne [Kennzahl] zum alleinigen Förderziel wird, optimieren Einrichtungen den Wert statt ihres eigentlichen [Auftrags]. Gute Steuerung verbindet Zahlen daher mit qualitativen [Prüfungen].
+gloss|Kennzahl|id=ukuran wakil|en=proxy|es=indicador|fr=indicateur|de=Kennzahl|pt=indicador
+gloss|Auftrags|id=misi inti|en=mission|es=misión|fr=mission|de=Auftrag|pt=missão
+gloss|Prüfungen|id=audit mendalam|en=audits|es=auditorías|fr=audits|de=Prüfungen|pt=auditorias
+q|id|Was passiert bei einer einzigen Zielkennzahl?|en|Was passiert bei einer einzigen Zielkennzahl?|es|Was passiert bei einer einzigen Zielkennzahl?|fr|Was passiert bei einer einzigen Zielkennzahl?|de|Was passiert bei einer einzigen Zielkennzahl?|pt|Was passiert bei einer einzigen Zielkennzahl?|Der Wert wird statt des Auftrags optimiert.|Mittel verdoppeln sich.,Niemand misst mehr.,Qualität steigt sofort.
+q|id|Wie wirkt gute Steuerung dagegen?|en|Wie wirkt gute Steuerung dagegen?|es|Wie wirkt gute Steuerung dagegen?|fr|Wie wirkt gute Steuerung dagegen?|de|Wie wirkt gute Steuerung dagegen?|pt|Wie wirkt gute Steuerung dagegen?|Durch qualitative Prüfungen neben Zahlen.|Durch Geheimhaltung.,Durch Kürzungen.,Durch kurze Texte.
+
+
+@ de-read-architecture-v2-5
+banner|both
+title|id|Arsitektur adaptif iklim
+title|en|Passive climate architecture
+title|es|Arquitectura climática pasiva
+title|fr|Architecture climatique passive
+title|de|Passive Klimaarchitektur
+title|pt|Arquitetura climática passiva
+passage|Traditionelle Hofhäuser erreichten thermischen [Komfort] durch Querlüftung, dicke Kalkwände und tiefe [Läden]. Moderne Planer greifen diese bewährten [Prinzipien] auf, um Kühlenergie zu sparen.
+gloss|Komfort|id=kenyamanan|en=comfort|es=confort|fr=confort|de=Komfort|pt=conforto
+gloss|Läden|id=daun jendela|en=shutters|es=contraventanas|fr=volets|de=Läden|pt=venezianas
+gloss|Prinzipien|id=prinsip|en=principles|es=principios|fr=principes|de=Prinzipien|pt=princípios
+q|id|Wie blieben Hofhäuser kühl?|en|Wie blieben Hofhäuser kühl?|es|Wie blieben Hofhäuser kühl?|fr|Wie blieben Hofhäuser kühl?|de|Wie blieben Hofhäuser kühl?|pt|Wie blieben Hofhäuser kühl?|Durch Querlüftung, dicke Wände und Läden.|Durch Dieselstrom.,Durch Glastürme.,Durch Aufzüge.
+q|id|Warum greifen Planer sie wieder auf?|en|Warum greifen Planer sie wieder auf?|es|Warum greifen Planer sie wieder auf?|fr|Warum greifen Planer sie wieder auf?|de|Warum greifen Planer sie wieder auf?|pt|Warum greifen Planer sie wieder auf?|Um Kühlenergie zu sparen.|Um Fenster abzuschaffen.,Um Stein zu verbieten.,Um schneller zu bauen.

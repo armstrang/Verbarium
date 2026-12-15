@@ -1,0 +1,117 @@
+# Guild listen · pt · 1-squire
+
+@ pt-lis-cine-1
+banner|both
+rate|0.85|1.0
+title|id|Ajakan menonton film dokumenter
+title|en|Friend proposing a documentary cinema visit
+title|es|Invitación al cine documental
+title|fr|Invitation au documentaire
+title|de|Einladung ins Kino
+title|pt|Convite para documentário
+audio|Nesta sexta passa um filme sobre rios antigos no cinema do centro. Vamos comprar ingressos para as sete?
+ex|fill|O filme fala sobre [rios] antigos.|tema
+ex|choose|Para que horas são os ingressos?|Para as sete.|Para as cinco.,Para as dez.,Para o meio-dia.
+note|id|Ajakan 'Vamos comprar...?' setara dengan 'Ayo kita beli...?'
+note|en|'Vamos + infinitive' suggests shared plans warmly.
+note|es|'Vamos + infinitivo' propone planes fácilmente.
+note|fr|« Vamos + infinitif » invite chaleureusement.
+note|de|„Vamos + Infinitiv“ schlägt nett vor.
+note|pt|'Vamos + infinitivo' convida naturalmente.
+
+@ pt-lis-achado-1
+banner|both
+rate|0.85|1.0
+title|id|Buku catatan ditemukan di dekat air mancur
+title|en|Notebook found near museum fountain
+title|es|Cuaderno hallado en el museo
+title|fr|Carnet retrouvé au musée
+title|de|Gefundenes Heft im Museum
+title|pt|Caderno encontrado no museu
+audio|Ontem à tarde um visitante achou um caderno verde perto da fonte do pátio e entregou na portaria.
+ex|fill|O caderno estava perto da [fonte] do pátio.|local
+ex|choose|Onde está o caderno agora?|Na portaria.|No jardim externo.,Na padaria.,Dentro do trem.
+note|id|Dua kata kerja lampau 'achou' dan 'entregou' berakhiran '-ou' (orang ketiga tunggal).
+note|en|Spot '-ou' past tense endings cleanly.
+note|es|Reconoce las terminaciones '-ou' del pasado.
+note|fr|Repère les passés en « -ou ».
+note|de|Erkenne die Präteritum-Endung „-ou“.
+note|pt|Identifique os pretéritos terminados em '-ou'.
+
+@ pt-lis-bike1-1
+banner|both
+rate|0.85|1.0
+title|id|Aturan pengembalian sepeda taman
+title|en|Shared bicycle return notice
+title|es|Norma de devolución de bicicletas
+title|fr|Règle de retour des vélos
+title|de|Rückgabe von Leihrädern
+title|pt|Regra de devolução de bikes
+audio|Ao fim do passeio pelo parque, prenda a bicicleta no suporte azul e devolva a chave na guarita branca.
+ex|fill|Prenda a bicicleta no suporte [azul].|cor
+ex|choose|Onde se devolve a chave?|Na guarita branca.|No banco da praça.,Na livraria.,Dentro do ônibus.
+note|id|Pasangan informasi warna: 'suporte azul' dan 'guarita branca'.
+note|en|Catch the paired color details carefully.
+note|es|Capta el par de colores claramente.
+note|fr|Repère bien les deux couleurs.
+note|de|Merke dir beide Farben genau.
+note|pt|Fique atento às duas cores.
+
+@ pt-lis-clin-1
+banner|both
+rate|0.85|1.0
+title|id|Pembaruan jadwal klinik pagi
+title|en|Clinic reschedule message
+title|es|Cambio en cita clínica
+title|fr|Report de consultation
+title|de|Verlegung eines Kliniktermins
+title|pt|Remarcação de consulta
+audio|Dona Beatriz, sua consulta de quarta com a doutora Alves mudou por urgência das dez para quinze para as onze.
+ex|fill|O novo horário é quinze para as [onze].|hora
+ex|choose|Por que o horário mudou?|Por uma urgência médica.|Por chuva forte.,Por reforma elétrica.,Por feriado.
+note|id|Ungkapan 'quinze para as onze' berarti pukul 10:45.
+note|en|'Quinze para as onze' equals 10:45.
+note|es|'Quinze para as onze' son las 10:45.
+note|fr|« Quinze para as onze » signifie 10 h 45.
+note|de|„Quinze para as onze“ heißt 10:45.
+note|pt|'Quinze para as onze' significa 10h45.
+
+
+@ pt-lis-ferry-v2-1
+banner|both
+rate|0.85|1.0
+title|id|Pengumuman feri pelabuhan
+title|en|Harbor ferry announcement
+title|es|Anuncio del ferri
+title|fr|Annonce du ferry
+title|de|Fährdurchsage im Hafen
+title|pt|Aviso da balsa no porto
+audio|Passageiros para Ilha Verde, o embarque começa no cais seis porque o vento forte atrasou o cais três.
+ex|fill|O embarque começa no cais [seis].|cais
+ex|choose|Por que o cais mudou?|Por causa do vento forte.|Por causa da neve.,Por causa de um desfile.,Por causa de obras.
+note|id|Repare na causa após porque.
+note|en|Repare na causa após porque.
+note|es|Repare na causa após porque.
+note|fr|Repare na causa após porque.
+note|de|Repare na causa após porque.
+note|pt|Repare na causa após porque.
+
+
+@ pt-lis-museum-v2-1
+banner|both
+rate|0.85|1.0
+title|id|Tur berpemandu museum
+title|en|Museum guided tour
+title|es|Visita guiada al museo
+title|fr|Visite guidée du musée
+title|de|Museumsführung
+title|pt|Visita guiada ao museu
+audio|Nossa visita guiada gratuita começa junto à fonte de bronze às duas e meia e dura quarenta minutos.
+ex|fill|O encontro ocorre junto à fonte de [bronze].|referência
+ex|choose|Quanto tempo dura a visita?|Quarenta minutos.|Dez minutos.,Duas horas.,A noite toda.
+note|id|Guarde o ponto de encontro e a duração.
+note|en|Guarde o ponto de encontro e a duração.
+note|es|Guarde o ponto de encontro e a duração.
+note|fr|Guarde o ponto de encontro e a duração.
+note|de|Guarde o ponto de encontro e a duração.
+note|pt|Guarde o ponto de encontro e a duração.

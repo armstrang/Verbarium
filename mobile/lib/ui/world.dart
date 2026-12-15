@@ -14,12 +14,13 @@ import '../data/deck.dart';
 import '../engine/engine.dart';
 import 'banner.dart';
 import 'crest.dart';
+import 'icons.dart';
 import 'pixel.dart';
 import 'realm.dart' show SourcesPage;
 import 'root.dart';
 import 'run.dart' show runRoute, stageName, RunScreen, RunKind;
 import 'motion.dart';
-import 'law.dart' show LawCard;
+import 'surfaces.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -141,26 +142,38 @@ class _RealmWorldState extends State<RealmWorld> with TickerProviderStateMixin {
               ),
             ),
             if (app.engine.streak > 0)
-              Text(
-                tr(
-                  '${app.engine.streak} hari',
-                  '${app.engine.streak} days',
-                  '${app.engine.streak} días',
-                  '${app.engine.streak} jours',
-                  '${app.engine.streak} Tage',
-                  '${app.engine.streak} dias',
-                ),
-                style: T.body(15, pal.gold, w: FontWeight.w700),
+              Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  CodexIcon(Glyph.candle, size: 16, color: pal.goldInk),
+                  const SizedBox(width: 4),
+                  Text(
+                    tr(
+                      '${app.engine.streak} hari',
+                      '${app.engine.streak} days',
+                      '${app.engine.streak} días',
+                      '${app.engine.streak} jours',
+                      '${app.engine.streak} Tage',
+                      '${app.engine.streak} dias',
+                    ),
+                    style: T.body(15, pal.goldInk, w: FontWeight.w700),
+                  ),
+                ],
               ),
           ],
         ),
         const SizedBox(height: 14),
         Rise(
-          child: AspectRatio(
-            aspectRatio: 390 / 282,
+          child: Container(
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(Rad.frame),
+              border: Border.all(color: pal.borderStrong, width: 1.5),
+            ),
             child: ClipRRect(
-              borderRadius: BorderRadius.circular(6),
-              child: LayoutBuilder(
+              borderRadius: BorderRadius.circular(Rad.frame - 1),
+              child: AspectRatio(
+                aspectRatio: 390 / 282,
+                child: LayoutBuilder(
                 builder: (context, box) {
                   final k = box.maxWidth / 390;
                   final at = _spot[_target]!;
@@ -206,6 +219,7 @@ class _RealmWorldState extends State<RealmWorld> with TickerProviderStateMixin {
             ),
           ),
         ),
+        ),
         const SizedBox(height: 8),
         Text(
           tr(
@@ -221,6 +235,37 @@ class _RealmWorldState extends State<RealmWorld> with TickerProviderStateMixin {
         ),
         const SizedBox(height: 16),
         Rise(child: TitleRoll(onEnter: _go)),
+        if (app.realm == 'en') ...[
+          const SizedBox(height: Space.sm),
+          Rise(
+            delay: Dur.step,
+            child: FolioCard(
+              padding: const EdgeInsets.all(Space.sm),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Text(
+                    tr(
+                      'JALUR UJIAN RESMI · ALDMERE',
+                      'OFFICIAL EXAM TRACK · ALDMERE',
+                      'VÍA DE EXAMEN · ALDMERE',
+                      'VOIE D’EXAMEN · ALDMERE',
+                      'PRÜFUNGSWEG · ALDMERE',
+                      'TRILHA DE EXAME · ALDMERE',
+                    ),
+                    style: T.smallCaps(12, pal.goldInk),
+                  ),
+                  const SizedBox(height: Space.xs),
+                  CodexSegmentedBar<String>(
+                    items: const [('toefl', 'TOEFL'), ('ielts', 'IELTS')],
+                    value: app.banner,
+                    onChanged: (v) => app.chooseBanner(v),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ],
       ],
     );
   }
@@ -335,7 +380,7 @@ class TitleRoll extends StatelessWidget {
             decoration: BoxDecoration(
               color: here ? pal.gold.withValues(alpha: pal.dark ? .16 : .1) : null,
               border: Border.all(color: here ? pal.gold : Colors.transparent, width: 2),
-              borderRadius: BorderRadius.circular(10),
+              borderRadius: BorderRadius.circular(Rad.folio),
             ),
             child: Column(
               children: [
@@ -366,7 +411,7 @@ class TitleRoll extends StatelessWidget {
                   const SizedBox(height: 2),
                   Text(
                     tr('DI SINI', 'HERE', 'AQUÍ', 'ICI', 'HIER', 'AQUI'),
-                    style: T.body(9.5, pal.gold, w: FontWeight.w800).copyWith(letterSpacing: 1.2),
+                    style: T.body(9.5, pal.goldInk, w: FontWeight.w800).copyWith(letterSpacing: 1.2),
                   ),
                 ],
               ],
@@ -381,7 +426,7 @@ class TitleRoll extends StatelessWidget {
       decoration: BoxDecoration(
         color: pal.field,
         border: Border.all(color: emperor ? pal.gold : pal.line, width: emperor ? 2 : 1),
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(Rad.folio),
       ),
       child: Column(
         children: [
@@ -406,7 +451,7 @@ class TitleRoll extends StatelessWidget {
               ),
               child: Row(
                 children: [
-                  Icon(Icons.workspace_premium_outlined, size: 22, color: pal.gold),
+                  CodexIcon(Glyph.exam, size: 22, color: pal.goldInk),
                   const SizedBox(width: 10),
                   Expanded(
                     child: Column(
@@ -414,7 +459,7 @@ class TitleRoll extends StatelessWidget {
                       children: [
                         Text(
                           'Emperor',
-                          style: emperor ? T.display(22, pal.gold) : T.body(14, pal.ink, w: FontWeight.w800),
+                          style: emperor ? T.display(22, pal.goldInk) : T.body(14, pal.ink, w: FontWeight.w800),
                         ),
                         Text(
                           tr(
@@ -433,7 +478,7 @@ class TitleRoll extends StatelessWidget {
                   SizedBox(
                     width: 84,
                     child: ClipRRect(
-                      borderRadius: BorderRadius.circular(3),
+                      borderRadius: BorderRadius.circular(Rad.folio),
                       child: LinearProgressIndicator(
                         value: min(n, forEmperor) / forEmperor,
                         minHeight: 6,
@@ -476,7 +521,10 @@ class KingdomName extends StatelessWidget {
             overflow: TextOverflow.ellipsis,
           ),
         ),
-        if (active) Icon(Icons.unfold_more, size: 18, color: pal.muted),
+        if (active) ...[
+          const SizedBox(width: 4),
+          CodexIcon(Glyph.unfold, size: 18, color: pal.muted),
+        ],
       ],
     );
     if (!active) {
@@ -487,7 +535,7 @@ class KingdomName extends StatelessWidget {
     }
     return Press(
       label: '${k.name}, ${k.language}',
-      onTap: () => Shell.tab.value = 1,
+      onTap: () => Shell.tab.value = 2,
       onLongPress: () => pickKingdom(context),
       child: Padding(padding: const EdgeInsets.symmetric(vertical: 6), child: row),
     );
@@ -508,7 +556,7 @@ Future<void> pickKingdom(BuildContext context) async {
       child: Dialog(
         backgroundColor: look.pal.bg,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(3),
+          borderRadius: BorderRadius.circular(Rad.folio),
           side: BorderSide(color: look.pal.ink, width: 1.5),
         ),
         child: Padding(
@@ -569,7 +617,7 @@ class KingdomRow extends StatelessWidget {
         decoration: BoxDecoration(
           color: pal.field,
           border: Border.all(color: here ? Color(k.tint) : pal.line, width: here ? 2 : 1),
-          borderRadius: BorderRadius.circular(10),
+          borderRadius: BorderRadius.circular(Rad.folio),
         ),
         child: Row(
           children: [
@@ -1105,21 +1153,21 @@ class KingdomScreen extends StatelessWidget {
                   ),
                   onTap: () => Navigator.of(context).pop(),
                   child: Container(
-                    height: 44,
-                    padding: const EdgeInsets.fromLTRB(10, 0, 14, 0),
+                    height: 48,
+                    padding: const EdgeInsets.fromLTRB(12, 0, 16, 0),
                     decoration: BoxDecoration(
-                      color: const Color(0xFFFCFBF7),
-                      border: Border.all(color: const Color(0xFFCFC9BA)),
-                      borderRadius: BorderRadius.circular(22),
+                      color: pal.elevated,
+                      border: Border.all(color: pal.borderStrong),
+                      borderRadius: BorderRadius.circular(Rad.pill),
                     ),
                     child: Row(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        const Icon(Icons.arrow_back, size: 18, color: Color(0xFF1C1B19)),
+                        CodexIcon(Glyph.arrowQuill, size: 18, color: pal.ink),
                         const SizedBox(width: 6),
                         Text(
                           tr('Peta', 'Map', 'Mapa', 'Carte', 'Karte', 'Mapa'),
-                          style: T.body(15, const Color(0xFF1C1B19)),
+                          style: T.body(15, pal.ink),
                         ),
                       ],
                     ),
@@ -1168,8 +1216,45 @@ class KingdomScreen extends StatelessWidget {
                 const SizedBox(height: 16),
                 const FightCard(),
                 const SizedBox(height: 12),
-                // the kingdom's laws: its grammar, Decree by Decree
-                const LawCard(),
+                // Guild (tab 1) holds Laws, Speaking, Listening, Reading, Writing, Exams & Training Ground for this kingdom
+                FolioCard(
+                  onTap: () {
+                    Navigator.of(context).pop();
+                    Shell.tab.value = 1;
+                  },
+                  label: '${tr('Guild', 'Guild', 'Gremio', 'Guilde', 'Gilde', 'Guilda')} · ${k.name}',
+                  padding: const EdgeInsets.fromLTRB(14, 12, 12, 12),
+                  child: Row(
+                    children: [
+                      CodexIcon(Glyph.guild, size: 22, color: look.accent),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              '${tr('Guild', 'Guild', 'Gremio', 'Guilde', 'Gilde', 'Guilda')} · ${k.name}',
+                              style: T.display(20, pal.ink),
+                            ),
+                            Text(
+                              tr(
+                                'Hukum, Speaking, Listening, Reading, Writing & Ujian',
+                                'Laws, Speaking, Listening, Reading, Writing & Exam',
+                                'Leyes, Oral, Escucha, Lectura, Escritura y Examen',
+                                'Lois, Oral, Écoute, Lecture, Écriture et Examen',
+                                'Gesetze, Sprechen, Hören, Lesen, Schreiben & Prüfung',
+                                'Leis, Fala, Escuta, Leitura, Escrita e Exame',
+                              ),
+                              style: T.body(14, pal.muted),
+                            ),
+                          ],
+                        ),
+                      ),
+                      const SizedBox(width: 8),
+                      CodexIcon(Glyph.arrowQuill, flipX: true, size: 18, color: pal.muted),
+                    ],
+                  ),
+                ),
                 const SizedBox(height: 16),
                 InkButton(
                   rank >= Engine.maxRank
@@ -1242,7 +1327,7 @@ class _Tile extends StatelessWidget {
         decoration: BoxDecoration(
           color: pal.field,
           border: Border.all(color: pal.line),
-          borderRadius: BorderRadius.circular(10),
+          borderRadius: BorderRadius.circular(Rad.folio),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -1849,7 +1934,11 @@ class LadderPage extends StatelessWidget {
               Press(
                 onTap: () => Navigator.of(context).pop(),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
+                child: SizedBox(
+                  width: 48,
+                  height: 48,
+                  child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
+                ),
               ),
               Expanded(
                 child: Text(
@@ -1948,7 +2037,7 @@ class _LadderRung extends StatelessWidget {
       decoration: BoxDecoration(
         color: pal.field,
         border: Border.all(color: here ? pal.tincture(r) : pal.line, width: here ? 2 : 1),
-        borderRadius: BorderRadius.circular(10),
+        borderRadius: BorderRadius.circular(Rad.folio),
       ),
       child: Row(
         children: [

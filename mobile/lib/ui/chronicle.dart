@@ -214,7 +214,7 @@ class _Figure extends StatelessWidget {
             decoration: BoxDecoration(
               color: pal.field,
               border: Border.all(color: pal.line),
-              borderRadius: BorderRadius.circular(10),
+              borderRadius: BorderRadius.circular(Rad.folio),
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -226,7 +226,7 @@ class _Figure extends StatelessWidget {
                   builder: (context, v, _) => FittedBox(
                     fit: BoxFit.scaleDown,
                     alignment: Alignment.centerLeft,
-                    child: Text('${v.round()}', style: T.display(30, pal.ink, height: 1.1)),
+                    child: Text('${v.round()}', style: T.numeric(30, pal.ink, serif: true, height: 1.1)),
                   ),
                 ),
                 Text(what, style: T.body(13, pal.muted), maxLines: 2),
@@ -332,7 +332,7 @@ class VocabSize extends StatelessWidget {
       decoration: BoxDecoration(
         color: pal.field,
         border: Border.all(color: pal.line),
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(Rad.folio),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -409,6 +409,8 @@ class _EventRow extends StatelessWidget {
     final pal = Look.of(context).pal;
     final r = ((ev['r'] as num?)?.toInt() ?? 0).clamp(0, Engine.maxRank);
     final a = (ev['a'] as num?)?.toInt() ?? 0, b = (ev['b'] as num?)?.toInt() ?? 0;
+    final score = (ev['s'] as num?)?.toInt() ?? 0;
+    final examName = (ev['m'] as String?)?.trim() ?? '';
     final name = rankNames[r];
     final kind = ev['k'] as String? ?? '';
     final job = Jobs.byId(ev['j'] as String?);
@@ -422,6 +424,14 @@ class _EventRow extends StatelessWidget {
         'Tu as gagné l’audience : les lois du $name sont scellées.',
         'Du hast die Anhörung gewonnen: die Gesetze des $name sind besiegelt.',
         'Você venceu a audiência: as leis do $name estão seladas.',
+      ),
+      'guild_exam' => tr(
+        'Ujian Guild${examName.isEmpty ? '' : ' $examName'} ($name) selesai · kesiapan $score%.',
+        'Guild Exam${examName.isEmpty ? '' : ' ($examName)'} for $name finished · $score% readiness.',
+        'Examen del Gremio${examName.isEmpty ? '' : ' ($examName)'} de $name completado · $score % de preparación.',
+        'Examen de la Guilde${examName.isEmpty ? '' : ' ($examName)'} de $name terminé · $score % de préparation.',
+        'Gildenprüfung${examName.isEmpty ? '' : ' ($examName)'} für $name beendet · $score % Bereitschaft.',
+        'Exame da Guilda${examName.isEmpty ? '' : ' ($examName)'} de $name concluído · $score% de preparo.',
       ),
       'nemesis' => tr(
         'Nemesis "${ev['w']}" dikalahkan dan diturunkan dari Papan Buronan.',
@@ -514,7 +524,13 @@ class _EventRow extends StatelessWidget {
         'O título de $name ainda não foi defendido. $a de $b palavras certas.',
       ),
     };
-    final won = kind == 'crown' || kind == 'place' || kind == 'hold' || kind == 'sub' || kind == 'job' || kind == 'law';
+    final won = kind == 'crown' ||
+        kind == 'place' ||
+        kind == 'hold' ||
+        kind == 'sub' ||
+        kind == 'job' ||
+        kind == 'law' ||
+        (kind == 'guild_exam' && score >= 70);
     // a line of the chronicle: the date, then what happened, in the chronicle's own voice, on a thread of time
     return IntrinsicHeight(
       child: Row(
@@ -579,7 +595,7 @@ class _Calendar extends StatelessWidget {
             child: Container(
               decoration: BoxDecoration(
                 color: counts[i] == 0 ? pal.deep : Color.lerp(pal.field, look.accent, 0.25 + 0.75 * counts[i] / top),
-                borderRadius: BorderRadius.circular(5),
+                borderRadius: BorderRadius.circular(Rad.sharp),
                 border: i == counts.length - 1 ? Border.all(color: pal.ink, width: 2) : null,
               ),
             ),

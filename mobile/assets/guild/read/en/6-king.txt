@@ -1,0 +1,93 @@
+# Guild read · en · 6-king
+
+@ en-read-law6-6
+banner|both
+title|id|Preseden hukum di era teknologi cepat
+title|en|Legal precedent amid rapid technical change
+title|es|Jurisprudencia ante el cambio técnico
+title|fr|Jurisprudence face aux ruptures techniques
+title|de|Rechtsprechung bei raschem Wandel
+title|pt|Precedente jurídico em era técnica
+passage|Common-law courts reason by analogy to prior disputes, granting commerce predictable continuity even while statutes lag behind. Yet whenever new digital instruments [sever] economic benefit from legal domicile, stretched metaphors risk yielding [brittle] doctrine unless legislatures step in to [restate] foundational duties.
+gloss|sever|id=memutus keterikatan|en=sever|es=separan|fr=dissocient|de=abkoppeln|pt=separam
+gloss|brittle|id=rapuh mudah patah|en=brittle|es=frágil|fr=fragile|de=spröde|pt=frágil
+gloss|restate|id=merumuskan ulang|en=restate|es=reformular|fr=reformuler|de=neu fassen|pt=reformular
+q|id|Kapan penalaran berbasis analogi menjadi rapuh?|en|When does legal reasoning by analogy grow brittle?|es|¿Cuándo se vuelve frágil la analogía?|fr|Quand l’analogie devient-elle fragile ?|de|Wann wird Analogie im Recht brüchig?|pt|Quando o raciocínio por analogia falha?|When new instruments split value from place.|When trials last under an hour.,When judges publish in paperback.,When libraries close Sundays.
+q|id|Siapa yang akhirnya perlu menegaskan ulang kewajiban dasar?|en|Who must intervene to restate core duties?|es|¿Quién debe reformular los deberes?|fr|Qui doit réaffirmer les devoirs ?|de|Wer muss Grundpflichten neu fassen?|pt|Quem deve reformular deveres centrais?|Elected legislatures.|Private auditors.,Art historians.,Postal inspectors.
+
+@ en-read-canon-6
+banner|both
+title|id|Mengapa karya klasik terus diterjemahkan ulang
+title|en|Why each generation retranslates classics
+title|es|Por qué se retraducen los clásicos
+title|fr|Pourquoi retraduire les classiques
+title|de|Warum Klassiker neu übersetzt werden
+title|pt|Por que retraduzir os clássicos
+passage|Originals endure in fixed syllables while translations inevitably age, because every translator secretly borrows the idioms and anxieties of a particular decade. Re-translating Homer or Cervantes is therefore not correcting past clumsiness so much as [staging] a fresh encounter between an ancient question and living [earshot], keeping the text from [petrifying] into museum plaster.
+gloss|staging|id=mementaskan kembali|en=staging|es=escenificando|fr=mettant en scène|de=inszenierend|pt=encenando
+gloss|earshot|id=jangkauan pendengaran kini|en=earshot|es=alcance vivo|fr=portée actuelle|de=Hörweite|pt=alcance vivo
+gloss|petrifying|id=membatu kaku|en=petrifying|es=petrificarse|fr=se pétrifier|de=versteinern|pt=petrificar
+q|id|Mengapa terjemahan menua sementara teks asli tidak?|en|Why do translations age faster than originals?|es|¿Por qué envejecen las traducciones?|fr|Pourquoi les traductions vieillissent-elles ?|de|Warum altern Übersetzungen rascher?|pt|Por que traduções envelhecem antes?|They rely on a decade’s transient idioms.|Ink fades on modern presses.,Authors rewrite ancient chapters.,Original scripts vanish monthly.
+q|id|Apa makna terdalam menerjemahkan ulang karya klasik?|en|What is the deeper aim of retranslation?|es|¿Cuál es el fin de retraducir?|fr|Quel est le sens profond des retraductions ?|de|Was bezweckt eine Neuübersetzung?|pt|Qual o sentido profundo de retraduzir?|Sparking fresh dialogue for modern readers.|Fixing printer spelling slips.,Doubling book page thickness.,Hiding tragic endings.
+
+@ en-read-bayes-6
+banner|toefl
+title|id|Kesalahan statistik dalam bukti langka
+title|en|Base-rate neglect in diagnostic tests
+title|es|Negligencia de tasa base diagnóstica
+title|fr|Négligence du taux de base
+title|de|Basisratenfehler in Diagnosen
+title|pt|Negligência da taxa base clínica
+passage|Even a screening test claiming ninety-nine percent sensitivity produces startling numbers of false alarms when deployed across a population where the condition is exceedingly [scarce]. Without grounding posterior estimates in the underlying [prevalence], clinicians risk subjecting healthy cohorts to anxious follow-up biopsies that yield zero [diagnostic] clarity.
+gloss|scarce|id=sangat langka|en=scarce|es=escaso|fr=rarissime|de=selten|pt=muito raro
+gloss|prevalence|id=angka kejadian dasar|en=prevalence|es=prevalencia|fr=prévalence|de=Prävalenz|pt=prevalência
+gloss|diagnostic|id=diagnostik|en=diagnostic|es=diagnóstico|fr=diagnostique|de=diagnostisch|pt=diagnóstica
+q|id|Mengapa tes sangat sensitif tetap bisa memberi banyak alarm palsu?|en|Why can a 99% test produce many false positives?|es|¿Por qué da falsos positivos un test al 99 %?|fr|Pourquoi un test à 99 % trompe-t-il ?|de|Warum gibt ein 99-%-Test Fehlalarme?|pt|Por que um teste de 99% gera falsos positivos?|When the condition itself is rare.|When nurses work double shifts.,When vials arrive unlabelled.,When clinics close in winter.
+q|id|Apa bahaya bagi pasien sehat jika mengabaikan laju dasar?|en|What harm hits healthy cohorts from this error?|es|¿Qué daño sufren personas sanas?|fr|Quel tort subissent les gens sains ?|de|Was droht gesunden Patienten?|pt|Que dano sofrem pessoas saudáveis?|Anxious needless follow-up procedures.|Instant vaccine shortages.,Higher parking charges.,Shorter clinic openings.
+
+@ en-read-craft6-6
+banner|ielts
+title|id|Paradoks kerajinan tangan di abad otomasi
+title|en|Handmade patience in an age of abundance
+title|es|El valor de lo hecho a mano
+title|fr|La patience artisanale à l’ère rapide
+title|de|Handwerk in einer schnellen Zeit
+title|pt|Paciência artesanal na era rápida
+passage|When precision machinery delivers flawless surfaces at trivial cost, consumers paradoxically start cherishing the faint tool marks that betray human attention. Yet romanticizing craft as mere ornament misses its harder [discipline]: training eye and wrist through quiet failure until material resistance [yields] an unhurried, irreparable [truth].
+gloss|discipline|id=disiplin keras|en=discipline|es=disciplina|fr=discipline|de=Strenge|pt=disciplina
+gloss|yields|id=menghasilkan / tunduk|en=yields|es=rinde|fr=livre|de=schenkt|pt=revela
+gloss|truth|id=kejujuran bentuk|en=truth|es=verdad|fr=vérité|de=Wahrheit|pt=verdade
+q|id|Mengapa jejak pahat tangan dihargai di zaman mesin presisi?|en|Why are faint hand marks prized alongside flawless machines?|es|¿Por qué se valoran hoy marcas manuales?|fr|Pourquoi chérir les traces d’outil ?|de|Warum schätzt man heute Werkzeugspuren?|pt|Por que marcas manuais ganharam valor?|They witness deliberate human presence.|They lower shipping weights.,They make wood burn slower.,They prevent glass reflections.
+q|id|Aspek kerajinan apa yang sering dilewatkan pandangan romantis?|en|What harder core of craft do romantics overlook?|es|¿Qué rigor del oficio se olvida?|fr|Qu’oublie-t-on du vrai artisanat ?|de|Was übersieht Verklärung am Handwerk?|pt|O que a visão romântica esquece?|Years of disciplined patient failure.|Buying rare stone tables.,Painting golden guild signs.,Selling tea in galleries.
+
+
+@ en-read-epistemology-v2-6
+banner|both
+title|id|Kerendahan hati epistemik
+title|en|Epistemic humility in science
+title|es|Humildad epistémica
+title|fr|Humilité épistémique
+title|de|Epistemische Bescheidenheit
+title|pt|Humildade epistêmica
+passage|Scientific authority derives not from claims of [infallibility], but from institutional willingness to publish anomalies that destabilize reigning [paradigms]. Whenever consensus hardens into dogma, inquiry forfeits its self-correcting [vitality].
+gloss|infallibility|id=ketakbersalahan|en=infallibility|es=infalibilidad|fr=infaillibilité|de=Unfehlbarkeit|pt=infalibilidade
+gloss|paradigms|id=paradigma|en=paradigms|es=paradigmas|fr=paradigmes|de=Paradigmen|pt=paradigmas
+gloss|vitality|id=daya hidup|en=vitality|es=vitalidad|fr=vitalité|de=Vitalität|pt=vitalidade
+q|id|Where does scientific authority truly come from?|en|Where does scientific authority truly come from?|es|Where does scientific authority truly come from?|fr|Where does scientific authority truly come from?|de|Where does scientific authority truly come from?|pt|Where does scientific authority truly come from?|Willingness to test anomalies against paradigms.|Claims of infallibility.,Silence in journals.,Popular slogans.
+q|id|What happens when consensus hardens into dogma?|en|What happens when consensus hardens into dogma?|es|What happens when consensus hardens into dogma?|fr|What happens when consensus hardens into dogma?|de|What happens when consensus hardens into dogma?|pt|What happens when consensus hardens into dogma?|Inquiry loses its self-correcting vitality.|Experiments finish faster.,Funding disappears.,Data doubles.
+
+
+@ en-read-cartography-v2-6
+banner|toefl
+title|id|Peta sebagai argumen budaya
+title|en|Cartography as cultural argument
+title|es|La cartografía como argumento
+title|fr|La cartographie comme récit
+title|de|Kartografie als Kulturdeutung
+title|pt|Cartografia como argumento
+passage|No map is a purely neutral [mirror]; every projection chooses which landmasses appear central and which edges suffer [distortion]. Reading historical atlases critically therefore means noticing both what is drawn and what [silences] remain.
+gloss|mirror|id=cermin|en=mirror|es=espejo|fr=miroir|de=Spiegel|pt=espelho
+gloss|distortion|id=distorsi|en=distortion|es=distorsión|fr=distorsion|de=Verzerrung|pt=distorção
+gloss|silences|id=kebisuan / yang luput|en=silences|es=silencios|fr=silences|de=Leerstellen|pt=silêncios
+q|id|Why is no map a purely neutral mirror?|en|Why is no map a purely neutral mirror?|es|Why is no map a purely neutral mirror?|fr|Why is no map a purely neutral mirror?|de|Why is no map a purely neutral mirror?|pt|Why is no map a purely neutral mirror?|Every projection chooses a center and distorts edges.|Maps use too much ink.,Atlases are too small.,Compass needles drift.
+q|id|What does critical reading of atlases require?|en|What does critical reading of atlases require?|es|What does critical reading of atlases require?|fr|What does critical reading of atlases require?|de|What does critical reading of atlases require?|pt|What does critical reading of atlases require?|Noticing both what is drawn and what is omitted.|Memorizing capitals only.,Ignoring old borders.,Counting rivers.

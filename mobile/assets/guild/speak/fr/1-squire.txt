@@ -1,0 +1,146 @@
+# Guild speak · fr · 1-squire
+
+@ fr-spk-rdv-1
+banner|both
+mode|respond
+title|id|Membuat janji temu klinik
+title|en|Booking a clinic appointment
+title|es|Pedir cita médica
+title|fr|Prendre rendez-vous médical
+title|de|Arzttermin vereinbaren
+title|pt|Marcar consulta médica
+prompt|id|Tanyakan jadwal dokter kosong untuk Kamis pagi.
+prompt|en|Ask for an open appointment on Thursday morning.
+prompt|es|Pide turno disponible el jueves por la mañana.
+prompt|fr|Demande un créneau libre jeudi matin.
+prompt|de|Frage nach einem freien Termin am Donnerstag.
+prompt|pt|Peça horário na quinta de manhã.
+say|Avez-vous un créneau disponible jeudi matin s’il vous plaît ?
+accept|avez-vous un créneau disponible jeudi matin s’il vous plaît|est-ce que vous avez un créneau jeudi matin
+tip|id|’Un créneau’ adalah istilah paling umum untuk slot jadwal.
+tip|en|’Créneau’ is standard for an open time slot.
+tip|es|’Créneau’ equivale a hueco de agenda.
+tip|fr|« Créneau » est le mot courant pour un horaire libre.
+tip|de|„Créneau“ heißt freies Zeitfenster.
+tip|pt|’Créneau’ significa vaga na agenda.
+
+@ fr-spk-plat-1
+banner|both
+mode|respond
+title|id|Mengganti pesanan kopi yang keliru
+title|en|Fixing a wrong drink order
+title|es|Corregir una bebida equivocada
+title|fr|Corriger une boisson inversée
+title|de|Falsches Getränk klären
+title|pt|Corrigir bebida trocada
+prompt|id|Sampaikan dengan halus bahwa kamu memesan teh, bukan kopi.
+prompt|en|Remind the server gently that you ordered tea instead of coffee.
+prompt|es|Aclara con cortesía que pediste té y no café.
+prompt|fr|Rappelle doucement que tu as demandé un thé.
+prompt|de|Erkläre freundlich den Irrtum zwischen Tee und Kaffee.
+prompt|pt|Lembre com polidez que pediu chá.
+say|Pardon de vous déranger, mais j’avais commandé un thé vert.
+accept|pardon de vous déranger mais j’avais commandé un thé vert|excusez-moi j’ai commandé un thé
+tip|id|Plus-que-parfait ’j’avais commandé’ terasa sangat sopan.
+tip|en|’J’avais commandé’ softens corrections politely.
+tip|es|’J’avais commandé’ suaviza la aclaración.
+tip|fr|Le plus-que-parfait adoucit la remarque.
+tip|de|„J’avais commandé“ klingt höflich.
+tip|pt|’J’avais commandé’ suaviza a correção.
+
+@ fr-spk-train-1
+banner|both
+mode|read_aloud
+title|id|Membaca pengumuman jalur kereta
+title|en|Reading station platform update
+title|es|Leer cambio de andén en francés
+title|fr|Lire un changement de quai
+title|de|Gleisdurchsage vorlesen
+title|pt|Ler troca de plataforma
+prompt|id|Bacakan angka peron dan jam dengan vokal hidung jelas.
+prompt|en|Enunciate the platform letter and departure time clearly.
+prompt|es|Pronuncia claros el andén y la hora.
+prompt|fr|Détache bien la voie et l’horaire.
+prompt|de|Sprich Gleis und Uhrzeit klar aus.
+prompt|pt|Articule bem a plataforma e o horário.
+say|Le train régional pour Rouen part aujourd’hui de la voie sept à midi.
+accept|le train régional pour rouen part aujourd’hui de la voie sept à midi
+tip|id|Huruf ’t’ pada kata ’sept’ selalu dibunyikan.
+tip|en|Remember to sound the final ’t’ in ’sept’.
+tip|es|Pronuncia la ’t’ final en ’sept’.
+tip|fr|Fais bien entendre le « t » final de « sept ».
+tip|de|Sprich das „t“ am Ende von „sept“ mit.
+tip|pt|Pronuncie o ’t’ final em ’sept’.
+
+@ fr-spk-bib-1
+banner|both
+mode|respond
+title|id|Menanyakan rak kamus di perpustakaan
+title|en|Asking where dictionaries sit
+title|es|Preguntar por diccionarios en sala
+title|fr|Demander le rayon des dictionnaires
+title|de|Nach Wörterbüchern fragen
+title|pt|Perguntar pelos dicionários
+prompt|id|Tanyakan staf di mana letak rak sejarah kota.
+prompt|en|Ask staff politely where local history dictionaries sit.
+prompt|es|Pregunta dónde se guardan los diccionarios.
+prompt|fr|Demande où sont rangés les dictionnaires.
+prompt|de|Frage nach den historischen Wörterbüchern.
+prompt|pt|Pergunte onde ficam os dicionários.
+say|Pourriez-vous m’indiquer où se trouvent les dictionnaires d’histoire ?
+accept|pourriez-vous m’indiquer où se trouvent les dictionnaires d’histoire|où sont les dictionnaires d’histoire
+tip|id|’Pourriez-vous’ jauh lebih halus dari bentuk sekarang biasa.
+tip|en|’Pourriez-vous’ signals courteous register.
+tip|es|’Pourriez-vous’ aporta cortesía elegante.
+tip|fr|« Pourriez-vous » marque une politesse soignée.
+tip|de|„Pourriez-vous“ klingt angenehm höflich.
+tip|pt|’Pourriez-vous’ mostra polidez refinada.
+
+
+@ fr-spk-train-v2-1
+banner|both
+mode|read_aloud
+title|id|Memesan tiket kereta
+title|en|Booking a train ticket
+title|es|Billete de tren
+title|fr|Réserver un billet de train
+title|de|Zugticket buchen
+title|pt|Passagem de trem
+prompt|id|Pesan tiket pulang-pergi dengan sopan.
+prompt|en|Ask for a return ticket politely.
+prompt|es|Pide ida y vuelta.
+prompt|fr|Demande un aller-retour poliment.
+prompt|de|Bitte um eine Rückfahrkarte.
+prompt|pt|Peça ida e volta.
+say|Je voudrais un billet aller-retour pour Lyon sur le train de neuf heures, s’il vous plaît.
+accept|je voudrais un billet aller retour pour lyon sur le train de neuf heures s il vous plait
+tip|id|Perhatikan liaison ’neuf heures’.
+tip|en|Link ’neuf heures’ smoothly.
+tip|es|Enlaza ’neuf heures’.
+tip|fr|Soigne la liaison dans « neuf heures ».
+tip|de|Bindung bei „neuf heures“.
+tip|pt|Ligue ’neuf heures’.
+
+@ fr-spk-samedi-v2-1
+banner|both
+mode|respond
+title|id|Rencana akhir pekan
+title|en|Weekend plans
+title|es|Planes del sábado
+title|fr|Projets du week-end
+title|de|Wochenendpläne
+title|pt|Planos do sábado
+prompt|id|Ceritakan rencana perpustakaan dan taman.
+prompt|en|Describe your library and park plan.
+prompt|es|Describe tu plan del sábado.
+prompt|fr|Décris ton programme du samedi.
+prompt|de|Erzähle von deinem Samstag.
+prompt|pt|Descreva seu sábado.
+say|Samedi matin, je compte étudier à la bibliothèque puis marcher dans le parc.
+accept|samedi matin je compte etudier a la bibliotheque puis marcher dans le parc
+tip|id|Ucapkan ’bibliothèque’ dengan tenang.
+tip|en|Keep ’bibliothèque’ steady and clear.
+tip|es|Pronuncia claro ’bibliothèque’.
+tip|fr|Articule calmement « bibliothèque ».
+tip|de|Sprich „bibliothèque“ ruhig aus.
+tip|pt|Fale ’bibliothèque’ com calma.

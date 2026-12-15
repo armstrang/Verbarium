@@ -16,6 +16,7 @@ import '../engine/game.dart';
 import '../engine/jobs.dart';
 import 'coronation.dart';
 import 'fx.dart';
+import 'icons.dart';
 import 'law.dart' show SlipLaw;
 import '../engine/law_engine.dart' show LawEngine;
 import 'pixel.dart';
@@ -929,7 +930,11 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
             Press(
               onTap: _close,
               label: tr('Tutup', 'Close', 'Cerrar', 'Fermer', 'Schließen', 'Fechar'),
-              child: SizedBox(width: 48, height: 48, child: Icon(Icons.close, color: pal.ink, size: 24)),
+              child: SizedBox(
+                width: 48,
+                height: 48,
+                child: Center(child: CodexIcon(Glyph.crossMark, color: pal.ink, size: 22)),
+              ),
             ),
             Expanded(child: _fight ? _Tally(_marks, _q.length, _i) : Bar(_done / total, height: 3)),
             const SizedBox(width: 12),
@@ -1258,7 +1263,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         height: height,
         margin: const EdgeInsets.only(top: 4),
         child: ClipRRect(
-          borderRadius: BorderRadius.circular(12),
+          borderRadius: BorderRadius.circular(Rad.frame),
           child: Stack(
             children: [
               Positioned.fill(
@@ -1537,11 +1542,11 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                     child: Row(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        Icon(Icons.lightbulb_outline, size: 18, color: pal.gold),
+                        CodexIcon(Glyph.lantern, size: 18, color: pal.goldInk),
                         const SizedBox(width: 4),
                         Text(
                           tr('Petunjuk', 'Hint', 'Pista', 'Indice', 'Hinweis', 'Dica'),
-                          style: T.body(15, pal.gold, w: FontWeight.w700),
+                          style: T.body(15, pal.goldInk, w: FontWeight.w700),
                         ),
                       ],
                     ),
@@ -1617,10 +1622,11 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                 children: [
                   Padding(
                     padding: const EdgeInsets.only(top: 2),
-                    child: Icon(
+                    child: CodexIcon(
                       _phase == _Phase.right
-                          ? Icons.check
-                          : (_phase == _Phase.near ? Icons.edit_outlined : Icons.arrow_forward),
+                          ? Glyph.waxCheck
+                          : (_phase == _Phase.near ? Glyph.quill : Glyph.arrowQuill),
+                      flipX: _phase != _Phase.right && _phase != _Phase.near,
                       size: 18,
                       color: c,
                     ),
@@ -1772,7 +1778,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
           decoration: BoxDecoration(
             color: pal.field,
             border: Border.all(color: pal.ink, width: 1.5),
-            borderRadius: BorderRadius.circular(3),
+            borderRadius: BorderRadius.circular(Rad.folio),
           ),
           child: Wrap(
             spacing: 8,
@@ -2070,7 +2076,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                 decoration: BoxDecoration(
                   color: pal.field,
                   border: Border.all(color: pal.ink, width: 1.5),
-                  borderRadius: BorderRadius.circular(3),
+                  borderRadius: BorderRadius.circular(Rad.folio),
                 ),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -2256,15 +2262,15 @@ class _Option extends StatelessWidget {
         decoration: BoxDecoration(
           color: state == 1 ? pal.field : Colors.transparent,
           border: Border.all(color: edge, width: state == 1 || state == 2 ? 2.2 : 1.5),
-          borderRadius: BorderRadius.circular(3),
+          borderRadius: BorderRadius.circular(Rad.folio),
         ),
         child: Row(
           children: [
             Expanded(
               child: Text(text, style: T.body(17.5, state == 3 ? pal.muted : pal.ink, w: FontWeight.w500)),
             ),
-            if (state == 1) Icon(Icons.check, color: pal.good, size: 22),
-            if (state == 2) Icon(Icons.close, color: pal.bad, size: 22),
+            if (state == 1) CodexIcon(Glyph.waxCheck, color: pal.good, size: 20),
+            if (state == 2) CodexIcon(Glyph.crossMark, color: pal.bad, size: 20),
           ],
         ),
       ),
@@ -2292,7 +2298,7 @@ class _Chip extends StatelessWidget {
             color: state == 2 ? pal.bad : (state == 1 ? pal.good : pal.ink),
             width: state == 0 ? 1.5 : 2.2,
           ),
-          borderRadius: BorderRadius.circular(3),
+          borderRadius: BorderRadius.circular(Rad.folio),
         ),
         child: Text(
           text,
@@ -2503,7 +2509,7 @@ class _BossCard extends StatelessWidget {
       ),
       child: Column(
         children: [
-          if (!compact) Text(label.toUpperCase(), textAlign: TextAlign.center, style: T.label(pal.gold)),
+          if (!compact) Text(label.toUpperCase(), textAlign: TextAlign.center, style: T.label(pal.goldInk)),
           Text(
             name,
             textAlign: TextAlign.center,
@@ -2553,7 +2559,7 @@ class _BossBar extends StatelessWidget {
                         decoration: BoxDecoration(
                           color: pal.field,
                           border: Border.all(color: pal.muted),
-                          borderRadius: BorderRadius.circular(3),
+                          borderRadius: BorderRadius.circular(Rad.folio),
                         ),
                       ),
                     ),
@@ -2629,7 +2635,7 @@ class _Pips extends StatelessWidget {
                     decoration: BoxDecoration(
                       color: i < hp ? color : pal.field,
                       border: Border.all(color: i < hp ? color : pal.muted),
-                      borderRadius: BorderRadius.circular(2),
+                      borderRadius: BorderRadius.circular(Rad.sharp),
                     ),
                   ),
               ],

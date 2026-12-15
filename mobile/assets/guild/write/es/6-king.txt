@@ -1,0 +1,147 @@
+# Guild write · es · 6-king
+
+@ es-wrt-fric6-6
+banner|both
+kind|guided
+title|id|Esai C2: Mengapa hilangnya gesekan berpikir melemahkan pertimbangan
+title|en|Why cognitive friction protects judgment
+title|es|Valor de la fricción intelectual
+title|fr|Valeur de la friction intellectuelle
+title|de|Produktive Reibung im Denken
+title|pt|O valor do atrito intelectual
+prompt|id|Tulis 55–140 kata membedakan hambatan administratif sia-sia dan 'gesekan produktif' dalam berpikir memakai 'fricción' dan 'juicio'.
+prompt|en|Write 55–140 words separating petty bureaucracy from productive intellectual friction using 'fricción' and 'juicio'.
+prompt|es|Escribe 55–140 palabras sobre fricción fecunda y criterio con 'fricción' y 'juicio'.
+prompt|fr|Écris 55 à 140 mots sur la friction intellectuelle avec « fricción » et « juicio ».
+prompt|de|Schreibe 55–140 Wörter über Denk-Reibung mit „fricción“ und „juicio“.
+prompt|pt|Escreva 55–140 palavras sobre atrito produtivo e juízo usando 'fricción' e 'juicio'.
+must|min=52|max=145|kw=fricción,friccion|kw=juicio
+model|Con razón celebramos eliminar trámites absurdos al pagar recibos cotidianos, pero la fluidez absoluta resulta engañosa dentro del trabajo intelectual. Redactar un argumento difícil, traducir prosa sutil o cotejar fuentes introduce una fricción fecunda que obliga a la mente a confrontar supuestos endebles antes de afirmar nada. Sin pausas que pongan a prueba cada convicción frente a objeciones reales, la rapidez solo multiplica errores pulidos. Proteger espacios de duda pausada resguarda así el juicio humano frente a la comodidad automática.
+rubric|id|Membedakan birokrasi dan gesekan kognitif bermakna;Memakai 'fricción' dan 'juicio';Komposisi C2 berwibawa dan runtut
+rubric|en|Distinguishes trivial friction from deep thought;Uses 'fricción' and 'juicio';Refined C2 cadence
+rubric|es|Distingue trámite inútil y esfuerzo fértil;Usa 'fricción' y 'juicio';Cierre C2 elevado
+rubric|fr|Distingue tracas et effort fécond ;Utilise « fricción » et « juicio » ;Style C2
+rubric|de|Trennt Bürokratie von Denk-Reibung;Nutzt „fricción“ und „juicio“;C2-Präzision
+rubric|pt|Separa burocracia e reflexão fértil;Usa 'fricción' e 'juicio';C2 refinado
+
+@ es-wrt-cuidado6-6
+banner|both
+kind|guided
+title|id|Merawat infrastruktur vital melampaui siklus kepemimpinan
+title|en|Stewardship beyond short cycles
+title|es|Cuidado público más allá de mandatos
+title|fr|Continuité des biens publics
+title|de|Infrastrukturpflege über Wahlzyklen
+title|pt|Zelar por obras além dos mandatos
+prompt|id|Tulis 55–140 kata mengenai perlindungan anggaran perawatan pipa air dan arsip kota memakai 'custodia' dan 'perdurar'.
+prompt|en|Write 55–140 words defending quiet maintenance budgets beyond political terms using 'custodia' and 'perdurar'.
+prompt|es|Escribe 55–140 palabras sobre continuidad institucional con 'custodia' y 'perdurar'.
+prompt|fr|Écris 55 à 140 mots sur l’entretien public durable avec « custodia » et « perdurar ».
+prompt|de|Schreibe 55–140 Wörter über Wartungstreue mit „custodia“ und „perdurar“.
+prompt|pt|Escreva 55–140 palavras sobre manutenção pública duradoura usando 'custodia' e 'perdurar'.
+must|min=52|max=145|kw=custodia|kw=perdurar,perduran
+model|Toda ciudad próspera reposa sobre tuberías silenciosas, catastros de suelos y archivos de papel tendidos décadas atrás. Como el mantenimiento discreto no regala inauguraciones fotogénicas, presupuestos apresurados aplazan inspecciones esenciales en favor de fachadas llamativas. La auténtica custodia cívica blinda partidas estables de conservación bajo técnicos independientes y cuentas abiertas al público, permitiendo que los servicios esenciales logren perdurar sin sobresaltos a través de varias generaciones.
+rubric|id|Menyoroti bias anggaran terhadap peresmian baru;Memakai 'custodia' dan 'perdurar';Mekanisme pengawasan publik konkret
+rubric|en|Exposes bias toward flashy openings;Uses 'custodia' and 'perdurar';Names independent oversight
+rubric|es|Opone mantenimiento y escaparate;Usa 'custodia' y 'perdurar';Control técnico abierto
+rubric|fr|Opone inauguration et soin discret ;Utilise « custodia » et « perdurar » ;Contrôle clair
+rubric|de|Kontrastiert Prunk und Wartung;Nutzt „custodia“ und „perdurar“;Governance konkret
+rubric|pt|Contrasta vitrine e manutenção;Usa 'custodia' e 'perdurar';Controle aberto
+
+@ es-wrt-mercado6-6
+banner|both
+kind|guided
+title|id|Menyatukan angka ekonomi dengan sejarah sosial pasar
+title|en|Pairing turnover numbers with oral ethnography
+title|es|Unir economía numérica y memoria oral
+title|fr|Marier chiffres économiques et récits
+title|de|Zahlenmodelle und Ortsgedächtnis vereinen
+title|pt|Unir números econômicos e memória local
+prompt|id|Tulis 55–140 kata tentang pentingnya menggabungkan data harga dengan etnografi lisan memakai 'medir' dan 'complementar'.
+prompt|en|Write 55–140 words on pairing economic metrics with ethnography using 'medir' and 'complementar'.
+prompt|es|Escribe 55–140 palabras sobre unir cifras e historia oral con 'medir' y 'complementar'.
+prompt|fr|Écris 55 à 140 mots pour marier statistiques et récits avec « medir » et « complementar ».
+prompt|de|Schreibe 55–140 Wörter über Ökonomie und Ethnografie mit „medir“ und „complementar“.
+prompt|pt|Escreva 55–140 palavras unindo dados e história oral com 'medir' e 'complementar'.
+must|min=52|max=145|kw=medir|kw=complementar,complementan
+model|Los economistas recurren con acierto a series homogéneas de precios para medir con limpieza los ingresos de amplios distritos. Ninguna tabla numérica explica, empero, por qué veteranas vendedoras permanecen ligadas a ciertos pórticos de piedra por redes mutuas de cuidado infantil y crédito confiado. Solo al complementar modelos estadísticos con etnografía local evitan las reformas urbanas arrasar tejidos vecinales frágiles bajo plazas estériles.
+rubric|id|Menghargai nilai ukuran kuantitatif sebelum batasnya;Memakai 'medir' dan 'complementar';Ungkapan transisi klasik ('empero') terkendali
+rubric|en|Honors economic measurement first;Uses 'medir' and 'complementar';C2 lexical mastery
+rubric|es|Valora datos antes de mostrar lagunas;Usa 'medir' y 'complementar';Estilo C2 elevado
+rubric|fr|Salue les chiffres avant leurs limites ;Utilise « medir » et « complementar » ;Maîtrise C2
+rubric|de|Schätzt Zahlen vor Kritik;Nutzt „medir“ und „complementar“;C2-Ausdruck
+rubric|pt|Valoriza medição antes das lacunas;Usa 'medir' e 'complementar';Dicção C2 firme
+
+@ es-wrt-ciencia6-6
+banner|both
+kind|guided
+title|id|Satu bahasa ilmiah global dan hilangnya taksonomi lokal
+title|en|Global scientific tongue vs local insight
+title|es|Lengua científica única y saber local
+title|fr|Langue unique de science et savoirs locaux
+title|de|Weltsprache der Forschung und Lokalwissen
+title|pt|Língua única da ciência vs saberes locais
+prompt|id|Tulis 55–140 kata menimbang kemudahan satu bahasa sains bersama kerugian hilangnya istilah botani lokal memakai 'intercambio' dan 'insustituible'.
+prompt|en|Write 55–140 words evaluating a single scientific lingua franca alongside lost regional insight using 'intercambio' and 'insustituible'.
+prompt|es|Escribe 55–140 palabras evaluando lengua científica única con 'intercambio' y 'insustituible'.
+prompt|fr|Écris 55 à 140 mots sur la langue scientifique unique avec « intercambio » et « insustituible ».
+prompt|de|Schreibe 55–140 Wörter über Einheitssprache vs regionale Begriffe mit „intercambio“ und „insustituible“.
+prompt|pt|Escreva 55–140 palavras avaliando língua única da ciência com 'intercambio' e 'insustituible'.
+must|min=52|max=145|kw=intercambio|kw=insustituible,insustituibles
+model|Adoptar una sola lengua científica ha acelerado de forma innegable el intercambio entre laboratorios distantes para contrastar hallazgos climáticos en cuestión de horas. Sin embargo, relegar clasificaciones botánicas regionales a simples notas secundarias arriesga desconectar la investigación de un saber práctico insustituible preservado en vocabularios propios. Sostener revistas bilingües garantiza difusión universal sin empobrecer la memoria ecológica de cada territorio.
+rubric|id|Mengakui percepatan pertukaran global sekaligus risiko erosi istilah;Memakai 'intercambio' dan 'insustituible';Menawarkan kebijakan jurnal dwibahasa
+rubric|en|Balances global speed and local knowledge;Uses 'intercambio' and 'insustituible';Bilingual journal solution
+rubric|es|Equilibra rapidez y saber regional;Usa 'intercambio' y 'insustituible';Propone revistas bilingües
+rubric|fr|Équilibre échange mondial et savoirs locaux ;Utilise « intercambio » et « insustituible » ;Revues bilingues
+rubric|de|Wägt Tempo gegen Verlust ab;Nutzt „intercambio“ und „insustituible“;Zweisprachige Lösung
+rubric|pt|Equilibra troca global e saber local;Usa 'intercambio' e 'insustituible';Revistas bilíngues
+
+
+@ es-wrt-institutions-w-v2-6
+banner|both
+kind|guided
+title|id|Kepercayaan publik dan keteladanan lembaga
+title|en|Institutional legitimacy and trust
+title|es|Legitimidad institucional
+title|fr|Légitimité institutionnelle
+title|de|Institutionelle Legitimität
+title|pt|Legitimidade institucional
+prompt|id|Escribe 65–145 palabras sintetizando por qué la legitimidad exige mesura con 'legitimidad' y 'por consiguiente'.
+prompt|en|Escribe 65–145 palabras sintetizando por qué la legitimidad exige mesura con 'legitimidad' y 'por consiguiente'.
+prompt|es|Escribe 65–145 palabras sintetizando por qué la legitimidad exige mesura con 'legitimidad' y 'por consiguiente'.
+prompt|fr|Escribe 65–145 palabras sintetizando por qué la legitimidad exige mesura con ’legitimidad’ y ’por consiguiente’.
+prompt|de|Escribe 65–145 palabras sintetizando por qué la legitimidad exige mesura con 'legitimidad' y 'por consiguiente'.
+prompt|pt|Escribe 65–145 palabras sintetizando por qué la legitimidad exige mesura con 'legitimidad' y 'por consiguiente'.
+must|min=46|max=160|kw=legitimidad|kw=por consiguiente
+model|La legitimidad institucional duradera rara vez se sostiene solo en la autoridad formal; florece mediante mesura visible, razones transparentes y aplicación igualitaria de las normas, incluso cuando el resultado incomoda a quien gobierna. Por consiguiente, cada atajo tomado en nombre de la urgencia erosiona la reserva de confianza ciudadana indispensable en crisis reales. Reforzar la supervisión independiente constituye el cimiento mismo de un gobierno resistente.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ es-wrt-attention-w-v2-6
+banner|both
+kind|guided
+title|id|Ekologi perhatian di era digital
+title|en|Ecology of human attention
+title|es|Ecología de la atención
+title|fr|Écologie de l’attention
+title|de|Ökologie der Aufmerksamkeit
+title|pt|Ecologia da atenção
+prompt|id|Escribe 65–145 palabras examinando cómo las interfaces moldean la lectura profunda con 'atención' y 'mientras'.
+prompt|en|Escribe 65–145 palabras examinando cómo las interfaces moldean la lectura profunda con 'atención' y 'mientras'.
+prompt|es|Escribe 65–145 palabras examinando cómo las interfaces moldean la lectura profunda con 'atención' y 'mientras'.
+prompt|fr|Escribe 65–145 palabras examinando cómo las interfaces moldean la lectura profunda con ’atención’ y ’mientras’.
+prompt|de|Escribe 65–145 palabras examinando cómo las interfaces moldean la lectura profunda con 'atención' y 'mientras'.
+prompt|pt|Escribe 65–145 palabras examinando cómo las interfaces moldean la lectura profunda con 'atención' y 'mientras'.
+must|min=46|max=160|kw=atencion,atención|kw=mientras
+model|La atención humana constituye un bien intelectual limitado y no una mercancía inagotable. Mientras los flujos de notificaciones premian la prisa y la lectura fragmentada, las herramientas serenas diseñadas para estudiar con pausa cultivan síntesis y criterio profundo. Recuperar la concentración exige tanto hábitos personales como un diseño deliberado que respete el silencio del lector.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

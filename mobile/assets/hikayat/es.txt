@@ -1,0 +1,53 @@
+# Hikayat de Valdoro: un relato breve para cada título, escrito para Verbarium, abierto al alcanzar el título.
+# Formato: "== rank|Title" abre un relato; las líneas siguientes son sus párrafos.
+
+== 0|La Lámpara en la Ventana
+En un pueblo pequeño de Valdoro vive una chica llamada Clara. Cada mañana trabaja en el campo y ayuda en casa. Por la noche sus manos están cansadas, pero ella no está triste.
+Una tarde llega al pueblo un hombre mayor. Lleva un abrigo largo y una bolsa pesada. «Soy el Cronista», dice. «Escribo la historia de cada persona que aprende.»
+Clara se ríe. «Nadie escribe sobre mí. Solo llevo agua y corto trigo.»
+El anciano abre su bolsa y saca un libro pequeño con páginas vacías. «Este es tu libro», le dice. «Cada palabra que aprendas será una línea en él.»
+Aquella noche, Clara enciende una lámpara en su ventana. Aprende tres palabras nuevas: pan, río, amigo. Las escribe con cuidado en su cuaderno. El Cronista sonríe y sigue su camino bajo las estrellas.
+
+== 1|El Primer Camino de la Escudera
+Clara ya es escudera. Sigue a un viejo caballero llamado Don Mateo por el camino del sur. Su tarea consiste en cuidar el caballo, revisar el equipo y escuchar con atención.
+«Una buena escudera lo observa todo», le recuerda Don Mateo. «El clima, las huellas en la tierra y los rostros de los viajeros.»
+Al tercer día llegan a un puente de piedra. Un hombre se detiene en el centro y pide dinero a todos los que pasan.
+Don Mateo no grita. Le pregunta con calma por qué hace eso. El hombre explica que el río destruyó su huerta la primavera pasada y ya no tiene qué comer.
+En lugar de pelear, Don Mateo le ofrece un oficio: vigilar el puente para el pueblo y mantenerlo en buen estado. «Una palabra abre un camino», le dice a Clara, «cuando una espada solo lo cerraría.»
+Esa misma noche, Clara anota esa frase en su libro.
+
+== 2|La Caballera y la Torre Silenciosa
+Convertida en caballera, Clara viaja sola por los valles dorados de Valdoro. Su fama llega antes que ella a la Torre Silenciosa, donde los vecinos ya la esperan.
+La torre pertenece a una estudiosa que se niega a hablar. Años atrás perdió un debate delante de toda la corte y desde entonces prefiere escribir notas en vez de usar la voz.
+Los aldeanos creen que es peligrosa. Hablan de luces extrañas en sus ventanas y de un murmullo que se escucha a medianoche.
+Clara sube las escaleras y llama suavemente. La puerta se abre un poco y aparece un papel en el suelo: «¿Qué buscas?»
+Clara escribe su respuesta en el reverso: «Comprenderte.» La estudiosa lee la palabra dos veces. Luego, por primera vez en nueve años, abre la puerta por completo.
+Dentro, las paredes están cubiertas de miles de palabras ordenadas por significado. «Tenía miedo de decir algo equivocado», confiesa por fin. «Así que intenté reunir todas las palabras correctas antes de hablar.»
+
+== 3|El Libro de Cuentas de la Baronesa
+Al ser nombrada baronesa, Clara asume deberes que nunca había previsto. Tierras, cosechas y disputas entre vecinos requieren ahora su criterio, y cada fallo queda registrado en un libro abierto a toda la comarca.
+Aquel otoño, dos familias le presentan un conflicto por una franja de olivar. Cada una asegura que sus abuelos la cultivaron y cada una muestra un documento antiguo para respaldar su reclamo.
+Clara examina ambos papeles a la luz de la vela. La caligrafía resulta convincente y los sellos parecen auténticos, pero las medidas del límite se contradicen por completo.
+En vez de favorecer a un bando, propone una salida compartida: el olivar se cuidará en común, el aceite se repartirá cada temporada y el árbol más viejo quedará intacto como señal del acuerdo.
+Ninguna familia queda completamente complacida, lo cual, según observa el Cronista, suele ser indicio de un trato justo. Clara redacta la sentencia en un lenguaje llano para que ningún lector astuto pueda tergiversarla.
+
+== 4|La Embajada de la Condesa
+Como condesa, Clara es enviada a negociar con los mercaderes de un reino vecino, cuya lengua estudió durante años aunque pocas veces la empleó en asuntos decisivos.
+Las conversaciones resultan tensas desde el principio. Sus interlocutores hablan con rapidez, intercalan modismos que ella solo domina a medias y aprovechan cualquier vacilación para inclinar el texto a su favor.
+La segunda noche, agotada, está a punto de aceptar una cláusula que no comprende del todo. En el último instante pide que la reformulen con palabras más sencillas. La sala queda en silencio; semejante franqueza no suele verse allí.
+El portavoz de los mercaderes acaba riendo y reescribe el párrafo con claridad. Una vez despejadas las sombras, sus condiciones resultan mucho menos generosas de lo que aparentaban.
+El tratado final es sobrio pero duradero. Clara comprende que admitir una duda no debilitó su postura; simplemente impidió que otros sacaran ventaja de ella.
+
+== 5|La Duquesa que Supo Escuchar
+Cuando Clara recibe el título de duquesa, su elocuencia ya es célebre y los ciudadanos recorren largas distancias solo para oírla intervenir ante el consejo.
+Paradójicamente, su mayor logro de aquel año apenas requirió palabras propias. Una sequía prolongada había castigado las aldeas del sur y el consejo planeaba imponer un tributo de emergencia que recaería sobre los pueblos más humildes.
+Clara aplaza la votación y pasa dos semanas en aquellas aldeas, escuchando. Oye a los agricultores detallar con asombrosa precisión qué acequias estaban obstruidas, qué depósitos habían quedado sin reparar y qué funcionarios habían desviado los recursos.
+Cuando el consejo vuelve a reunirse, no pronuncia un discurso brillante, sino que presenta un informe riguroso construido con testimonios comprobados y cifras verificadas.
+El tributo se cancela, los depósitos se restauran y dos cargos son destituidos sin escándalo. El Cronista anota que las palabras más persuasivas de aquella sesión pertenecieron a quienes jamás habían pisado la sala.
+
+== 6|La Reina y la Última Página
+La coronación de Clara se prepara con un esplendor sin precedentes, pero ella decide pasar la víspera no en el palacio, sino en el pueblo sencillo donde comenzó su camino.
+La lámpara sigue en la ventana de su antigua casa, algo gastada por los años pero intacta. Junto a ella descansa el libro que le entregó el Cronista, hoy colmado de anotaciones precisas, dudas resueltas y puentes tendidos.
+Pasa a la última página esperando encontrarla en blanco. En su lugar descubre una sola línea escrita con la letra serena del Cronista: «Todo soberano cree que la historia termina con la corona; no termina ahí, continúa en quien viene detrás.»
+Al amanecer, un niño de la granja vecina se asoma a la puerta, curioso y algo tímido, y pregunta por qué llegan tantos visitantes. Clara no le habla de la ceremonia.
+En cambio, pone un cuaderno vacío en sus manos y le pide que elija las tres primeras palabras que desea aprender. Desde el camino, el Cronista abre una página nueva.

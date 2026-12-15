@@ -1,0 +1,117 @@
+# Guild listen · es · 3-baron
+
+@ es-lis-sueno-3
+banner|both
+rate|0.85|1.0
+title|id|Fungsi tidur dalam mengunci ingatan harian
+title|en|How deep sleep locks daily memory
+title|es|El sueño profundo y la memoria
+title|fr|Sommeil profond et mémoire
+title|de|Tiefschlaf festigt Erinnerungen
+title|pt|Sono profundo e memória
+audio|Durante el sueño profundo, las redes neuronales repasan experiencias del día y trasladan recuerdos frágiles hacia una memoria estable.
+ex|fill|Las redes trasladan recuerdos frágiles a una memoria [estable].|calidad
+ex|choose|¿Cuándo ocurre este repaso neuronal?|Durante el sueño profundo.|Al caminar por la mañana.,Al leer el periódico.,Antes del desayuno.
+note|id|Tangkap gerakan proses: dari 'recuerdos frágiles' menjadi 'memoria estable'.
+note|en|Trace the clear transformation from fragile to stable memory.
+note|es|Sigue el paso de recuerdo frágil a memoria estable.
+note|fr|Suis le passage d’une trace fragile à durable.
+note|de|Verfolge den Übergang zu stabilem Gedächtnis.
+note|pt|Acompanhe a passagem para memória estável.
+
+@ es-lis-suelo-3
+banner|both
+rate|0.85|1.0
+title|id|Pertanian tanpa membajak untuk menjaga kelembapan
+title|en|No-till farming and soil moisture
+title|es|Cultivo sin labranza y humedad
+title|fr|Agriculture sans labour et humidité
+title|de|Direktsaat schützt Bodenfeuchte
+title|pt|Plantio direto e umidade do solo
+audio|Dejar restos de cosecha sobre el campo protege la tierra fértil del viento seco y conserva la humedad útil durante meses sin lluvia.
+ex|fill|Los restos protegen la tierra del [viento] seco.|clima
+ex|choose|¿Qué conserva el suelo durante meses secos?|La humedad útil.|Piedras volcánicas.,Redes metálicas.,Agua salada del puerto.
+note|id|Subjek kalimat adalah frasa infinitif 'Dejar restos...' (membiarkan sisa panen).
+note|en|'Dejar restos' acts as the singular verb subject.
+note|es|'Dejar restos' funciona como sujeto singular.
+note|fr|« Dejar restos » fait fonction de sujet.
+note|de|„Dejar restos“ bildet das Infinitivsubjekt.
+note|pt|'Dejar restos' funciona como sujeito singular.
+
+@ es-lis-musgo-3
+banner|both
+rate|0.85|1.0
+title|id|Lumut dinding sebagai sensor alami polusi udara
+title|en|Urban moss as dust indicator
+title|es|Musgo urbano como indicador
+title|fr|Mousse urbaine et qualité de l’air
+title|de|Stadtmoos als Luftanzeiger
+title|pt|Musgo urbano como sensor natural
+audio|A diferencia de los árboles profundos, el musgo toma minerales directamente de la lluvia, revelando con rapidez niveles de polvo en las calles.
+ex|fill|El musgo toma minerales de la [lluvia].|agua
+ex|choose|¿Qué ayuda a detectar el musgo urbano?|Niveles de polvo en las calles.|Profundidad de pozos.,Temperatura del mar.,Velocidad de los trenes.
+note|id|Penghubung 'A diferencia de...' membuka perbandingan biologi B2.
+note|en|'A diferencia de' cleanly frames contrast.
+note|es|'A diferencia de' abre un contraste nítido.
+note|fr|« A diferencia de » pose la comparaison.
+note|de|„A diferencia de“ setzt klaren Kontrast.
+note|pt|'A diferencia de' abre contraste nítido.
+
+@ es-lis-camp-3
+banner|both
+rate|0.85|1.0
+title|id|Arsip rekaman bunyi kota dari sukarelawan
+title|en|Volunteer archive of vanished sounds
+title|es|Archivo ciudadano de sonidos locales
+title|fr|Archives sonores de bénévoles
+title|de|Bürgerarchiv historischer Klänge
+title|pt|Arquivo comunitário de sons
+audio|Al principio muchos vecinos grababan campanas por nostalgia, pero hoy los lingüistas valoran esas cintas para estudiar acentos desaparecidos.
+ex|fill|Los lingüistas estudian ahora [acentos] desaparecidos.|habla
+ex|choose|¿Por qué grababan los vecinos al principio?|Por nostalgia.|Para vender discos de música.,Para medir el tráfico.,Por orden policial.
+note|id|Kontras waktu 'Al principio..., pero hoy...' sering muncul dalam wawancara DELE B2.
+note|en|Track the shift from 'Al principio' to 'hoy'.
+note|es|Distingue el motivo pasado y el valor actual.
+note|fr|Note l’écart entre le but initial et actuel.
+note|de|Beachte den Wandel von einst zu heute.
+note|pt|Note a mudança entre ontem e hoje.
+
+
+@ es-lis-solar-v2-3
+banner|both
+rate|0.85|1.0
+title|id|Laporan panel surya sekolah
+title|en|School solar panel report
+title|es|Informe solar escolar
+title|fr|Bilan solaire scolaire
+title|de|Solarbericht der Schule
+title|pt|Relatório solar escolar
+audio|Durante su primer año completo, los paneles solares del techo redujeron la factura eléctrica un treinta y ocho por ciento y alimentaron todos los laboratorios.
+ex|fill|La factura bajó un treinta y [ocho] por ciento.|cifra
+ex|choose|¿Qué más alimentaron los paneles?|Todos los laboratorios.|El estadio.,La estación.,Las granjas.
+note|id|Retén el porcentaje exacto y el segundo dato.
+note|en|Retén el porcentaje exacto y el segundo dato.
+note|es|Retén el porcentaje exacto y el segundo dato.
+note|fr|Retén el porcentaje exacto y el segundo dato.
+note|de|Retén el porcentaje exacto y el segundo dato.
+note|pt|Retén el porcentaje exacto y el segundo dato.
+
+
+@ es-lis-archive-v2-3
+banner|both
+rate|0.85|1.0
+title|id|Digitalisasi arsip sejarah
+title|en|Digitizing historical archives
+title|es|Digitalización de archivos
+title|fr|Numérisation d’archives
+title|de|Archivdigitalisierung
+title|pt|Digitalização de arquivos
+audio|Los archiveros fotografían cartas frágiles bajo lámparas LED frías para que estudiantes de todo el mundo las consulten sin tocar la tinta.
+ex|fill|Se fotografían bajo lámparas [LED] frías.|método
+ex|choose|¿Por qué digitalizan las cartas?|Para consultarlas sin tocar la tinta.|Para vender copias.,Para vaciar salas.,Para pintar tapas.
+note|id|Identifica la finalidad tras para que.
+note|en|Identifica la finalidad tras para que.
+note|es|Identifica la finalidad tras para que.
+note|fr|Identifica la finalidad tras para que.
+note|de|Identifica la finalidad tras para que.
+note|pt|Identifica la finalidad tras para que.

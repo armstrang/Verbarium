@@ -1,0 +1,146 @@
+# Guild speak · en · 4-count
+
+@ en-spk-policy-4
+banner|both
+mode|respond
+title|id|Menanggapi kerja jarak jauh
+title|en|Discussing remote work trade-offs
+title|es|Debatir el teletrabajo
+title|fr|Discuter du télétravail
+title|de|Vor- und Nachteile von Homeoffice
+title|pt|Debater trabalho remoto
+prompt|id|Bandingkan efisiensi perjalanan dengan hilangnya bimbingan informal.
+prompt|en|Contrast saved commuting time against lost informal mentoring.
+prompt|es|Contrasta el ahorro de tiempo con la pérdida de mentoría.
+prompt|fr|Oppose le gain de temps à la perte d’échange informel.
+prompt|de|Vergleiche Zeitersparnis mit fehlendem Austausch.
+prompt|pt|Compare economia de tempo e mentoria informal.
+say|While remote work trims commute hours, younger staff lose informal mentoring.
+accept|while remote work trims commute hours younger staff lose informal mentoring|remote work saves travel time but reduces casual mentoring
+tip|id|Kalimat kontras 'While..., ...' langsung terdengar analitis C1.
+tip|en|Using 'While...' frames trade-offs at C1 clarity.
+tip|es|La estructura 'While...' aporta claridad C1.
+tip|fr|La structure « While… » clarifie le contraste.
+tip|de|„While…“ strukturiert Kontraste präzise.
+tip|pt|A estrutura 'While...' traz clareza C1.
+
+@ en-spk-urban-4
+banner|both
+mode|read_aloud
+title|id|Membaca kritik arsitektur kota
+title|en|Reading an architectural critique
+title|es|Leer una crítica arquitectónica
+title|fr|Lire une critique urbaine
+title|de|Eine Architekturkritik vorlesen
+title|pt|Ler uma crítica urbana
+prompt|id|Bacakan kalimat majemuk ini tanpa tergesa-gesa di kata sifat panjang.
+prompt|en|Read the complex sentence without rushing compound modifiers.
+prompt|es|Lee con calma los adjetivos compuestos.
+prompt|fr|Lis posément sans précipiter les adjectifs.
+prompt|de|Lies ruhig, ohne lange Wörter zu überstürzen.
+prompt|pt|Leia com calma sem apressar adjetivos.
+say|Glass towers often prioritize spectacle over breathable neighborhood streets.
+accept|glass towers often prioritize spectacle over breathable neighborhood streets
+tip|id|Tekankan kontras antara 'spectacle' dan 'breathable'.
+tip|en|Accent the contrast between 'spectacle' and 'breathable'.
+tip|es|Marca el contraste entre 'spectacle' y 'breathable'.
+tip|fr|Accentue le contraste entre « spectacle » et « breathable ».
+tip|de|Betone den Gegensatz von „spectacle“ und „breathable“.
+tip|pt|Destaque o contraste entre 'spectacle' e 'breathable'.
+
+@ en-spk-study-4
+banner|toefl
+mode|respond
+title|id|Menjelaskan bias sampel dalam eksperimen
+title|en|Explaining sampling bias
+title|es|Explicar el sesgo de muestra
+title|fr|Expliquer le biais d’échantillonnage
+title|de|Stichprobenverzerrung erklären
+title|pt|Explicar viés de amostragem
+prompt|id|Simpulkan mengapa survei hanya mahasiswa tahun pertama tidak bisa digeneralisasi.
+prompt|en|Conclude why surveying only first-year students skews results.
+prompt|es|Explica por qué encuestar solo a novatos sesga el estudio.
+prompt|fr|Explique pourquoi n’interroger que les nouveaux fausse l’étude.
+prompt|de|Erkläre, warum Erstsemester allein das Bild verzerren.
+prompt|pt|Explique por que ouvir só calouros enviesa o resultado.
+say|Because the sample only included freshmen, the findings cannot apply broadly.
+accept|because the sample only included freshmen the findings cannot apply broadly
+tip|id|Istilah 'freshmen' dan 'sample' umum dalam konteks akademik Amerika.
+tip|en|Keep 'sample' and 'findings' crisp and distinct.
+tip|es|Articula 'sample' y 'findings' con nitidez.
+tip|fr|Articule clairement « sample » et « findings ».
+tip|de|Sprich „sample“ und „findings“ sauber aus.
+tip|pt|Articule 'sample' e 'findings' com nitidez.
+
+@ en-spk-heritage-4
+banner|ielts
+mode|respond
+title|id|Menimbang investasi sejarah vs proyek baru
+title|en|Balancing heritage vs new projects
+title|es|Patrimonio histórico frente a obra nueva
+title|fr|Patrimoine ancien ou projets neufs
+title|de|Denkmalschutz gegen Neubau abwägen
+title|pt|Patrimônio histórico vs novas obras
+prompt|id|Jelaskan bahwa merawat pasar tua justru menghidupkan ekonomi lokal.
+prompt|en|Argue that restoring historic markets revitalizes local trade.
+prompt|es|Defiende que restaurar mercados históricos reactiva el comercio.
+prompt|fr|Soutiens que restaurer les halles anciennes relance le commerce.
+prompt|de|Erkläre, dass historische Märkte das Viertel beleben.
+prompt|pt|Defenda que restaurar mercados antigos fortalece o comércio.
+say|Restoring historic market halls anchors identity whilst supporting small traders.
+accept|restoring historic market halls anchors identity whilst supporting small traders|preserving old markets protects heritage and helps small merchants
+tip|id|Pemakaian 'whilst' / 'while' menunjukkan ragam formal Inggris yang halus.
+tip|en|Using 'whilst' smoothly suits C1 British speech.
+tip|es|El uso de 'whilst' suena muy natural en UK.
+tip|fr|« Whilst » apporte une touche britannique soignée.
+tip|de|„Whilst“ passt gut zum gehobenen Britisch.
+tip|pt|'Whilst' dá um tom britânico elegante.
+
+
+@ en-spk-evidence-v2-4
+banner|toefl
+mode|read_aloud
+title|id|Menilai bukti penelitian
+title|en|Evaluating research evidence
+title|es|Evaluar evidencia científica
+title|fr|Évaluer des preuves scientifiques
+title|de|Forschungsbelege bewerten
+title|pt|Avaliar evidência científica
+prompt|id|Sampaikan sintesis data dengan nada akademis.
+prompt|en|Present a calm academic synthesis.
+prompt|es|Presenta una síntesis académica serena.
+prompt|fr|Présente une synthèse académique posée.
+prompt|de|Trage eine sachliche Synthese vor.
+prompt|pt|Apresente síntese acadêmica serena.
+say|Although the preliminary survey looks promising, a larger longitudinal sample is required before generalizing.
+accept|although the preliminary survey looks promising a larger longitudinal sample is required before generalizing
+tip|id|Ucapkan 'preliminary' dan 'longitudinal' mantap.
+tip|en|Pace 'preliminary' and 'longitudinal' evenly.
+tip|es|Pronuncia 'preliminary' y 'longitudinal' con ritmo.
+tip|fr|Cadence bien « preliminary » et « longitudinal ».
+tip|de|Sprich „preliminary“ und „longitudinal“ ruhig.
+tip|pt|Mantenha ritmo em 'preliminary' e 'longitudinal'.
+
+@ en-spk-civic-v2-4
+banner|both
+mode|respond
+title|id|Prioritas anggaran infrastruktur
+title|en|Prioritizing civic infrastructure
+title|es|Priorizar infraestructura cívica
+title|fr|Prioriser les infrastructures
+title|de|Infrastruktur priorisieren
+title|pt|Priorizar infraestrutura cívica
+prompt|id|Bela perawatan jangka panjang daripada proyek baru.
+prompt|en|Defend long-term maintenance over new monuments.
+prompt|es|Defiende el mantenimiento frente a obras nuevas.
+prompt|fr|Défends l’entretien durable face aux chantiers neufs.
+prompt|de|Verteidige Wartung gegenüber Neubauten.
+prompt|pt|Defenda manutenção contínua frente a obras novas.
+say|Maintaining existing water networks prevents costly failures and delivers immediate reliability to residents.
+accept|maintaining existing water networks prevents costly failures and delivers immediate reliability to residents
+tip|id|Jaga intonasi tegas di akhir kalimat.
+tip|en|Land firmly on 'residents'.
+tip|es|Cierra firme en 'residents'.
+tip|fr|Termine fermement sur « residents ».
+tip|de|Schließe bestimmt auf „residents“.
+tip|pt|Feche com firmeza em 'residents'.

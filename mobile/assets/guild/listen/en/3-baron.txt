@@ -1,0 +1,117 @@
+# Guild listen · en · 3-baron
+
+@ en-lis-sleep-3
+banner|both
+rate|0.85|1.0
+title|id|Riset tidur dan memori jangka panjang
+title|en|Sleep and memory consolidation
+title|es|Sueño y consolidación de memoria
+title|fr|Sommeil et mémorisation
+title|de|Schlaf und Gedächtnis
+title|pt|Sono e consolidação de memória
+audio|During deep sleep, neural pathways replay daytime events, transferring fragile facts into stable long-term storage.
+ex|fill|Fragile facts become stable long-term [storage].|memory
+ex|choose|When do pathways replay daytime events?|During deep sleep.|During brisk exercise.,Before eating breakfast.,While browsing news.
+note|id|Klausa partisipial ', transferring...' menjelaskan fungsi dari pengulangan tadi.
+note|en|Notice how ', transferring...' explains the effect.
+note|es|Observa cómo ', transferring...' explica el resultado.
+note|fr|« , transferring… » explique la fonction du processus.
+note|de|„, transferring…“ erklärt den Effekt.
+note|pt|Note como ', transferring...' explica o efeito.
+
+@ en-lis-soil-3
+banner|both
+rate|0.85|1.0
+title|id|Pertanian tanpa olah tanah dalam
+title|en|No-till farming and soil life
+title|es|Agricultura sin labranza
+title|fr|Agriculture sans labour
+title|de|Pflugloser Ackerbau
+title|pt|Plantio direto no solo
+audio|Leaving crop stalks on the surface shields topsoil from wind erosion and keeps moisture locked in during dry months.
+ex|fill|Surface stalks reduce wind [erosion].|soil loss
+ex|choose|What else do stalks help retain?|Soil moisture.|Chemical fertilizer.,Heavy stones.,Plastic nets.
+note|id|Dua manfaat dihubungkan sejajar oleh kata 'and': melindungi tanah dan menjaga kelembapan.
+note|en|'And' joins two parallel benefits clearly.
+note|es|'And' une dos beneficios paralelos.
+note|fr|« And » relie deux bénéfices parallèles.
+note|de|„And“ verbindet zwei parallele Vorteile.
+note|pt|'And' liga dois benefícios paralelos.
+
+@ en-lis-bio-3
+banner|toefl
+rate|0.85|1.0
+title|id|Kuliah ekologi lumut kota
+title|en|Urban moss lecture excerpt
+title|es|Clase sobre musgo urbano
+title|fr|Cours sur la mousse urbaine
+title|de|Vorlesung über Stadtmoos
+title|pt|Aula sobre musgo urbano
+audio|Unlike deep-rooted trees, mosses draw nutrients directly from rainfall, making them sharp indicators of airborne dust.
+ex|fill|Mosses draw nutrients from [rainfall].|rain
+ex|choose|Why are mosses useful to scientists?|They signal airborne dust levels.|They shade busy pavements.,They filter river salt.,They cool deep caves.
+note|id|'Unlike...' membandingkan sifat lumut dengan pohon untuk menyorot poin utama.
+note|en|'Unlike...' sets up the key scientific contrast.
+note|es|'Unlike...' marca el contraste científico clave.
+note|fr|« Unlike… » pose le contraste scientifique clé.
+note|de|„Unlike…“ markiert den wissenschaftlichen Kontrast.
+note|pt|'Unlike...' cria o contraste científico central.
+
+@ en-lis-radio-3
+banner|ielts
+rate|0.85|1.0
+title|id|Wawancara arsip suara daerah
+title|en|Regional sound archive interview
+title|es|Entrevista sobre archivos sonoros
+title|fr|Entretien sur les archives audio
+title|de|Interview zum Klangarchiv
+title|pt|Entrevista de arquivo sonoro
+audio|Originally volunteers recorded town bells out of nostalgia, yet historians now prize those tapes for tracing vanished dialects.
+ex|fill|Historians trace vanished [dialects].|local speech
+ex|choose|Why did volunteers first record the tapes?|Out of nostalgia.|For a commercial film.,For police evidence.,For weather maps.
+note|id|Pertanyaan IELTS B2 sering menanyakan pergeseran tujuan 'Originally... yet now...'.
+note|en|Notice the contrast between past motive ('Originally') and current value ('now').
+note|es|Observa el cambio entre el motivo inicial y el actual.
+note|fr|Repère l’écart entre l’intention initiale et actuelle.
+note|de|Beachte den Wandel von einstiger zu heutiger Nutzung.
+note|pt|Note o contraste entre o motivo inicial e o atual.
+
+
+@ en-lis-solar-v2-3
+banner|both
+rate|0.85|1.0
+title|id|Laporan panel surya sekolah
+title|en|School solar panel report
+title|es|Informe solar escolar
+title|fr|Bilan solaire scolaire
+title|de|Solarbericht der Schule
+title|pt|Relatório solar escolar
+audio|During its first full year, the rooftop solar array cut the school's electricity bill by thirty-eight percent while powering every science lab.
+ex|fill|The rooftop array cut bills by [thirty-eight] percent.|figure
+ex|choose|What did the panels also power?|Every science lab.|The city stadium.,The train depot.,Nearby farms.
+note|id|Track both the exact percentage and secondary benefit.
+note|en|Track both the exact percentage and secondary benefit.
+note|es|Track both the exact percentage and secondary benefit.
+note|fr|Track both the exact percentage and secondary benefit.
+note|de|Track both the exact percentage and secondary benefit.
+note|pt|Track both the exact percentage and secondary benefit.
+
+
+@ en-lis-archive-v2-3
+banner|toefl
+rate|0.85|1.0
+title|id|Digitalisasi arsip sejarah
+title|en|Digitizing historical archives
+title|es|Digitalización de archivos
+title|fr|Numérisation d’archives
+title|de|Archivdigitalisierung
+title|pt|Digitalização de arquivos
+audio|Archivists photograph fragile letters under cool LED lamps so students worldwide can inspect them without touching delicate ink.
+ex|fill|Letters are photographed under cool [LED] lamps.|method
+ex|choose|Why do archivists digitize the letters?|So students inspect them without touching ink.|To sell paper copies.,To clear shelf space.,To repaint the covers.
+note|id|Listen for the purpose clause with so.
+note|en|Listen for the purpose clause with so.
+note|es|Listen for the purpose clause with so.
+note|fr|Listen for the purpose clause with so.
+note|de|Listen for the purpose clause with so.
+note|pt|Listen for the purpose clause with so.

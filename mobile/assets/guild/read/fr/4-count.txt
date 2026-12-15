@@ -1,0 +1,93 @@
+# Guild read · fr · 4-count
+
+@ fr-read-carte4-4
+banner|both
+title|id|Pilihan tak terucap pada setiap peta datar
+title|en|Silent choices embedded in flat maps
+title|es|Decisiones ocultas en todo mapa plano
+title|fr|Les choix cachés des cartes du monde
+title|de|Verborgene Annahmen in Weltkarten
+title|pt|Escolhas ocultas nos mapas planos
+passage|Toute carte plane [incarne] un parti pris géométrique, car aplatir une sphère étire inévitablement certains continents tout en rétrécissant les autres. Or, dès qu’un atlas scolaire [imprime] une silhouette familière dans la mémoire publique, les débats diplomatiques héritent souvent à leur insu des [hypothèses] du cartographe.
+gloss|incarne|id=mewujudkan|en=embodies|es=encarna|fr=incarne|de=verkörpert|pt=incorpora
+gloss|imprime|id=menanamkan kuat|en=stamps / imprints|es=graba|fr=imprime|de=prägt ein|pt=imprime
+gloss|hypothèses|id=asumsi dasar|en=assumptions|es=supuestos|fr=hypothèses|de=Annahmen|pt=premissas
+q|id|Mengapa tidak ada peta dunia datar yang bebas bias bentuk?|en|Why must every flat world map introduce distortion?|es|¿Por qué todo mapa plano distorsiona?|fr|Pourquoi toute carte plane déforme-t-elle ?|de|Warum verzerrt jede flache Weltkarte?|pt|Por que todo mapa plano distorce?|Aplatir une sphère étire et rétrécit certaines régions.|Les encres de couleur varient selon l’altitude.,Les satellites ferment la nuit.,Les océans changent de sel.
+q|id|Apa dampak pembakuan satu gambar atlas sekolah?|en|What can fixed school atlases leave behind?|es|¿Qué deja un atlas escolar repetido?|fr|Que lègue un atlas figé ?|de|Welche Folge haben starre Schulatlanten?|pt|Que efeito deixa um atlas padronizado?|Des débats reprennent des choix graphiques inaperçus.|Les navires réduisent leur vitesse.,Les fleuves dévient leur cours.,Les élèves oublient l’écriture.
+
+@ fr-read-glacier4-4
+banner|both
+title|id|Catatan iklim di dalam inti es pegunungan tinggi
+title|en|Atmospheric archive in alpine ice
+title|es|Archivo climático en glaciares alpinos
+title|fr|Mémoire climatique des glaciers alpins
+title|de|Klimageschichte im Gletschereis
+title|pt|Memória climática no gelo alpino
+passage|Les glaciers de haute altitude [préservent] les chutes de neige annuelles comprimées en strates vitreuses où se figent cendres volcaniques et pollens lointains. En analysant chaque millimètre vers la base, les climatologues restituent d’anciennes sécheresses avec une [finesse] hors de portée des rares [chroniques] écrites.
+gloss|préservent|id=mengawetkan|en=preserve|es=conservan|fr=préservent|de=konservieren|pt=preservam
+gloss|finesse|id=ketelitian tajam|en=precision|es=precisión|fr=finesse|de=Feinheit|pt=precisão
+gloss|chroniques|id=kronik tertulis|en=chronicles|es=crónicas|fr=chroniques|de=Chroniken|pt=crônicas
+q|id|Jejak apa yang tersimpan bersama salju di inti es?|en|What traces stay trapped inside alpine ice?|es|¿Qué queda sellado en el hielo?|fr|Qu’emprisonne la glace d’altitude ?|de|Was schließt Alpengletschereis ein?|pt|O que o gelo alpino aprisiona?|Des cendres volcaniques et pollens lointains.|Des pièces d’or romaines.,Des navires marchands.,Des feuilles fraîches vertes.
+q|id|Bagaimana ilmuwan membaca garis waktu tersebut?|en|How do researchers read this icy archive?|es|¿Cómo leen los científicos ese archivo?|fr|Comment lit-on ces archives ?|de|Wie werten Forscher die Eisschichten aus?|pt|Como pesquisadores leem o gelo?|En analysant chaque millimètre vers la base.|En fondant tout le sommet.,En lisant les vieux journaux de gare.,En comptant les nuages d’hiver.
+
+@ fr-read-oeuvre4-4
+banner|both
+title|id|Kemitraan kurasi dan peminjaman artefak budaya
+title|en|Shared care for contested heritage
+title|es|Custodia compartida del patrimonio
+title|fr|Conservation partagée des chefs-d’œuvre
+title|de|Geteilte Pflege historischer Werke
+title|pt|Curadoria compartilhada de acervos
+passage|Le débat sur la restitution des œuvres contestées s’écarte enfin du choix stérile entre vitrines vidées ou réserves fermées. Des partenariats pilotes [font circuler] les pièces majeures par longs prêts joints à des doubles numériques, [laissant] aux communautés d’origine la direction des soins tout en [nourrissant] la recherche partagée.
+gloss|font circuler|id=mengedarkan bergilir|en=circulate|es=hacen circular|fr=font circuler|de=verleihen im Wechsel|pt=fazem circular
+gloss|laissant|id=menyerahkan / membiarkan|en=leaving / entrusting|es=dejando|fr=laissant|de=überlassend|pt=deixando
+gloss|nourrissant|id=memelihara / menyuburkan|en=nourishing|es=alimentando|fr=nourrissant|de=nährend|pt=alimentando
+q|id|Siapa yang memegang tanggung jawab pelestarian dalam kemitraan?|en|Who leads conservation in pilot accords?|es|¿Quién dirige el cuidado aquí?|fr|Qui dirige la conservation ici ?|de|Wer trägt die Konservierungsführung?|pt|Quem lidera a conservação?|Les communautés d’origine.|Les compagnies ferroviaires.,Les hôtels du port.,Les imprimeurs privés.
+q|id|Jalan keluar apa yang menghindari kebuntuan lama?|en|What approach replaces empty cases vs locked vaults?|es|¿Qué alternativa supera vitrinas vacías o cierres?|fr|Quelle voie dépasse l’impasse ?|de|Welcher Ausweg löst den Gegensatz?|pt|Que alternativa supera o impasse?|De longs prêts circulaires avec doubles numériques.|Vendre les œuvres aux banques.,Interdire tout voyageur étranger.,Fermer les salles le dimanche.
+
+@ fr-read-ferme4-4
+banner|both
+title|id|Kebersihan kandang menggantikan antibiotik rutin
+title|en|Hygiene replacing preventive antibiotics
+title|es|Higiene frente a antibióticos preventivos
+title|fr|Hygiène d’élevage et antibiorésistance
+title|de|Stallhygiene statt Routine-Antibiotika
+title|pt|Higiene em vez de antibióticos preventivos
+passage|Administrer des antibiotiques par simple précaution sembla jadis économique dans les étables serrées, jusqu’à l’arrivée de souches résistantes à l’hôpital. Les pays qui ont encadré les [ordonnances] vétérinaires tout en améliorant l’aération ont prouvé que les [rendements] tiennent dès lors que la propreté remplace les raccourcis [chimiques].
+gloss|ordonnances|id=resep medis|en=prescriptions|es=recetas|fr=ordonnances|de=Verschreibungen|pt=prescrições
+gloss|rendements|id=hasil ternak/panen|en=yields|es=rendimientos|fr=rendements|de=Erträge|pt=rendimentos
+gloss|chimiques|id=kimiawi|en=chemical|es=químicos|fr=chimiques|de=chemische|pt=químicos
+q|id|Krisis apa yang membuktikan bahaya dosis rutin?|en|What crisis exposed the risk of routine dosing?|es|¿Qué crisis mostró el peligro?|fr|Quelle crise a révélé le danger ?|de|Was zeigte die Gefahr?|pt|Que crise expôs o risco?|Des souches résistantes ont gagné l’hôpital.|Le lait gelait en plein été.,Les toits s’envolaient au vent.,Les prés produisaient trop de fleurs.
+q|id|Apa pelajaran utama negara dengan aturan ketat?|en|What did stricter veterinary nations demonstrate?|es|¿Qué demostraron las reglas estrictas?|fr|Qu’ont prouvé les règles strictes ?|de|Was bewiesen strengere Vorschriften?|pt|O que mostraram regras rígidas?|La propreté et l’aération maintiennent les rendements.|Toutes les fermes ont fermé.,Les vaches ont cessé de marcher.,Le pain coûta dix fois plus.
+
+
+@ fr-read-aquifer-v2-4
+banner|both
+title|id|Pengisian ulang akuifer bawah tanah
+title|en|Recharging underground aquifers
+title|es|Recarga de acuíferos
+title|fr|Recharge des nappes phréatiques
+title|de|Grundwasser-Anreicherung
+title|pt|Recarga de aquíferos
+passage|Plutôt que d’évacuer la pluie hivernale vers le béton, plusieurs régions sèches dirigent le ruissellement vers des [bassins] perméables. Filtrée par le gravier, l’eau recharge les [nappes] utiles durant les [sécheresses].
+gloss|bassins|id=cekungan resapan|en=basins|es=cuencas|fr=bassins|de=Becken|pt=bacias
+gloss|nappes|id=akuifer|en=aquifers|es=acuíferos|fr=nappes|de=Grundwasserleiter|pt=aquíferos
+gloss|sécheresses|id=kekeringan|en=droughts|es=sequías|fr=sécheresses|de=Dürren|pt=secas
+q|id|Où dirige-t-on la pluie hivernale ?|en|Où dirige-t-on la pluie hivernale ?|es|Où dirige-t-on la pluie hivernale ?|fr|Où dirige-t-on la pluie hivernale ?|de|Où dirige-t-on la pluie hivernale ?|pt|Où dirige-t-on la pluie hivernale ?|Vers des bassins perméables.|Vers la mer.,Dans des cuves.,Vers des égouts.
+q|id|Quand cette eau devient-elle cruciale ?|en|Quand cette eau devient-elle cruciale ?|es|Quand cette eau devient-elle cruciale ?|fr|Quand cette eau devient-elle cruciale ?|de|Quand cette eau devient-elle cruciale ?|pt|Quand cette eau devient-elle cruciale ?|Durant les sécheresses estivales.|Lors des crues.,En hiver.,Sous la neige.
+
+
+@ fr-read-bilingual-v2-4
+banner|both
+title|id|Fleksibilitas kognitif dwibahasa
+title|en|Cognitive flexibility in bilinguals
+title|es|Flexibilidad cognitiva bilingüe
+title|fr|Souplesse cognitive bilingue
+title|de|Kognitive Flexibilität
+title|pt|Flexibilidade cognitiva bilíngue
+passage|Gérer deux langues entraîne le cerveau à filtrer les [indices] inutiles lors des changements de contexte. Les chercheurs montrent que le [rappel] actif, plutôt que l’écoute passive, nourrit cette [agilité].
+gloss|indices|id=isyarat|en=cues|es=señales|fr=indices|de=Reize|pt=sinais
+gloss|rappel|id=penarikan memori|en=retrieval|es=recuperación|fr=rappel|de=Abruf|pt=recuperação
+gloss|agilité|id=kelincahan|en=agility|es=agilidad|fr=agilité|de=Flexibilität|pt=agilidade
+q|id|Qu’est-ce qui nourrit le plus cette agilité ?|en|Qu’est-ce qui nourrit le plus cette agilité ?|es|Qu’est-ce qui nourrit le plus cette agilité ?|fr|Qu’est-ce qui nourrit le plus cette agilité ?|de|Qu’est-ce qui nourrit le plus cette agilité ?|pt|Qu’est-ce qui nourrit le plus cette agilité ?|Le rappel actif.|L’écoute passive.,Éviter la grammaire.,Compter les pages.
+q|id|Que développe le bilinguisme ?|en|Que développe le bilinguisme ?|es|Que développe le bilinguisme ?|fr|Que développe le bilinguisme ?|de|Que développe le bilinguisme ?|pt|Que développe le bilinguisme ?|Filtrer les indices inutiles.|Parler plus fort.,Lire moins vite.,Dormir peu.

@@ -1,0 +1,93 @@
+# Guild read · pt · 4-count
+
+@ pt-read-report-4
+banner|both
+title|id|Ringkasan tren peta sejarah dan proyeksi
+title|en|Hidden biases in standardized world maps
+title|es|Sesgos ocultos en mapas escolares
+title|fr|Biais discrets des cartes du monde
+title|de|Verborgene Annahmen in Atlanten
+title|pt|Escolhas ocultas nos mapas planos
+passage|Todo mapa plano [incorpora] escolhas silenciosas porque achatar uma esfera estica regiões inteiras enquanto comprime outras. Quando um atlas escolar [consolida] um desenho familiar na memória coletiva, debates políticos acabam herdando sem perceber as [premissas] discretas do desenhista.
+gloss|incorpora|id=memuat / mewujudkan|en=embodies|es=incorpora|fr=incarne|de=verkörpert|pt=incorpora
+gloss|consolida|id=mengukuhkan|en=consolidates|es=consolida|fr=fige|de=verfestigt|pt=consolida
+gloss|premissas|id=asumsi dasar|en=premises|es=premisas|fr=hypothèses|de=Annahmen|pt=premissas
+q|id|Mengapa setiap peta datar mengandung distorsi tak terelakkan?|en|Why does every flat map hold geometric compromises?|es|¿Por qué todo mapa plano distorsiona?|fr|Pourquoi toute carte plane déforme-t-elle ?|de|Warum verzerrt jede flache Karte?|pt|Por que todo mapa plano distorce?|Achatar uma esfera estica e comprime áreas.|As tintas azuis mudam de tom.,Os satélites apagam à tarde.,Os oceanos encolhem no inverno.
+q|id|Dampak sosial apa yang muncul dari gambar atlas seragam?|en|What lingering bias do uniform classroom atlases create?|es|¿Qué secuela deja un atlas fijo?|fr|Quel effet laisse un atlas figé ?|de|Welche Nachwirkung haben feste Schulatlanten?|pt|Que legado deixa um atlas rígido?|Debates políticos herdam premissas gráficas sem notar.|Navios perdem suas velas.,Rios correm ao contrário.,Alunos esquecem fronteiras.
+
+@ pt-read-gelo4-4
+banner|both
+title|id|Arsip debu dan serbuk sari dalam inti es
+title|en|Atmospheric records in alpine ice cores
+title|es|Archivos atmosféricos en hielo alpino
+title|fr|Mémoire du climat dans les glaces
+title|de|Klimaarchiv im Alpeneis
+title|pt|Arquivos climáticos no gelo alpino
+passage|Geleiras de altitude elevada [conservam] nevascas anuais prensadas em faixas vítreas que aprisionam cinza vulcânica e pólen distante. Analisando camadas milimétricas para baixo, cientistas reconstituem secas antigas com uma [precisão] inalcançável por [crônicas] escritas esparsas.
+gloss|conservam|id=mengawetkan|en=preserve|es=conservan|fr=préservent|de=konservieren|pt=conservam
+gloss|precisão|id=ketelitian tinggi|en=precision|es=precisión|fr=précision|de=Präzision|pt=precisão
+gloss|crônicas|id=catatan sejarah|en=chronicles|es=crónicas|fr=chroniques|de=Chroniken|pt=crônicas
+q|id|Materi apa yang terperangkap di dalam lapisan es?|en|What material stays sealed inside glacial layers?|es|¿Qué queda atrapado en el hielo?|fr|Qu’emprisonne la glace d’altitude ?|de|Was schließt Alpengletschereis ein?|pt|O que fica preso no gelo?|Cinza vulcânica e pólen distante.|Moedas antigas de cobre.,Navios pesqueiros.,Folhas verdes molhadas.
+q|id|Mengapa inti es melampaui kronik tertulis?|en|Why do ice cores surpass scattered chronicles?|es|¿Por qué superan a viejos manuscritos?|fr|Pourquoi surpassent-elles les écrits ?|de|Warum übertreffen Eisbohrkerne Chroniken?|pt|Por que superam crônicas escritas?|Reconstituem camadas contínuas sem lacunas.|O gelo derrete limpo antes de medir.,As datas vêm impressas em vermelho.,Cronistas evitavam o outono.
+
+@ pt-read-rest4-4
+banner|both
+title|id|Kemitraan pengembalian dan kurasi bersama
+title|en|Shared restitution and global study
+title|es|Custodia compartida de acervos
+title|fr|Conservation partagée des artefacts
+title|de|Geteilte Verantwortung bei Kulturgut
+title|pt|Restituição e curadoria partilhada
+passage|O debate sobre devolver peças históricas contesta hoje a oposição rígida entre vitrines vazias ou depósitos trancados. Acordos piloto [circulam] objetos reais em empréstimos longos junto a cópias digitais, [permitindo] que povos de origem liderem o cuidado enquanto [sustentam] pesquisas internacionais.
+gloss|circulam|id=mengedarkan|en=circulate|es=circulan|fr=font circuler|de=verleihen|pt=circulam
+gloss|permitindo|id=memungkinkan|en=enabling|es=permitiendo|fr=permettant|de=ermöglichend|pt=permitindo
+gloss|sustentam|id=menopang keberlanjutan|en=sustain|es=sostienen|fr=soutiennent|de=tragen|pt=sustentam
+q|id|Siapa yang memimpin perawatan dalam kesepakatan baru?|en|Who leads conservation under these partnerships?|es|¿Quién lidera la conservación?|fr|Qui dirige la conservation ici ?|de|Wer übernimmt die Konservierungsführung?|pt|Quem lidera o cuidado?|Os povos de origem.|Bancos seguradores privados.,Companhias marítimas.,Redes de hotéis.
+q|id|Alternatif apa yang menggantikan kebuntuan lama?|en|What approach replaces locked vaults vs empty halls?|es|¿Qué alternativa supera el bloqueo?|fr|Quelle voie dépasse l’impasse ?|de|Welcher Ausweg löst die Blockade?|pt|Que alternativa supera o impasse?|Empréstimos longos circulantes e cópias digitais.|Leilão para coleções fechadas.,Proibição de turismo cultural.,Fechamento aos domingos.
+
+@ pt-read-farm4-4
+banner|both
+title|id|Kebersihan kandang menggantikan dosis pencegahan
+title|en|Barn hygiene replacing routine antibiotics
+title|es|Higiene frente a antibióticos preventivos
+title|fr|Hygiène d’élevage et antibiorésistance
+title|de|Hygiene statt Routine-Antibiotika
+title|pt|Higiene no lugar de antibióticos
+passage|Doses preventivas de antibióticos pareciam seguro barato em galpões cheios, até surgirem bactérias resistentes em hospitais. Regiões que restringiram [receitas] veterinárias e ventilaram melhor os espaços provaram que [rendimentos] seguem firmes quando a higiene substitui atalhos [químicos].
+gloss|receitas|id=resep medis resmi|en=prescriptions|es=recetas|fr=ordonnances|de=Rezepte|pt=receitas
+gloss|rendimentos|id=hasil produksi|en=yields|es=rendimientos|fr=rendements|de=Erträge|pt=rendimentos
+gloss|químicos|id=kimiawi|en=chemical|es=químicos|fr=chimiques|de=chemische|pt=químicos
+q|id|Apa yang mendorong pembatasan resep antibiotik di peternakan?|en|What sparked limits on preventive veterinary dosing?|es|¿Qué motivó limitar recetas?|fr|Qu’est-ce qui a motivé la réforme ?|de|Was erzwang die Einschränkung?|pt|O que motivou a restrição?|Bactérias resistentes surgiram em hospitais.|O leite congelou em pleno verão.,Telhados caíram sem vento.,Grãos cresceram rápido demais.
+q|id|Apa bukti peternakan yang memperbaiki kebersihan dan udara?|en|What did cleaner-barn regions prove?|es|¿Qué probaron las granjas limpias?|fr|Qu’ont prouvé les étables propres ?|de|Was bewiesen saubere Betriebe?|pt|O que provaram granjas mais limpas?|Os rendimentos seguiram firmes.|Todas as fazendas fecharam.,Animais beberam água salgada.,Custos elétricos dobraram sempre.
+
+
+@ pt-read-aquifer-v2-4
+banner|both
+title|id|Pengisian ulang akuifer bawah tanah
+title|en|Recharging underground aquifers
+title|es|Recarga de acuíferos
+title|fr|Recharge des nappes phréatiques
+title|de|Grundwasser-Anreicherung
+title|pt|Recarga de aquíferos
+passage|Em vez de escoar a chuva de inverno em bueiros de concreto, regiões secas desviam o fluxo para [bacias] permeáveis. Filtrada por cascalho, a água recarrega [aquíferos] vitais durante [secas] de verão.
+gloss|bacias|id=cekungan resapan|en=basins|es=cuencas|fr=bassins|de=Becken|pt=bacias
+gloss|aquíferos|id=akuifer|en=aquifers|es=acuíferos|fr=nappes|de=Grundwasserleiter|pt=aquíferos
+gloss|secas|id=kekeringan|en=droughts|es=sequías|fr=sécheresses|de=Dürren|pt=secas
+q|id|Para onde a chuva é desviada agora?|en|Para onde a chuva é desviada agora?|es|Para onde a chuva é desviada agora?|fr|Para onde a chuva é desviada agora?|de|Para onde a chuva é desviada agora?|pt|Para onde a chuva é desviada agora?|Para bacias permeáveis de cascalho.|Para o mar.,Para tanques.,Para túneis.
+q|id|Quando essa reserva se torna vital?|en|Quando essa reserva se torna vital?|es|Quando essa reserva se torna vital?|fr|Quando essa reserva se torna vital?|de|Quando essa reserva se torna vital?|pt|Quando essa reserva se torna vital?|Durante secas de verão.|Em enchentes.,Em geadas.,No outono.
+
+
+@ pt-read-bilingual-v2-4
+banner|both
+title|id|Fleksibilitas kognitif dwibahasa
+title|en|Cognitive flexibility in bilinguals
+title|es|Flexibilidad cognitiva bilingüe
+title|fr|Souplesse cognitive bilingue
+title|de|Kognitive Flexibilität
+title|pt|Flexibilidade cognitiva bilíngue
+passage|Gerenciar dois idiomas treina o cérebro a inibir [sinais] irrelevantes ao alternar contextos. Pesquisadores destacam que a [recuperação] ativa, e não a exposição passiva, impulsiona essa [agilidade].
+gloss|sinais|id=isyarat|en=cues|es=señales|fr=indices|de=Reize|pt=sinais
+gloss|recuperação|id=penarikan memori|en=retrieval|es=recuperación|fr=rappel|de=Abruf|pt=recuperação
+gloss|agilidade|id=kelincahan|en=agility|es=agilidad|fr=agilité|de=Flexibilität|pt=agilidade
+q|id|O que mais impulsiona essa agilidade?|en|O que mais impulsiona essa agilidade?|es|O que mais impulsiona essa agilidade?|fr|O que mais impulsiona essa agilidade?|de|O que mais impulsiona essa agilidade?|pt|O que mais impulsiona essa agilidade?|A recuperação ativa.|Exposição passiva.,Evitar gramática.,Contar páginas.
+q|id|O que o bilinguismo treina?|en|O que o bilinguismo treina?|es|O que o bilinguismo treina?|fr|O que o bilinguismo treina?|de|O que o bilinguismo treina?|pt|O que o bilinguismo treina?|Inibir sinais irrelevantes.|Falar mais alto.,Ler menos.,Dormir menos.

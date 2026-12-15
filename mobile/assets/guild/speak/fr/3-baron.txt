@@ -1,0 +1,146 @@
+# Guild speak · fr · 3-baron
+
+@ fr-spk-vert-3
+banner|both
+mode|respond
+title|id|Mengusulkan taman kota lebih teduh
+title|en|Advocating shaded green avenues
+title|es|Defender calles con más sombra
+title|fr|Défendre des avenues ombragées
+title|de|Schattige Grünzüge vorschlagen
+title|pt|Defender ruas mais arborizadas
+prompt|id|Jelaskan dampak pepohonan jalanan terhadap panas musim panas.
+prompt|en|Explain how street canopies soften summer heat for elders and children.
+prompt|es|Explica cómo el arbolado frena el calor de verano.
+prompt|fr|Explique comment les arbres adoucissent l’été.
+prompt|de|Erkläre, wie Bäume Sommerhitze senken.
+prompt|pt|Explique como árvores amenizam o calor.
+say|Planter des arbres dans chaque rue rafraîchit l’été et invite les voisins à marcher.
+accept|planter des arbres dans chaque rue rafraîchit l’été et invite les voisins à marcher
+tip|id|Subjek infinitif ’Planter...’ memberi kekuatan presentasi DELF B2.
+tip|en|Infinitive subject ’Planter...’ carries DELF B2 poise.
+tip|es|Abrir con infinitivo suena firme en B2.
+tip|fr|L’infinitif sujet donne de l’élan B2.
+tip|de|Der Infinitiv am Beginn trägt B2-Kraft.
+tip|pt|O sujeito no infinitivo dá força B2.
+
+@ fr-spk-solaire-3
+banner|both
+mode|read_aloud
+title|id|Membaca kutipan laporan panel surya
+title|en|Reading a solar economics summary
+title|es|Leer informe sobre energía solar
+title|fr|Lire un bilan sur l’énergie solaire
+title|de|Solarbericht vorlesen
+title|pt|Ler relatório sobre energia solar
+prompt|id|Jaga penghubung ’Bien que’ dengan subjungtif ’coûtent’.
+prompt|en|Deliver ’Bien que’ smoothly with subjunctive ’coûtent’.
+prompt|es|Mantén fluido ’Bien que’ con subjuntivo.
+prompt|fr|Enchaîne « Bien que » suivi du subjonctif.
+prompt|de|Sprich „Bien que“ flüssig mit Subjonctif.
+prompt|pt|Leia ’Bien que’ com subjuntivo natural.
+say|Bien que les capteurs solaires coûtent cher au départ, les foyers amortissent la dépense vite.
+accept|bien que les capteurs solaires coûtent cher au départ les foyers amortissent la dépense vite
+tip|id|Subjungtif sesudah ’Bien que’ wajib pada semua level DELF B2+.
+tip|en|’Bien que’ always calls for subjunctive.
+tip|es|’Bien que’ rige siempre subjuntivo.
+tip|fr|« Bien que » exige toujours le subjonctif.
+tip|de|„Bien que“ verlangt stets Subjonctif.
+tip|pt|’Bien que’ exige sempre subjuntivo.
+
+@ fr-spk-ecran-3
+banner|both
+mode|respond
+title|id|Menimbang ponsel di dalam kelas
+title|en|Debating phone rules in classrooms
+title|es|Debatir móviles en las aulas
+title|fr|Débattre du portable en classe
+title|de|Handyregeln im Klassenzimmer
+title|pt|Debater celulares em sala
+prompt|id|Bandingkan kemudahan kamus saku dengan hilangnya fokus mendengar.
+prompt|en|Contrast fast lookups against broken attention.
+prompt|es|Contrasta consulta rápida y atención continua.
+prompt|fr|Compare consultation rapide et attention suivie.
+prompt|de|Vergleiche Nachschlagen mit ungeteilter Ruhe.
+prompt|pt|Compare consulta rápida e atenção plena.
+say|Chercher un mot rapidement aide parfois, mais une classe sans alertes protège l’écoute véritable.
+accept|chercher un mot rapidement aide parfois mais une classe sans alertes protège l’écoute véritable
+tip|id|Kata benda akhir ’l’écoute véritable’ menutup argumen secara rapi.
+tip|en|Close clearly on ’l’écoute véritable’.
+tip|es|Cierra firme en ’l’écoute véritable’.
+tip|fr|Pose la voix sur « l’écoute véritable ».
+tip|de|Betone am Schluss „l’écoute véritable“.
+tip|pt|Feche com firmeza em ’l’écoute véritable’.
+
+@ fr-spk-halle-3
+banner|both
+mode|read_aloud
+title|id|Pelestarian peron stasiun bersejarah
+title|en|Preserving old market halls
+title|es|Conservar antiguos andenes
+title|fr|Réhabiliter les anciennes halles
+title|de|Umnutzung alter Bahnsteige
+title|pt|Preservar plataformas antigas
+prompt|id|Baca frasa pembuka ’Au lieu de’ dengan sambungan halus.
+prompt|en|Link ’Au lieu de’ smoothly into the infinitive.
+prompt|es|Enlaza ’Au lieu de’ con el infinitivo.
+prompt|fr|Ligue « Au lieu de » avec l’infinitif.
+prompt|de|Verbinde „Au lieu de“ weich.
+prompt|pt|Ligue ’Au lieu de’ suavemente.
+say|Au lieu de raser les anciens quais, la commune en a fait une halle animée.
+accept|au lieu de raser les anciens quais la commune en a fait une halle animée
+tip|id|Gunakan pronomina ’en’ untuk merujuk ke ’les anciens quais’.
+tip|en|Notice pronoun ’en’ replacing ’des quais’.
+tip|es|Observa el pronombre ’en’ resumiendo.
+tip|fr|Le pronom « en » évite toute répétition.
+tip|de|Das Pronomen „en“ vermeidet Wiederholung.
+tip|pt|O pronome ’en’ evita repetição elegante.
+
+
+@ fr-spk-velo-v2-3
+banner|both
+mode|read_aloud
+title|id|Jalur sepeda kota
+title|en|Protected bike lanes
+title|es|Carriles bici
+title|fr|Pistes cyclables protégées
+title|de|Geschützte Radwege
+title|pt|Ciclovias protegidas
+prompt|id|Bacakan argumen mobilitas ramah keluarga.
+prompt|en|Read an argument for safe bike lanes.
+prompt|es|Lee el argumento de movilidad.
+prompt|fr|Lis l’argument de mobilité.
+prompt|de|Lies das Argument vor.
+prompt|pt|Leia o argumento.
+say|Étendre les pistes cyclables protégées réduit les embouteillages tout en sécurisant les trajets quotidiens des familles.
+accept|etendre les pistes cyclables protegees reduit les embouteillages tout en securisant les trajets quotidiens des familles
+tip|id|Ucapkan ’embouteillages’ dengan ritme rata.
+tip|en|Pace ’embouteillages’ evenly.
+tip|es|Ritmo parejo en ’embouteillages’.
+tip|fr|Articule bien « embouteillages ».
+tip|de|Sprich „embouteillages“ sauber.
+tip|pt|Articule bem ’embouteillages’.
+
+@ fr-spk-hybride-v2-3
+banner|both
+mode|respond
+title|id|Kerja hibrida
+title|en|Hybrid work
+title|es|Trabajo híbrido
+title|fr|Organisation hybride
+title|de|Hybrides Arbeiten
+title|pt|Trabalho híbrido
+prompt|id|Jelaskan syarat kerja hibrida yang sehat.
+prompt|en|Explain the condition for hybrid teamwork.
+prompt|es|Explica la condición híbrida.
+prompt|fr|Explique la condition d’équilibre.
+prompt|de|Erkläre die Bedingung.
+prompt|pt|Explique a condição.
+say|Le travail hybride favorise la concentration à domicile, pourvu que l’équipe réserve deux jours au travail collectif.
+accept|le travail hybride favorise la concentration a domicile pourvu que l equipe reserve deux jours au travail collectif
+tip|id|Tekankan ’pourvu que’ sebagai syarat.
+tip|en|Highlight ’pourvu que’.
+tip|es|Marca ’pourvu que’.
+tip|fr|Appuie sur « pourvu que ».
+tip|de|Betone „pourvu que“.
+tip|pt|Destaque ’pourvu que’.

@@ -1,0 +1,146 @@
+# Guild speak · es · 5-duke
+
+@ es-spk-stock-5
+banner|both
+mode|respond
+title|id|Menilai kerapuhan rantai pasok tanpa cadangan
+title|en|Critiquing fragile zero-buffer supply chains
+title|es|Cadenas sin margen frente a crisis
+title|fr|Chaînes sans réserve face aux crises
+title|de|Schwächen fehlender Puffer erklären
+title|pt|Criticar estoques zero diante de crises
+prompt|id|Jelaskan bahwa penghematan gudang berisiko menghentikan pabrik saat satu jalur terganggu.
+prompt|en|Explain how cutting every buffer halts production when one route stalls.
+prompt|es|Explica cómo suprimir reservas paraliza fábricas.
+prompt|fr|Explique comment l’absence de marge bloque tout.
+prompt|de|Erkläre, warum Null-Reserven Stillstand bringen.
+prompt|pt|Explique como suprimir margens paralisa fábricas.
+say|Ahorrar en almacenes funciona en calma, pero basta un puerto cerrado para detener fábricas.
+accept|ahorrar en almacenes funciona en calma pero basta un puerto cerrado para detener fábricas
+tip|id|Ungkapan 'basta un...' memberi kekuatan retoris tinggi dengan kata singkat.
+tip|en|'Basta un...' makes the vulnerability vivid.
+tip|es|'Basta un...' subraya la fragilidad con concisión.
+tip|fr|« Basta un… » frappe juste avec concision.
+tip|de|„Basta un…“ bringt das Risiko auf den Punkt.
+tip|pt|'Basta un...' destaca a vulnerabilidade com força.
+
+@ es-spk-prisa-5
+banner|both
+mode|read_aloud
+title|id|Membaca esai dampak kecepatan berita
+title|en|Reading commentary on breaking-news rush
+title|es|Leer reflexión sobre noticias al minuto
+title|fr|Lire sur la fébrilité médiatique
+title|de|Kommentar zur Nachrichteneile
+title|pt|Ler ensaio sobre pressa noticiosa
+prompt|id|Jaga nada wibawa dan jeda tenang sebelum verba 'dejan'.
+prompt|en|Pause lightly before 'dejan' for gravitas.
+prompt|es|Haz pausa breve antes de 'dejan'.
+prompt|fr|Marque une courte pause avant « dejan ».
+prompt|de|Halte vor „dejan“ kurz inne.
+prompt|pt|Pausa leve antes de 'dejan'.
+say|Las alertas constantes premian la inmediatez y apenas dejan margen para comprobar matices.
+accept|las alertas constantes premian la inmediatez y apenas dejan margen para comprobar matices
+tip|id|Kata 'apenas' lebih elegan daripada 'casi no'.
+tip|en|'Apenas' adds crisp editorial polish.
+tip|es|'Apenas' aporta precisión editorial.
+tip|fr|« Apenas » donne une élégance éditoriale.
+tip|de|„Apenas“ klingt stilistisch präziser.
+tip|pt|'Apenas' traz precisão editorial.
+
+@ es-spk-regla-5
+banner|both
+mode|respond
+title|id|Mengapa kejelasan aturan membangun kepercayaan
+title|en|Why predictable rules build civic trust
+title|es|Reglas claras y confianza pública
+title|fr|Règles lisibles et confiance publique
+title|de|Klare Verfahren und öffentliches Vertrauen
+title|pt|Regras previsíveis e confiança pública
+prompt|id|Tekankan bahwa jalan keberatan yang jelas menjaga keyakinan saat warga tidak sepakat.
+prompt|en|Explain how clear appeal channels preserve trust amid disagreement.
+prompt|es|Explica cómo el recurso claro protege la confianza.
+prompt|fr|Explique comment un recours net garde la confiance.
+prompt|de|Erkläre, warum Einspruchsrechte Vertrauen stützen.
+prompt|pt|Explique como recurso claro preserva confiança.
+say|La ciudadanía acepta fallos adversos cuando comprueba reglas estables y cauce de revisión abierto.
+accept|la ciudadanía acepta fallos adversos cuando comprueba reglas estables y cauce de revisión abierto
+tip|id|Istilah hukum terpakai 'fallos adversos' & 'cauce' pas untuk C1–C2.
+tip|en|'Cauce de revisión' conveys institutional clarity.
+tip|es|'Cauce de revisión' aporta rigor institucional.
+tip|fr|« Cauce de revisión » exprime la rigueur.
+tip|de|„Cauce de revisión“ klingt institutionell sauber.
+tip|pt|'Cauce de revisión' traz rigor institucional.
+
+@ es-spk-lengua-5
+banner|both
+mode|respond
+title|id|Membela siaran anak dalam bahasa daerah
+title|en|Defending minority-language media
+title|es|Defender medios vivos en lenguas locales
+title|fr|Défendre les médias en langues locales
+title|de|Medien für Regionalsprachen verteidigen
+title|pt|Defender mídia em línguas regionais
+prompt|id|Jelaskan mengapa lagu dan dongeng anak mengalahkan sekadar nama jalan.
+prompt|en|Argue bedtime stories save tongues better than stone signs.
+prompt|es|Sostén que los cuentos superan a los rótulos.
+prompt|fr|Soutiens que les contes priment sur les plaques.
+prompt|de|Begründe, warum Geschichten Schilder übertreffen.
+prompt|pt|Defenda histórias vivas acima de placas.
+say|Una lengua sobrevive de verdad cuando acompaña juegos infantiles y charlas cotidianas sin vergüenza.
+accept|una lengua sobrevive de verdad cuando acompaña juegos infantiles y charlas cotidianas sin vergüenza
+tip|id|Tutup kalimat dengan 'sin vergüenza' untuk penegasan emosional wajar.
+tip|en|Land naturally on the closing prepositional phrase.
+tip|es|Aterriza con convicción en 'sin vergüenza'.
+tip|fr|Pose la voix sereinement sur la fin.
+tip|de|Beende ruhig auf „sin vergüenza“.
+tip|pt|Feche com firmeza em 'sin vergüenza'.
+
+
+@ es-spk-etica-v2-5
+banner|both
+mode|read_aloud
+title|id|Etika layanan otomatis
+title|en|Ethics of automation
+title|es|Ética de la automatización
+title|fr|Éthique publique
+title|de|Ethik der Automatisierung
+title|pt|Ética da automação
+prompt|id|Bacakan pernyataan hak banding warga.
+prompt|en|Read a policy statement on citizen appeal.
+prompt|es|Lee esta declaración de derechos.
+prompt|fr|Lis cette déclaration citoyenne.
+prompt|de|Lies die Erklärung vor.
+prompt|pt|Leia a declaração.
+say|Cuando un sistema automático decide ayudas públicas, los ciudadanos deben conservar el derecho transparente a una revisión humana.
+accept|cuando un sistema automatico decide ayudas publicas los ciudadanos deben conservar el derecho transparente a una revision humana
+tip|id|Tekankan 'revisión humana' di akhir.
+tip|en|Emphasize 'revisión humana' at the close.
+tip|es|Resalta 'revisión humana'.
+tip|fr|Souligne « revisión humana ».
+tip|de|Betone „revisión humana“.
+tip|pt|Destaque 'revisión humana'.
+
+@ es-spk-equilibrio-v2-5
+banner|both
+mode|respond
+title|id|Pertumbuhan dan konservasi
+title|en|Growth and conservation
+title|es|Crecimiento y conservación
+title|fr|Croissance et nature
+title|de|Wachstum und Natur
+title|pt|Crescimento e conservação
+prompt|id|Jelaskan risiko eksploitasi jangka pendek.
+prompt|en|Explain the risk of short-term exploitation.
+prompt|es|Explica el riesgo cortoplacista.
+prompt|fr|Explique le risque à court terme.
+prompt|de|Erkläre das kurzfristige Risiko.
+prompt|pt|Explique o risco de curto prazo.
+say|La explotación a corto plazo infla beneficios inmediatos, pero erosiona el capital natural del que dependen futuras generaciones.
+accept|la explotacion a corto plazo infla beneficios inmediatos pero erosiona el capital natural del que dependen futuras generaciones
+tip|id|Beri jeda kontras sebelum 'pero erosiona'.
+tip|en|Pause before 'pero erosiona'.
+tip|es|Pausa antes de 'pero erosiona'.
+tip|fr|Pause avant « pero erosiona ».
+tip|de|Pause vor „pero erosiona“.
+tip|pt|Pausa antes de 'pero erosiona'.
