@@ -45,7 +45,7 @@ class ChronicleTab extends StatelessWidget {
     final pal = Look.of(context).pal;
     final e = App.I.engine;
     final now = e.now();
-    final days = [for (var i = 27; i >= 0; i--) e.dayLog(Engine.dayKey(now - i * Engine.day))];
+    final days = [for (var i = 27; i >= 0; i--) e.dayLog(Engine.studyDay(now - i * Engine.day))];
     final counts = [for (final d in days) d[0] + d[1]];
     final today = days.last;
     final events = e.events;

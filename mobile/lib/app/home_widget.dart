@@ -140,7 +140,7 @@ class HomeWidget {
     final days = root.map('set').putIfAbsent('wd', () => <String, dynamic>{}) as Map;
     final byId = {for (final w in deck.words) w.id: w};
     for (final a in answers) {
-      final day = Engine.dayKey((a['t'] as num).toInt());
+      final day = Engine.studyDay((a['t'] as num).toInt());
       days[day] = ((days[day] as num?) ?? 0) + 1;
       if (a['k'] != realm) continue;
       final w = byId[a['id']];
@@ -150,7 +150,7 @@ class HomeWidget {
       if (ok) xp += game.bonus(xpFor(w)).xp;
     }
     // keep two weeks of widget days
-    final keep = Engine.dayKey(engine.now() - 14 * Engine.day);
+    final keep = Engine.studyDay(engine.now() - 14 * Engine.day);
     days.removeWhere((k, _) => (k as String).compareTo(keep) < 0);
     root.touch();
     return xp;

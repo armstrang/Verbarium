@@ -1,11 +1,13 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:verbarium/app/home_widget.dart';
 import 'package:verbarium/data/deck.dart';
 import 'package:verbarium/data/guild_model.dart';
 import 'package:verbarium/data/store.dart';
 import 'package:verbarium/engine/engine.dart';
 import 'package:verbarium/engine/fsrs.dart';
+import 'package:verbarium/engine/game.dart';
 import 'package:verbarium/engine/guild_engine.dart';
 
 import 'util.dart';
@@ -112,5 +114,28 @@ void main() {
 
     g.recordExam(mode: 'quick', tier: 0, score: 85, skills: const {'s': 85});
     expect(backend.saves, 2, reason: 'recordExam() must flush immediately');
+  });
+
+  test('late-night (01:30 AM) HomeWidget answers and Game.daily stay aligned on 04:00 studyDay', () {
+    final store = Store(MemoryBackend());
+    final deck = Deck(coreWords(), Deck.parseCollocs(File('assets/deck/collocations.txt').readAsStringSync()));
+    var clock = DateTime(2026, 11, 10, 23, 50).millisecondsSinceEpoch;
+    final eng = Engine(store, deck, clock: () => clock);
+    final game = Game(store, eng);
+
+    final qBeforeMidnight = game.daily;
+    expect(qBeforeMidnight, isNotEmpty);
+
+    // Move to 01:30 AM next calendar day (still same studyDay before 04:00)
+    clock = DateTime(2026, 11, 11, 1, 30).millisecondsSinceEpoch;
+    expect((store.map('game')['dq'] as Map)['k'], Engine.studyDay(clock));
+    expect([for (final q in game.daily) q.id], [for (final q in qBeforeMidnight) q.id]);
+
+    // 10 widget answers at 01:30 AM count for the active studyDay streak
+    final answers = [
+      for (var i = 0; i < 10; i++) {'k': 'en', 'id': deck.words.first.id, 'ok': true, 't': clock},
+    ];
+    HomeWidget.applyTo(root: store, realm: 'en', deck: deck, engine: eng, game: game, answers: answers);
+    expect(eng.streak, 1, reason: '10 widget answers at 01:30 AM must align with Engine._streak studyDay');
   });
 }

@@ -508,7 +508,7 @@ class Game {
     final right = g != Grade.wrong;
     final news = <String>[];
     _g['n'] = _int('n') + 1;
-    final today = Engine.dayKey(e.now());
+    final today = Engine.studyDay(e.now());
     final firstToday = _g['ld'] != today;
     _g['ld'] = today;
     final hour = DateTime.fromMillisecondsSinceEpoch(e.now()).hour;
@@ -566,7 +566,7 @@ class Game {
     if (right && counted && e.solid(w) && !harvested.contains(w.id)) {
       harvest = true;
       ((_g['hv'] as List?) ?? (_g['hv'] = <dynamic>[])).add(w.id);
-      final day = Engine.dayKey(e.now());
+      final day = Engine.studyDay(e.now());
       final hd = (_g['hvd'] ??= <String, dynamic>{}) as Map;
       hd[day] = ((hd[day] as num?) ?? 0) + 1;
       gain += harvestXp;
@@ -697,7 +697,7 @@ class Game {
   /// harvests in the seven days up to and including today
   int get harvestWeek {
     var n = 0;
-    final d = DateTime.fromMillisecondsSinceEpoch(e.now());
+    final d = DateTime.fromMillisecondsSinceEpoch(e.now() - Engine.dayTurn);
     for (var i = 0; i < 7; i++) {
       n += harvestOn(Engine.dayKey(d.subtract(Duration(days: i)).millisecondsSinceEpoch));
     }
@@ -863,7 +863,7 @@ class Game {
   int get activeDays14 {
     var n = 0;
     for (var i = 0; i < 14; i++) {
-      final l = e.dayLog(Engine.dayKey(e.now() - i * Engine.day));
+      final l = e.dayLog(Engine.studyDay(e.now() - i * Engine.day));
       if (l[0] + l[1] > 0) n++;
     }
     return n;
@@ -1302,8 +1302,8 @@ class Game {
   Ledger? get ledger {
     final key = _weekKey;
     if (_g['lg'] == key) return null;
-    final monday = DateTime.fromMillisecondsSinceEpoch(e.now())
-        .subtract(Duration(days: DateTime.fromMillisecondsSinceEpoch(e.now()).weekday - 1));
+    final studyNow = DateTime.fromMillisecondsSinceEpoch(e.now() - Engine.dayTurn);
+    final monday = studyNow.subtract(Duration(days: studyNow.weekday - 1));
     var fresh = 0, reviews = 0, right = 0, answers = 0, days = 0, harvest = 0;
     for (var i = 1; i <= 7; i++) {
       final day = Engine.dayKey(monday.subtract(Duration(days: i)).millisecondsSinceEpoch);
@@ -1325,7 +1325,7 @@ class Game {
   }
 
   String get _weekKey {
-    final d = DateTime.fromMillisecondsSinceEpoch(e.now());
+    final d = DateTime.fromMillisecondsSinceEpoch(e.now() - Engine.dayTurn);
     return Engine.dayKey(d.subtract(Duration(days: d.weekday - 1)).millisecondsSinceEpoch);
   }
 
@@ -1345,7 +1345,7 @@ class Game {
 
   /// three quests a day, made from what the learner has in front of them today
   List<Quest> get daily {
-    final key = Engine.dayKey(e.now());
+    final key = Engine.studyDay(e.now());
     if (_daily != null && (_g['dq'] as Map?)?['k'] == key) return _daily!;
     return _daily = _load('dq', key, () {
       final due = e.dueWords().length, fresh = e.plan().fresh;
@@ -1380,7 +1380,7 @@ class Game {
       // days this week with at least one answer
       final days = _weekly!.where((q) => q.id == 'days5');
       if (days.isNotEmpty) {
-        final d = DateTime.fromMillisecondsSinceEpoch(e.now());
+        final d = DateTime.fromMillisecondsSinceEpoch(e.now() - Engine.dayTurn);
         var n = 0;
         for (var i = 0; i < d.weekday; i++) {
           final l = e.dayLog(Engine.dayKey(d.subtract(Duration(days: i)).millisecondsSinceEpoch));

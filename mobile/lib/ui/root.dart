@@ -123,6 +123,7 @@ class _RootState extends State<Root> with WidgetsBindingObserver {
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.paused || state == AppLifecycleState.inactive) App.I.store.flush(ifDirty: true);
+    if (state == AppLifecycleState.paused) PaintingBinding.instance.imageCache.clear();
     if (state == AppLifecycleState.resumed && App.I.engine.checkDemotion()) App.I.changed();
     // the home-screen widget: what it answered comes in, the latest questions go out
     if (state == AppLifecycleState.resumed || state == AppLifecycleState.paused) App.I.syncWidget();
@@ -1535,7 +1536,7 @@ class TodayStatus extends StatelessWidget {
           'Weltboss: deine Prüfung ist in $days Tagen. Keine Wiederholung liegt nach diesem Tag.',
           'Chefão mundial: sua prova é em $days dias. Nenhuma revisão passa desse dia.',
         ),
-      if (e.restedYesterday && e.dayLog(Engine.dayKey(e.now())).every((v) => v == 0))
+      if (e.restedYesterday && e.dayLog(Engine.studyDay(e.now())).every((v) => v == 0))
         tr(
           'Kemarin kamu istirahat. Lilin cadanganmu terpakai, apimu tetap menyala.',
           'You rested yesterday. Your spare candle was used; your flame is still lit.',
