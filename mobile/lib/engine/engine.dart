@@ -402,7 +402,7 @@ class Engine {
   }
 
   void _log(bool fresh, bool right) {
-    final key = dayKey(now());
+    final key = studyDay(now());
     final l = dayLog(key);
     if (fresh) {
       l[0]++;
@@ -429,7 +429,7 @@ class Engine {
 
   /// yesterday was forgiven by the spare candle (said once on Today)
   bool get restedYesterday => _streak().$2.contains(
-    dayKey(DateTime.fromMillisecondsSinceEpoch(now()).subtract(const Duration(days: 1)).millisecondsSinceEpoch),
+    dayKey(DateTime.fromMillisecondsSinceEpoch(now() - dayTurn).subtract(const Duration(days: 1)).millisecondsSinceEpoch),
   );
 
   (int, Set<String>) _streak() {
@@ -447,7 +447,7 @@ class Engine {
     }
 
     const one = Duration(days: 1);
-    var d = DateTime.fromMillisecondsSinceEpoch(now());
+    var d = DateTime.fromMillisecondsSinceEpoch(now() - dayTurn);
     if (!active(d)) d = d.subtract(one);
     var n = 0, walked = 0;
     int? lastRest;
@@ -525,7 +525,7 @@ class Engine {
   /// new words allowed today: the pace set (`perDay`), halved over 50 waiting reviews, none over 100 and none in
   /// the two weeks before the exam
   int get freshToday {
-    final today = dayLog(dayKey(now()));
+    final today = dayLog(studyDay(now()));
     final due = dueCount;
     if (due > gateShut || raidPrep) return 0;
     final pace = due > gateHalf ? perDay ~/ 2 : perDay;
@@ -552,7 +552,7 @@ class Engine {
   }
 
   Plan plan() {
-    final today = dayLog(dayKey(now()));
+    final today = dayLog(studyDay(now()));
     return Plan(dueCount, freshWords(freshToday).length, today[0] + today[1]);
   }
 
@@ -768,13 +768,19 @@ class Engine {
   /// start again from nothing in this kingdom (Settings); the other kingdoms keep their road
   void reset() {
     _mem.clear();
-    final set = store.map('set');
-    final realms = store.data['realms'];
-    store.data
-      ..clear()
-      ..['v'] = Store.schema
-      ..['set'] = set;
-    if (realms != null) store.data['realms'] = realms;
+    if (store.isRealm) {
+      store.data
+        ..clear()
+        ..['v'] = Store.schema;
+    } else {
+      final set = store.map('set');
+      final realms = store.data['realms'];
+      store.data
+        ..clear()
+        ..['v'] = Store.schema
+        ..['set'] = set;
+      if (realms != null) store.data['realms'] = realms;
+    }
     store.flush();
   }
 }

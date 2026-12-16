@@ -309,11 +309,13 @@ class App extends ChangeNotifier {
     engine.checkDemotion();
     syncMusic();
     notifyListeners();
+    syncWidget();
   }
 
   Future<void> resetProgress() async {
     engine.reset();
     await _load();
     notifyListeners();
+    syncWidget();
   }
 }

@@ -122,7 +122,7 @@ class _RootState extends State<Root> with WidgetsBindingObserver {
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.paused || state == AppLifecycleState.inactive) App.I.store.flush();
+    if (state == AppLifecycleState.paused || state == AppLifecycleState.inactive) App.I.store.flush(ifDirty: true);
     if (state == AppLifecycleState.resumed && App.I.engine.checkDemotion()) App.I.changed();
     // the home-screen widget: what it answered comes in, the latest questions go out
     if (state == AppLifecycleState.resumed || state == AppLifecycleState.paused) App.I.syncWidget();

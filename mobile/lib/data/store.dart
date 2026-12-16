@@ -46,6 +46,7 @@ class MemoryBackend implements Backend {
 
 class FileBackend implements Backend {
   final Directory dir;
+  bool lastSaveOk = true;
   FileBackend(this.dir);
   File get _file => File('${dir.path}/state.json');
 
@@ -67,7 +68,10 @@ class FileBackend implements Backend {
       tmp.writeAsStringSync(text, flush: true);
       if (_file.existsSync()) _file.copySync('${dir.path}/state.json.bak');
       tmp.renameSync(_file.path);
-    } catch (_) {}
+      lastSaveOk = true;
+    } catch (_) {
+      lastSaveOk = false;
+    }
   }
 }
 
@@ -76,6 +80,14 @@ class Store {
   final Backend backend;
   Map<String, dynamic> data = {};
   Timer? _timer;
+  bool _dirty = false;
+
+  /// Whether the most recent disk write succeeded (always true for in-memory backends).
+  bool get lastSaveOk {
+    if (_parent != null) return _parent.lastSaveOk;
+    final b = backend;
+    return b is FileBackend ? b.lastSaveOk : true;
+  }
 
   /// set for the store of one kingdom: its keys live inside the parent's `realms`, and it saves through the parent
   final Store? _parent;
@@ -213,6 +225,7 @@ class Store {
   /// write soon (changes of one moment go out together)
   void touch() {
     if (_parent != null) return _parent.touch();
+    _dirty = true;
     _timer?.cancel();
     _timer = Timer(const Duration(milliseconds: 400), flush);
   }
@@ -243,13 +256,16 @@ class Store {
   void replace(Map<String, dynamic> d) {
     assert(_parent == null);
     data = d;
+    _dirty = true;
     flush();
   }
 
-  void flush() {
-    if (_parent != null) return _parent.flush();
+  void flush({bool ifDirty = false}) {
+    if (_parent != null) return _parent.flush(ifDirty: ifDirty);
+    if (ifDirty && !_dirty) return;
     _timer?.cancel();
     _timer = null;
+    _dirty = false;
     backend.save(json.encode(data));
   }
 }

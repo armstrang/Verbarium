@@ -41,6 +41,7 @@ class MainActivity : FlutterActivity() {
     private var tts: TextToSpeech? = null
     private var ttsReady = false
     private var ttsWaiting: Triple<String, String, Float>? = null
+    private var pendingSpeakResult: MethodChannel.Result? = null
 
     /** offline speech recognition + shadowing fallback (never uses network) */
     private var recognizer: SpeechRecognizer? = null
@@ -50,29 +51,47 @@ class MainActivity : FlutterActivity() {
     private var pendingSttResult: MethodChannel.Result? = null
     private var pendingRecResult: MethodChannel.Result? = null
 
-    private fun say(text: String, tag: String, rate: Float = 1.0f): String {
+    private fun say(text: String, tag: String, rate: Float = 1.0f, callback: MethodChannel.Result? = null): String? {
         stopShadowPlay()
         val safeRate = rate.coerceIn(0.5f, 1.5f)
         val t = tts
         if (t == null) {
+            pendingSpeakResult?.success("starting")
+            pendingSpeakResult = callback
             ttsWaiting = Triple(text, tag, safeRate)
             tts = TextToSpeech(this) { status ->
                 ttsReady = status == TextToSpeech.SUCCESS
-                val w = ttsWaiting
-                ttsWaiting = null
-                if (ttsReady && w != null) main.post { say(w.first, w.second, w.third) }
+                main.post {
+                    val w = ttsWaiting
+                    val cb = pendingSpeakResult
+                    ttsWaiting = null
+                    pendingSpeakResult = null
+                    if (ttsReady && w != null) {
+                        val res = say(w.first, w.second, w.third) ?: "nolang"
+                        cb?.success(res)
+                    } else {
+                        cb?.success("nolang")
+                    }
+                }
             }
-            return "starting"
+            return if (callback != null) null else "starting"
         }
         if (!ttsReady) {
+            pendingSpeakResult?.success("starting")
+            pendingSpeakResult = callback
             ttsWaiting = Triple(text, tag, safeRate)
-            return "starting"
+            return if (callback != null) null else "starting"
         }
         val ok = t.setLanguage(Locale.forLanguageTag(tag))
-        if (ok == TextToSpeech.LANG_MISSING_DATA || ok == TextToSpeech.LANG_NOT_SUPPORTED) return "nolang"
-        t.setSpeechRate(safeRate)
-        t.speak(text, TextToSpeech.QUEUE_FLUSH, null, "verbarium")
-        return "ok"
+        val out = if (ok == TextToSpeech.LANG_MISSING_DATA || ok == TextToSpeech.LANG_NOT_SUPPORTED) {
+            "nolang"
+        } else {
+            t.setSpeechRate(safeRate)
+            t.speak(text, TextToSpeech.QUEUE_FLUSH, null, "verbarium")
+            "ok"
+        }
+        callback?.success(out)
+        return out
     }
 
     private fun hasRecordPermission(): Boolean =
@@ -382,7 +401,7 @@ class MainActivity : FlutterActivity() {
                     val text = call.argument<String>("text") ?: ""
                     val lang = call.argument<String>("lang") ?: "en-US"
                     val rate = (call.argument<Double>("rate") ?: 1.0).toFloat()
-                    result.success(say(text, lang, rate))
+                    say(text, lang, rate, callback = result)
                 }
                 "speakStop" -> {
                     try {
@@ -556,6 +575,9 @@ class MainActivity : FlutterActivity() {
     }
 
     override fun onDestroy() {
+        pendingSpeakResult?.success(null)
+        pendingSpeakResult = null
+        ttsWaiting = null
         pendingSttResult?.success("denied")
         pendingSttResult = null
         pendingSttLang = null

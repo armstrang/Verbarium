@@ -135,7 +135,7 @@ class GuildEngine {
     _badges['${wing.name}:$tier'] = ((_badges['${wing.name}:$tier'] as num?)?.toInt() ?? 0) + 1;
 
     if (cur != null && studyDay(cur.last) == studyDay(t)) {
-      store.touch();
+      store.flush();
       return GuildRating(moved: false, becameSolid: false, xp: max(1, baseXp ~/ 2));
     }
 
@@ -154,7 +154,7 @@ class GuildEngine {
       nd,
     );
     _units[unitId] = nextMem.toJson();
-    store.touch();
+    store.flush();
 
     final isNowSolid = nextMem.clean && nextMem.s >= solidDays;
     return GuildRating(moved: true, becameSolid: !wasSolid && isNowSolid, xp: baseXp);
@@ -217,7 +217,7 @@ class GuildEngine {
     if (_exams.length > 30) {
       _exams.removeRange(0, _exams.length - 30);
     }
-    store.touch();
+    store.flush();
   }
 
   List<Map<String, dynamic>> get examHistory => [

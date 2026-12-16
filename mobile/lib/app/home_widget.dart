@@ -156,6 +156,16 @@ class HomeWidget {
     return xp;
   }
 
+  static Future<void> _drainTaken(App app, File taken) async {
+    if (!await taken.exists()) return;
+    final read = parseAnswers(await taken.readAsString());
+    if (read.isNotEmpty) {
+      apply(app, read);
+      app.store.flush();
+    }
+    await taken.delete();
+  }
+
   /// reads and clears what the widget answered, then writes today's questions for the kingdom being played and asks
   /// the widget to redraw. Does nothing where there is no files folder (tests).
   static Future<void> sync(App app) async {
@@ -163,18 +173,15 @@ class HomeWidget {
     if (dir == null) return;
     final folder = Directory('$dir/widget');
     await folder.create(recursive: true);
+    final taken = File('${folder.path}/answers.taken');
+    // Recover any answers left over if an earlier run crashed after rename but before delete.
+    await _drainTaken(app, taken);
     final log = File('${folder.path}/answers.jsonl');
     if (await log.exists()) {
-      final taken = File('${folder.path}/answers.taken');
       await log.rename(taken.path);
-      final read = parseAnswers(await taken.readAsString());
-      await taken.delete();
-      if (read.isNotEmpty) {
-        apply(app, read);
-        app.store.flush();
-      }
+      await _drainTaken(app, taken);
     }
-    final day = Engine.dayKey(app.engine.now());
+    final day = Engine.studyDay(app.engine.now());
     final deck = deckFor(app.engine, app.deck, app.kingdom, day, british: app.british)..['glass'] = app.glassForWidget;
     final tmp = File('${folder.path}/deck.tmp');
     await tmp.writeAsString(json.encode(deck), flush: true);
