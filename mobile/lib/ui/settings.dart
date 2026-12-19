@@ -14,6 +14,7 @@ import '../data/store.dart';
 import 'realm.dart';
 import 'motion.dart';
 import 'widget_style.dart';
+import 'avatar_picker.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -46,6 +47,7 @@ class SettingsPage extends StatelessWidget {
                       style: T.display(27, pal.ink),
                     ),
                   ),
+                  const ChangeAvatar(compact: true),
                 ],
               ),
               Expanded(

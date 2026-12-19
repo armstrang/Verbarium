@@ -4,7 +4,7 @@
 ///
 /// Keys (never rename one: learners' progress depends on them):
 ///   v      schema version (2: seven titles; a version 1 file is moved up once when it is opened, see [Store.migrate])
-///   set    settings {banner, lang, perDay, music, musicVol, sfx, theme, calm, onb, exam (yyyymmdd), …}
+///   set    settings {banner, lang, perDay, music, musicVol, sfx, theme, avatar, calm, onb, exam (yyyymmdd), …}
 ///   mem    {word id: [stability days, due ms, reps, lapses, last ms, last answer clean 0/1, difficulty 1–10]}
 ///          (FSRS since v0.7; a list without the difficulty is read from its lapses, see Mem.from)
 ///   log    {yyyymmdd: [new words, reviews, right, wrong]}

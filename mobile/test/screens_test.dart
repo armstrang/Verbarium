@@ -275,10 +275,16 @@ void main() {
     await until(tester, find.text('Dari mana kamu mulai?'));
     expect(find.textContaining('Aldmere · English · IELTS'), findsOneWidget);
     await shot(tester, '01d-mulai');
+    expect(App.I.avatar, Avatar.male);
+    await tester.tap(find.text('Perempuan'));
+    await beat(tester);
+    expect(App.I.avatar, Avatar.female);
+    await shot(tester, 'Verbarium-Pilih-Karakter');
     await tester.tap(find.text('Mulai'));
     await beat(tester, 900);
     expect(find.text('Mulai belajar'), findsOneWidget);
     expect(find.text('Peasant'), findsOneWidget);
+    expect(find.byWidgetPredicate((w) => w is Art && w.name == 'face-f-peasant'), findsOneWidget);
     await shot(tester, '03-hari-ini-petani');
     await tester.pump(const Duration(seconds: 1));
   });
@@ -382,11 +388,13 @@ void main() {
     final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
     final assets = manifest.listAssets().toSet();
     for (final asset in [
-      for (final j in Jobs.all) ...[j.id, 'face-${j.id}'],
+      for (final avatar in Avatar.values) ...[
+        for (final j in Jobs.all) ...[avatar.sprite(j.id), avatar.portrait(j.id)],
+        avatar.sprite('blade-read'),
+        avatar.sprite('duelist-cheer'),
+      ],
       for (final enemy in Game.enemies.expand((tier) => tier)) 'foe-${enemy.sprite}-${enemy.tone}',
       for (final gear in Game.gear) gear.id,
-      'blade-read',
-      'duelist-cheer',
       'dawn',
       'dusk',
       'court',
@@ -738,12 +746,14 @@ void main() {
   testWidgets('the boss: twenty-six blows, then the coronation with its loot', (tester) async {
     phone(tester);
     final app = await learner(tester, rank: 1, stage: 2, share: 0.85);
+    app.chooseAvatar(Avatar.female);
     await tester.pumpWidget(const VerbariumApp());
     await beat(tester, 900);
     await tester.drag(find.byType(ListView), const Offset(0, -380));
     await beat(tester);
     await tester.tap(find.text('Lawan Ksatria Hitam'));
     await beat(tester, 500);
+    expect(find.byWidgetPredicate((w) => w is Art && w.name == 'f-blade'), findsWidgets);
     await shot(tester, '36-boss');
     for (var i = 0; i < 30 && !has(find.byType(Coronation)); i++) {
       await answer(tester);
@@ -757,6 +767,7 @@ void main() {
     expect(app.game.equipped('weapon'), 'w2');
     await tester.pump(const Duration(milliseconds: 6000));
     await beat(tester, 400);
+    expect(find.byWidgetPredicate((w) => w is Art && w.name == 'f-duelist-cheer'), findsOneWidget);
     await shot(tester, '37-penobatan');
     await tester.tap(find.text('Terima gelar'));
     await beat(tester, 900);
@@ -821,9 +832,10 @@ void main() {
     await tester.tap(find.byIcon(Icons.tune));
     await beat(tester);
     expect(find.byType(SettingsPage), findsOneWidget);
-    await tester.scrollUntilVisible(find.text('Lilin'), 200, scrollable: find.byType(Scrollable).last);
+    await tester.scrollUntilVisible(find.text('Lilin').hitTestable(), 200, scrollable: find.byType(Scrollable).last);
     await tester.tap(find.text('Lilin'));
     await beat(tester);
+    expect(App.I.theme, 'dark');
     await shot(tester, '52-pengaturan-lilin');
     await tester.pump(const Duration(seconds: 1));
   });
@@ -846,6 +858,60 @@ void main() {
     expect(button.bottom, lessThan(844 - 320), reason: 'the button stays above the keyboard');
     await shot(tester, '53-papan-ketik');
     await tester.pump(const Duration(seconds: 1));
+  });
+
+  testWidgets('Changing character keeps progress and survives a restart, realm switch and restore', (tester) async {
+    phone(tester);
+    final app = await learner(tester, jobs: ['peasant', 'blade']);
+    final xp = app.game.xp;
+    final equipment = app.game.equipped('weapon');
+    final learned = app.store.map('mem').length;
+    expect(app.avatar, Avatar.male);
+    await tester.pumpWidget(const VerbariumApp());
+    await beat(tester, 900);
+    await tester.tap(find.text('Karakter'));
+    await beat(tester);
+    await tester.tap(find.text('Ubah karakter'));
+    await beat(tester);
+    expect(find.text('Laki-laki'), findsOneWidget);
+    await tester.tap(find.text('Perempuan'));
+    await beat(tester, 900);
+    expect(find.text('Pilih karakter'), findsNothing);
+    expect(app.avatar, Avatar.female);
+    expect(find.byWidgetPredicate((w) => w is Art && w.name == 'f-blade'), findsWidgets);
+    await shot(tester, 'Verbarium-Blade');
+    await tester.tap(find.text('Hari ini'));
+    await beat(tester);
+    expect(find.byWidgetPredicate((w) => w is Art && w.name == 'face-f-blade'), findsOneWidget);
+    await shot(tester, 'Verbarium-Perempuan');
+    await tester.pumpWidget(const SizedBox.shrink());
+    await beat(tester);
+
+    rootBundle.clear();
+    final saved = app.root.backend.load()!;
+    final reopened = (await tester.runAsync(() => App.boot(backend: MemoryBackend(saved), clock: () => now)))!;
+    expect(reopened.avatar, Avatar.female);
+    await tester.runAsync(() => reopened.chooseRealm('de'));
+    expect(reopened.avatar, Avatar.female);
+    await tester.runAsync(() => reopened.chooseRealm('en'));
+    final backup = reopened.root.backupText(DateTime.fromMillisecondsSinceEpoch(now));
+    await tester.pumpWidget(const VerbariumApp());
+    await beat(tester, 900);
+    await tester.tap(find.byIcon(Icons.tune));
+    await beat(tester);
+    await tester.tap(find.bySemanticsLabel('Ubah karakter'));
+    await beat(tester);
+    await shot(tester, 'Verbarium-Ubah-Karakter');
+    await tester.tap(find.text('Laki-laki'));
+    await beat(tester);
+    expect(reopened.avatar, Avatar.male);
+    await tester.runAsync(() => reopened.restore(Store.fromBackup(backup)!));
+    await beat(tester);
+    expect(reopened.avatar, Avatar.female);
+    expect(reopened.game.job.id, 'blade');
+    expect(reopened.game.xp, xp);
+    expect(reopened.game.equipped('weapon'), equipment);
+    expect(reopened.store.map('mem').length, learned);
   });
 
   testWidgets('Karakter shows the job, where the build leans, and the map of jobs', (tester) async {
@@ -1191,55 +1257,58 @@ void main() {
     await shot(tester, '61-musuh');
   });
 
-  testWidgets('All job portraits decode and remain distinct at avatar size', (tester) async {
-    const columns = 6;
-    final rows = (Jobs.all.length / columns).ceil();
-    phone(tester, w: 828, h: rows * 151.0 + 123);
-    await tester.pumpWidget(
-      MaterialApp(
-        debugShowCheckedModeBanner: false,
-        home: Look(
-          pal: Pal.night,
-          rank: 1,
-          calm: true,
-          child: Material(
-            color: const Color(0xff102c29),
-            child: Column(
-              children: [
-                const SizedBox(height: 21),
-                Text('Verbarium', style: T.display(40, Gilt.paper)),
-                Text('${Jobs.all.length} POTRET KARAKTER', style: T.label(Gilt.amber)),
-                const SizedBox(height: 18),
-                const JewelRule(),
-                const SizedBox(height: 8),
-                Wrap(
-                  children: [
-                    for (final job in Jobs.all)
-                      SizedBox(
-                        width: 134,
-                        height: 151,
-                        child: Column(
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          children: [
-                            Portrait(job.id, size: 117),
-                            const SizedBox(height: 4),
-                            Text(job.name, style: T.body(16, Gilt.paper, w: FontWeight.w700)),
-                          ],
+  for (final avatar in Avatar.values) {
+    testWidgets('All ${avatar.name} job portraits decode and remain distinct at avatar size', (tester) async {
+      const columns = 6;
+      final rows = (Jobs.all.length / columns).ceil();
+      phone(tester, w: 828, h: rows * 151.0 + 123);
+      await tester.pumpWidget(
+        MaterialApp(
+          debugShowCheckedModeBanner: false,
+          home: Look(
+            pal: Pal.night,
+            rank: 1,
+            calm: true,
+            avatar: avatar,
+            child: Material(
+              color: const Color(0xff102c29),
+              child: Column(
+                children: [
+                  const SizedBox(height: 21),
+                  Text('Verbarium', style: T.display(40, Gilt.paper)),
+                  Text('${Jobs.all.length} POTRET KARAKTER', style: T.label(Gilt.amber)),
+                  const SizedBox(height: 18),
+                  const JewelRule(),
+                  const SizedBox(height: 8),
+                  Wrap(
+                    children: [
+                      for (final job in Jobs.all)
+                        SizedBox(
+                          width: 134,
+                          height: 151,
+                          child: Column(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: [
+                              Portrait(job.id, size: 117),
+                              const SizedBox(height: 4),
+                              Text(job.name, style: T.body(16, Gilt.paper, w: FontWeight.w700)),
+                            ],
+                          ),
                         ),
-                      ),
-                  ],
-                ),
-              ],
+                    ],
+                  ),
+                ],
+              ),
             ),
           ),
         ),
-      ),
-    );
-    await shot(tester, 'Verbarium-${Jobs.all.length}-Potret');
-    final faces = tester.widgetList<Image>(find.byType(Image));
-    expect(faces.map((image) => image.image).toSet(), hasLength(Jobs.all.length));
-    expect(find.byType(Art), findsNWidgets(Jobs.all.length));
-  });
+      );
+      await shot(tester, avatar == Avatar.female ? 'Verbarium-54-Perempuan' : 'Verbarium-${Jobs.all.length}-Potret');
+      final faces = tester.widgetList<Image>(find.byType(Image));
+      expect(faces.map((image) => image.image).toSet(), hasLength(Jobs.all.length));
+      expect(find.byType(Art), findsNWidgets(Jobs.all.length));
+    });
+  }
 
   testWidgets('Claiming a quest animates the visible XP meter once', (tester) async {
     phone(tester);
@@ -1404,10 +1473,14 @@ void main() {
     await beat(tester, 900);
     await tester.tap(find.bySemanticsLabel('Pengaturan'));
     await beat(tester, 700);
-    await tester.drag(find.byType(ListView).first, const Offset(0, -900));
+    await tester.scrollUntilVisible(
+      find.text('Simpan cadangan').hitTestable(),
+      240,
+      scrollable: find.byType(Scrollable).last,
+    );
     await beat(tester);
-    expect(find.text('Simpan cadangan'), findsOneWidget);
-    expect(find.text('Pulihkan cadangan'), findsOneWidget);
+    expect(find.text('Simpan cadangan').hitTestable(), findsOneWidget);
+    expect(find.text('Pulihkan cadangan').hitTestable(), findsOneWidget);
     await shot(tester, '91-cadangan');
   });
 

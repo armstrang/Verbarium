@@ -1267,7 +1267,8 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
 
   @override
   Widget build(BuildContext context) {
-    final pal = Look.of(context).pal;
+    final appearance = Look.of(context);
+    final pal = appearance.pal;
     final id = widget.jobId;
     final w = widget.size, h = w * 1.125;
     final reading = widget.pose == HeroPose.read;
@@ -1300,14 +1301,18 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
                 ),
               Positioned.fill(
                 child: Art(
-                  costume,
+                  appearance.avatar.sprite(costume),
                   alignment: Alignment.bottomCenter,
                   thumbnail: compact,
                   tint: widget.shadow ? pal.muted : null,
                   errorBuilder: (_, _, _) => _original(pal),
                 ),
               ),
-              if (equipped && shield != null && !reading && !celebrate && !(id == 'blade' && shield == 's1'))
+              if (equipped &&
+                  shield != null &&
+                  !reading &&
+                  !celebrate &&
+                  !(appearance.avatar == Avatar.male && id == 'blade' && shield == 's1'))
                 Positioned(
                   left: w * (id == 'duelist' ? 0.56 : .15),
                   top: h * .415,

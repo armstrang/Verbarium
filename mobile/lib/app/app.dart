@@ -12,7 +12,7 @@ import '../data/store.dart';
 import '../engine/engine.dart';
 import '../engine/game.dart';
 import 'lang.dart' as lang;
-import '../ui/theme.dart' show Pal;
+import '../ui/theme.dart' show Avatar, Pal;
 import 'home_widget.dart';
 import 'native.dart';
 import 'widget_glass.dart';
@@ -175,6 +175,13 @@ class App extends ChangeNotifier {
   void say(String text, {bool force = false}) {
     if (text.isEmpty || (!force && !sayOn)) return;
     Native.speak(text, voice);
+  }
+
+  // Original saves used the male illustrations. One choice covers every kingdom.
+  Avatar get avatar => _set['avatar'] == Avatar.female.name ? Avatar.female : Avatar.male;
+
+  void chooseAvatar(Avatar choice) {
+    if (choice != avatar) put('avatar', choice.name);
   }
 
   String get theme => _set['theme'] as String? ?? 'system';

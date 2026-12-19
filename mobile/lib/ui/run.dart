@@ -66,7 +66,14 @@ class RunScreen extends StatelessWidget {
     final look = Look.of(context);
     // a coronation is fought by night, whatever the page is by day
     if (kind != RunKind.trial || look.pal.dark) return _Run(this);
-    return Look(pal: Pal.night, rank: look.rank, calm: look.calm, stamp: look.stamp, child: _Run(this));
+    return Look(
+      pal: Pal.night,
+      rank: look.rank,
+      calm: look.calm,
+      avatar: look.avatar,
+      stamp: look.stamp,
+      child: _Run(this),
+    );
   }
 }
 

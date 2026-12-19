@@ -79,17 +79,33 @@ class Pal {
   Color tincture(int rank) => tinctures[rank.clamp(0, tinctures.length - 1)];
 }
 
+/// Visual appearance only. The job, progress and equipment belong to the same save.
+enum Avatar {
+  male,
+  female;
+
+  String sprite(String costume) => this == female ? 'f-$costume' : costume;
+  String portrait(String job) => 'face-${sprite(job)}';
+
+  String get label => switch (this) {
+    male => tr('Laki-laki', 'Male', 'Masculino', 'Masculin', 'Männlich', 'Masculino'),
+    female => tr('Perempuan', 'Female', 'Femenino', 'Féminin', 'Weiblich', 'Feminino'),
+  };
+}
+
 /// what a widget needs to draw itself: the palette, the accent of the rank held, whether motion is calmed
 class Look extends InheritedWidget {
   final Pal pal;
   final int rank;
   final bool calm;
+  final Avatar avatar;
   final int stamp;
   const Look({
     super.key,
     required this.pal,
     required this.rank,
     required this.calm,
+    this.avatar = Avatar.male,
     this.stamp = 0,
     required super.child,
   });
@@ -99,7 +115,8 @@ class Look extends InheritedWidget {
   static Look of(BuildContext context) => context.dependOnInheritedWidgetOfExactType<Look>()!;
 
   @override
-  bool updateShouldNotify(Look old) => old.pal != pal || old.rank != rank || old.calm != calm || old.stamp != stamp;
+  bool updateShouldNotify(Look old) =>
+      old.pal != pal || old.rank != rank || old.calm != calm || old.avatar != avatar || old.stamp != stamp;
 }
 
 /// reads the phone's theme and the app's settings, and hands a [Look] down
@@ -118,6 +135,7 @@ class LookHost extends StatelessWidget {
       pal: dark ? Pal.night : Pal.day,
       rank: rank ?? app.engine.rank,
       calm: calm,
+      avatar: app.avatar,
       stamp: app.stamp,
       child: child,
     );
@@ -157,7 +175,9 @@ class Dur {
   static const hold = Duration(milliseconds: 60); // the stillness before a blow lands
   static const blink = Duration(milliseconds: 90); // a seal fading in
   static const tap = Duration(milliseconds: 110);
-  static const beat = Duration(milliseconds: 120); // the keyboard pushing the page, a short wait before something comes in
+  static const beat = Duration(
+    milliseconds: 120,
+  ); // the keyboard pushing the page, a short wait before something comes in
   static const out = Duration(milliseconds: 140);
   static const windup = Duration(milliseconds: 110); // a weapon drawn back
   static const pop = Duration(milliseconds: 220); // a seal pressed, the arms' page opening, a heavy foe drawing back

@@ -236,22 +236,25 @@ class JewelRule extends StatelessWidget {
 class Portrait extends StatelessWidget {
   final String job;
   final double? size;
-  const Portrait(this.job, {super.key, this.size});
+  final Avatar? preview;
+  const Portrait(this.job, {super.key, this.size, this.preview});
   @override
   Widget build(BuildContext context) {
-    final calm = Look.of(context).calm;
+    final look = Look.of(context);
+    final avatar = preview ?? look.avatar;
+    final asset = avatar.portrait(job);
     return TweenAnimationBuilder<double>(
-      key: ValueKey(job),
-      duration: Dur.of(Dur.settle, calm),
+      key: ValueKey(asset),
+      duration: Dur.of(Dur.settle, look.calm),
       curve: Ease.enter,
       tween: Tween(begin: .94, end: 1),
       child: RepaintBoundary(
         child: Art(
-          'face-$job',
+          asset,
           size: size,
           thumbnail: size != null && size! < 64,
           alignment: Alignment.bottomCenter,
-          errorBuilder: (_, _, _) => Art(job, size: size),
+          errorBuilder: (_, _, _) => Art(avatar.sprite(job), size: size),
         ),
       ),
       builder: (_, v, child) => Transform.scale(scale: v, alignment: Alignment.bottomCenter, child: child),

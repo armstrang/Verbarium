@@ -40,7 +40,14 @@ class Coronation extends StatelessWidget {
   Widget build(BuildContext context) {
     final look = Look.of(context);
     // a coronation is held by candlelight; its button is gold
-    return Look(pal: Pal.night, rank: Engine.maxRank, calm: look.calm, stamp: look.stamp, child: _Crowning(this));
+    return Look(
+      pal: Pal.night,
+      rank: Engine.maxRank,
+      calm: look.calm,
+      avatar: look.avatar,
+      stamp: look.stamp,
+      child: _Crowning(this),
+    );
   }
 }
 

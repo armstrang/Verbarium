@@ -24,6 +24,7 @@ import 'settings.dart';
 import 'motion.dart';
 import 'fx.dart';
 import 'art.dart';
+import 'avatar_picker.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -832,6 +833,51 @@ class _OnboardingState extends State<Onboarding> {
             'Todos começam como Peasant. Se seu vocabulário já vai longe, o teste de nivelamento pode subir você na hora, até Baron.',
           ),
         ),
+        Label(AvatarPicker.title),
+        const SizedBox(height: 8),
+        const AvatarPicker(job: 'peasant'),
+        const SizedBox(height: 16),
+        option(
+          false,
+          const Shield(0, width: 24),
+          tr(
+            'Mulai sebagai Peasant',
+            'Start as a Peasant',
+            'Empezar como Peasant',
+            'Commencer en Peasant',
+            'Als Peasant beginnen',
+            'Começar como Peasant',
+          ),
+          tr(
+            'Dari kata dasar · CEFR A1',
+            'From the basics · CEFR A1',
+            'Desde lo básico · MCER A1',
+            'Depuis les bases · CECRL A1',
+            'Von den Grundlagen · GER A1',
+            'Do básico · QECR A1',
+          ),
+        ),
+        option(
+          true,
+          Icon(Icons.star_border, color: pal.ink, size: 28),
+          tr(
+            'Ikut ujian penempatan',
+            'Take the placement test',
+            'Hacer la prueba de nivel',
+            'Passer le test de niveau',
+            'Einstufungstest machen',
+            'Fazer o teste de nivelamento',
+          ),
+          tr(
+            'Sampai 24 kata, sekitar lima menit',
+            'Up to 24 words, about five minutes',
+            'Hasta 24 palabras, unos cinco minutos',
+            'Jusqu’à 24 mots, environ cinq minutes',
+            'Bis zu 24 Wörter, etwa fünf Minuten',
+            'Até 24 palavras, uns cinco minutos',
+          ),
+        ),
+        const SizedBox(height: 6),
         Container(
           padding: const EdgeInsets.all(14),
           decoration: BoxDecoration(
@@ -879,46 +925,6 @@ class _OnboardingState extends State<Onboarding> {
           ),
         ),
         const SizedBox(height: 14),
-        option(
-          false,
-          const Shield(0, width: 24),
-          tr(
-            'Mulai sebagai Peasant',
-            'Start as a Peasant',
-            'Empezar como Peasant',
-            'Commencer en Peasant',
-            'Als Peasant beginnen',
-            'Começar como Peasant',
-          ),
-          tr(
-            'Dari kata dasar · CEFR A1',
-            'From the basics · CEFR A1',
-            'Desde lo básico · MCER A1',
-            'Depuis les bases · CECRL A1',
-            'Von den Grundlagen · GER A1',
-            'Do básico · QECR A1',
-          ),
-        ),
-        option(
-          true,
-          Icon(Icons.star_border, color: pal.ink, size: 28),
-          tr(
-            'Ikut ujian penempatan',
-            'Take the placement test',
-            'Hacer la prueba de nivel',
-            'Passer le test de niveau',
-            'Einstufungstest machen',
-            'Fazer o teste de nivelamento',
-          ),
-          tr(
-            'Sampai 24 kata, sekitar lima menit',
-            'Up to 24 words, about five minutes',
-            'Hasta 24 palabras, unos cinco minutos',
-            'Jusqu’à 24 mots, environ cinq minutes',
-            'Bis zu 24 Wörter, etwa fünf Minuten',
-            'Até 24 palavras, uns cinco minutos',
-          ),
-        ),
       ],
     );
   }

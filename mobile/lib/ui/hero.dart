@@ -16,6 +16,7 @@ import 'lore.dart';
 import 'run.dart' show runRoute, stageName;
 import 'motion.dart';
 import 'art.dart';
+import 'avatar_picker.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -34,8 +35,16 @@ class HeroTab extends StatelessWidget {
     final perks = [for (final j in g.path.skip(1)) j];
     return TabBody(
       children: [
-        Label(tr('Karakter', 'Character', 'Personaje', 'Personnage', 'Figur', 'Personagem')),
-        const SizedBox(height: 10),
+        Row(
+          children: [
+            Expanded(child: Label(tr('Karakter', 'Character', 'Personaje', 'Personnage', 'Figur', 'Personagem'))),
+            const Flexible(
+              flex: 2,
+              child: Align(alignment: Alignment.centerRight, child: ChangeAvatar()),
+            ),
+          ],
+        ),
+        const SizedBox(height: 6),
         Rise(
           child: Press(
             // the hero tapped: the story of who they are
