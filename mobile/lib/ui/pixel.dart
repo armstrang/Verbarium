@@ -720,6 +720,9 @@ void _figure(_B b, _Fig f, HeroPose pose, int frame) {
 // ---------------------------------------------------------------------------- the hero
 
 /// a job's colour: earth, green, red, blue, purple, black, cream, gold, teal, steel, orange
+/// Keep the illuminated frames in the same hue as the job's clothing.
+Color garbTint(Garb garb) => _tint[garb.tint.clamp(0, _tint.length - 1)];
+
 const _tint = [
   Color(0xFF7A5A3E),
   Color(0xFF3A7A48),
@@ -822,7 +825,7 @@ PixelArt heroArt(
       _ => 'spiky',
     },
   );
-  final tint = _tint[garb.tint.clamp(0, _tint.length - 1)];
+  final tint = garbTint(garb);
   final liv = livery >= 0 ? liveries[livery.clamp(0, liveries.length - 1)] : null;
   final cape = liv?.$1 ?? _cloakTone[cloak.clamp(0, 6)];
   final sh = _shieldTone[shield.clamp(0, 6)];

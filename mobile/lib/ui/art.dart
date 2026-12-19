@@ -43,6 +43,9 @@ class Art extends StatelessWidget {
 }
 
 class Gilt {
+  static const pine = Color(0xff0a2522);
+  static const light = Color(0xffffe6a5);
+  static const bronze = Color(0xff805122);
   static const evergreen = Color(0xff15382f);
   static const amber = Color(0xffebc579);
   static const paper = Color(0xfffff4d9);
@@ -188,47 +191,203 @@ class _SunDial extends CustomPainter {
   bool shouldRepaint(_SunDial old) => false;
 }
 
+/// A painted chapter heading. The foreground is separate from the gently
+/// scrolling scene, so controls and their hit targets stay in place.
+class StoryCover extends StatelessWidget {
+  final String day, night;
+  final Color jewel;
+  final Widget child;
+  final Alignment alignment;
+  const StoryCover({
+    super.key,
+    required this.day,
+    required this.night,
+    required this.child,
+    this.jewel = Gilt.jade,
+    this.alignment = Alignment.center,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      children: [
+        ColoredBox(
+          color: Gilt.pine,
+          child: Stack(
+            children: [
+              Positioned.fill(
+                child: Vista(day, night: night, parallax: true, alignment: alignment),
+              ),
+              const Positioned.fill(
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      colors: [Color(0xed051815), Color(0x13031513), Color(0x09031513), Color(0xec061e1b)],
+                      stops: [0, .34, .66, 1],
+                    ),
+                  ),
+                ),
+              ),
+              child,
+              const Positioned.fill(child: Embers()),
+            ],
+          ),
+        ),
+        JewelRule(jewel: jewel),
+      ],
+    );
+  }
+}
+
+/// The same cut stone seals the landscape, action buttons and section headings.
+void _stone(Canvas canvas, Offset at, double radius, Color color) {
+  final r = radius;
+  final diamond = Path()
+    ..moveTo(0, -r)
+    ..lineTo(r * .84, 0)
+    ..lineTo(0, r)
+    ..lineTo(-r * .84, 0)
+    ..close();
+  canvas.save();
+  canvas.translate(at.dx, at.dy);
+  canvas.drawPath(
+    diamond,
+    Paint()
+      ..color = Gilt.bronze
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = r * .52,
+  );
+  canvas.drawPath(
+    diamond,
+    Paint()
+      ..color = Gilt.light
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = r * .29,
+  );
+  canvas.drawPath(
+    diamond,
+    Paint()
+      ..shader = LinearGradient(
+        begin: Alignment.topLeft,
+        end: Alignment.bottomRight,
+        colors: [Color.lerp(color, Colors.white, .58)!, color, Color.lerp(color, Colors.black, .55)!],
+      ).createShader(diamond.getBounds()),
+  );
+  canvas.drawLine(
+    Offset(-r * .45, 0),
+    Offset(0, -r * .54),
+    Paint()
+      ..color = Gilt.paper
+      ..strokeWidth = r * .13,
+  );
+  canvas.restore();
+}
+
 class JewelRule extends StatelessWidget {
-  const JewelRule({super.key});
+  final Color jewel;
+  const JewelRule({super.key, this.jewel = Gilt.jade});
+
   @override
   Widget build(BuildContext context) => SizedBox(
     height: 4,
-    child: Stack(
-      alignment: Alignment.center,
-      clipBehavior: Clip.none,
-      children: [
-        const Positioned.fill(
-          child: DecoratedBox(
-            decoration: BoxDecoration(
-              gradient: LinearGradient(
-                begin: Alignment.topCenter,
-                end: Alignment.bottomCenter,
-                colors: [Gilt.rule, Color(0xffffe295), Gilt.rule],
-              ),
-            ),
-          ),
-        ),
-        Positioned(
-          child: OverflowBox(
-            maxWidth: 16,
-            maxHeight: 16,
-            child: Transform.rotate(
-              angle: pi / 4,
-              child: Container(
-                width: 14,
-                height: 14,
-                decoration: BoxDecoration(
-                  color: Gilt.jade,
-                  border: Border.all(color: Gilt.amber, width: 2),
-                  boxShadow: const [BoxShadow(color: Gilt.rule, spreadRadius: 1)],
-                ),
-              ),
-            ),
-          ),
-        ),
-      ],
+    child: OverflowBox(
+      minHeight: 28,
+      maxHeight: 28,
+      child: IgnorePointer(
+        child: CustomPaint(size: Size.infinite, painter: _CrestRule(jewel)),
+      ),
     ),
   );
+}
+
+class _CrestRule extends CustomPainter {
+  final Color jewel;
+  const _CrestRule(this.jewel);
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final center = size.center(Offset.zero);
+    final line = Rect.fromCenter(center: center, width: size.width, height: 4);
+    final metal = Paint()
+      ..shader = const LinearGradient(
+        begin: Alignment.topCenter,
+        end: Alignment.bottomCenter,
+        colors: [Gilt.bronze, Gilt.light, Gilt.rule],
+      ).createShader(line);
+    canvas.drawRect(line, metal);
+    canvas.save();
+    canvas.translate(center.dx, center.dy);
+    // Paired, tapered gold leaves on the spine of the page.
+    final leaf = Path()
+      ..moveTo(3, 9)
+      ..quadraticBezierTo(18, -14, 58, -1)
+      ..quadraticBezierTo(31, -5, 22, 2)
+      ..quadraticBezierTo(12, 10, 3, 9)
+      ..close();
+    for (final direction in [-1.0, 1.0]) {
+      canvas.save();
+      canvas.scale(direction, 1);
+      canvas.drawPath(
+        leaf,
+        Paint()
+          ..color = Gilt.rule
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 1.6,
+      );
+      canvas.drawPath(
+        leaf,
+        Paint()
+          ..shader = const LinearGradient(
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
+            colors: [Gilt.light, Gilt.amber, Gilt.bronze],
+          ).createShader(leaf.getBounds()),
+      );
+      canvas.drawLine(const Offset(12, 4), const Offset(26, -2), Paint()..color = Gilt.paper);
+      _stone(canvas, const Offset(41, 0), 3.2, Gilt.amber);
+      canvas.restore();
+    }
+    _stone(canvas, Offset.zero, 10, jewel);
+    canvas.restore();
+  }
+
+  @override
+  bool shouldRepaint(_CrestRule old) => old.jewel != jewel;
+}
+
+/// Inlaid points at the ends of a button or a map frame.
+class GiltTrim extends CustomPainter {
+  final Color jewel;
+  const GiltTrim(this.jewel);
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    if (size.width < 120) return;
+    for (final side in [-1.0, 1.0]) {
+      canvas.save();
+      canvas.translate(side < 0 ? size.width : 0, size.height / 2);
+      canvas.scale(side, 1);
+      final stroke = Paint()
+        ..color = Gilt.amber
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 1;
+      canvas.drawPath(
+        Path()
+          ..moveTo(4, -13)
+          ..lineTo(16, 0)
+          ..lineTo(4, 13),
+        stroke,
+      );
+      canvas.drawLine(const Offset(16, 0), const Offset(24, 0), stroke);
+      _stone(canvas, const Offset(10, 0), 4.4, jewel);
+      canvas.restore();
+    }
+  }
+
+  @override
+  bool shouldRepaint(GiltTrim old) => old.jewel != jewel;
 }
 
 /// Each job has an individual bust for close views and an independent
@@ -260,6 +419,23 @@ class Portrait extends StatelessWidget {
       builder: (_, v, child) => Transform.scale(scale: v, alignment: Alignment.bottomCenter, child: child),
     );
   }
+}
+
+class PortraitCoin extends StatelessWidget {
+  final String job;
+  final double size;
+  const PortraitCoin(this.job, {super.key, required this.size});
+
+  @override
+  Widget build(BuildContext context) => Container(
+    clipBehavior: Clip.antiAlias,
+    decoration: BoxDecoration(
+      shape: BoxShape.circle,
+      gradient: const RadialGradient(colors: [Gilt.jade, Gilt.pine]),
+      border: Border.all(color: Gilt.amber, width: 1.5),
+    ),
+    child: Portrait(job, size: size),
+  );
 }
 
 /// A brief stream of gold from the opened chest to the visible XP meter.

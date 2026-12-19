@@ -284,7 +284,9 @@ void main() {
     await beat(tester, 900);
     expect(find.text('Mulai belajar'), findsOneWidget);
     expect(find.text('Peasant'), findsOneWidget);
-    expect(find.byWidgetPredicate((w) => w is Art && w.name == 'face-f-peasant'), findsOneWidget);
+    final portrait = find.byWidgetPredicate((w) => w is Art && w.name == 'face-f-peasant');
+    expect(find.descendant(of: find.byType(Today), matching: portrait), findsOneWidget);
+    expect(find.descendant(of: find.byType(PortraitCoin), matching: portrait), findsOneWidget);
     await shot(tester, '03-hari-ini-petani');
     await tester.pump(const Duration(seconds: 1));
   });
@@ -840,6 +842,30 @@ void main() {
     await tester.pump(const Duration(seconds: 1));
   });
 
+  testWidgets('On a narrow phone the hero stays clear of gear and the story control', (tester) async {
+    phone(tester, w: 320, h: 568);
+    final app = await learner(tester, theme: 'dark', jobs: ['peasant', 'blade']);
+    app.chooseAvatar(Avatar.female);
+    app.put('calm', 1);
+    await tester.pumpWidget(
+      MediaQuery(
+        data: const MediaQueryData(textScaler: TextScaler.linear(1.35)),
+        child: const VerbariumApp(),
+      ),
+    );
+    await beat(tester);
+    expect(find.text('Lanjut belajar').hitTestable(), findsOneWidget);
+    await tester.tap(find.text('Karakter'));
+    await beat(tester);
+    final figure = tester.getRect(find.byType(HeroSprite).first);
+    final weapon = tester.getRect(find.byWidgetPredicate((w) => w is Art && w.name == 'w1').first);
+    expect(weapon.right, lessThan(figure.left));
+    expect(tester.getRect(find.text('Kisah')).left, greaterThan(figure.right));
+    await tester.tap(find.text('Kisah'));
+    await beat(tester);
+    expect(find.byType(LorePage), findsOneWidget);
+  });
+
   testWidgets('the keyboard pushes the question up instead of covering it', (tester) async {
     phone(tester);
     await learner(tester);
@@ -882,7 +908,9 @@ void main() {
     await shot(tester, 'Verbarium-Blade');
     await tester.tap(find.text('Hari ini'));
     await beat(tester);
-    expect(find.byWidgetPredicate((w) => w is Art && w.name == 'face-f-blade'), findsOneWidget);
+    final portrait = find.byWidgetPredicate((w) => w is Art && w.name == 'face-f-blade');
+    expect(find.descendant(of: find.byType(Today), matching: portrait), findsOneWidget);
+    expect(find.descendant(of: find.byType(PortraitCoin), matching: portrait), findsOneWidget);
     await shot(tester, 'Verbarium-Perempuan');
     await tester.pumpWidget(const SizedBox.shrink());
     await beat(tester);

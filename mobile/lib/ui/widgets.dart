@@ -35,7 +35,18 @@ class _GrainPainter extends CustomPainter {
 
   @override
   void paint(Canvas canvas, Size size) {
-    canvas.drawRect(Offset.zero & size, Paint()..color = pal.bg);
+    final bounds = Offset.zero & size;
+    final centre = pal.dark ? pal.bg : Color.lerp(pal.bg, pal.deep, .20)!;
+    canvas.drawRect(
+      bounds,
+      Paint()
+        ..shader = RadialGradient(
+          center: const Alignment(0, -.24),
+          radius: 1.18,
+          colors: [centre, centre, Color.lerp(pal.bg, pal.deep, .78)!],
+          stops: const [0, .48, 1],
+        ).createShader(bounds),
+    );
     final r = Random(7);
     final speck = Paint()..color = pal.ink.withValues(alpha: pal.dark ? 0.05 : 0.035);
     for (var i = 0; i < 900; i++) {
@@ -151,49 +162,52 @@ class InkButton extends StatelessWidget {
     return Press(
       onTap: onTap,
       sound: sound,
-      child: Container(
-        constraints: const BoxConstraints(minHeight: 56),
-        padding: const EdgeInsets.all(3),
-        decoration: BoxDecoration(
-          color: gilded ? null : fill,
-          gradient: gilded
-              ? LinearGradient(
-                  begin: Alignment.topCenter,
-                  end: Alignment.bottomCenter,
-                  colors: [
-                    Color.lerp(fill, Colors.white, .13)!,
-                    fill,
-                    Color.lerp(fill, Colors.black, pal.dark ? 0.04 : .20)!,
-                  ],
-                )
-              : null,
-          borderRadius: BorderRadius.circular(14),
-          border: Border.all(
-            color: off
-                ? pal.line
-                : outline
-                ? pal.ink
-                : Gilt.rule,
-            width: 1.5,
-          ),
-          boxShadow: gilded
-              ? const [
-                  BoxShadow(color: Color(0xff805828), offset: Offset(0, 2)),
-                  BoxShadow(color: Color(0x33000000), blurRadius: 10, offset: Offset(0, 4)),
-                ]
-              : null,
-        ),
+      child: CustomPaint(
+        foregroundPainter: gilded ? const GiltTrim(Gilt.jade) : null,
         child: Container(
-          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-          alignment: Alignment.center,
+          constraints: const BoxConstraints(minHeight: 56),
+          padding: const EdgeInsets.all(3),
           decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(10),
-            border: Border.all(color: gilded ? Gilt.amber : Colors.transparent),
+            color: gilded ? null : fill,
+            gradient: gilded
+                ? LinearGradient(
+                    begin: Alignment.topCenter,
+                    end: Alignment.bottomCenter,
+                    colors: [
+                      Color.lerp(fill, Gilt.light, pal.dark ? .18 : .09)!,
+                      fill,
+                      Color.lerp(fill, Gilt.pine, pal.dark ? .08 : .42)!,
+                    ],
+                  )
+                : null,
+            borderRadius: BorderRadius.circular(11),
+            border: Border.all(
+              color: off
+                  ? pal.line
+                  : outline
+                  ? pal.ink
+                  : Gilt.rule,
+              width: 1.5,
+            ),
+            boxShadow: gilded
+                ? const [
+                    BoxShadow(color: Color(0xff805828), offset: Offset(0, 2)),
+                    BoxShadow(color: Color(0x33000000), blurRadius: 10, offset: Offset(0, 4)),
+                  ]
+                : null,
           ),
-          child: Text(
-            text,
-            style: T.body(18, fg, w: FontWeight.w700).copyWith(letterSpacing: .35),
-            textAlign: TextAlign.center,
+          child: Container(
+            padding: EdgeInsets.symmetric(horizontal: gilded ? 25 : 12, vertical: 8),
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(7),
+              border: Border.all(color: gilded ? (pal.dark ? Gilt.rule : Gilt.amber) : Colors.transparent),
+            ),
+            child: Text(
+              text,
+              style: T.body(18, fg, w: FontWeight.w700).copyWith(letterSpacing: .35),
+              textAlign: TextAlign.center,
+            ),
           ),
         ),
       ),
@@ -229,6 +243,35 @@ class Label extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Text(text.toUpperCase(), style: T.label(color ?? Look.of(context).pal.muted));
+}
+
+/// A rubric between sections of a chapter. Allow translated headings to wrap.
+class ChapterLabel extends StatelessWidget {
+  final String text;
+  const ChapterLabel(this.text, {super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final pal = Look.of(context).pal;
+    return LayoutBuilder(
+      builder: (context, box) => Row(
+        children: [
+          ConstrainedBox(
+            constraints: BoxConstraints(maxWidth: box.maxWidth * .82),
+            child: Text(text.toUpperCase(), style: T.label(pal.ink).copyWith(fontWeight: FontWeight.w700)),
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: ColoredBox(color: pal.line, child: const SizedBox(height: 1)),
+          ),
+          Transform.rotate(
+            angle: pi / 4,
+            child: SizedBox.square(dimension: 6, child: ColoredBox(color: pal.gold)),
+          ),
+        ],
+      ),
+    );
+  }
 }
 
 class Rule extends StatelessWidget {
@@ -270,8 +313,19 @@ class _BarPainter extends CustomPainter {
 
   @override
   void paint(Canvas canvas, Size size) {
-    canvas.drawRect(Offset.zero & size, Paint()..color = track);
-    canvas.drawRect(Rect.fromLTWH(0, 0, size.width * v, size.height), Paint()..color = fill);
+    final radius = Radius.circular(size.height / 2);
+    canvas.drawRRect(RRect.fromRectAndRadius(Offset.zero & size, radius), Paint()..color = track);
+    if (v <= 0) return;
+    final progress = Rect.fromLTWH(0, 0, size.width * v, size.height);
+    final brush = Paint()..color = fill;
+    if (size.height >= 6) {
+      brush.shader = LinearGradient(
+        begin: Alignment.topCenter,
+        end: Alignment.bottomCenter,
+        colors: [Color.lerp(fill, Gilt.light, .38)!, fill, Color.lerp(fill, Gilt.bronze, .28)!],
+      ).createShader(progress);
+    }
+    canvas.drawRRect(RRect.fromRectAndRadius(progress, radius), brush);
   }
 
   @override

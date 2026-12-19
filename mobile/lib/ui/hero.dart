@@ -33,101 +33,114 @@ class HeroTab extends StatelessWidget {
     final earned = g.earned;
     final titled = Game.feats.where((f) => f.title != null && earned.contains(f.id)).toList();
     final perks = [for (final j in g.path.skip(1)) j];
+    final dye = garbTint(job.garb);
+    final short = MediaQuery.sizeOf(context).height < 700;
+    // Leave a separate lane on either side for gear and the story button.
+    final size = (MediaQuery.sizeOf(context).width - 146).clamp(148.0, short ? 188.0 : 215.0);
     return TabBody(
-      children: [
-        Row(
+      cover: StoryCover(
+        day: 'court',
+        night: 'hall',
+        jewel: dye,
+        child: Column(
           children: [
-            Expanded(child: Label(tr('Karakter', 'Character', 'Personaje', 'Personnage', 'Figur', 'Personagem'))),
-            const Flexible(
-              flex: 2,
-              child: Align(alignment: Alignment.centerRight, child: ChangeAvatar()),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(17, 6, 14, 0),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: Label(
+                      tr('Karakter', 'Character', 'Personaje', 'Personnage', 'Figur', 'Personagem'),
+                      color: Gilt.paper,
+                    ),
+                  ),
+                  const Flexible(
+                    flex: 2,
+                    child: Align(alignment: Alignment.centerRight, child: ChangeAvatar()),
+                  ),
+                ],
+              ),
             ),
-          ],
-        ),
-        const SizedBox(height: 6),
-        Rise(
-          child: Press(
-            // the hero tapped: the story of who they are
-            onTap: () => Navigator.of(context).push(runRoute(LorePage(job: job, rank: rank))),
-            label: tr(
-              'Kisah ${job.name}',
-              'Story of the ${job.name}',
-              'Historia de ${job.name}',
-              'Histoire de ${job.name}',
-              'Geschichte des ${job.name}',
-              'História de ${job.name}',
-            ),
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(12),
+            Press(
+              onTap: () => Navigator.of(context).push(runRoute(LorePage(job: job, rank: rank))),
+              label: tr(
+                'Kisah ${job.name}',
+                'Story of the ${job.name}',
+                'Historia de ${job.name}',
+                'Histoire de ${job.name}',
+                'Geschichte des ${job.name}',
+                'História de ${job.name}',
+              ),
               child: SizedBox(
-                height: 266,
+                width: double.infinity,
+                height: size * 1.125 + 20,
                 child: Stack(
                   alignment: Alignment.bottomCenter,
                   children: [
-                    const Positioned.fill(child: Vista('court', night: 'hall')),
-                    const Positioned(bottom: 32, child: SunDial(185)),
-                    const Positioned.fill(child: Embers()),
+                    Positioned(bottom: 12, child: SunDial(size * 1.13)),
                     Positioned(
-                      bottom: 22,
+                      bottom: 6,
                       child: Container(
-                        width: 110,
-                        height: 12,
-                        decoration: BoxDecoration(
-                          color: const Color(0x33000000),
-                          borderRadius: BorderRadius.all(Radius.elliptical(55, 6)),
+                        width: size * .72,
+                        height: 18,
+                        decoration: const BoxDecoration(
+                          color: Color(0x55071915),
+                          borderRadius: BorderRadius.all(Radius.elliptical(80, 9)),
+                          boxShadow: [BoxShadow(color: Color(0x44071915), blurRadius: 7)],
                         ),
                       ),
                     ),
                     Padding(
-                      padding: const EdgeInsets.only(bottom: 26),
-                      child: HeroSprite(
-                        jobId: job.id,
-                        garb: job.garb,
-                        tier: job.tier,
-                        weapon: g.tone('weapon'),
-                        shield: g.tone('shield'),
-                        cloak: g.tone('cloak'),
-                        livery: App.I.livery,
-                        pose: e.dueCount == 0 && e.plan().fresh == 0 ? HeroPose.read : HeroPose.idle,
-                        size: 177,
+                      padding: const EdgeInsets.only(bottom: 14),
+                      child: Rise(
+                        child: HeroSprite(
+                          jobId: job.id,
+                          garb: job.garb,
+                          tier: job.tier,
+                          weapon: g.tone('weapon'),
+                          shield: g.tone('shield'),
+                          cloak: g.tone('cloak'),
+                          livery: App.I.livery,
+                          pose: e.dueCount == 0 && e.plan().fresh == 0 ? HeroPose.read : HeroPose.idle,
+                          size: size,
+                        ),
                       ),
                     ),
                     Positioned(
-                      left: 7,
-                      top: 46,
-                      bottom: 10,
+                      left: 14,
+                      top: 0,
+                      bottom: 8,
                       child: Column(
-                        mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                        mainAxisAlignment: MainAxisAlignment.center,
                         children: [
-                          for (final slot in const ['weapon', 'shield', 'cloak']) _Slot(slot, preview: true),
+                          for (final slot in const ['weapon', 'shield', 'cloak'])
+                            Padding(
+                              padding: const EdgeInsets.symmetric(vertical: 5),
+                              child: _Slot(slot, preview: true),
+                            ),
                         ],
                       ),
                     ),
                     Positioned(
-                      left: 10,
-                      right: 10,
-                      top: 10,
-                      child: Align(
-                        alignment: Alignment.topRight,
-                        child: Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                          decoration: BoxDecoration(
-                            color: const Color(0xdd102b25),
-                            border: Border.all(color: Gilt.amber),
-                            borderRadius: BorderRadius.circular(999),
-                          ),
-                          child: Text(
-                            tr(
-                              'Ketuk sosok untuk kisahnya',
-                              'Tap the figure for its story',
-                              'Toca la figura para su historia',
-                              'Touche le personnage pour son histoire',
-                              'Tippe auf die Figur für ihre Geschichte',
-                              'Toque na figura para ver sua história',
+                      right: 14,
+                      bottom: 18,
+                      child: Container(
+                        constraints: const BoxConstraints(minWidth: 54, maxWidth: 80),
+                        padding: const EdgeInsets.fromLTRB(7, 5, 7, 6),
+                        decoration: BoxDecoration(
+                          color: Gilt.pine,
+                          borderRadius: BorderRadius.circular(12),
+                          border: Border.all(color: Gilt.rule),
+                        ),
+                        child: Column(
+                          children: [
+                            const Art('journal', size: 34),
+                            Text(
+                              tr('Kisah', 'Story', 'Historia', 'Récit', 'Story', 'História'),
+                              textAlign: TextAlign.center,
+                              style: T.body(13, Gilt.light, w: FontWeight.w700),
                             ),
-                            style: T.body(13, Gilt.paper),
-                            textAlign: TextAlign.center,
-                          ),
+                          ],
                         ),
                       ),
                     ),
@@ -135,33 +148,35 @@ class HeroTab extends StatelessWidget {
                 ),
               ),
             ),
-          ),
-        ),
-        const SizedBox(height: 14),
-        Row(
-          crossAxisAlignment: CrossAxisAlignment.baseline,
-          textBaseline: TextBaseline.alphabetic,
-          children: [
-            Expanded(
-              child: FittedBox(
-                fit: BoxFit.scaleDown,
-                alignment: Alignment.centerLeft,
-                child: Text(job.name, style: T.display(32, pal.ink)),
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.fromLTRB(14, 9, 14, 16),
+              decoration: BoxDecoration(
+                border: const Border(top: BorderSide(color: Gilt.rule)),
+                gradient: LinearGradient(colors: [Gilt.pine, Color.lerp(Gilt.pine, dye, .28)!, Gilt.pine]),
               ),
-            ),
-            Text(
-              '${rankNames[rank]}${rank < Engine.maxRank ? ' ${stageName(e.stage)}' : ''} · Level ${g.level}',
-              style: T.body(15, pal.muted),
+              child: Column(
+                children: [
+                  Text(job.name, textAlign: TextAlign.center, style: T.display(34, Gilt.paper)),
+                  Text(
+                    '${rankNames[rank]}${rank < Engine.maxRank ? ' ${stageName(e.stage)}' : ''} · Level ${g.level}',
+                    textAlign: TextAlign.center,
+                    style: T.body(16, Gilt.light, w: FontWeight.w500),
+                  ),
+                ],
+              ),
             ),
           ],
         ),
-        // every fifth level adds to the rule under the name: a line, a double line, a lozenge, its ends, a row of dots
-        if (g.level >= 5) Padding(padding: const EdgeInsets.only(top: 2, bottom: 4), child: LevelOrnament(g.level)),
-        Text(job.hint, style: T.display(16.5, pal.ink, italic: true)),
-        if (g.title.isNotEmpty) Text(g.title, style: T.display(16, pal.muted, italic: true)),
-        const SizedBox(height: 8),
-        Bar(g.levelShare, height: 6),
-        const SizedBox(height: 4),
+      ),
+      children: [
+        const SizedBox(height: 20),
+        if (g.title.isNotEmpty) Text(g.title, textAlign: TextAlign.center, style: T.display(21, pal.ink)),
+        if (g.level >= 5) LevelOrnament(g.level),
+        Text(job.hint, textAlign: TextAlign.center, style: T.display(17, pal.muted, italic: true)),
+        const SizedBox(height: 12),
+        Bar(g.levelShare, height: 7),
+        const SizedBox(height: 5),
         Text(
           tr(
             '${g.toNext} XP lagi ke level ${g.level + 1}',
@@ -171,10 +186,11 @@ class HeroTab extends StatelessWidget {
             '${g.toNext} XP bis Stufe ${g.level + 1}',
             '${g.toNext} XP até o nível ${g.level + 1}',
           ),
-          style: T.body(13.5, pal.muted),
+          textAlign: TextAlign.center,
+          style: T.body(14, pal.muted),
         ),
         const SizedBox(height: 18),
-        Label(
+        ChapterLabel(
           tr(
             'Jalan job',
             'The path of jobs',
@@ -290,7 +306,7 @@ class HeroTab extends StatelessWidget {
           onTap: () => Navigator.of(context).push(pageTurnRoute<void>(context, const CodexPage())),
         ),
         const SizedBox(height: 22),
-        Label(tr('Kemampuan', 'Figures', 'Cifras', 'Chiffres', 'Kennzahlen', 'Números')),
+        ChapterLabel(tr('Kemampuan', 'Figures', 'Cifras', 'Chiffres', 'Kennzahlen', 'Números')),
         const SizedBox(height: 6),
         _Figure(
           tr('Ingatan', 'Memory', 'Memoria', 'Mémoire', 'Gedächtnis', 'Memória'),
@@ -341,7 +357,7 @@ class HeroTab extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 22),
-        Label(tr('Perlengkapan', 'Gear', 'Equipo', 'Équipement', 'Ausrüstung', 'Equipamento')),
+        ChapterLabel(tr('Perlengkapan', 'Gear', 'Equipo', 'Équipement', 'Ausrüstung', 'Equipamento')),
         const SizedBox(height: 6),
         for (final slot in const ['weapon', 'shield', 'cloak']) _Slot(slot),
         const SizedBox(height: 22),
@@ -1028,9 +1044,13 @@ class _Slot extends StatelessWidget {
         height: 49,
         alignment: Alignment.center,
         decoration: BoxDecoration(
-          color: const Color(0xdd102b25),
-          borderRadius: BorderRadius.circular(12),
-          border: Border.all(color: Gilt.amber),
+          shape: BoxShape.circle,
+          gradient: const RadialGradient(colors: [Gilt.jade, Gilt.pine]),
+          border: Border.all(color: Gilt.amber, width: 1.5),
+          boxShadow: const [
+            BoxShadow(color: Gilt.bronze, spreadRadius: 1),
+            BoxShadow(color: Color(0x45000000), blurRadius: 6),
+          ],
         ),
         child: AnimatedSwitcher(
           duration: Dur.of(Dur.pop, Look.of(context).calm),
@@ -1129,7 +1149,8 @@ class _OrnamentPainter extends CustomPainter {
     final p = Paint()
       ..color = gold
       ..strokeWidth = 1.2;
-    final y = size.height / 2, w = size.width * 0.62, x0 = 0.0, x1 = w;
+    final y = size.height / 2, w = size.width * .48, x0 = 0.0, x1 = w;
+    canvas.translate((size.width - w) / 2, 0);
     canvas.drawLine(Offset(x0, y), Offset(x1, y), p);
     if (tier >= 2) canvas.drawLine(Offset(x0 + 6, y + 3), Offset(x1 - 6, y + 3), p..strokeWidth = 0.7);
     void lozenge(double cx, double r) {

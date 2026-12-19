@@ -31,13 +31,13 @@ class Pal {
   static const day = Pal(
     dark: false,
     bg: Color(0xFFF5F2EA),
-    deep: Color(0xFFEAE6DA),
-    field: Color(0xFFFCFBF7),
-    line: Color(0xFFCFC9BA),
+    deep: Color(0xFFEADFC6),
+    field: Color(0xFFFFFBF0),
+    line: Color(0xFFCCB994),
     ink: Color(0xFF1C1B19),
-    muted: Color(0xFF5C574D),
-    onAccent: Color(0xFFFCFBF7),
-    gold: Color(0xFF9A7B2C),
+    muted: Color(0xFF625543),
+    onAccent: Color(0xFFFFFBF0),
+    gold: Color(0xFF98672E),
     good: Color(0xFF2F5D3A),
     bad: Color(0xFF8E1B16),
     // tanah, vert, gules, azure, murrey, purpure, sable
@@ -55,14 +55,14 @@ class Pal {
   /// the same page by candlelight
   static const night = Pal(
     dark: true,
-    bg: Color(0xFF1B1A17),
-    deep: Color(0xFF24221E),
-    field: Color(0xFF2A2823),
-    line: Color(0xFF4A463D),
-    ink: Color(0xFFEDE6D6),
-    muted: Color(0xFFB5AD9C),
-    onAccent: Color(0xFF1B1A17),
-    gold: Color(0xFFD9B861),
+    bg: Color(0xFF0C201F),
+    deep: Color(0xFF112B29),
+    field: Color(0xFF17332F),
+    line: Color(0xFF486158),
+    ink: Color(0xFFFFF3D8),
+    muted: Color(0xFFC4C3AE),
+    onAccent: Color(0xFF0C201F),
+    gold: Color(0xFFF0CA80),
     good: Color(0xFF8FBF96),
     bad: Color(0xFFE39A91),
     tinctures: [
@@ -72,7 +72,7 @@ class Pal {
       Color(0xFF9DB9EA),
       Color(0xFFE8AAC4),
       Color(0xFFCDA6DE),
-      Color(0xFFD9B861),
+      Color(0xFFF0CA80),
     ],
   );
 

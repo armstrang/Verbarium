@@ -121,41 +121,73 @@ class _RealmWorldState extends State<RealmWorld> with TickerProviderStateMixin {
     final pal = look.pal;
     final app = App.I;
     return TabBody(
-      children: [
-        Label(tr('Negeri', 'The realm', 'El reino', 'Le royaume', 'Das Reich', 'O reino')),
-        const SizedBox(height: 6),
-        Row(
-          crossAxisAlignment: CrossAxisAlignment.baseline,
-          textBaseline: TextBaseline.alphabetic,
-          children: [
-            Expanded(
-              child: Text(
-                tr(
-                  'Pilih kerajaan',
-                  'Choose a kingdom',
-                  'Elige un reino',
-                  'Choisis un royaume',
-                  'Wähle ein Königreich',
-                  'Escolha um reino',
-                ),
-                style: T.display(31, pal.ink),
-              ),
+      cover: StoryCover(
+        day: 'dawn',
+        night: 'dusk',
+        jewel: garbTint(app.game.job.garb),
+        child: Container(
+          padding: const EdgeInsets.fromLTRB(18, 24, 18, 24),
+          decoration: const BoxDecoration(
+            gradient: LinearGradient(
+              colors: [Color(0xe80a2622), Color(0xba0a2622), Colors.transparent],
+              stops: [0, .5, 1],
             ),
-            if (app.engine.streak > 0)
-              Text(
-                tr(
-                  '${app.engine.streak} hari',
-                  '${app.engine.streak} days',
-                  '${app.engine.streak} días',
-                  '${app.engine.streak} jours',
-                  '${app.engine.streak} Tage',
-                  '${app.engine.streak} dias',
+          ),
+          child: Row(
+            children: [
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Label(
+                      tr('Negeri', 'The realm', 'El reino', 'Le royaume', 'Das Reich', 'O reino'),
+                      color: Gilt.light,
+                    ),
+                    const SizedBox(height: 5),
+                    Text(
+                      tr(
+                        'Pilih kerajaan',
+                        'Choose a kingdom',
+                        'Elige un reino',
+                        'Choisis un royaume',
+                        'Wähle ein Königreich',
+                        'Escolha um reino',
+                      ),
+                      style: T.display(31, Gilt.paper),
+                    ),
+                    if (app.engine.streak > 0) ...[
+                      const SizedBox(height: 5),
+                      Row(
+                        children: [
+                          const Icon(Icons.local_fire_department_rounded, color: Gilt.amber, size: 17),
+                          const SizedBox(width: 4),
+                          Flexible(
+                            child: Text(
+                              tr(
+                                '${app.engine.streak} hari',
+                                '${app.engine.streak} days',
+                                '${app.engine.streak} días',
+                                '${app.engine.streak} jours',
+                                '${app.engine.streak} Tage',
+                                '${app.engine.streak} dias',
+                              ),
+                              style: T.body(15, Gilt.light, w: FontWeight.w700),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ],
+                  ],
                 ),
-                style: T.body(15, pal.gold, w: FontWeight.w700),
               ),
-          ],
+              const SizedBox(width: 8),
+              const Art('compass', size: 84),
+            ],
+          ),
         ),
-        const SizedBox(height: 14),
+      ),
+      children: [
+        const SizedBox(height: 24),
         Rise(
           child: AspectRatio(
             aspectRatio: 390 / 282,
@@ -500,7 +532,10 @@ class KingdomName extends StatelessWidget {
       label: '${k.name}, ${k.language}',
       onTap: () => Shell.tab.value = 1,
       onLongPress: () => pickKingdom(context),
-      child: Padding(padding: const EdgeInsets.symmetric(vertical: 6), child: row),
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(minHeight: 48),
+        child: Align(alignment: Alignment.centerLeft, widthFactor: 1, child: row),
+      ),
     );
   }
 }

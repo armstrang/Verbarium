@@ -50,8 +50,8 @@ class AvatarPicker extends StatelessWidget {
               clipBehavior: Clip.antiAlias,
               decoration: BoxDecoration(
                 color: Gilt.evergreen,
-                borderRadius: BorderRadius.circular(15),
-                border: Border.all(color: chosen ? Gilt.amber : look.pal.line, width: 2),
+                borderRadius: BorderRadius.circular(18),
+                border: Border.all(color: chosen ? Gilt.amber : Gilt.bronze, width: 2),
                 boxShadow: [
                   BoxShadow(
                     color: chosen ? const Color(0x558b6024) : Colors.transparent,
@@ -62,38 +62,49 @@ class AvatarPicker extends StatelessWidget {
               ),
               child: Column(
                 children: [
-                  SizedBox(
-                    height: 116,
+                  AspectRatio(
+                    aspectRatio: 1.03,
                     child: Stack(
                       fit: StackFit.expand,
                       children: [
-                        const Vista('dawn', night: 'dusk'),
+                        Vista(
+                          'dawn',
+                          night: 'dusk',
+                          alignment: avatar == Avatar.male ? Alignment.centerLeft : Alignment.centerRight,
+                        ),
                         AnimatedContainer(
                           duration: duration,
-                          color: chosen ? const Color(0x36052523) : const Color(0x940b2224),
+                          decoration: BoxDecoration(
+                            gradient: LinearGradient(
+                              begin: Alignment.topCenter,
+                              end: Alignment.bottomCenter,
+                              colors: [chosen ? const Color(0x14052523) : const Color(0x770b2224), Gilt.pine],
+                            ),
+                          ),
                         ),
-                        if (chosen) const Align(alignment: Alignment.bottomCenter, child: SunDial(106)),
+                        if (chosen) const Padding(padding: EdgeInsets.all(6), child: SunDial(156)),
                         Align(
                           alignment: Alignment.bottomCenter,
                           child: AnimatedScale(
                             duration: duration,
                             curve: Ease.enter,
                             alignment: Alignment.bottomCenter,
-                            scale: chosen ? 1 : .92,
-                            child: Portrait(job, size: 112, preview: avatar),
+                            scale: chosen ? .99 : .90,
+                            child: Portrait(job, preview: avatar),
                           ),
                         ),
                         Positioned(
-                          top: 7,
-                          right: 7,
+                          bottom: 8,
+                          right: 8,
                           child: AnimatedContainer(
                             duration: duration,
-                            width: 23,
-                            height: 23,
+                            width: 26,
+                            height: 26,
                             decoration: BoxDecoration(
                               shape: BoxShape.circle,
                               color: chosen ? Gilt.amber : Gilt.evergreen,
                               border: Border.all(color: Gilt.paper, width: 1.5),
+                              boxShadow: const [BoxShadow(color: Color(0x7907140D), blurRadius: 6)],
                             ),
                             child: chosen ? const Icon(Icons.check_rounded, color: Gilt.evergreen, size: 18) : null,
                           ),
@@ -107,13 +118,17 @@ class AvatarPicker extends StatelessWidget {
                     padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 6),
                     alignment: Alignment.center,
                     decoration: BoxDecoration(
-                      color: chosen ? Gilt.evergreen : const Color(0xff1e302e),
+                      gradient: LinearGradient(
+                        begin: Alignment.topCenter,
+                        end: Alignment.bottomCenter,
+                        colors: chosen ? const [Gilt.light, Gilt.amber] : const [Gilt.evergreen, Gilt.pine],
+                      ),
                       border: Border(top: BorderSide(color: chosen ? Gilt.amber : Gilt.rule)),
                     ),
                     child: Text(
                       label,
                       textAlign: TextAlign.center,
-                      style: T.body(16, chosen ? Gilt.amber : Gilt.paper, w: FontWeight.w700),
+                      style: T.body(17, chosen ? Gilt.pine : Gilt.paper, w: FontWeight.w700),
                     ),
                   ),
                 ],
@@ -186,15 +201,7 @@ class ChangeAvatar extends StatelessWidget {
               child: Stack(
                 alignment: Alignment.center,
                 children: [
-                  Container(
-                    clipBehavior: Clip.antiAlias,
-                    decoration: BoxDecoration(
-                      shape: BoxShape.circle,
-                      color: Gilt.evergreen,
-                      border: Border.all(color: Gilt.rule, width: 1.5),
-                    ),
-                    child: Portrait(App.I.game.job.id, size: 39),
-                  ),
+                  PortraitCoin(App.I.game.job.id, size: 39),
                   const Positioned(
                     right: 0,
                     bottom: 1,
@@ -213,17 +220,17 @@ class ChangeAvatar extends StatelessWidget {
               child: Container(
                 padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
                 decoration: BoxDecoration(
-                  color: look.pal.field,
+                  color: Gilt.pine,
                   borderRadius: BorderRadius.circular(20),
-                  border: Border.all(color: look.pal.gold),
+                  border: Border.all(color: Gilt.amber),
                 ),
                 child: Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Icon(Icons.swap_horiz_rounded, size: 21, color: look.pal.ink),
+                    Icon(Icons.swap_horiz_rounded, size: 21, color: Gilt.light),
                     const SizedBox(width: 5),
                     Flexible(
-                      child: Text(label, style: T.body(15, look.pal.ink, w: FontWeight.w700)),
+                      child: Text(label, style: T.body(15, Gilt.paper, w: FontWeight.w700)),
                     ),
                   ],
                 ),
