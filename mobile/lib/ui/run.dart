@@ -20,6 +20,7 @@ import 'law.dart' show SlipLaw;
 import '../engine/law_engine.dart' show LawEngine;
 import 'pixel.dart';
 import 'root.dart';
+import 'art.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'world.dart' show KingdomName;
@@ -30,8 +31,9 @@ Route<void> runRoute(Widget page) => PageRouteBuilder<void>(
   pageBuilder: (_, _, _) => page,
   transitionDuration: Dur.enter,
   reverseTransitionDuration: Dur.out,
-  transitionsBuilder: (_, a, _, child) {
-    final c = CurvedAnimation(parent: a, curve: Curves.easeOutCubic);
+  transitionsBuilder: (context, a, _, child) {
+    if (Look.of(context).calm) return child;
+    final c = CurvedAnimation(parent: a, curve: Ease.enter, reverseCurve: Ease.out);
     return FadeTransition(
       opacity: c,
       child: AnimatedBuilder(
@@ -133,7 +135,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
   );
 
   /// the air of the arena (embers, the boss's fire) and the flash of a blow
-  late final AnimationController _air = AnimationController(vsync: this, duration: Dur.air);
+
   late final AnimationController _flash = AnimationController(vsync: this, duration: Dur.flash);
   bool _flashBad = false;
 
@@ -272,7 +274,6 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     _enemyHp = _enemyMax = enemyHp;
     _heroHp = _heroMax = heroHp;
     App.I.setBattle(true);
-    _air.repeat();
   }
 
   /// prepares the card at [_i]: options or chips, the clock, the stopwatch
@@ -322,7 +323,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     _shake.dispose();
     _write.dispose();
     _clock.dispose();
-    _air.dispose();
+
     _flash.dispose();
     _jolt.dispose();
     super.dispose();
@@ -957,7 +958,10 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         ),
         // which kingdom, which language: said quietly over the desk
         if (!_fight) const Padding(padding: EdgeInsets.only(left: 12), child: KingdomName(active: false)),
-        if (_fight) _arena(context),
+        if (_fight)
+          _arena(context)
+        else if (!_timed && MediaQuery.sizeOf(context).height >= 740 && MediaQuery.viewInsetsOf(context).bottom == 0)
+          const Padding(padding: EdgeInsets.fromLTRB(8, 12, 8, 0), child: Folio(height: 78)),
         if (_timed && !_fight)
           Padding(
             padding: const EdgeInsets.fromLTRB(8, 4, 8, 0),
@@ -1116,17 +1120,25 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     final stage = LayoutBuilder(
       builder: (context, box) {
         final h = box.maxHeight;
-        final foe = big ? min(h - 6, 176.0) : min(h - 10, 104.0);
-        final foeRight = big ? 0.0 : 14.0;
-        final heroSize = min(h - 10, 86.0);
+        final foe = max(0.0, min(h - 7, box.maxWidth * (big ? .51 : .42)));
+        final foeRight = big ? 0.0 : 10.0;
+        final heroSize = max(0.0, min((h - 10) / 1.125, box.maxWidth * .42));
+        final leapX = max(18.0, box.maxWidth - foeRight - foe * .73 - heroSize * .67);
         return Stack(
           clipBehavior: Clip.none,
           children: [
+            const Positioned.fill(
+              child: ClipRRect(
+                borderRadius: BorderRadius.all(Radius.circular(9)),
+                child: Vista('court', night: 'hall', alignment: Alignment(0, .72)),
+              ),
+            ),
+            const Positioned.fill(child: Embers()),
             AnimatedPositioned(
               duration: Dur.of(Dur.out, look.calm),
               curve: Curves.easeOut,
               left: _pose == HeroPose.strike || _pose == HeroPose.attack
-                  ? 64
+                  ? leapX
                   : (_pose == HeroPose.hurt ? 4 : (_pose == HeroPose.windup ? 12 : 18)),
               bottom: 6,
               // a blow is a leap: the hero rises on the way in and lands on the foe; a hit throws the hero back, leaning
@@ -1146,6 +1158,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                   );
                 },
                 child: HeroSprite(
+                  jobId: g.job.id,
                   garb: g.job.garb,
                   tier: g.job.tier,
                   weapon: g.tone('weapon'),
@@ -1180,7 +1193,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
             // dust under the hero's feet where the leap lands, and sparks where the blow lands
             if (!look.calm && _landN > 0)
               Positioned(
-                left: 64 + heroSize * 0.42 - 24,
+                left: leapX + heroSize * 0.42 - 24,
                 bottom: 0,
                 width: 48,
                 height: 20,
@@ -1262,7 +1275,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
           child: Stack(
             children: [
               Positioned.fill(
-                child: RepaintBoundary(child: CustomPaint(painter: _Sky(look.calm ? null : _air, pal, big, _rage))),
+                child: ColoredBox(color: _rage ? Color.alphaBlend(pal.bad.withValues(alpha: .12), pal.deep) : pal.deep),
               ),
               Padding(
                 padding: const EdgeInsets.fromLTRB(12, 10, 12, 8),
@@ -1699,10 +1712,11 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
           Text(_posName(it.w!.pos), style: T.body(15, pal.muted)),
         ],
         const SizedBox(height: 18),
-        for (final o in _options)
+        for (final (i, o) in _options.indexed)
           Padding(
             padding: const EdgeInsets.only(bottom: 10),
             child: _Option(
+              index: i,
               text: o,
               state: _picked == null ? 0 : (o == correct ? 1 : (o == _picked ? 2 : 3)),
               onTap: _picked == null ? () => _pick(o) : null,
@@ -1947,6 +1961,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         final en = _enemy!;
         mark = _passed
             ? HeroSprite(
+                jobId: _g.job.id,
                 garb: _g.job.garb,
                 tier: _g.job.tier,
                 weapon: _g.tone('weapon'),
@@ -2241,25 +2256,43 @@ class _Option extends StatelessWidget {
   final String text;
   final int state; // 0 open, 1 the right one, 2 picked and wrong, 3 not picked
   final VoidCallback? onTap;
-  const _Option({required this.text, required this.state, required this.onTap});
+  final int index;
+  const _Option({required this.index, required this.text, required this.state, required this.onTap});
 
   @override
   Widget build(BuildContext context) {
     final pal = Look.of(context).pal;
-    final edge = state == 1 ? pal.good : (state == 2 ? pal.bad : (state == 3 ? pal.line : pal.ink));
+    final edge = state == 1 ? pal.good : (state == 2 ? pal.bad : (state == 3 ? pal.line : pal.gold));
     return Press(
       onTap: onTap,
       child: AnimatedContainer(
-        duration: Dur.out,
+        duration: Dur.of(Dur.out, Look.of(context).calm),
         constraints: const BoxConstraints(minHeight: 54),
         padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
         decoration: BoxDecoration(
-          color: state == 1 ? pal.field : Colors.transparent,
-          border: Border.all(color: edge, width: state == 1 || state == 2 ? 2.2 : 1.5),
-          borderRadius: BorderRadius.circular(3),
+          color: state == 1 || state == 2 ? Color.alphaBlend(edge.withValues(alpha: .12), pal.field) : pal.field,
+          border: Border.all(color: edge, width: state == 1 || state == 2 ? 2.2 : 1),
+          borderRadius: BorderRadius.circular(12),
         ),
         child: Row(
           children: [
+            ExcludeSemantics(
+              child: Container(
+                width: 30,
+                height: 30,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: pal.deep,
+                  border: Border.all(color: edge),
+                ),
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text(String.fromCharCode(65 + index), style: T.display(18, pal.ink)),
+                ),
+              ),
+            ),
+            const SizedBox(width: 12),
             Expanded(
               child: Text(text, style: T.body(17.5, state == 3 ? pal.muted : pal.ink, w: FontWeight.w500)),
             ),
@@ -2387,103 +2420,6 @@ class _RingPainter extends CustomPainter {
   bool shouldRepaint(_RingPainter old) => old.left != left || old.color != color || old.fill != fill;
 }
 
-/// the land behind a fight: a road under a pale sky, or for a boss a dark ridge, its fire and the embers rising
-class _Sky extends CustomPainter {
-  final Animation<double>? air;
-  final Pal pal;
-  final bool boss, rage;
-  _Sky(this.air, this.pal, this.boss, this.rage) : super(repaint: air);
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final w = size.width, h = size.height;
-    final t = air?.value ?? 0.35;
-    if (!boss) {
-      final sky = Color.lerp(pal.deep, const Color(0xFF9DB0B8), pal.dark ? 0.12 : 0.32)!;
-      final ground = Color.lerp(pal.deep, const Color(0xFFB9AE94), pal.dark ? 0.16 : 0.55)!;
-      canvas.drawRect(Offset.zero & size, Paint()..color = sky);
-      final trees = Paint()..color = pal.line.withValues(alpha: pal.dark ? 0.9 : 0.75);
-      for (final x in [0.04, 0.12, 0.84, 0.93]) {
-        final cx = x * w, base = h * 0.74;
-        canvas.drawPath(
-          Path()
-            ..moveTo(cx - 13, base)
-            ..lineTo(cx, base - 34 - (x * 37 % 1) * 12)
-            ..lineTo(cx + 13, base)
-            ..close(),
-          trees,
-        );
-      }
-      canvas.drawRect(Rect.fromLTWH(0, h * 0.74, w, h * 0.26), Paint()..color = ground);
-      final dash = Paint()
-        ..color = pal.muted.withValues(alpha: 0.35)
-        ..strokeWidth = 2;
-      for (var x = 6.0; x < w; x += 14) {
-        canvas.drawLine(Offset(x, h * 0.86), Offset(x + 6, h * 0.86), dash);
-      }
-      return;
-    }
-    // the boss's hall: night, a ridge of broken stone, and its own fire behind it
-    canvas.drawRect(
-      Offset.zero & size,
-      Paint()
-        ..shader = const LinearGradient(
-          begin: Alignment.topCenter,
-          end: Alignment.bottomCenter,
-          colors: [Color(0xFF100D0C), Color(0xFF1E1915)],
-        ).createShader(Offset.zero & size),
-    );
-    final pulse = 0.78 + 0.22 * sin(t * 2 * pi);
-    final fire = Offset(w * 0.72, h * 0.72);
-    canvas.drawCircle(
-      fire,
-      w * 0.62,
-      Paint()
-        ..shader = RadialGradient(
-          colors: [
-            const Color(0xFF8E1B16).withValues(alpha: (rage ? 0.9 : 0.62) * pulse),
-            const Color(0xFF8E1B16).withValues(alpha: 0),
-          ],
-        ).createShader(Rect.fromCircle(center: fire, radius: w * 0.62)),
-    );
-    final ridge = Path()..moveTo(0, h * 0.82);
-    const peaks = [0.62, 0.74, 0.52, 0.7, 0.46, 0.66, 0.5, 0.72, 0.58, 0.8];
-    for (var i = 0; i < peaks.length; i++) {
-      ridge.lineTo(w * (i + 0.5) / peaks.length, h * peaks[i]);
-      ridge.lineTo(w * (i + 1) / peaks.length, h * (peaks[i] + 0.12).clamp(0.0, 0.84));
-    }
-    ridge
-      ..lineTo(w, h)
-      ..lineTo(0, h)
-      ..close();
-    canvas.drawPath(ridge, Paint()..color = const Color(0xFF2A2420));
-    canvas.drawPath(
-      ridge,
-      Paint()
-        ..color = const Color(0xFF3F3B34)
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = 1,
-    );
-    canvas.drawRect(Rect.fromLTWH(0, h * 0.9, w, h * 0.1), Paint()..color = const Color(0xFF211C18));
-    // embers, each on its own clock
-    final n = rage ? 26 : 14;
-    final ember = Paint();
-    for (var i = 0; i < n; i++) {
-      final seed = (i * 0.6180339) % 1;
-      final p = (t + seed * 1.7) % 1;
-      final x = w * ((seed * 7.3) % 1) + sin((p + seed) * 2 * pi) * 8;
-      final y = h * 0.98 - p * h * 0.85;
-      final a = p < 0.15 ? p / 0.15 : 1 - (p - 0.15) / 0.85;
-      ember.color = const Color(0xFFE07A3A).withValues(alpha: a.clamp(0.0, 1.0));
-      canvas.drawCircle(Offset(x, y), 1.3 + seed * 1.1, ember);
-    }
-  }
-
-  @override
-  bool shouldRepaint(_Sky old) => old.rage != rage || old.pal != pal || old.boss != boss || old.air != air;
-}
-
-/// the boss's name, struck in like a title card
 class _BossCard extends StatelessWidget {
   final String label, name;
   final bool compact;

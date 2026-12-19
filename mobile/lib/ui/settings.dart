@@ -1182,7 +1182,8 @@ class _SupportPageState extends State<SupportPage> {
 /// The coin on Today, left of the settings: opens Dukung Verbarium when the app came from the Play Store; anywhere
 /// else it only says where donations can be made (no connection is opened)
 class DonateButton extends StatelessWidget {
-  const DonateButton({super.key});
+  final Color? color;
+  const DonateButton({super.key, this.color});
 
   static String get label => tr(
     'Dukung Verbarium',
@@ -1220,7 +1221,11 @@ class DonateButton extends StatelessWidget {
     return Press(
       onTap: () => _open(context),
       label: label,
-      child: SizedBox(width: 44, height: 48, child: Icon(Icons.monetization_on_outlined, color: pal.gold, size: 24)),
+      child: SizedBox(
+        width: 48,
+        height: 48,
+        child: Icon(Icons.monetization_on_outlined, color: color ?? pal.gold, size: 24),
+      ),
     );
   }
 }

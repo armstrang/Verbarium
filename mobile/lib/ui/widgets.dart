@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 
 import '../app/app.dart';
 import '../app/lang.dart';
+import 'art.dart';
 import 'theme.dart';
 
 /// The page everything sits on: paper with a faint grain, drawn once.
@@ -122,9 +123,9 @@ class _PressState extends State<Press> {
               },
         child: AnimatedScale(
           scale: _down && !calm ? 0.97 : 1,
-          duration: Dur.tap,
+          duration: Dur.of(Dur.tap, calm),
           curve: Curves.easeOut,
-          child: AnimatedOpacity(opacity: _down ? 0.85 : 1, duration: Dur.tap, child: widget.child),
+          child: AnimatedOpacity(opacity: _down ? 0.85 : 1, duration: Dur.of(Dur.tap, calm), child: widget.child),
         ),
       ),
     );
@@ -146,19 +147,55 @@ class InkButton extends StatelessWidget {
     final off = onTap == null;
     final fill = off ? pal.deep : (outline ? Colors.transparent : look.accent);
     final fg = off ? pal.muted : (outline ? pal.ink : pal.onAccent);
+    final gilded = !off && !outline;
     return Press(
       onTap: onTap,
       sound: sound,
-      child: AnimatedContainer(
-        duration: Dur.out,
-        height: 56,
-        alignment: Alignment.center,
+      child: Container(
+        constraints: const BoxConstraints(minHeight: 56),
+        padding: const EdgeInsets.all(3),
         decoration: BoxDecoration(
-          color: fill,
-          borderRadius: BorderRadius.circular(3),
-          border: outline || off ? Border.all(color: off ? pal.line : pal.ink, width: 1.5) : null,
+          color: gilded ? null : fill,
+          gradient: gilded
+              ? LinearGradient(
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                  colors: [
+                    Color.lerp(fill, Colors.white, .13)!,
+                    fill,
+                    Color.lerp(fill, Colors.black, pal.dark ? 0.04 : .20)!,
+                  ],
+                )
+              : null,
+          borderRadius: BorderRadius.circular(14),
+          border: Border.all(
+            color: off
+                ? pal.line
+                : outline
+                ? pal.ink
+                : Gilt.rule,
+            width: 1.5,
+          ),
+          boxShadow: gilded
+              ? const [
+                  BoxShadow(color: Color(0xff805828), offset: Offset(0, 2)),
+                  BoxShadow(color: Color(0x33000000), blurRadius: 10, offset: Offset(0, 4)),
+                ]
+              : null,
         ),
-        child: Text(text, style: T.body(18, fg, w: FontWeight.w700).copyWith(letterSpacing: 0.4)),
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+          alignment: Alignment.center,
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(10),
+            border: Border.all(color: gilded ? Gilt.amber : Colors.transparent),
+          ),
+          child: Text(
+            text,
+            style: T.body(18, fg, w: FontWeight.w700).copyWith(letterSpacing: .35),
+            textAlign: TextAlign.center,
+          ),
+        ),
       ),
     );
   }
@@ -207,9 +244,9 @@ class Rule extends StatelessWidget {
 class Bar extends StatelessWidget {
   final double value;
   final double height;
-  final Color? color;
+  final Color? color, track;
   final bool animate;
-  const Bar(this.value, {super.key, this.height = 4, this.color, this.animate = true});
+  const Bar(this.value, {super.key, this.track, this.height = 4, this.color, this.animate = true});
 
   @override
   Widget build(BuildContext context) {
@@ -220,7 +257,7 @@ class Bar extends StatelessWidget {
       curve: Curves.easeOutCubic,
       builder: (context, v, _) => CustomPaint(
         size: Size(double.infinity, height),
-        painter: _BarPainter(v, look.pal.line, color ?? look.accent),
+        painter: _BarPainter(v, track ?? look.pal.line, color ?? look.accent),
       ),
     );
   }

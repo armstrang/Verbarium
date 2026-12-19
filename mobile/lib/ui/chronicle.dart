@@ -15,6 +15,7 @@ import 'hero.dart' show familyName;
 import 'hikayat.dart';
 import 'motion.dart';
 import 'fx.dart';
+import 'art.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -51,6 +52,7 @@ class ChronicleTab extends StatelessWidget {
     final events = e.events;
     return TabBody(
       children: [
+        const Folio(height: 113), const SizedBox(height: 14),
         Label(tr('Kronik', 'Chronicle', 'Crónica', 'Chronique', 'Chronik', 'Crônica')),
         const SizedBox(height: 6),
         // the day's line opens with an illuminated initial, like a page of a chronicle

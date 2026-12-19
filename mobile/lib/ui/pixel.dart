@@ -1,7 +1,7 @@
 /// Pixel art, built from shapes. A figure is put together on a grid of materials (skin, hair, steel, the job's
 /// colour, …) from ellipses, lines and rows of '#'. Light comes from the upper left: each material gets a light, a
 /// middle and a shaded tone, and an outline in its own dark tone. The result is a grid of characters and a palette,
-/// drawn by [PixelPainter]. Nothing here is an image file.
+/// drawn by [PixelPainter]. These original sprites remain the fallback for the illustrated cast.
 library;
 
 import 'dart:math';
@@ -9,6 +9,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 
 import '../engine/jobs.dart';
+import 'art.dart';
 import 'theme.dart';
 
 // ---------------------------------------------------------------------------- tones and the board
@@ -1184,6 +1185,7 @@ class PixelPainter extends CustomPainter {
 class HeroSprite extends StatefulWidget {
   final int weapon, shield, cloak;
   final Garb garb;
+  final String? jobId;
 
   /// the job's tier: plate and gold trim come with it
   final int tier;
@@ -1199,6 +1201,7 @@ class HeroSprite extends StatefulWidget {
   const HeroSprite({
     super.key,
     this.livery = -1,
+    this.jobId,
     this.garb = const Garb(6, 0, 0),
     this.tier = 0,
     this.shadow = false,
@@ -1221,11 +1224,23 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    _calm = Look.of(context).calm;
+    _syncMotion();
+  }
+
+  void _syncMotion() {
+    _calm = Look.of(context).calm || widget.shadow || (widget.size < 64 && widget.pose == HeroPose.idle);
     if (_calm) {
       _c.stop();
     } else if (!_c.isAnimating) {
       _c.repeat();
+    }
+  }
+
+  @override
+  void didUpdateWidget(HeroSprite oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.shadow != widget.shadow || oldWidget.size != widget.size || oldWidget.pose != widget.pose) {
+      _syncMotion();
     }
   }
 
@@ -1235,46 +1250,162 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
     super.dispose();
   }
 
+  Widget _original(Pal pal) {
+    final art = heroArt(
+      widget.pose,
+      0,
+      weapon: widget.weapon,
+      shield: widget.shield,
+      cloak: widget.cloak,
+      garb: widget.garb,
+      tier: widget.tier,
+      livery: widget.livery,
+    );
+    final palette = widget.shadow ? {for (final k in art.palette.keys) k: pal.line} : art.palette;
+    return CustomPaint(size: Size(widget.size, widget.size * 1.125), painter: PixelPainter(art.grid, palette));
+  }
+
   @override
   Widget build(BuildContext context) {
     final pal = Look.of(context).pal;
-    return ExcludeSemantics(
-      child: RepaintBoundary(
-        child: AnimatedBuilder(
-          animation: _c,
-          builder: (context, _) {
-            final frames = switch (widget.pose) {
-              HeroPose.walk => 4,
-              HeroPose.attack => 3,
-              _ => 2,
-            };
-            final speed = widget.pose == HeroPose.idle ? 1 : (widget.pose == HeroPose.walk ? 2 : 1);
-            final f = _calm || widget.shadow ? 0 : (_c.value * frames * speed).floor() % frames;
-            final art = heroArt(
-              widget.pose,
-              f,
-              weapon: widget.weapon,
-              shield: widget.shield,
-              cloak: widget.cloak,
-              garb: widget.garb,
-              tier: widget.tier,
-              livery: widget.livery,
-            );
-            final palette = widget.shadow ? {for (final k in art.palette.keys) k: pal.line} : art.palette;
-            return CustomPaint(
-              size: Size(widget.size, widget.size * 18 / 16),
-              painter: PixelPainter(
-                art.grid,
-                palette,
-                mirror: widget.mirror,
-                flash: widget.pose == HeroPose.hurt ? 0.5 : 0,
+    final id = widget.jobId;
+    final w = widget.size, h = w * 1.125;
+    final reading = widget.pose == HeroPose.read;
+    final celebrate = widget.pose == HeroPose.cheer;
+    final costume = reading && id == 'blade'
+        ? 'blade-read'
+        : celebrate && id == 'duelist'
+        ? 'duelist-cheer'
+        : id;
+    final compact = w < 64;
+    final look = widget.livery;
+    final uniform = look >= 0 && look < liveries.length ? liveries[look] : null;
+    final equipped = !widget.shadow && !compact;
+    // Rig the accessories separately from the painted costume. Gear tone
+    // matches weapon IDs, while shield and cloak have non-contiguous tones.
+    final shield = const {0: 's1', 1: 's2', 2: 's3', 3: 's4', 5: 's5', 6: 's6'}[widget.shield];
+    final body = costume == null
+        ? _original(pal)
+        : Stack(
+            alignment: Alignment.bottomCenter,
+            clipBehavior: Clip.none,
+            children: [
+              if (equipped && uniform != null)
+                Positioned.fill(child: CustomPaint(painter: _Mantle(uniform, widget.cloak))),
+              if (equipped && widget.weapon > 1 && !reading && !celebrate)
+                Positioned(
+                  left: w * .05,
+                  top: h * .12,
+                  child: Transform.flip(flipX: true, child: Art('w${widget.weapon}', size: w * .4)),
+                ),
+              Positioned.fill(
+                child: Art(
+                  costume,
+                  alignment: Alignment.bottomCenter,
+                  thumbnail: compact,
+                  tint: widget.shadow ? pal.muted : null,
+                  errorBuilder: (_, _, _) => _original(pal),
+                ),
               ),
-            );
-          },
-        ),
+              if (equipped && shield != null && !reading && !celebrate && !(id == 'blade' && shield == 's1'))
+                Positioned(
+                  left: w * (id == 'duelist' ? 0.56 : .15),
+                  top: h * .415,
+                  child: Transform.rotate(angle: -.08, child: Art(shield, size: w * .35)),
+                ),
+              if (equipped && reading && id != 'blade' && widget.garb.arm != 7)
+                Positioned(
+                  top: h * .305,
+                  right: w * .13,
+                  child: Transform.rotate(angle: -.12, child: Art('journal', size: w * .35)),
+                ),
+            ],
+          );
+    final still = RepaintBoundary(
+      child: SizedBox(width: w, height: h, child: body),
+    );
+    return ExcludeSemantics(
+      child: Transform.flip(
+        flipX: widget.mirror,
+        child: _calm || widget.shadow || (compact && widget.pose == HeroPose.idle)
+            ? still
+            : AnimatedBuilder(
+                animation: _c,
+                child: still,
+                builder: (_, child) {
+                  final wave = sin(_c.value * pi * 2);
+                  final step = sin(_c.value * pi * 4);
+                  final (angle, x, y) = switch (widget.pose) {
+                    HeroPose.walk => (step * .05, step * .01, -step.abs() * .045),
+                    HeroPose.windup => (-.14, -.045, .016),
+                    HeroPose.strike => (.15, .07, -.015),
+                    HeroPose.attack => (.05 + step * .1, .04 + step * .025, -.03 * step.abs()),
+                    HeroPose.hurt => (-.10, -.035, .015),
+                    HeroPose.cheer => (wave * .024, 0.0, -.032 * wave.abs()),
+                    HeroPose.read => (.02 + wave * .005, 0.0, 0.0),
+                    HeroPose.idle => (wave * .007, 0.0, 0.0),
+                  };
+                  return Transform(
+                    alignment: Alignment.bottomCenter,
+                    transform: Matrix4.identity()
+                      ..translateByDouble(w * x, h * y, 0, 1)
+                      ..rotateZ(angle)
+                      ..scaleByDouble(1, 1 + wave * .005, 1, 1),
+                    child: child,
+                  );
+                },
+              ),
       ),
     );
   }
+}
+
+/// The back layer flares with the equipped cloak. The edging always uses
+/// the metal and field of the kingdom, independently of the job's palette.
+class _Mantle extends CustomPainter {
+  final (Color, Color) livery;
+  final int cloak;
+  const _Mantle(this.livery, this.cloak);
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    const dyes = {
+      0: Color(0xff784331),
+      1: Color(0xff235e3d),
+      2: Color(0xff99251f),
+      3: Color(0xff1d4388),
+      4: Color(0xff643877),
+      6: Color(0xff241d37),
+    };
+    final field = dyes[cloak] ?? livery.$1;
+    canvas.scale(size.width, size.height);
+    final edge = cloak >= 0 ? 0.02 : .15;
+    final cape = Path()
+      ..moveTo(.50, .24)
+      ..cubicTo(.26, .24, .36, .44, edge, .64)
+      ..quadraticBezierTo(edge + .12, .6, edge + .17, .75)
+      ..quadraticBezierTo(.31, .89, .54, .72)
+      ..close();
+    final paint = Paint()
+      ..shader = LinearGradient(
+        colors: [Color.lerp(field, Colors.white, .22)!, field, Color.lerp(field, Colors.black, .68)!, field],
+        stops: const [0, .21, .4, 1],
+      ).createShader(const Rect.fromLTWH(0, 0, .53, 1));
+    canvas.drawPath(cape, paint);
+    paint
+      ..shader = null
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = .007
+      ..color = livery.$2;
+    canvas.drawPath(cape, paint);
+    paint
+      ..strokeWidth = .011
+      ..color = livery.$1;
+    canvas.drawLine(const Offset(.30, .42), Offset(edge + .01, .64), paint);
+  }
+
+  @override
+  bool shouldRepaint(_Mantle old) => old.cloak != cloak || old.livery != livery;
 }
 
 /// An enemy: bobs gently, flashes white when struck, sinks away when beaten.
@@ -1319,9 +1450,19 @@ class _EnemySpriteState extends State<EnemySprite> with SingleTickerProviderStat
 
   @override
   Widget build(BuildContext context) {
-    final art = enemyArt(widget.sprite, widget.tone);
-    final grid = art.grid;
-    final ratio = grid.length / grid[0].length;
+    final w = widget.size;
+    final figure = SizedBox.square(
+      dimension: w,
+      child: Art(
+        'foe-${widget.sprite}-${widget.tone}',
+        alignment: Alignment.bottomCenter,
+        thumbnail: w < 64,
+        errorBuilder: (_, _, _) {
+          final art = enemyArt(widget.sprite, widget.tone);
+          return CustomPaint(painter: PixelPainter(art.grid, art.palette));
+        },
+      ),
+    );
     return ExcludeSemantics(
       child: RepaintBoundary(
         child: AnimatedOpacity(
@@ -1329,14 +1470,22 @@ class _EnemySpriteState extends State<EnemySprite> with SingleTickerProviderStat
           duration: Dur.of(Dur.fade, _calm),
           child: AnimatedBuilder(
             animation: _c,
-            builder: (context, _) {
-              final bob = _calm ? 0.0 : (sin(_c.value * 2 * pi) > 0 ? 0.0 : widget.size / 16 / 2);
-              return Transform.translate(
-                offset: Offset(0, bob + (widget.beaten ? 10 : 0)),
-                child: CustomPaint(
-                  size: Size(widget.size, widget.size * ratio),
-                  painter: PixelPainter(grid, art.palette, flash: widget.struck ? 0.7 : 0),
-                ),
+            child: RepaintBoundary(
+              child: widget.struck && !_calm
+                  ? ColorFiltered(
+                      colorFilter: const ColorFilter.mode(Color(0x99fff4cd), BlendMode.srcATop),
+                      child: figure,
+                    )
+                  : figure,
+            ),
+            builder: (_, child) {
+              final breath = _calm ? 0.0 : sin(_c.value * 2 * pi);
+              return Transform(
+                alignment: Alignment.bottomCenter,
+                transform: Matrix4.identity()
+                  ..translateByDouble(0, widget.beaten ? 10.0 : 0.0, 0, 1)
+                  ..scaleByDouble(1, 1 + .016 * breath, 1, 1),
+                child: child,
               );
             },
           ),

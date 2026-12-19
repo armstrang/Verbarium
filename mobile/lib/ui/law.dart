@@ -11,6 +11,7 @@ import '../data/law.dart';
 import '../engine/engine.dart';
 import '../engine/law_engine.dart';
 import 'motion.dart';
+import 'art.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -283,6 +284,8 @@ class _HallBody extends StatelessWidget {
     return ListView(
       padding: const EdgeInsets.fromLTRB(8, 6, 8, 28),
       children: [
+        const Folio(height: 84),
+        const SizedBox(height: 14),
         Text(
           tr(
             'Kosakata adalah kata-kata negeri ini; tata bahasa adalah hukumnya. Setiap Dekrit dipelajari sekali, lalu diulang sampai bersegel emas.',

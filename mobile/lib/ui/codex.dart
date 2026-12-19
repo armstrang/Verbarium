@@ -11,6 +11,7 @@ import '../app/app.dart';
 import '../app/lang.dart';
 import '../data/deck.dart';
 import '../engine/engine.dart';
+import 'art.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -177,6 +178,8 @@ class _CodexPageState extends State<CodexPage> {
             child: ListView(
               padding: const EdgeInsets.fromLTRB(8, 12, 8, 24),
               children: [
+                const Folio(height: 94),
+                const SizedBox(height: 14),
                 Text(
                   tr(
                     'Tiap kata yang kamu temui tercatat di sini. Makin lama kata itu melekat, makin langka tingkatnya. Tintanya memudar saat kata mulai terlupa; mengulangnya menebalkan tinta lagi.',

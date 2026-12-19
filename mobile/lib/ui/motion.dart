@@ -50,7 +50,7 @@ Route<R> pageTurnRoute<R>(BuildContext context, Widget page) {
               alignment: Alignment.centerLeft,
               transform: Matrix4.identity()
                 ..setEntry(3, 2, 0.0012)
-                ..rotateY(-(1 - t) * pi * 0.48),
+                ..rotateY(-(1 - t) * pi * 0.16),
               child: Stack(
                 fit: StackFit.passthrough,
                 children: [
