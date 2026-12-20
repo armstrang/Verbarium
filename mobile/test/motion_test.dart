@@ -2,6 +2,7 @@
 // made in one place, and a movement made with Dur.of honours calm motion. A clock of the game (a trial's seconds) is
 // not motion and says so on its line.
 import 'dart:io';
+import 'dart:math' as math;
 import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
@@ -102,6 +103,62 @@ void main() {
             );
           }
         }
+      }
+    }
+  });
+
+  test('a grounded lunge keeps a toe or the front sole fixed in stage space', () {
+    const stride = .23, height = 180.0;
+    for (final job in Jobs.all) {
+      final style = FightingStyle.of(job.garb);
+      final art = CombatArt.of(job.id);
+      for (var i = 0; i <= 120; i++) {
+        final frame = BattleFrame(style, i / 120, art: art);
+        final feet = Footwork.step(frame, stride, height: height);
+        if (style.ranged || art.planted || i == 0 || i == 120) {
+          expect(feet, same(Footwork.planted), reason: job.id);
+          continue;
+        }
+        if (frame.airborne) continue;
+        final stage = frame.offset(stride, 1 / 1.125);
+        expect(stage.dy, 0, reason: job.id);
+        const toe = Offset(.065, .068);
+        final pivot = Offset.fromDirection(toe.direction + feet.rearRoll, toe.distance);
+        final rearSlip = (stage + feet.rear + pivot - toe).distance;
+        final frontSlip = (stage + feet.front - const Offset(stride + .028, 0)).distance;
+        expect(math.min(rearSlip, frontSlip), lessThan(1e-7), reason: '${job.id} at $i');
+      }
+    }
+  });
+
+  test('the pelvis stays within both leg spans on takeoff, landing and recovery', () {
+    for (final (style, art, stride) in [
+      (FightingStyle.sword, CombatArt.blade, .23),
+      (FightingStyle.mace, CombatArt.berserker, .31),
+      (FightingStyle.spear, CombatArt.guardian, .23),
+    ]) {
+      for (var i = 0; i <= 120; i++) {
+        final frame = BattleFrame(style, i / 120, art: art);
+        final feet = Footwork.step(frame, stride, height: 180);
+        for (final shift in [-.055, .0, .075]) {
+          final pelvis = feet.support(Offset(shift, -.02));
+          expect(pelvis.dx, shift);
+          expect((const Offset(.074, .404) + feet.front - pelvis).distance, lessThan(.435));
+          expect((const Offset(-.072, .404) + feet.rear - pelvis).distance, lessThan(.435));
+        }
+      }
+    }
+  });
+
+  test('a hit drives the upper body back without sliding either boot', () {
+    for (final size in [70.0, 160.0, 230.0]) {
+      for (final t in [.03, .18, .55, .9]) {
+        final frame = BattleFrame(FightingStyle.sword, t, hurt: true, art: CombatArt.blade);
+        final height = size * 1.125;
+        final feet = Footwork.step(frame, 0, height: height);
+        final shift = frame.offset(0, size);
+        expect((shift + feet.front * height).distance, lessThan(1e-7));
+        expect((shift + feet.rear * height).distance, lessThan(1e-7));
       }
     }
   });

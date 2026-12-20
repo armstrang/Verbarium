@@ -50,12 +50,15 @@ class BattleFrame {
     }
     final elapsed = time * Dur.swing.inMicroseconds - Dur.windup.inMicroseconds;
     final lift = _unit(elapsed / Dur.out.inMicroseconds);
-    final pace = _unit(lift + ((art?.pivot ?? .5) - .5) * lift * (lift - 1) * 2);
-    final travel = switch (style) {
-      FightingStyle.dagger => 1 - pow(1 - pace, 3).toDouble(),
-      FightingStyle.mace => pace * pace,
-      _ => _smooth(pace),
+    // Time the stride separately from the weapon. Bias a quick step
+    // forward and a heavy step back without skipping the support phase.
+    final bias = switch (style) {
+      FightingStyle.dagger => .35,
+      FightingStyle.mace => -.35,
+      _ => 0.0,
     };
+    final pace = bias + .5 - (art?.pivot ?? .5);
+    final travel = _smooth(lift + pace * lift * (1 - lift));
     final contact = _unit(elapsed / (Dur.out + Dur.hold).inMicroseconds);
     final recovery = _unit((elapsed - (Dur.out + Dur.hold).inMicroseconds) / Dur.returnStep.inMicroseconds);
     final wind = _unit(1 + elapsed / Dur.windup.inMicroseconds);
@@ -101,21 +104,24 @@ class BattleFrame {
   double get stringPull => contact > 0 ? draw : _smooth((draw - .31) / .69);
   double get arrowFlight => _unit((contact - arrowRelease) / (1 - arrowRelease));
 
+  bool get airborne => !style.ranged && (art?.leaps ?? (style.leap >= .08));
+
   Offset offset(double distance, double height) {
     if (recoil > 0) return Offset(-min(14.0, height * .13) * recoil, 0);
     if (style.ranged || art?.planted == true || recovery >= 1) return Offset.zero;
     final advance = travel * (1 - retreat);
-    final hop = sin(pi * travel) + .34 * sin(pi * retreat);
+    final hop = airborne ? 4 * travel * (1 - travel) + .34 * sin(pi * retreat) : 0.0;
     return Offset(distance * advance, -height * (art?.hop ?? style.leap) * hop);
   }
 }
 
 /// Texture-space skinning weights. Cached once for the decoded costume.
 class _Pin {
-  final double x, y, head, hem, shaft, front, leg, knee, ankle;
+  final double x, y, head, hem, shaft, front, leg, knee, ankle, lumbar;
   final Offset rest;
   _Pin(this.x, this.y, double aspect, _Staff? staff)
     : rest = Offset((x - .5) * aspect, y),
+      lumbar = _smooth((y - .34) / .12),
       head = 1 - _smooth((y - .165) / .095),
       shaft = staff?.weight(x, y) ?? 0,
       front = _smooth((x - .42) / .18),
@@ -130,8 +136,9 @@ class _Pin {
 class _Stance {
   final double lean, rise, nod, wrist, reach, sweep, flutter, brace, cut, turn, pull, strike;
   final bool farHand;
-  final double hip, aim, release;
-  final _Steps steps;
+  final double hip, aim, release, twist;
+  final Footwork steps;
+  Offset get pelvis => steps.support(Offset(hip, rise));
 
   const _Stance({
     required this.lean,
@@ -150,6 +157,7 @@ class _Stance {
     required this.aim,
     required this.release,
     required this.hip,
+    required this.twist,
     required this.steps,
   });
 }
@@ -209,6 +217,9 @@ class _Rig {
     final hit = action?.drive ?? (pose == HeroPose.strike ? 1.0 : 0.0);
     final transfer = action?.transfer ?? hit;
     final torsoDrive = .62 * transfer + .38 * hit;
+    // The pelvis starts the turn. The shoulder catches up, then the wrist
+    // overtakes it. These differences vanish at rest and on the contact cue.
+    final lead = transfer - hit;
     final weighted = action?.load ?? back;
     final hurt = action?.recoil ?? (pose == HeroPose.hurt ? 1.0 : 0.0);
     final cheer = battle == null && pose == HeroPose.cheer ? 1.0 : 0.0;
@@ -223,6 +234,7 @@ class _Rig {
     final contact = action?.contact ?? hit;
     final recovery = action?.recovery ?? 0.0;
     final follow = sin(pi * _smooth((recovery - .12) / .55));
+    final arc = style.ranged || spear || art.thrust ? 0.0 : 4 * back * hit;
     final recoil = sin(pi * _smooth((contact - BattleFrame.arrowRelease) / .54));
     final aim = bow
         ? (first == _Cue.aim
@@ -257,9 +269,10 @@ class _Rig {
     final lift = (first.lift * a + second.lift * b) * .53 + accent * .025;
     final sink = first.dip * a + second.dip * b + land.sink * transfer + load.sink * weighted;
     final ready = battle != null ? .016 * steady : 0.0;
+    final handDrive = hit + .24 * lead;
     final reach =
-        load.reach * back +
-        land.reach * hit +
+        load.reach * max(0.0, back - .24 * lead) +
+        land.reach * handDrive +
         (farHand ? .127 * hit : 0) +
         .006 * sway * steady +
         .055 * roll +
@@ -278,12 +291,16 @@ class _Rig {
     final turn = roll + .022 * sway * steady + .15 * flourish + (pointing ? load.roll * back : sweep) + .39 * feint;
     return _Stance(
       lean: lean * .83 + ready,
-      hip: lean * .115 + .018 * transfer + .017 * accent + .026 * (transfer - hit),
-      steps: _Steps.at(action, art, taunt.value, gallery ? 0 : accent, stride),
+      hip: lean * .115 + .018 * transfer + .017 * accent + .026 * lead - .015 * weighted,
+      twist: .095 * lead - .04 * weighted + .035 * follow,
+      steps: action == null
+          ? Footwork._gesture(art, taunt.value, gallery ? 0 : accent)
+          : Footwork.step(action, stride, height: height),
       rise:
           .43 * sink -
           .0075 * breath * steady +
-          .037 * hurt -
+          .037 * hurt +
+          .012 * lead -
           .014 * cheer +
           (heavy ? .016 : .008) * follow -
           .014 * accent,
@@ -293,6 +310,7 @@ class _Rig {
           (reading ? .09 : .044) * gesture +
           .016 * sin(phase * 2 - .55) -
           .085 * hurt -
+          .07 * lead -
           art.pitch * hit * .3 -
           .08 * accent,
       wrist:
@@ -301,6 +319,7 @@ class _Rig {
           .012 * gesture * steady -
           load.lift * back -
           land.lift * hit -
+          (heavy ? .069 : .036) * arc -
           (farHand ? .095 * hit : 0) -
           .09 * cheer -
           .05 * aim +
@@ -328,7 +347,7 @@ class _Rig {
         final s = stance;
         final block = guard ? s.brace : 0.0;
         return Transform.translate(
-          offset: Offset(s.hip + s.lean * (.58 - y) + .108 * block, s.rise - .125 * block) * height,
+          offset: (s.pelvis + Offset(s.lean * (.58 - y) + .108 * block, -.125 * block)) * height,
           child: Transform.rotate(angle: s.lean + s.sweep * x * .28 - .30 * block, child: child),
         );
       },
@@ -376,10 +395,13 @@ class _LivingArtState extends State<_LivingArt> {
 /// stay bound to the costume so we never tear a hole in the illustration.
 class _Blade {
   final double x, y, tip, edge, tipX;
-  const _Blade(this.x, this.y, this.tip, this.edge, this.tipX);
+  final double? pommel;
+  const _Blade(this.x, this.y, this.tip, this.edge, this.tipX, {this.pommel});
+  double get top => min(y, tip);
+  double get bottom => pommel ?? max(y, tip);
 
   static const cuts = {
-    'blade': _Blade(.785, .365, 0, .729, .986),
+    'blade': _Blade(.785, .365, 0, .729, .986, pommel: .417),
     'duelist': _Blade(.795, .26, 0, .775, .955),
     'crusader': _Blade(.875, .318, 0, .824, .89),
     'blademaster': _Blade(.80, .318, 0, .747, .975),
@@ -405,7 +427,7 @@ class _Skin {
   _Pin pin(double x, double y) => _Pin(x, y, aspect, staff);
   final List<int> rigid = [];
 
-  final List<(int, double)> seams = [];
+  final List<(int, _Pin)> seams = [];
   late final Uint16List weaponTriangles;
   final ui.ImageShader shader;
   final List<_Pin> pins = [];
@@ -433,12 +455,30 @@ class _Skin {
     final bottom = pole?.bottom ?? (bow == null ? 1.0 : min(.945, bow!.lower.dy + .012));
     final ys = {
       for (int i = 0; i <= rows; i++) i / rows,
-      if (cut != null) ...[cut.y, cut.tip],
+      if (cut != null) ...[cut.top, cut.bottom],
       if (pole != null || bow != null) ...[grip.dy, top, bottom],
     }.toList()..sort();
     final indices = <int>[];
     final behindShield = <int>[];
     final underlay = <int, double>{};
+    // Guardian's lance covers most of the forward greave in the source
+    // painting. Bind a strip of the opposite greave underneath the shaft.
+    if (rig.sprite == 'guardian') {
+      for (final (y, x, sample) in [
+        (.750, .686, .324),
+        (.795, .676, .305),
+        (.845, .658, .278),
+        (.900, .643, .253),
+        (.936, .632, .239),
+      ]) {
+        final i = pins.length;
+        for (final side in [-1, 1]) {
+          pins.add(pin(x + side * .041, y));
+          underlay[pins.length - 1] = sample - side * .041;
+        }
+        if (i > 0) indices.addAll([i - 2, i - 1, i, i - 1, i + 1, i]);
+      }
+    }
     final weaponIndices = <int>[];
     if (pole != null || bow != null) {
       // Duplicate only the column boundaries so a rigid weapon can move
@@ -472,7 +512,10 @@ class _Skin {
                 (band == 0 && k == count || band == 2 && k == 0) &&
                 right < 1 &&
                 left > 0) {
-              seams.add((i, (left + right) / 2 - x));
+              // Both sides of a vacated shaft meet at a shared skinned
+              // position, even when the knee rotates away from the hip.
+              final middle = (left + right) / 2;
+              seams.add((i, pin(y >= grip.dy ? middle : x + (middle - x).clamp(-.034, .034), y)));
             }
             if (k == count || y == 1 || (band == 1 && (y == top && !inside || y == bottom && inside))) {
               continue;
@@ -496,7 +539,7 @@ class _Skin {
           final i = pins.length;
           pins.add(pin(x, y));
           if (x == 1 || y == 1) continue;
-          if (cut != null && x >= cut.edge && y >= min(cut.y, cut.tip) && y < max(cut.y, cut.tip)) continue;
+          if (cut != null && x >= cut.edge && y >= cut.top && y < cut.bottom) continue;
           final below = i + xs.length;
           indices.addAll([i, i + 1, below, i + 1, below + 1, below]);
         }
@@ -545,8 +588,10 @@ class _FigurePainter extends CustomPainter {
           : (pole.reverse ? -1 : 1) * stance.turn + (pole.angle(skin.aspect) + rig.art.pitch) * stance.strike;
       final weapon = pole == null ? bones.weapon : _Bone(bones.local(skin.grip), bones.hand, turn);
       final close = _smooth((turn.abs() + stance.reach.abs() * 2) / .34);
-      for (final (index, dx) in skin.seams) {
-        skin.positions[index * 2] += dx.clamp(-.034, .034) * w * close;
+      for (final (index, seam) in skin.seams) {
+        final point = center + bones.project(seam) * h;
+        skin.positions[index * 2] += (point.dx - skin.positions[index * 2]) * close;
+        skin.positions[index * 2 + 1] += (point.dy - skin.positions[index * 2 + 1]) * close;
       }
       for (final index in skin.rigid) {
         final position = center + weapon.place(skin.pins[index].rest) * h;
@@ -578,7 +623,7 @@ class _FigurePainter extends CustomPainter {
     if (hasArm) _WeaponArm.fist(canvas, skin.image, skin.grip, joint, h);
     if (bow != null) bow.paint(canvas, rig, h, bones, center, skin.image);
     if (cut == null) return;
-    final rect = Rect.fromLTRB(cut.edge, min(cut.y, cut.tip), 1, max(cut.y, cut.tip));
+    final rect = Rect.fromLTRB(cut.edge, cut.top, 1, cut.bottom);
     final src = Rect.fromLTRB(
       rect.left * skin.image.width,
       rect.top * skin.image.height,

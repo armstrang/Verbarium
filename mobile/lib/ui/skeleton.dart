@@ -30,57 +30,92 @@ class _Bone {
   }
 }
 
-class _Steps {
+/// Ankle displacements relative to the moving pelvis frame, in body heights.
+/// The front boot lands before the back foot leaves its toe. Sampling the same
+/// path backwards makes the back foot lead the recovery.
+class Footwork {
   final Offset front, rear;
-  const _Steps(this.front, this.rear);
-  static const planted = _Steps(Offset.zero, Offset.zero);
-  factory _Steps.at(BattleFrame? frame, CombatArt art, double taunt, double accent, double distance) {
+  final double frontRoll, rearRoll;
+  const Footwork._(this.front, this.rear, [this.frontRoll = 0, this.rearRoll = 0]);
+  static const planted = Footwork._(Offset.zero, Offset.zero);
+
+  static Footwork _gesture(CombatArt art, double taunt, double accent) {
     if (art.planted) return planted;
-    if (frame == null) {
-      final stamp = art._opening == _Cue.stamp || art._reply == _Cue.stamp;
-      final t = art._opening == _Cue.stamp ? taunt / .16 : (taunt - art.pivot + .15) / .15;
-      final lift = stamp ? .046 * sin(pi * _unit(t)) : 0.0;
-      final invite = art._reply == _Cue.feint || art._reply == _Cue.charge;
-      return _Steps(Offset(invite ? .032 * accent : 0, -lift), Offset.zero);
+    final stamp = art._opening == _Cue.stamp || art._reply == _Cue.stamp;
+    final t = art._opening == _Cue.stamp ? taunt / .16 : (taunt - art.pivot + .15) / .15;
+    final lift = stamp ? .046 * sin(pi * _unit(t)) : 0.0;
+    final invite = art._reply == _Cue.feint || art._reply == _Cue.charge;
+    return Footwork._(Offset(invite ? .032 * accent : 0, -lift), Offset.zero);
+  }
+
+  // Pivot the boot around the toe on push-off or the heel on landing.
+  static Offset _roll(double angle) {
+    final pivot = Offset(angle > 0 ? .065 : -.035, .068);
+    return _Bone(pivot, pivot, angle).place(Offset.zero);
+  }
+
+  factory Footwork.step(BattleFrame frame, double distance, {required double height}) {
+    if (frame.recoil > 0 && height > 0) {
+      // The stage recoils in pixels. Undo it at the planted soles so the
+      // knees take the hit while the chest is thrown back.
+      final brace = -frame.offset(0, height / 1.125) / height;
+      return Footwork._(brace, brace);
     }
-    if (frame.recoil > 0) return _Steps(const Offset(.035, -.022) * frame.recoil, Offset.zero);
-    if (frame.style.ranged) return planted;
-    // Anchor boots in stage space. The lead foot plants first, the trailing
-    // foot pushes off last. Reverse the order on the way back.
-    final outward = frame.travel, inward = frame.retreat;
-    final center = distance * outward * (1 - inward);
-    final lead = _smooth(outward / .82) * (1 - _smooth((inward - .22) / .78));
-    final trail = _smooth((outward - .22) / .78) * (1 - _smooth(inward / .82));
-    return _Steps(
-      Offset((distance + .022) * lead - center, -.038 * sin(pi * lead)),
-      Offset(max(0.0, distance - .022) * trail - center, -.027 * sin(pi * trail)),
+    if (frame.art?.planted == true || frame.style.ranged || distance <= 0) return planted;
+    final progress = frame.travel * (1 - frame.retreat);
+    if (progress == 0) return planted;
+    final center = distance * progress;
+    final scale = _unit(distance / .16);
+    final landing = frame.airborne ? .78 : .50;
+    final lead = _smooth(progress / landing);
+    final trail = _smooth((progress - 1 + landing) / landing);
+    final frontLift = 4 * lead * (1 - lead);
+    final rearLift = 4 * trail * (1 - trail);
+    final heel = -.17 * frontLift * scale;
+    final toe = .27 * _smooth(progress / .47) * (1 - trail) * scale;
+    return Footwork._(
+      Offset((distance + .028 * scale) * lead - center, -.042 * frontLift * scale) + _roll(heel),
+      Offset((distance - .055 * scale) * trail - center, -.032 * rearLift * scale) + _roll(toe),
+      heel,
+      toe,
     );
+  }
+
+  // Allow the pelvis to sink when a wide stance would otherwise stretch a
+  // knee straight. Keep a little flexion to avoid a pop at full extension.
+  Offset support(Offset pelvis) {
+    double limit(Offset ankle, double separation) {
+      final dx = separation + ankle.dx - pelvis.dx;
+      const length = _Leg.upper + _Leg.lower - .003;
+      return .404 + ankle.dy - sqrt(max(0, length * length - dx * dx));
+    }
+
+    return Offset(pelvis.dx, max(pelvis.dy, max(limit(front, .074), limit(rear, -.072))));
   }
 }
 
 class _Leg {
-  final _Bone thigh, shin;
-  final Offset boot;
+  static const upper = .22, lower = .215;
+  final _Bone thigh, shin, boot;
   const _Leg._(this.thigh, this.shin, this.boot);
 
-  factory _Leg(double hipX, double ankleX, Offset pelvis, Offset foot) {
+  factory _Leg(double hipX, double ankleX, Offset pelvis, Offset foot, double roll) {
     final hip = Offset(hipX, .528);
     final ankle = Offset(ankleX, .932);
-    JointChain solve(Offset root, Offset end) => JointChain(root, end, .22, .215, reverse: true);
+    JointChain solve(Offset root, Offset end) => JointChain(root, end, upper, lower, reverse: true);
     final rest = solve(hip, ankle);
     final pose = solve(hip + pelvis, ankle + foot);
-    // Project the bend into the three-quarter view of the illustrated boots.
-    final top = ((pose.hinge - pose.root).direction - (rest.hinge - hip).direction).clamp(-.31, .31);
-    final bottom = ((pose.end - pose.hinge).direction - (rest.end - rest.hinge).direction).clamp(-.30, .30);
-    return _Leg._(_Bone(hip, pose.root, top), _Bone(ankle, ankle + foot, bottom), foot);
+    final top = (pose.hinge - pose.root).direction - (rest.hinge - hip).direction;
+    final bottom = (pose.end - pose.hinge).direction - (rest.end - rest.hinge).direction;
+    return _Leg._(_Bone(hip, pose.root, top), _Bone(ankle, pose.end, bottom), _Bone(ankle, pose.end, roll));
   }
 
   Offset place(_Pin p) {
-    if (p.ankle == 1) return p.rest + boot;
+    if (p.ankle == 1) return boot.place(p.rest);
     if (p.knee == 0) return thigh.place(p.rest);
     final lower = shin.place(p.rest);
     if (p.knee < 1) return Offset.lerp(thigh.place(p.rest), lower, p.knee)!;
-    return Offset.lerp(lower, p.rest + boot, p.ankle)!;
+    return Offset.lerp(lower, boot.place(p.rest), p.ankle)!;
   }
 }
 
@@ -88,30 +123,47 @@ class _Skeleton {
   final _Stance stance;
   final double aspect;
   final Offset grip;
-  late final _Bone body, head, weapon;
+  late final _Bone lumbar, body, head, weapon;
   late final _Leg front, rear;
   late final JointChain arm;
   late final Offset hand;
   late final double activity;
   static const hip = Offset(0, .528);
+  static const waist = Offset(0, .394);
   static const neck = Offset(.025, .211);
 
   static Offset socket(bool near) => near ? const Offset(-.04, .26) : const Offset(.064, .275);
 
-  static JointChain reach(Offset shoulder, Offset wanted) => JointChain(shoulder, wanted, .151, .169);
+  static _Bone lowerBack(Offset pelvis, double lean, double twist) => _Bone(hip, hip + pelvis, lean * .61 + twist);
+  static _Bone chest(_Bone lumbar, double lean) => _Bone(waist, lumbar.place(waist), 1.23 * lean);
+
+  // The shoulder blade slides forward as the arm extends. Ease into extension
+  // so a straight arm never snaps from a folded elbow to a locked joint.
+  static JointChain reach(Offset shoulder, Offset wanted) {
+    final delta = wanted - shoulder;
+    final length = delta.distance;
+    if (length <= .25) return JointChain(shoulder, wanted, .151, .169);
+    final axis = delta / length;
+    final root = shoulder + axis * (.032 * _smooth((length - .25) / .105));
+    final reach = (wanted - root).distance;
+    const soft = .289;
+    final radius = reach <= soft ? reach : soft + .031 * (1 - exp(-(reach - soft) / .031));
+    return JointChain(root, root + axis * radius, .151, .169);
+  }
 
   _Skeleton(this.stance, this.aspect, this.grip, _Bow? bow, _Staff? staff) {
     final s = stance;
-    final pelvis = Offset(s.hip, s.rise);
-    body = _Bone(hip, hip + pelvis, s.lean);
-    head = _Bone(neck, body.place(neck), s.lean * .68 + s.nod);
-    front = _Leg(.053, .127, pelvis, s.steps.front);
-    rear = _Leg(-.052, -.124, pelvis, s.steps.rear);
+    final pelvis = s.pelvis;
+    lumbar = lowerBack(pelvis, s.lean, s.twist);
+    body = chest(lumbar, s.lean);
+    head = _Bone(neck, body.place(neck), s.lean * .48 + s.nod);
+    front = _Leg(.053, .127, pelvis, s.steps.front, s.steps.frontRoll);
+    rear = _Leg(-.052, -.124, pelvis, s.steps.rear, s.steps.rearRoll);
     final wrist = local(grip);
     final shoulder = body.place(socket(s.farHand));
     var wanted = body.place(wrist) + Offset(s.reach, s.wrist);
     if (bow != null) {
-      final raised = shoulder + Offset(.317, -.024 + .017 * s.release);
+      final raised = shoulder + Offset(.352, -.024 + .017 * s.release);
       wanted = Offset.lerp(wanted, raised, _smooth(s.aim * 1.35))!;
     }
     arm = reach(shoulder, wanted);
@@ -134,6 +186,7 @@ class _Skeleton {
     if (p.shaft == 1) return weapon.place(rest);
     if (p.head == 1 && p.shaft == 0) return head.place(rest);
     var result = body.place(rest);
+    if (p.lumbar > 0 && p.leg < 1) result = Offset.lerp(result, lumbar.place(rest), p.lumbar)!;
     if (p.head > 0) result = Offset.lerp(result, head.place(rest), p.head)!;
     if (p.leg > 0) {
       final leg = p.front == 1
@@ -178,14 +231,15 @@ class CombatSpacing {
     final aspect = sprite.startsWith('f-') ? .50 : .61;
     final extension = Offset((tip.dx - grip.dx) * aspect, tip.dy - grip.dy).distance;
     final pelvis = Offset(.115 * strike.lean + .018, strike.sink * .43);
-    final torso = _Bone(_Skeleton.hip, _Skeleton.hip + pelvis, strike.lean * .83);
+    final lean = strike.lean * .83;
+    final torso = _Skeleton.chest(_Skeleton.lowerBack(pelvis, lean, 0), lean);
     final wanted =
         torso.place(Offset((grip.dx - .5) * aspect, grip.dy)) +
         Offset(strike.reach + (far ? .127 : 0), -strike.lift - (far ? .095 : 0));
     final wrist = _Skeleton.reach(torso.place(_Skeleton.socket(far)), wanted).end;
     final contact = origin + Offset(width * .5, -h) + (wrist + Offset.fromDirection(art.pitch, extension)) * h;
     final gap = max(0.0, enemy.dx - contact.dx);
-    final step = art.planted ? 0.0 : min(gap, h * .31);
+    final step = art.planted ? 0.0 : min(gap, h * (art.leaps ? .31 : .23));
     return CombatSpacing._(step, gap - step, contact + Offset(step, 0));
   }
 
@@ -242,14 +296,16 @@ void _sleeve(
   canvas.restore();
 }
 
-void _cloakFold(Canvas canvas, ui.Image image, Path fold, double h, double opacity) {
+void _cloakFold(Canvas canvas, ui.Image image, Path fold, double h, double opacity, {Rect? cloth}) {
   if (opacity <= 0) return;
   final bounds = fold.getBounds();
-  final sample = Rect.fromCenter(
-    center: Offset(.255 * image.width, .564 * image.height),
-    width: bounds.width * image.height / h,
-    height: bounds.height * image.height / h,
-  );
+  final sample =
+      cloth ??
+      Rect.fromCenter(
+        center: Offset(.255 * image.width, .564 * image.height),
+        width: bounds.width * image.height / h,
+        height: bounds.height * image.height / h,
+      );
   canvas.save();
   canvas.clipPath(fold);
   canvas.drawImageRect(
@@ -292,7 +348,12 @@ class _WeaponArm {
         ..lineTo(rest.dx + .037 * h, rest.dy)
         ..lineTo(root.dx + .017 * h, root.dy)
         ..close();
-      _cloakFold(canvas, image, fold, h, weight);
+      // Her hand borders the fur. A full-width sample would copy the old
+      // glove onto the cloak again when the new arm swings forward.
+      final cloth = rig.sprite == 'f-berserker'
+          ? Rect.fromLTRB(image.width * .17, image.height * .27, image.width * .287, image.height * .55)
+          : null;
+      _cloakFold(canvas, image, fold, h, weight, cloth: cloth);
       _sleeve(canvas, image, h, socket, crook, root, joint, .039, weight);
       _sleeve(canvas, image, h, crook, grip, joint, hand, .031, weight);
     } else if (_Bow.bows[rig.sprite] case final bow?) {

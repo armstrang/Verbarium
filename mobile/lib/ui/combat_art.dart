@@ -100,6 +100,7 @@ enum CombatArt {
 
   static final _jobs = {for (final art in values) art.name: art};
   static CombatArt of(String id) => _jobs[id] ?? peasant;
+  bool get leaps => hop >= .08;
   bool get planted => this == bulwark || this == ironclad;
   bool get feints => this == trickster || this == phantom || this == rogue;
   double get arc => switch (this) {

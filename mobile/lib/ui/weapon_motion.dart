@@ -352,9 +352,11 @@ Offset spellOrigin(String sprite, Offset topLeft, double size) {
   final foot = Offset((staff.foot - .5) * .60, 1);
   final grip = Offset((staff.x - .5) * .60, staff.y);
   final gem = Offset((staff.gemX - .5) * .60, staff.gemY);
-  final hip = _Skeleton.hip;
-  final torso = _Bone(hip, hip + Offset(.115 * load.lean, .43 * load.sink), .83 * load.lean);
-  final wrist = torso.place(grip) + Offset(load.reach, -load.lift);
+  final lean = .83 * load.lean;
+  final pelvis = Offset(.115 * load.lean - .015, .43 * load.sink);
+  final torso = _Skeleton.chest(_Skeleton.lowerBack(pelvis, lean, -.04), lean);
+  final wanted = torso.place(grip) + Offset(load.reach, -load.lift);
+  final wrist = _Skeleton.reach(torso.place(_Skeleton.socket(false)), wanted).end;
   final axis = (wrist - foot).direction - (grip - foot).direction;
   final focus = _Bone(foot, foot, axis).place(gem);
   return topLeft + Offset(.5 + focus.dx * 1.125, max(.03, focus.dy) * 1.125) * size;
