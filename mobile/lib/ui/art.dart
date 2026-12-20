@@ -14,6 +14,7 @@ class Art extends StatelessWidget {
   final bool thumbnail;
   final Color? tint;
   final ImageErrorWidgetBuilder? errorBuilder;
+  final ImageFrameBuilder? frameBuilder;
 
   const Art(
     this.name, {
@@ -24,6 +25,7 @@ class Art extends StatelessWidget {
     this.thumbnail = false,
     this.tint,
     this.errorBuilder,
+    this.frameBuilder,
   });
 
   @override
@@ -39,6 +41,7 @@ class Art extends StatelessWidget {
     color: tint,
     colorBlendMode: BlendMode.srcIn,
     errorBuilder: errorBuilder,
+    frameBuilder: frameBuilder,
   );
 }
 

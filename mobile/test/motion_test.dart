@@ -2,8 +2,10 @@
 // made in one place, and a movement made with Dur.of honours calm motion. A clock of the game (a trial's seconds) is
 // not motion and says so on its line.
 import 'dart:io';
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:verbarium/engine/jobs.dart';
 import 'package:verbarium/ui/fx.dart';
@@ -49,7 +51,12 @@ void main() {
   });
 
   Widget host(Widget child, {bool calm = false, Pal pal = Pal.day}) => MaterialApp(
-    home: Look(pal: pal, rank: 2, calm: calm, child: Material(child: Center(child: child))),
+    home: Look(
+      pal: pal,
+      rank: 2,
+      calm: calm,
+      child: Material(child: Center(child: child)),
+    ),
   );
 
   testWidgets('a number counts up to its new value, and with calm motion is simply there', (tester) async {
@@ -76,6 +83,56 @@ void main() {
       host(const SizedBox(width: 200, height: 200, child: CandleLight()), pal: Pal.night, calm: true),
     );
     expect(tester.hasRunningAnimations, isFalse);
+  });
+
+  test('each weapon lands on the hit cue and recovers before the next card', () {
+    expect(Jobs.all.map((job) => FightingStyle.of(job.garb)).toSet(), containsAll(FightingStyle.values));
+    expect(Dur.swing, lessThan(Dur.readQuick));
+    final contact = (Dur.windup + Dur.out + Dur.hold).inMicroseconds / Dur.swing.inMicroseconds;
+    for (final style in FightingStyle.values) {
+      Offset at(double t) => BattleFrame(style, t).offset(120, 88);
+      expect(at(0), Offset.zero);
+      expect(at(contact).dx, closeTo(style.ranged ? 0 : 120, .001));
+      expect(at(contact).dy, closeTo(0, .001));
+      expect(at(1), Offset.zero);
+      expect(BattleFrame(style, .2, hurt: true).offset(120, 88).dx, isNegative);
+      expect(BattleFrame(style, 1, hurt: true).offset(120, 88), Offset.zero);
+    }
+  });
+
+  testWidgets('breathing moves the illustration above planted boots and stops with calm motion', (tester) async {
+    const key = ValueKey('figure');
+    final hero = HeroSprite(jobId: 'blade', garb: Jobs.byId('blade').garb, size: 160);
+    Widget figure(bool calm) => host(
+      RepaintBoundary(key: key, child: hero),
+      calm: calm,
+    );
+    await tester.pumpWidget(figure(false));
+    final image = find.byType(Image);
+    final context = tester.element(image);
+    final provider = tester.widget<Image>(image).image;
+    await tester.runAsync(() => precacheImage(provider, context));
+    await tester.pump();
+
+    Future<List<int>?> pixels() => tester.runAsync(() async {
+      final boundary = tester.renderObject<RenderRepaintBoundary>(find.byKey(key));
+      final frame = await boundary.toImage();
+      final bytes = await frame.toByteData(format: ui.ImageByteFormat.rawRgba);
+      frame.dispose();
+      return bytes!.buffer.asUint8List();
+    });
+    final first = (await pixels())!;
+    await tester.pump(Dur.breathing ~/ 8);
+    final next = (await pixels())!;
+    expect(next, isNot(equals(first)));
+    final feet = first.length - 160 * 4 * 6;
+    expect(next.sublist(feet), first.sublist(feet));
+    await tester.pumpWidget(figure(true));
+    await tester.pump();
+    expect(tester.hasRunningAnimations, isFalse);
+    final still = await pixels();
+    await tester.pump(Dur.breathing ~/ 4);
+    expect(await pixels(), still);
   });
 
   test('a blow is drawn back and swung through: two poses of their own', () {

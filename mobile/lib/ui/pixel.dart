@@ -5,12 +5,16 @@
 library;
 
 import 'dart:math';
+import 'dart:typed_data';
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 
 import '../engine/jobs.dart';
 import 'art.dart';
 import 'theme.dart';
+
+part 'character_motion.dart';
 
 // ---------------------------------------------------------------------------- tones and the board
 
@@ -1193,6 +1197,7 @@ class HeroSprite extends StatefulWidget {
   /// the job's tier: plate and gold trim come with it
   final int tier;
   final HeroPose pose;
+  final Animation<double>? battle;
   final double size;
   final bool mirror;
 
@@ -1212,6 +1217,7 @@ class HeroSprite extends StatefulWidget {
     this.shield = -1,
     this.cloak = -1,
     this.pose = HeroPose.idle,
+    this.battle,
     this.size = 72,
     this.mirror = false,
   });
@@ -1234,7 +1240,16 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
     _calm = Look.of(context).calm || widget.shadow || (widget.size < 64 && widget.pose == HeroPose.idle);
     if (_calm) {
       _c.stop();
-    } else if (!_c.isAnimating) {
+      return;
+    }
+    final illustrated = widget.jobId != null && widget.pose != HeroPose.walk && widget.pose != HeroPose.attack;
+    final tempo = !illustrated
+        ? Dur.idle
+        : widget.battle == null
+        ? Dur.breathing
+        : Dur.guard;
+    if (!_c.isAnimating || _c.duration != tempo) {
+      _c.duration = tempo;
       _c.repeat();
     }
   }
@@ -1242,7 +1257,11 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
   @override
   void didUpdateWidget(HeroSprite oldWidget) {
     super.didUpdateWidget(oldWidget);
-    if (oldWidget.shadow != widget.shadow || oldWidget.size != widget.size || oldWidget.pose != widget.pose) {
+    if (oldWidget.shadow != widget.shadow ||
+        oldWidget.size != widget.size ||
+        oldWidget.pose != widget.pose ||
+        oldWidget.jobId != widget.jobId ||
+        oldWidget.battle != widget.battle) {
       _syncMotion();
     }
   }
@@ -1281,33 +1300,45 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
         : celebrate && id == 'duelist'
         ? 'duelist-cheer'
         : id;
+    final sprite = costume == null ? null : appearance.avatar.sprite(costume);
     final compact = w < 64;
     final look = widget.livery;
     final uniform = look >= 0 && look < liveries.length ? liveries[look] : null;
     final equipped = !widget.shadow && !compact;
+    final rig = _calm || sprite == null || widget.pose == HeroPose.walk || widget.pose == HeroPose.attack
+        ? null
+        : _Rig(_c, widget.battle, widget.pose, FightingStyle.of(widget.garb), h, sprite);
+    Widget gear(Widget child, double x, double y, {bool guard = false}) =>
+        rig?.accessory(child, x: x, y: y, guard: guard) ?? child;
     // Rig the accessories separately from the painted costume. Gear tone
     // matches weapon IDs, while shield and cloak have non-contiguous tones.
     final shield = const {0: 's1', 1: 's2', 2: 's3', 3: 's4', 5: 's5', 6: 's6'}[widget.shield];
-    final body = costume == null
+    final body = sprite == null
         ? _original(pal)
         : Stack(
             alignment: Alignment.bottomCenter,
             clipBehavior: Clip.none,
             children: [
               if (equipped && uniform != null)
-                Positioned.fill(child: CustomPaint(painter: _Mantle(uniform, widget.cloak))),
+                Positioned.fill(child: CustomPaint(painter: _Mantle(uniform, widget.cloak, rig))),
               if (equipped && widget.weapon > 1 && !reading && !celebrate)
                 Positioned(
                   left: w * .05,
                   top: h * .12,
-                  child: Transform.flip(flipX: true, child: Art('w${widget.weapon}', size: w * .4)),
+                  child: gear(Transform.flip(flipX: true, child: Art('w${widget.weapon}', size: w * .4)), .29, .30),
                 ),
               Positioned.fill(
                 child: Art(
-                  appearance.avatar.sprite(costume),
+                  sprite,
                   alignment: Alignment.bottomCenter,
                   thumbnail: compact,
                   tint: widget.shadow ? pal.muted : null,
+                  frameBuilder: rig == null
+                      ? null
+                      : (_, child, _, _) {
+                          if (child is RawImage && child.image != null) return _LivingArt(child.image!, rig);
+                          return child;
+                        },
                   errorBuilder: (_, _, _) => _original(pal),
                 ),
               ),
@@ -1319,13 +1350,18 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
                 Positioned(
                   left: w * (id == 'duelist' ? 0.56 : .15),
                   top: h * .415,
-                  child: Transform.rotate(angle: -.08, child: Art(shield, size: w * .35)),
+                  child: gear(
+                    Transform.rotate(angle: -.08, child: Art(shield, size: w * .35)),
+                    id == 'duelist' ? .75 : .29,
+                    .54,
+                    guard: true,
+                  ),
                 ),
               if (equipped && reading && id != 'blade' && widget.garb.arm != 7)
                 Positioned(
                   top: h * .305,
                   right: w * .13,
-                  child: Transform.rotate(angle: -.12, child: Art('journal', size: w * .35)),
+                  child: gear(Transform.rotate(angle: -.12, child: Art('journal', size: w * .35)), .75, .43),
                 ),
             ],
           );
@@ -1335,7 +1371,7 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
     return ExcludeSemantics(
       child: Transform.flip(
         flipX: widget.mirror,
-        child: _calm || widget.shadow || (compact && widget.pose == HeroPose.idle)
+        child: _calm || rig != null
             ? still
             : AnimatedBuilder(
                 animation: _c,
@@ -1373,7 +1409,8 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
 class _Mantle extends CustomPainter {
   final (Color, Color) livery;
   final int cloak;
-  const _Mantle(this.livery, this.cloak);
+  final _Rig? rig;
+  _Mantle(this.livery, this.cloak, this.rig) : super(repaint: rig?.ticks);
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -1387,10 +1424,15 @@ class _Mantle extends CustomPainter {
     };
     final field = dyes[cloak] ?? livery.$1;
     canvas.scale(size.width, size.height);
-    final edge = cloak >= 0 ? 0.02 : .15;
+    final stance = rig?.stance;
+    final pull = stance?.flutter ?? 0;
+    final edge = (cloak >= 0 ? 0.02 : .15) + pull;
+    final neck = .50 + (stance?.lean ?? 0);
+    final top = .24 + (stance?.rise ?? 0);
+    final hem = .64 - pull * .55;
     final cape = Path()
-      ..moveTo(.50, .24)
-      ..cubicTo(.26, .24, .36, .44, edge, .64)
+      ..moveTo(neck, top)
+      ..cubicTo(neck - .24, top, .36, .44, edge, hem)
       ..quadraticBezierTo(edge + .12, .6, edge + .17, .75)
       ..quadraticBezierTo(.31, .89, .54, .72)
       ..close();
@@ -1409,11 +1451,11 @@ class _Mantle extends CustomPainter {
     paint
       ..strokeWidth = .011
       ..color = livery.$1;
-    canvas.drawLine(const Offset(.30, .42), Offset(edge + .01, .64), paint);
+    canvas.drawLine(const Offset(.30, .42), Offset(edge + .01, hem), paint);
   }
 
   @override
-  bool shouldRepaint(_Mantle old) => old.cloak != cloak || old.livery != livery;
+  bool shouldRepaint(_Mantle old) => old.cloak != cloak || old.livery != livery || old.rig != rig;
 }
 
 /// An enemy: bobs gently, flashes white when struck, sinks away when beaten.

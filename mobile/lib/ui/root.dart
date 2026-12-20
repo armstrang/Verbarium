@@ -1293,6 +1293,7 @@ class _ArenaGate extends StatelessWidget {
                               shield: g.tone('shield'),
                               cloak: g.tone('cloak'),
                               size: box.maxWidth * .46,
+                              battle: foe == null ? null : kAlwaysDismissedAnimation,
                             ),
                           ),
                         ),

@@ -143,6 +143,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
 
   /// the air of the arena (embers, the boss's fire) and the flash of a blow
 
+  late final AnimationController _swing = AnimationController(vsync: this);
   late final AnimationController _flash = AnimationController(vsync: this, duration: Dur.flash);
   bool _flashBad = false;
 
@@ -197,10 +198,11 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
   HeroPose _pose = HeroPose.idle;
   bool _struck = false;
   String _float = '';
+  bool _floatOnEnemy = false;
   int _floatN = 0;
 
-  /// counters that start a movement each: a leap or a recoil, a landing (dust), a blow landing (sparks)
-  int _moveN = 0, _landN = 0, _hitN = 0;
+  /// Each landing kicks up fresh dust and each hit throws fresh sparks.
+  int _landN = 0, _hitN = 0;
   bool _hitCrit = false;
 
   /// between the answer and the blow landing: the foe is not shown beaten before it is struck
@@ -331,6 +333,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     _write.dispose();
     _clock.dispose();
 
+    _swing.dispose();
     _flash.dispose();
     _jolt.dispose();
     super.dispose();
@@ -647,16 +650,16 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
       return;
     }
     _charging = true;
+    _struck = false;
+    _swing.duration = Dur.swing;
+    _swing.forward(from: 0);
     _pose = HeroPose.windup;
     _blowT = Timer(Dur.windup, () {
       if (!mounted) return;
-      setState(() {
-        _pose = HeroPose.strike;
-        _moveN++;
-      });
+      setState(() => _pose = HeroPose.strike);
       _blowT = Timer(Dur.out, () {
         if (!mounted) return;
-        setState(() => _landN++);
+        if (!FightingStyle.of(_g.job.garb).ranged) setState(() => _landN++);
         _blowT = Timer(Dur.hold, () {
           if (mounted) setState(land);
         });
@@ -671,7 +674,10 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     void land() {
       _foeWind = false;
       _flash.forward(from: 0);
-      _moveN++;
+      if (!calm) {
+        _swing.duration = Dur.slow;
+        _swing.forward(from: 0);
+      }
       _blow(HeroPose.hurt, '−1', false);
       App.I.sfx('hurt');
       if (heavy) {
@@ -683,6 +689,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
 
     _blowT?.cancel();
     _charging = false;
+    _struck = false;
     if (!heavy) {
       land();
       return;
@@ -697,6 +704,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     _pose = pose;
     _struck = onEnemy;
     _float = text;
+    _floatOnEnemy = onEnemy;
     _floatN++;
     // one blow at a time: a second blow inside the first one's time starts the pose afresh (a stray timer would end it early)
     _blowT?.cancel();
@@ -1130,7 +1138,12 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         final foe = max(0.0, min(h - 7, box.maxWidth * (big ? .51 : .42)));
         final foeRight = big ? 0.0 : 10.0;
         final heroSize = max(0.0, min((h - 10) / 1.125, box.maxWidth * .42));
-        final leapX = max(18.0, box.maxWidth - foeRight - foe * .73 - heroSize * .67);
+        const startX = 18.0;
+        final style = FightingStyle.of(g.job.garb);
+        final target = Offset(box.maxWidth - foeRight - foe * .7, h - 4 - foe * .45);
+        final reach = style == FightingStyle.sword ? 1.02 : .86;
+        final leapX = max(startX, target.dx - heroSize * reach);
+        final hurt = _pose == HeroPose.hurt;
         return Stack(
           clipBehavior: Clip.none,
           children: [
@@ -1141,27 +1154,16 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
               ),
             ),
             const Positioned.fill(child: Embers()),
-            AnimatedPositioned(
-              duration: Dur.of(Dur.out, look.calm),
-              curve: Curves.easeOut,
-              left: _pose == HeroPose.strike || _pose == HeroPose.attack
-                  ? leapX
-                  : (_pose == HeroPose.hurt ? 4 : (_pose == HeroPose.windup ? 12 : 18)),
+            Positioned(
+              left: startX,
               bottom: 6,
-              // a blow is a leap: the hero rises on the way in and lands on the foe; a hit throws the hero back, leaning
-              child: TweenAnimationBuilder<double>(
-                key: ValueKey('move$_moveN'),
-                tween: Tween(begin: 0, end: 1),
-                duration: Dur.of(Dur.pop, look.calm),
-                curve: Ease.enter,
-                builder: (context, t, child) {
-                  final arc = sin(pi * t);
-                  final leap = _pose == HeroPose.strike || _pose == HeroPose.attack;
-                  final lift = leap ? -10 * arc : 0.0;
-                  final lean = _pose == HeroPose.hurt ? -0.06 * arc : (leap ? 0.04 * arc : 0.0);
+              child: AnimatedBuilder(
+                animation: _swing,
+                builder: (context, child) {
+                  final frame = BattleFrame(style, _swing.value, hurt: hurt);
                   return Transform.translate(
-                    offset: Offset(0, lift),
-                    child: Transform.rotate(angle: lean, alignment: Alignment.bottomCenter, child: child),
+                    offset: look.calm ? Offset.zero : frame.offset(leapX - startX, heroSize),
+                    child: child,
                   );
                 },
                 child: HeroSprite(
@@ -1173,6 +1175,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                   cloak: g.tone('cloak'),
                   livery: App.I.livery,
                   pose: _pose,
+                  battle: _swing,
                   size: heroSize,
                 ),
               ),
@@ -1182,10 +1185,14 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
               // after drawing back)
               duration: Dur.of(en.boss ? Dur.enter : Dur.out, look.calm),
               curve: Ease.enter,
-              right: _pose == HeroPose.hurt ? 40 : foeRight - (_struck ? 8 : 0) - (_foeWind ? 6 : 0),
+              right: look.calm
+                  ? foeRight
+                  : hurt
+                  ? 40
+                  : foeRight - (_struck ? 8 : 0) - (_foeWind ? 6 : 0),
               bottom: 4,
               child: AnimatedRotation(
-                turns: _struck ? 0.012 : 0,
+                turns: _struck && !look.calm ? 0.012 : 0,
                 duration: Dur.of(Dur.out, look.calm),
                 alignment: Alignment.bottomCenter,
                 child: EnemySprite(
@@ -1197,6 +1204,24 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                 ),
               ),
             ),
+            if (!look.calm && (_charging || _struck || hurt))
+              Positioned.fill(
+                child: IgnorePointer(
+                  child: RepaintBoundary(
+                    child: CustomPaint(
+                      painter: WeaponTrail(
+                        _swing,
+                        style,
+                        origin: Offset(startX + heroSize * .69, h - 6 - heroSize * .67),
+                        target: target,
+                        scale: heroSize,
+                        hurt: hurt,
+                        rising: style == FightingStyle.sword && look.avatar == Avatar.female,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
             // dust under the hero's feet where the leap lands, and sparks where the blow lands
             if (!look.calm && _landN > 0)
               Positioned(
@@ -1239,10 +1264,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                     duration: Dur.float,
                     // with calm motion the number stays where it appears and only fades
                     builder: (context, t, _) => Align(
-                      alignment: Alignment(
-                        _struck || _enemyHp <= 0 && _pose != HeroPose.hurt ? 0.5 : -0.6,
-                        look.calm ? -0.35 : 0.1 - t * 0.9,
-                      ),
+                      alignment: Alignment(_floatOnEnemy ? 0.5 : -0.6, look.calm ? -0.35 : 0.1 - t * 0.9),
                       child: Opacity(
                         opacity: (1 - t * t).clamp(0.0, 1.0),
                         child: Transform.scale(
@@ -1250,8 +1272,8 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                           child: Text(
                             _float,
                             style: _float.length > 3
-                                ? T.display(26, _pose == HeroPose.hurt ? pal.bad : pal.gold)
-                                : T.body(28, _pose == HeroPose.hurt ? pal.bad : pal.gold, w: FontWeight.w700),
+                                ? T.display(26, _floatOnEnemy ? pal.gold : pal.bad)
+                                : T.body(28, _floatOnEnemy ? pal.gold : pal.bad, w: FontWeight.w700),
                           ),
                         ),
                       ),

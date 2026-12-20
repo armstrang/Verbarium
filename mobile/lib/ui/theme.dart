@@ -188,6 +188,8 @@ class Dur {
   static const dust = Duration(milliseconds: 400);
   static const turn = Duration(milliseconds: 420); // a page of a book turned
   static const slow = Duration(milliseconds: 520);
+  static const returnStep = Duration(milliseconds: 300);
+  static final swing = windup + out + hold + returnStep;
 
   // one after another in a list
   static const step = Duration(milliseconds: 45);
@@ -219,7 +221,9 @@ class Dur {
   static const readBuild = Duration(milliseconds: 2600);
 
   // loops that keep a picture alive
-  static const idle = Duration(milliseconds: 1000); // the hero breathing
+  static const idle = Duration(milliseconds: 1000);
+  static const breathing = Duration(milliseconds: 6800); // two breaths and one shift of weight
+  static const guard = Duration(milliseconds: 4300);
   static const bob = Duration(milliseconds: 1600); // a foe bobbing
   static const air = Duration(milliseconds: 3200); // the arena sky
   static const candle = Duration(milliseconds: 6000); // candlelight wavering on the night page

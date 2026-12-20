@@ -4,7 +4,172 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import 'art.dart';
+import 'pixel.dart';
 import 'theme.dart';
+
+/// Trails are drawn in hero-height units. Only this transparent layer updates
+/// during a swing; the backdrop and the question stay out of the repaint.
+class WeaponTrail extends CustomPainter {
+  final Animation<double> clock;
+  final FightingStyle style;
+  final Offset origin, target;
+  final double scale;
+  final bool hurt, rising;
+
+  WeaponTrail(
+    this.clock,
+    this.style, {
+    required this.origin,
+    required this.target,
+    required this.scale,
+    required this.hurt,
+    required this.rising,
+  }) : super(repaint: clock);
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final t = clock.value;
+    if (scale <= 0 || t <= 0 || t >= 1) return;
+    final frame = BattleFrame(style, t, hurt: hurt);
+    final color = hurt
+        ? const Color(0xffff8060)
+        : switch (style) {
+            FightingStyle.staff => const Color(0xff70ebff),
+            FightingStyle.book => const Color(0xffd8a4ff),
+            FightingStyle.bow => const Color(0xff95ffcb),
+            FightingStyle.dagger => const Color(0xff91dfff),
+            FightingStyle.mace => const Color(0xffff9a4c),
+            _ => Gilt.amber,
+          };
+    canvas.save();
+    canvas.clipRect(Offset.zero & size);
+    canvas.translate(origin.dx, origin.dy);
+    canvas.scale(scale);
+    final end = (target - origin) / scale;
+    if (hurt) {
+      canvas.translate(-.06, .1);
+      canvas.scale(-1, 1);
+      _slash(canvas, color, min(1, t * 5), frame.recoil);
+    } else if (style.ranged) {
+      _projectile(canvas, end, color, frame);
+    } else {
+      final sweep = ((frame.contact - .34) / .66).clamp(0.0, 1.0);
+      final fade = max(0.0, 1 - frame.recovery * 1.8);
+      canvas.translate(end.dx, end.dy);
+      switch (style) {
+        case FightingStyle.spear:
+          _bolt(canvas, Offset(.22 * sweep - .17, 0), color, sweep * fade);
+        case FightingStyle.dagger:
+          canvas.scale(.78);
+          _slash(canvas, color, min(1, sweep * 1.6), fade);
+          canvas.scale(1, -1);
+          _slash(canvas, color, max(0, sweep * 1.6 - .6), fade);
+        default:
+          if (rising || style == FightingStyle.stick) canvas.scale(1, -1);
+          _slash(canvas, color, sweep, fade);
+          if (style == FightingStyle.mace && frame.recovery > 0) {
+            _ring(canvas, color, frame.recovery * .52, fade);
+          }
+      }
+    }
+    canvas.restore();
+  }
+
+  void _slash(Canvas canvas, Color color, double progress, double opacity) {
+    if (progress <= 0 || opacity <= 0) return;
+    canvas.save();
+    canvas.translate(-.23, 0);
+    canvas.rotate(-1.25 + progress * 1.98);
+    final paint = Paint();
+    // Concentric, tapering edges around a narrow hot core.
+    for (final width in [.09, .045, .017]) {
+      final blade = Path()
+        ..moveTo(.39, .08)
+        ..quadraticBezierTo(.44, -.38, -.23, -.46)
+        ..quadraticBezierTo(.44 - width * 2, -.32, .39, .08);
+      paint.color = width < .02
+          ? Colors.white.withValues(alpha: opacity)
+          : color.withValues(alpha: opacity * (width > .05 ? .44 : .94));
+      canvas.drawPath(blade, paint);
+    }
+    canvas.restore();
+  }
+
+  void _ring(Canvas canvas, Color color, double radius, double opacity) {
+    final paint = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = .012
+      ..color = color.withValues(alpha: opacity);
+    canvas.drawCircle(Offset.zero, radius, paint);
+  }
+
+  void _bolt(Canvas canvas, Offset tip, Color color, double opacity) {
+    final paint = Paint()..color = color.withValues(alpha: opacity);
+    final arrow = Path()
+      ..moveTo(tip.dx, tip.dy)
+      ..relativeLineTo(-.15, -.047)
+      ..relativeLineTo(.04, .032)
+      ..relativeLineTo(-.41, .015)
+      ..relativeLineTo(.41, .015)
+      ..relativeLineTo(-.04, .032)
+      ..close();
+    canvas.drawPath(arrow, paint);
+    paint
+      ..color = Colors.white.withValues(alpha: opacity)
+      ..strokeWidth = .009;
+    canvas.drawLine(tip - const Offset(.36, 0), tip, paint);
+  }
+
+  void _projectile(Canvas canvas, Offset end, Color color, BattleFrame frame) {
+    final flight = frame.contact;
+    final fade = max(0.0, 1 - frame.recovery * 2.7);
+    if (fade == 0) return;
+    final arrow = style == FightingStyle.bow;
+    final lift = arrow ? .07 : .18;
+    final tip = end * flight - Offset(0, sin(pi * flight) * lift);
+    if (arrow) {
+      canvas.translate(tip.dx, tip.dy);
+      canvas.rotate(atan2(end.dy - pi * lift * cos(pi * flight), end.dx));
+      _bolt(canvas, Offset.zero, color, fade * min(1, flight * 4));
+      return;
+    }
+    final charge = frame.draw + (1 - frame.draw) * min(1.0, flight * 5);
+    if (style == FightingStyle.book) {
+      canvas.save();
+      canvas.rotate(clock.value * pi);
+      _ring(canvas, color, .22 * charge, fade);
+      final paint = Paint()
+        ..color = color.withValues(alpha: fade * .88)
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = .009;
+      for (int i = 0; i < 2; i++) {
+        canvas.rotate(pi / 4);
+        canvas.drawRect(Rect.fromCircle(center: Offset.zero, radius: .14 * charge), paint);
+      }
+      canvas.restore();
+    }
+    final paint = Paint();
+    for (int i = 9; i >= 0; i--) {
+      final p = max(0.0, flight - i * .032);
+      final point = end * p - Offset(0, sin(pi * p) * lift);
+      paint.color = color.withValues(alpha: fade * (.58 - i * .06));
+      canvas.drawCircle(point, .095 * charge * (1 - i / 10), paint);
+    }
+    paint.color = Colors.white.withValues(alpha: fade);
+    canvas.drawCircle(tip, .047 * charge, paint);
+  }
+
+  @override
+  bool shouldRepaint(WeaponTrail old) =>
+      clock != old.clock ||
+      style != old.style ||
+      origin != old.origin ||
+      target != old.target ||
+      scale != old.scale ||
+      hurt != old.hurt ||
+      rising != old.rising;
+}
 
 /// Dust kicked up under a landing: a few square motes thrown sideways and up, fading as they settle.
 /// [t] runs 0 → 1; [px] is the size of one pixel of the sprite, so the motes match its grain.
