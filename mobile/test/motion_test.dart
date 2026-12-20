@@ -100,6 +100,48 @@ void main() {
     }
   });
 
+  test('every job has a distinct challenge and a strike that returns to rest', () {
+    expect(CombatArt.values.map((a) => a.name), unorderedEquals(Jobs.all.map((job) => job.id)));
+    final signatures = <(double, double, double)>{};
+    final contact = (Dur.windup + Dur.out + Dur.hold).inMicroseconds / Dur.swing.inMicroseconds;
+    for (final job in Jobs.all) {
+      final art = CombatArt.of(job.id);
+      expect(art.name, job.id);
+      expect(signatures.add((art.pivot, art.delay, art.pitch)), isTrue, reason: job.id);
+      expect(art.challenge(0), (0.0, 0.0));
+      expect(art.challenge(1), (0.0, 0.0));
+      final style = FightingStyle.of(job.garb);
+      BattleFrame frame(double t) => BattleFrame(style, t, art: art);
+      expect(frame(contact).drive, closeTo(1, .001));
+      expect(frame(contact).offset(120, 88).dx, closeTo(style.ranged || art.planted ? 0 : 120, .001));
+      expect(frame(1).offset(120, 88), Offset.zero);
+      expect(frame(1).drive, 0);
+    }
+  });
+
+  test('archers draw before release and reach the target on the hit cue', () {
+    for (final job in Jobs.all.where((job) => FightingStyle.of(job.garb) == FightingStyle.bow)) {
+      BattleFrame at(double contact) => BattleFrame(
+        FightingStyle.bow,
+        (Dur.windup.inMicroseconds + contact * (Dur.out + Dur.hold).inMicroseconds) / Dur.swing.inMicroseconds,
+        art: CombatArt.of(job.id),
+      );
+      expect(at(0).stringPull, closeTo(1, .001));
+      expect(at(.12).stringPull, inExclusiveRange(0, 1));
+      expect(at(.12).arrowFlight, 0);
+      expect(at(.5).stringPull, 0);
+      expect(at(.5).arrowFlight, inExclusiveRange(0, 1));
+      expect(at(1).arrowFlight, closeTo(1, .001));
+    }
+  });
+
+  test('Bulwark braces in place while Guardian steps into the thrust', () {
+    Offset step(CombatArt art) => BattleFrame(FightingStyle.spear, .49, art: art).offset(100, 100);
+    expect(step(CombatArt.bulwark), Offset.zero);
+    expect(step(CombatArt.guardian).dx, isPositive);
+    expect(step(CombatArt.guardian).dy, 0);
+  });
+
   testWidgets('breathing moves the illustration above planted boots and stops with calm motion', (tester) async {
     const key = ValueKey('figure');
     final hero = HeroSprite(jobId: 'blade', garb: Jobs.byId('blade').garb, size: 160);

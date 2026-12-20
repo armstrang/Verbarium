@@ -12,6 +12,7 @@ import '../app/native.dart';
 import '../engine/engine.dart';
 import '../data/deck.dart';
 import '../engine/game.dart';
+import '../engine/lore.dart';
 import 'banner.dart' show examOf;
 import 'chronicle.dart';
 import 'crest.dart' show KingdomArms;
@@ -1319,7 +1320,18 @@ class _ArenaGate extends StatelessWidget {
                   child: Row(
                     children: [
                       Expanded(
-                        child: Text(g.job.name, textAlign: TextAlign.center, style: T.display(21, Gilt.paper)),
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Text(g.job.name, textAlign: TextAlign.center, style: T.display(21, Gilt.paper)),
+                            if (foe != null)
+                              Text(
+                                '“${LoreBook.job(g.job.id).quote}”',
+                                textAlign: TextAlign.center,
+                                style: T.display(15, Gilt.paper, italic: true),
+                              ),
+                          ],
+                        ),
                       ),
                       if (foe != null) ...[
                         const Art('swords', size: 46),

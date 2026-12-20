@@ -10,11 +10,14 @@ import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 
+import '../app/lang.dart';
 import '../engine/jobs.dart';
 import 'art.dart';
 import 'theme.dart';
 
 part 'character_motion.dart';
+part 'weapon_motion.dart';
+part 'combat_art.dart';
 
 // ---------------------------------------------------------------------------- tones and the board
 
@@ -1198,6 +1201,7 @@ class HeroSprite extends StatefulWidget {
   final int tier;
   final HeroPose pose;
   final Animation<double>? battle;
+  final Offset? bowTarget;
   final double size;
   final bool mirror;
 
@@ -1218,6 +1222,7 @@ class HeroSprite extends StatefulWidget {
     this.cloak = -1,
     this.pose = HeroPose.idle,
     this.battle,
+    this.bowTarget,
     this.size = 72,
     this.mirror = false,
   });
@@ -1226,9 +1231,11 @@ class HeroSprite extends StatefulWidget {
   State<HeroSprite> createState() => _HeroSpriteState();
 }
 
-class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateMixin {
+class _HeroSpriteState extends State<HeroSprite> with TickerProviderStateMixin {
   late final AnimationController _c = AnimationController(vsync: this, duration: Dur.idle);
+  late final _taunt = AnimationController(vsync: this, duration: Dur.taunt);
   bool _calm = false;
+  bool _inArena = false;
 
   @override
   void didChangeDependencies() {
@@ -1238,6 +1245,13 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
 
   void _syncMotion() {
     _calm = Look.of(context).calm || widget.shadow || (widget.size < 64 && widget.pose == HeroPose.idle);
+    final arena = widget.battle != null && widget.jobId != null && !_calm;
+    if (!arena || (widget.pose != HeroPose.idle && widget.pose != HeroPose.cheer)) {
+      _taunt.reset();
+    } else if (!_inArena) {
+      _taunt.forward(from: 0);
+    }
+    _inArena = arena;
     if (_calm) {
       _c.stop();
       return;
@@ -1263,11 +1277,17 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
         oldWidget.jobId != widget.jobId ||
         oldWidget.battle != widget.battle) {
       _syncMotion();
+      if (_inArena &&
+          (widget.pose == HeroPose.cheer && oldWidget.pose != HeroPose.cheer ||
+              widget.jobId != oldWidget.jobId && widget.pose == HeroPose.idle)) {
+        _taunt.forward(from: 0);
+      }
     }
   }
 
   @override
   void dispose() {
+    _taunt.dispose();
     _c.dispose();
     super.dispose();
   }
@@ -1294,7 +1314,7 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
     final id = widget.jobId;
     final w = widget.size, h = w * 1.125;
     final reading = widget.pose == HeroPose.read;
-    final celebrate = widget.pose == HeroPose.cheer;
+    final celebrate = widget.pose == HeroPose.cheer && widget.battle == null;
     final costume = reading && id == 'blade'
         ? 'blade-read'
         : celebrate && id == 'duelist'
@@ -1307,7 +1327,17 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
     final equipped = !widget.shadow && !compact;
     final rig = _calm || sprite == null || widget.pose == HeroPose.walk || widget.pose == HeroPose.attack
         ? null
-        : _Rig(_c, widget.battle, widget.pose, FightingStyle.of(widget.garb), h, sprite);
+        : _Rig(
+            _c,
+            widget.battle,
+            widget.pose,
+            FightingStyle.of(widget.garb),
+            h,
+            sprite,
+            CombatArt.of(id!),
+            _taunt,
+            widget.bowTarget,
+          );
     Widget gear(Widget child, double x, double y, {bool guard = false}) =>
         rig?.accessory(child, x: x, y: y, guard: guard) ?? child;
     // Rig the accessories separately from the painted costume. Gear tone
@@ -1344,6 +1374,8 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
               ),
               if (equipped &&
                   shield != null &&
+                  (widget.battle == null ||
+                      !FightingStyle.of(widget.garb).ranged && _Haft.grips[sprite]?.farHand != true) &&
                   !reading &&
                   !celebrate &&
                   !(appearance.avatar == Avatar.male && id == 'blade' && shield == 's1'))
@@ -1368,7 +1400,7 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
     final still = RepaintBoundary(
       child: SizedBox(width: w, height: h, child: body),
     );
-    return ExcludeSemantics(
+    final figure = ExcludeSemantics(
       child: Transform.flip(
         flipX: widget.mirror,
         child: _calm || rig != null
@@ -1399,6 +1431,28 @@ class _HeroSpriteState extends State<HeroSprite> with SingleTickerProviderStateM
                   );
                 },
               ),
+      ),
+    );
+
+    if (!_inArena) return figure;
+    final ready = widget.pose == HeroPose.idle;
+    return Semantics(
+      button: ready,
+      enabled: ready,
+      label: ready
+          ? tr(
+              'Tantang lawan',
+              'Taunt opponent',
+              'Desafiar al rival',
+              'Défier l’adversaire',
+              'Gegner herausfordern',
+              'Desafiar o oponente',
+            )
+          : null,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: ready ? () => _taunt.forward(from: 0) : null,
+        child: figure,
       ),
     );
   }

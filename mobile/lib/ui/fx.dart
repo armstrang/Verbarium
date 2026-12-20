@@ -4,7 +4,6 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 
-import 'art.dart';
 import 'pixel.dart';
 import 'theme.dart';
 
@@ -13,6 +12,7 @@ import 'theme.dart';
 class WeaponTrail extends CustomPainter {
   final Animation<double> clock;
   final FightingStyle style;
+  final CombatArt art;
   final Offset origin, target;
   final double scale;
   final bool hurt, rising;
@@ -20,6 +20,7 @@ class WeaponTrail extends CustomPainter {
   WeaponTrail(
     this.clock,
     this.style, {
+    required this.art,
     required this.origin,
     required this.target,
     required this.scale,
@@ -31,17 +32,8 @@ class WeaponTrail extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     final t = clock.value;
     if (scale <= 0 || t <= 0 || t >= 1) return;
-    final frame = BattleFrame(style, t, hurt: hurt);
-    final color = hurt
-        ? const Color(0xffff8060)
-        : switch (style) {
-            FightingStyle.staff => const Color(0xff70ebff),
-            FightingStyle.book => const Color(0xffd8a4ff),
-            FightingStyle.bow => const Color(0xff95ffcb),
-            FightingStyle.dagger => const Color(0xff91dfff),
-            FightingStyle.mace => const Color(0xffff9a4c),
-            _ => Gilt.amber,
-          };
+    final frame = BattleFrame(style, t, hurt: hurt, art: art);
+    final color = hurt ? const Color(0xffff8060) : art.tint;
     canvas.save();
     canvas.clipRect(Offset.zero & size);
     canvas.translate(origin.dx, origin.dy);
@@ -57,16 +49,20 @@ class WeaponTrail extends CustomPainter {
       final sweep = ((frame.contact - .34) / .66).clamp(0.0, 1.0);
       final fade = max(0.0, 1 - frame.recovery * 1.8);
       canvas.translate(end.dx, end.dy);
+      canvas.rotate(art.pitch);
       switch (style) {
         case FightingStyle.spear:
-          _bolt(canvas, Offset(.22 * sweep - .17, 0), color, sweep * fade);
+          // The tip glint follows the actual shaft inside the hero mesh.
+          if (frame.recovery > 0) _ring(canvas, color, .31 * frame.recovery, fade);
         case FightingStyle.dagger:
           canvas.scale(.78);
           _slash(canvas, color, min(1, sweep * 1.6), fade);
-          canvas.scale(1, -1);
-          _slash(canvas, color, max(0, sweep * 1.6 - .6), fade);
+          if (art.feints || art == CombatArt.scout) {
+            canvas.scale(1, -1);
+            _slash(canvas, color, max(0, sweep * 1.6 - .6), fade);
+          }
         default:
-          if (rising || style == FightingStyle.stick) canvas.scale(1, -1);
+          if (rising || art == CombatArt.monk) canvas.scale(1, -1);
           _slash(canvas, color, sweep, fade);
           if (style == FightingStyle.mace && frame.recovery > 0) {
             _ring(canvas, color, frame.recovery * .52, fade);
@@ -104,55 +100,87 @@ class WeaponTrail extends CustomPainter {
     canvas.drawCircle(Offset.zero, radius, paint);
   }
 
-  void _bolt(Canvas canvas, Offset tip, Color color, double opacity) {
-    final paint = Paint()..color = color.withValues(alpha: opacity);
-    final arrow = Path()
-      ..moveTo(tip.dx, tip.dy)
-      ..relativeLineTo(-.15, -.047)
-      ..relativeLineTo(.04, .032)
-      ..relativeLineTo(-.41, .015)
-      ..relativeLineTo(.41, .015)
-      ..relativeLineTo(-.04, .032)
-      ..close();
-    canvas.drawPath(arrow, paint);
-    paint
-      ..color = Colors.white.withValues(alpha: opacity)
-      ..strokeWidth = .009;
-    canvas.drawLine(tip - const Offset(.36, 0), tip, paint);
+  Offset _spellPath(Offset end, double time) {
+    // Each spell leaves the hand at zero and meets the hit cue at one.
+    final t = switch (art) {
+      CombatArt.chronomancer => time + sin(time * 2 * pi) * .15,
+      CombatArt.archmage || CombatArt.runekeeper => time * time,
+      CombatArt.battlemage || CombatArt.lexicon => 1 - (1 - time) * (1 - time),
+      _ => time,
+    };
+    final wave = sin(pi * t);
+    final rise = switch (art) {
+      CombatArt.mystic || CombatArt.enchanter => .17 * sin(t * 3 * pi),
+      CombatArt.archmage => .39 * wave,
+      CombatArt.archivist => .18 * sin(t * 2 * pi),
+      CombatArt.scribe => .09 * sin(t * 4 * pi) * wave,
+      _ => art.pitch * wave,
+    };
+    return end * t - Offset(0, rise);
   }
 
   void _projectile(Canvas canvas, Offset end, Color color, BattleFrame frame) {
     final flight = frame.contact;
     final fade = max(0.0, 1 - frame.recovery * 2.7);
     if (fade == 0) return;
-    final arrow = style == FightingStyle.bow;
-    final lift = arrow ? .07 : .18;
-    final tip = end * flight - Offset(0, sin(pi * flight) * lift);
-    if (arrow) {
-      canvas.translate(tip.dx, tip.dy);
-      canvas.rotate(atan2(end.dy - pi * lift * cos(pi * flight), end.dx));
-      _bolt(canvas, Offset.zero, color, fade * min(1, flight * 4));
+    if (style == FightingStyle.bow) {
+      if (art == CombatArt.truthsayer && frame.recovery > 0) {
+        canvas.translate(end.dx, end.dy);
+        _ring(canvas, color, .39 * frame.recovery, fade);
+      }
       return;
     }
+    if (art == CombatArt.oracle) {
+      canvas.save();
+      canvas.translate(end.dx, end.dy);
+      _ring(canvas, color, .16 * (1 - flight), fade * frame.draw);
+      canvas.restore();
+    }
+    final tip = _spellPath(end, flight);
     final charge = frame.draw + (1 - frame.draw) * min(1.0, flight * 5);
     if (style == FightingStyle.book) {
       canvas.save();
+      if (art == CombatArt.runekeeper) canvas.translate(end.dx, end.dy);
       canvas.rotate(clock.value * pi);
       _ring(canvas, color, .22 * charge, fade);
       final paint = Paint()
         ..color = color.withValues(alpha: fade * .88)
         ..style = PaintingStyle.stroke
         ..strokeWidth = .009;
-      for (int i = 0; i < 2; i++) {
-        canvas.rotate(pi / 4);
+      final seals = switch (art) {
+        CombatArt.scribe || CombatArt.lexicon => 1,
+        CombatArt.polymath => 4,
+        CombatArt.enchanter || CombatArt.archivist => 3,
+        _ => 2,
+      };
+      for (int i = 0; i < seals; i++) {
+        canvas.rotate(pi / (2 * seals));
         canvas.drawRect(Rect.fromCircle(center: Offset.zero, radius: .14 * charge), paint);
+      }
+      canvas.restore();
+    }
+    if (style == FightingStyle.staff) {
+      canvas.save();
+      canvas.translate(tip.dx, tip.dy);
+      canvas.rotate((art.pivot + flight) * 2 * pi);
+      final motes = switch (art) {
+        CombatArt.chronomancer => 12,
+        CombatArt.bishop || CombatArt.battlemage => 4,
+        CombatArt.archmage || CombatArt.wizard => 8,
+        CombatArt.alchemist || CombatArt.mage => 3,
+        _ => 6,
+      };
+      final light = Paint()..color = color.withValues(alpha: fade);
+      for (var i = 0; i < motes; i++) {
+        canvas.rotate(2 * pi / motes);
+        canvas.drawCircle(Offset(.13 * charge, 0), .015 * charge, light);
       }
       canvas.restore();
     }
     final paint = Paint();
     for (int i = 9; i >= 0; i--) {
       final p = max(0.0, flight - i * .032);
-      final point = end * p - Offset(0, sin(pi * p) * lift);
+      final point = _spellPath(end, p);
       paint.color = color.withValues(alpha: fade * (.58 - i * .06));
       canvas.drawCircle(point, .095 * charge * (1 - i / 10), paint);
     }
@@ -164,6 +192,7 @@ class WeaponTrail extends CustomPainter {
   bool shouldRepaint(WeaponTrail old) =>
       clock != old.clock ||
       style != old.style ||
+      art != old.art ||
       origin != old.origin ||
       target != old.target ||
       scale != old.scale ||

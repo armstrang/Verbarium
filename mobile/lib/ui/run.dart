@@ -659,7 +659,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
       setState(() => _pose = HeroPose.strike);
       _blowT = Timer(Dur.out, () {
         if (!mounted) return;
-        if (!FightingStyle.of(_g.job.garb).ranged) setState(() => _landN++);
+        if (!FightingStyle.of(_g.job.garb).ranged && !CombatArt.of(_g.job.id).planted) setState(() => _landN++);
         _blowT = Timer(Dur.hold, () {
           if (mounted) setState(land);
         });
@@ -710,7 +710,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     _blowT?.cancel();
     _blowT = Timer(Dur.slow, () {
       if (!mounted) return;
-      // three right in a row: the hero raises the weapon for a moment before standing easy again
+      // Three right in a row trigger the job’s challenge. The next answer can interrupt it.
       final run = _marks.length >= 3 && _marks.sublist(_marks.length - 3).every((m) => m);
       setState(() {
         _pose = pose == HeroPose.strike && run ? HeroPose.cheer : HeroPose.idle;
@@ -1140,8 +1140,22 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         final heroSize = max(0.0, min((h - 10) / 1.125, box.maxWidth * .42));
         const startX = 18.0;
         final style = FightingStyle.of(g.job.garb);
-        final target = Offset(box.maxWidth - foeRight - foe * .7, h - 4 - foe * .45);
-        final reach = style == FightingStyle.sword ? 1.02 : .86;
+        final target = Offset(
+          box.maxWidth - foeRight - foe * (style == FightingStyle.bow ? .54 : .7),
+          h -
+              4 -
+              switch (style) {
+                FightingStyle.bow => min(foe * .73, heroSize * .68),
+                FightingStyle.spear => min(foe * .68, heroSize * .63),
+                _ => foe * .45,
+              },
+        );
+        final art = CombatArt.of(g.job.id);
+        final reach = switch (style) {
+          FightingStyle.spear => 1.20,
+          FightingStyle.sword || FightingStyle.mace || FightingStyle.stick => 1.13,
+          _ => .94,
+        };
         final leapX = max(startX, target.dx - heroSize * reach);
         final hurt = _pose == HeroPose.hurt;
         return Stack(
@@ -1160,7 +1174,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
               child: AnimatedBuilder(
                 animation: _swing,
                 builder: (context, child) {
-                  final frame = BattleFrame(style, _swing.value, hurt: hurt);
+                  final frame = BattleFrame(style, _swing.value, hurt: hurt, art: art);
                   return Transform.translate(
                     offset: look.calm ? Offset.zero : frame.offset(leapX - startX, heroSize),
                     child: child,
@@ -1176,6 +1190,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                   livery: App.I.livery,
                   pose: _pose,
                   battle: _swing,
+                  bowTarget: target - Offset(startX, h - 6 - heroSize * 1.125),
                   size: heroSize,
                 ),
               ),
@@ -1212,7 +1227,8 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                       painter: WeaponTrail(
                         _swing,
                         style,
-                        origin: Offset(startX + heroSize * .69, h - 6 - heroSize * .67),
+                        art: art,
+                        origin: Offset(startX + heroSize * .77, h - 6 - heroSize * .73),
                         target: target,
                         scale: heroSize,
                         hurt: hurt,
@@ -1240,8 +1256,8 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
               ),
             if (!look.calm && _hitN > 0)
               Positioned(
-                right: foeRight - 8 + foe * 0.7 - 32,
-                bottom: 4 + foe * 0.45 - 32,
+                left: target.dx + 8 - 32,
+                top: target.dy - 32,
                 width: 64,
                 height: 64,
                 child: IgnorePointer(

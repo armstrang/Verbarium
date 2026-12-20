@@ -179,7 +179,7 @@ class Dur {
     milliseconds: 120,
   ); // the keyboard pushing the page, a short wait before something comes in
   static const out = Duration(milliseconds: 140);
-  static const windup = Duration(milliseconds: 110); // a weapon drawn back
+  static const windup = Duration(milliseconds: 175); // a weapon drawn back
   static const pop = Duration(milliseconds: 220); // a seal pressed, the arms' page opening, a heavy foe drawing back
   static const enter = Duration(milliseconds: 260);
   static const spark = Duration(milliseconds: 300);
@@ -188,7 +188,8 @@ class Dur {
   static const dust = Duration(milliseconds: 400);
   static const turn = Duration(milliseconds: 420); // a page of a book turned
   static const slow = Duration(milliseconds: 520);
-  static const returnStep = Duration(milliseconds: 300);
+  static const returnStep = Duration(milliseconds: 260);
+  static const taunt = Duration(milliseconds: 1580);
   static final swing = windup + out + hold + returnStep;
 
   // one after another in a list
