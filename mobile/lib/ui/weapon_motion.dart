@@ -19,13 +19,26 @@ class _Haft {
     final axis = t < 0 && foot != null ? x + (foot! - x) * (row - y) / (butt - y) : x + (tipX - x) * t;
     final flare = _smooth((t - .28) / .36);
     final shaft = min(width, .042);
-    final half = shaft + (width - shaft) * flare;
-    final flag = (banner && t > .01) || (!reverse && x > .66 && t > .18 && width > .05);
-    return (_unit(axis - half), flag ? 1.0 : _unit(axis + half));
+    final half = farHand && width < .10
+        ? width * (1 - .92 * _smooth((t - .22) / .78)) + .027 * (1 - _smooth((t - .04) / .19))
+        : shaft + (width - shaft) * flare;
+    final flag = !reverse && x > .66 && t > .18 && width > .05;
+    if (farHand && width > .1) {
+      // The hanging mace passes in front of the fur cuff on the rear boot.
+      final head = _smooth((row - .695) / .055);
+      return (
+        _unit(axis - .04) * (1 - head),
+        min(.315 + .13 * (1 - _smooth((row - .51) / .18)), axis + .04 + head * width),
+      );
+    }
+    final streamer = banner && row < y + .22;
+    final outerStaff = foot != null && foot! > .90;
+    final left = axis - half - (outerStaff && row >= y ? .015 : 0);
+    return (_unit(left), flag || streamer || outerStaff ? 1.0 : _unit(axis + half));
   }
 
   static const grips = {
-    'guardian': _Haft(.811, .41, .973, 0, .105, butt: .99, foot: .614),
+    'guardian': _Haft(.811, .41, .973, 0, .105, butt: .99, foot: .614, banner: true),
     'f-guardian': _Haft(.825, .341, .821, 0, .08, butt: .96, banner: true),
     'sentinel': _Haft(.91, .343, .905, 0, .081, butt: .973),
     'f-sentinel': _Haft(.821, .33, .82, 0, .077, butt: .97, banner: true),
@@ -46,7 +59,7 @@ class _Haft {
     'f-cleric': _Haft(.82, .26, .82, .033, .163, butt: .972),
     'paladin': _Haft(.784, .343, .898, 0, .14, butt: .474),
     'f-paladin': _Haft(.864, .295, .878, .033, .143, butt: .46),
-    'warlord': _Haft(.811, .36, .885, .014, .135, butt: .49),
+    'warlord': _Haft(.811, .36, .885, .014, .156, butt: .49),
     'f-warlord': _Haft(.839, .36, .878, .125, .137, butt: .87),
     'templar': _Haft(.793, .35, .857, 0, .143, butt: .52),
     'f-templar': _Haft(.828, .31, .84, 0, .139, butt: .945),
@@ -57,18 +70,18 @@ class _Haft {
     'paragon': _Haft(.773, .373, .895, 0, .169, butt: .55),
     'f-paragon': _Haft(.817, .51, .883, .316, .154, butt: .942),
     'berserker': _Haft(.745, .36, .832, 0, .163, butt: .493),
-    'f-berserker': _Haft(.398, .512, .155, .879, .133),
+    'f-berserker': _Haft(.398, .512, .151, .886, .152),
 
     'scout': _Haft(.752, .39, .94, .257, .066),
     'f-scout': _Haft(.91, .465, .793, .675, .05),
     'rogue': _Haft(.907, .302, .958, .121, .071),
-    'f-rogue': _Haft(.367, .532, .255, .696, .046),
+    'f-rogue': _Haft(.368, .521, .247, .68, .036),
     'nightblade': _Haft(.908, .347, .929, .065, .073),
-    'f-nightblade': _Haft(.48, .592, .576, .765, .039),
+    'f-nightblade': _Haft(.46, .561, .578, .76, .035),
     'assassin': _Haft(.892, .372, .932, .113, .076),
-    'f-assassin': _Haft(.359, .554, .216, .714, .048),
+    'f-assassin': _Haft(.338, .531, .218, .703, .037),
     'trickster': _Haft(.854, .359, .982, .145, .057),
-    'f-trickster': _Haft(.356, .596, .432, .751, .035),
+    'f-trickster': _Haft(.353, .578, .448, .745, .035),
     'phantom': _Haft(.894, .294, .988, .073, .056),
     'f-phantom': _Haft(.871, .441, .791, .63, .036),
 
@@ -114,65 +127,116 @@ class _Bow {
     'f-truthsayer': (Offset(.425, .285), Offset(.49, .407)),
   };
 
-  void _drawArm(
-    Canvas canvas,
-    ui.Image image,
-    _Rig rig,
-    _Stance stance,
-    double h,
-    Offset Function(double, double) point,
-    Offset nock,
-  ) {
-    final (shoulder, elbow) = arms[rig.sprite]!;
-    Offset at(Offset p) => point(p.dx, p.dy);
-    final root = at(shoulder);
-    final relaxed = at(hand);
-    final lifted = _smooth(stance.aim * 1.65);
-    if (lifted <= 0) return;
-    final loose = (rig.pose == HeroPose.strike || rig.pose == HeroPose.windup) && rig.battle != null
-        ? _smooth((BattleFrame(rig.style, rig.battle!.value, art: rig.art).contact) / .13)
-        : 0.0;
-    final cheek = point(.56, .209) - Offset(.042 * stance.release * h, 0);
-    final fingers = Offset.lerp(relaxed, Offset.lerp(nock, cheek, loose), lifted)!;
-    final bend = _hinge(root, fingers, h * .151, h * .169);
-    final anchor = max(stance.pull, loose);
-    final drawn = Offset(fingers.dx - .164 * h, fingers.dy + .018 * h);
-    final joint = Offset.lerp(at(elbow), Offset.lerp(bend, drawn, _smooth(anchor)), lifted)!;
+  // Inner silhouette at tenths of texture height. Cut the bow away from
+  // the jacket, quiver and front boot before posing the grip.
+  static const contours = {
+    'ranger': [.77, .81, .85, .85, .847, .85, .841, .818, .83, .83, .83],
+    'f-ranger': [.96, .91, .849, .862, .821, .84, .804, .776, .80, .80, .80],
+    'marksman': [.816, .835, .862, .823, .808, .807, .815, .815, .776, .76, .76],
+    'f-marksman': [.873, .826, .844, .886, .857, .863, .88, .844, .79, .743, .72],
+    'pathfinder': [.798, .806, .849, .83, .81, .80, .812, .747, .74, .74, .74],
+    'f-pathfinder': [.814, .819, .861, .875, .868, .870, .834, .817, .811, .80, .80],
+    'windrunner': [.691, .694, .786, .806, .789, .79, .804, .759, .75, .735, .73],
+    'f-windrunner': [.95, .903, .863, .852, .831, .842, .817, .81, .797, .79, .79],
+    'truthsayer': [.773, .798, .868, .847, .802, .811, .808, .806, .768, .768, .761],
+    'f-truthsayer': [1.0, 1.0, .835, .904, .875, .887, .861, .845, .816, .771, .768],
+  };
 
-    // A fold of the coat covers the vacated sleeve. Both endpoints follow
-    // the same skinned torso, including during a low Windrunner shot.
-    final crook = at(elbow);
-    final fold = Path()
-      ..moveTo(root.dx - .043 * h, root.dy)
-      ..lineTo(crook.dx - .047 * h, crook.dy)
-      ..lineTo(relaxed.dx - .047 * h, relaxed.dy + .082 * h)
-      ..lineTo(relaxed.dx + .039 * h, relaxed.dy + .039 * h)
-      ..lineTo(crook.dx + .045 * h, crook.dy)
-      ..lineTo(root.dx + .045 * h, root.dy)
-      ..close();
-    canvas.save();
-    canvas.clipPath(fold);
-    final bounds = fold.getBounds();
-    canvas.drawImageRect(
-      image,
-      Rect.fromLTWH(.19 * image.width, .5 * image.height, .18 * image.width, .24 * image.height),
-      bounds,
-      Paint()
-        ..filterQuality = FilterQuality.medium
-        ..color = Colors.white.withValues(alpha: lifted),
-    );
-    canvas.restore();
-    _sleeve(canvas, image, h, shoulder, elbow, root, joint, .041);
-    _sleeve(canvas, image, h, elbow, hand, joint, fingers, .033);
+  (double, double) edges(String sprite, double row) {
+    // The feathered hat extends past the upper limb, with a gap above it.
+    if (sprite == 'f-truthsayer' && row < .2) {
+      return (1 - .165 * _smooth((row - .1) / .035), 1);
+    }
+    final contour = contours[sprite]!;
+    final step = min(9, (row * 10).floor());
+    return (contour[step] + (contour[step + 1] - contour[step]) * (row * 10 - step), 1);
   }
 
-  void paint(Canvas canvas, _Rig rig, double h, _Stance stance, Offset Function(double, double) point, ui.Image image) {
-    if (h <= 0) return;
-    final top = point(upper.dx, upper.dy);
-    final bottom = point(lower.dx, lower.dy);
-    final grip = point(shelf.dx, shelf.dy);
+  void trimSleeve(Canvas canvas, _Skeleton bones, String sprite, Offset center, double h, Size size) {
+    final seam = switch (sprite) {
+      'f-marksman' || 'f-pathfinder' => .79,
+      'f-ranger' || 'f-truthsayer' => .767,
+      'ranger' || 'truthsayer' => .72,
+      _ => .70,
+    };
+    final x = seam + (1 - bones.activity) * (1 - seam);
+    // Clear the old string between the hat and bow when the grip lifts.
+    final brim = switch (sprite) {
+      'f-pathfinder' => .91,
+      'truthsayer' => .795,
+      'f-ranger' || 'f-truthsayer' || 'f-marksman' => .815,
+      'windrunner' => .727,
+      _ => .765,
+    };
+    final hat = brim + (1 - bones.activity) * (1 - brim);
+    final edge = Path()
+      ..fillType = PathFillType.evenOdd
+      ..addRect((Offset.zero & size).inflate(h));
+    for (final (i, uv) in [
+      if (sprite == 'f-truthsayer') ...[
+        const Offset(1.0, -.04),
+        const Offset(1.0, .115),
+        Offset(hat, .135),
+      ] else
+        Offset(hat, -.04),
+      Offset(hat, .20),
+      Offset(x, shelf.dy - .108),
+      Offset(x, shelf.dy - .048),
+      Offset(x, shelf.dy + .049),
+      Offset(x + .11, shelf.dy + .105),
+      Offset(1.4, shelf.dy + .105),
+      const Offset(1.4, -.04),
+    ].indexed) {
+      final p = center + bones.body.place(bones.local(uv)) * h;
+      if (i == 0) {
+        edge.moveTo(p.dx, p.dy);
+      } else {
+        edge.lineTo(p.dx, p.dy);
+      }
+    }
+    canvas.clipPath(edge..close());
+  }
+
+  void _drawArm(Canvas canvas, ui.Image image, _Rig rig, _Skeleton bones, double h, Offset center, Offset nock) {
+    final stance = bones.stance;
+    final (shoulder, elbow) = arms[rig.sprite]!;
+    Offset at(Offset uv) => center + bones.body.place(bones.local(uv)) * h;
+    final root = at(shoulder);
+    final relaxed = at(hand);
+    final lifted = _smooth(stance.aim * 2.25);
+    if (lifted <= 0) return;
+    final cheek = at(const Offset(.56, .209)) - Offset(.032 * stance.release * h, 0);
+    final released = rig.battle != null && (rig.pose == HeroPose.strike || rig.pose == HeroPose.windup)
+        ? _smooth(BattleFrame(rig.style, rig.battle!.value, art: rig.art).contact / .09)
+        : 0.0;
+    final target = Offset.lerp(relaxed, Offset.lerp(nock, cheek, released), lifted)!;
+    final arm = JointChain(root, target, h * .148, h * .167);
+    final crook = at(elbow);
+    // The elbow rotates towards the viewer as the hand returns to the jaw.
+    final anchor = _smooth(max(stance.pull, released) * 1.35);
+    final drawn = arm.end + Offset(-.151 * h, .012 * h);
+    final joint = Offset.lerp(crook, Offset.lerp(arm.hinge, drawn, anchor), lifted)!;
+    final fold = Path()
+      ..moveTo(root.dx - .036 * h, root.dy)
+      ..lineTo(crook.dx - .045 * h, crook.dy)
+      ..lineTo(relaxed.dx - .042 * h, relaxed.dy + .05 * h)
+      ..lineTo(relaxed.dx + .04 * h, relaxed.dy + .025 * h)
+      ..lineTo(crook.dx + .042 * h, crook.dy)
+      ..lineTo(root.dx + .042 * h, root.dy)
+      ..close();
+    _cloakFold(canvas, image, fold, h, lifted);
+    _sleeve(canvas, image, h, shoulder, elbow, root, joint, .041, lifted);
+    _sleeve(canvas, image, h, elbow, hand, joint, arm.end, .033, lifted);
+  }
+
+  void paint(Canvas canvas, _Rig rig, double h, _Skeleton bones, Offset center, ui.Image image) {
+    final stance = bones.stance;
+    Offset at(Offset uv) => center + bones.weapon.place(bones.local(uv)) * h;
+    final top = at(upper);
+    final bottom = at(lower);
+    final grip = at(shelf);
     final resting = Offset.lerp(top, bottom, _unit((grip.dy - top.dy) / (bottom.dy - top.dy)))!;
-    final anchor = point(.56, .209);
+    final anchor = center + bones.head.place(bones.local(const Offset(.56, .209))) * h;
     final nock = Offset.lerp(resting, Offset(anchor.dx, grip.dy), stance.pull)!;
     final line = Paint()
       ..color = Gilt.paper.withValues(alpha: .64 + .30 * stance.pull)
@@ -185,10 +249,10 @@ class _Bow {
         ..lineTo(bottom.dx, bottom.dy),
       line,
     );
-    _drawArm(canvas, image, rig, stance, h, point, nock);
+    _drawArm(canvas, image, rig, bones, h, center, nock);
     if (rig.battle == null || (rig.pose != HeroPose.windup && rig.pose != HeroPose.strike)) return;
     final frame = BattleFrame(rig.style, rig.battle!.value, art: rig.art);
-    final alpha = frame.contact == 0 ? _smooth((frame.draw - .23) / .35) : 1 - _smooth(frame.recovery * 2.8);
+    final alpha = frame.contact == 0 ? _smooth((frame.draw - .37) / .20) : 1 - _smooth(frame.recovery * 2.8);
     if (alpha <= 0) return;
     final start = nock + Offset(.365 * h, 0);
     final path = (rig.bowTarget ?? start + Offset(h * .65, 0)) - start;
@@ -285,8 +349,13 @@ Offset spellOrigin(String sprite, Offset topLeft, double size) {
   }
   final art = CombatArt.of(sprite.replaceFirst('f-', ''));
   final (load, _) = art.beats;
-  final scale = (1 - staff.gemY) / (1 - staff.y);
-  final dx = (staff.gemX - .5) * .60 + (.47 * load.lean + load.reach) * scale;
-  final dy = staff.gemY + (.78 * load.sink - load.lift) * scale;
-  return topLeft + Offset(.5 + dx * 1.125, max(.03, dy) * 1.125) * size;
+  final foot = Offset((staff.foot - .5) * .60, 1);
+  final grip = Offset((staff.x - .5) * .60, staff.y);
+  final gem = Offset((staff.gemX - .5) * .60, staff.gemY);
+  final hip = _Skeleton.hip;
+  final torso = _Bone(hip, hip + Offset(.115 * load.lean, .43 * load.sink), .83 * load.lean);
+  final wrist = torso.place(grip) + Offset(load.reach, -load.lift);
+  final axis = (wrist - foot).direction - (grip - foot).direction;
+  final focus = _Bone(foot, foot, axis).place(gem);
+  return topLeft + Offset(.5 + focus.dx * 1.125, max(.03, focus.dy) * 1.125) * size;
 }

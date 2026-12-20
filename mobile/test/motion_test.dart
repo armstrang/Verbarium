@@ -86,6 +86,43 @@ void main() {
     expect(tester.hasRunningAnimations, isFalse);
   });
 
+  test('joints retain their lengths at a fold, at full extension and beyond reach', () {
+    const pivot = Offset(.07, .26);
+    for (final (upper, lower) in [(.151, .169), (.22, .215), (.16, .16)]) {
+      for (final reverse in [false, true]) {
+        for (final distance in [0.0, .005, .06, .16, .31, .42, 2.0]) {
+          for (final rotation in [-2.4, -.7, 0.0, .8, 2.7]) {
+            final target = pivot + Offset.fromDirection(rotation, distance);
+            final chain = JointChain(pivot, target, upper, lower, reverse: reverse);
+            expect((chain.root - chain.hinge).distance, closeTo(upper, 1e-7));
+            expect((chain.end - chain.hinge).distance, closeTo(lower, 1e-7));
+            expect(
+              (chain.root - chain.end).distance,
+              closeTo(distance.clamp((upper - lower).abs(), upper + lower), 1e-7),
+            );
+          }
+        }
+      }
+    }
+  });
+
+  test('a planted foot and the torso lead the hand before a heavy blow', () {
+    final ready = (Dur.windup + Dur.out).inMicroseconds / Dur.swing.inMicroseconds;
+    final pose = BattleFrame(FightingStyle.mace, ready, art: CombatArt.ironclad);
+    expect(pose.transfer, greaterThan(pose.drive));
+    expect(pose.offset(120, 88), Offset.zero);
+    for (final job in Jobs.all) {
+      final style = FightingStyle.of(job.garb);
+      final art = CombatArt.of(job.id);
+      final rest = BattleFrame(style, 1, art: art);
+      expect(rest.load, 0);
+      expect(rest.transfer, 0);
+      final hurt = BattleFrame(style, .2, art: art, hurt: true);
+      expect(hurt.transfer, 0);
+      expect(hurt.load, 0);
+    }
+  });
+
   test('each weapon lands on the hit cue and recovers before the next card', () {
     expect(Jobs.all.map((job) => FightingStyle.of(job.garb)).toSet(), containsAll(FightingStyle.values));
     expect(Dur.swing, lessThan(Dur.readQuick));
