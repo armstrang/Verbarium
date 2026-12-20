@@ -1140,23 +1140,18 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         final heroSize = max(0.0, min((h - 10) / 1.125, box.maxWidth * .42));
         const startX = 18.0;
         final style = FightingStyle.of(g.job.garb);
-        final target = Offset(
-          box.maxWidth - foeRight - foe * (style == FightingStyle.bow ? .54 : .7),
-          h -
-              4 -
-              switch (style) {
-                FightingStyle.bow => min(foe * .73, heroSize * .68),
-                FightingStyle.spear => min(foe * .68, heroSize * .63),
-                _ => foe * .45,
-              },
-        );
         final art = CombatArt.of(g.job.id);
-        final reach = switch (style) {
-          FightingStyle.spear => 1.20,
-          FightingStyle.sword || FightingStyle.mace || FightingStyle.stick => 1.13,
-          _ => .94,
-        };
-        final leapX = max(startX, target.dx - heroSize * reach);
+        final spacing = CombatSpacing(
+          art: art,
+          style: style,
+          sprite: look.avatar.sprite(g.job.id),
+          origin: Offset(startX, h - 6),
+          width: heroSize,
+          enemy: Offset(box.maxWidth - foeRight - foe * .54, h - 4),
+          foeSize: foe,
+        );
+        final target = spacing.target;
+        final leapX = startX + spacing.stride;
         final hurt = _pose == HeroPose.hurt;
         return Stack(
           clipBehavior: Clip.none,
@@ -1168,6 +1163,38 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
               ),
             ),
             const Positioned.fill(child: Embers()),
+            AnimatedPositioned(
+              // struck, the foe is knocked back a step and reels; striking, it lunges at the hero (a heavy foe slower,
+              // after drawing back)
+              duration: Dur.of(en.boss ? Dur.enter : Dur.out, look.calm),
+              curve: Ease.enter,
+              right: look.calm
+                  ? foeRight
+                  : hurt
+                  ? 40
+                  : foeRight - (_struck ? 8 : 0) - (_foeWind ? 6 : 0),
+              bottom: 4,
+              child: AnimatedBuilder(
+                animation: _swing,
+                builder: (context, child) {
+                  if (look.calm || hurt || spacing.approach == 0) return child!;
+                  final frame = BattleFrame(style, _swing.value, art: art);
+                  return Transform.translate(offset: spacing.foeOffset(frame), child: child);
+                },
+                child: AnimatedRotation(
+                  turns: _struck && !look.calm ? 0.012 : 0,
+                  duration: Dur.of(Dur.out, look.calm),
+                  alignment: Alignment.bottomCenter,
+                  child: EnemySprite(
+                    sprite: en.sprite,
+                    tone: en.tone,
+                    size: foe,
+                    struck: _struck,
+                    beaten: _enemyHp <= 0 && !_charging,
+                  ),
+                ),
+              ),
+            ),
             Positioned(
               left: startX,
               bottom: 6,
@@ -1191,31 +1218,8 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                   pose: _pose,
                   battle: _swing,
                   bowTarget: target - Offset(startX, h - 6 - heroSize * 1.125),
+                  stride: spacing.stride,
                   size: heroSize,
-                ),
-              ),
-            ),
-            AnimatedPositioned(
-              // struck, the foe is knocked back a step and reels; striking, it lunges at the hero (a heavy foe slower,
-              // after drawing back)
-              duration: Dur.of(en.boss ? Dur.enter : Dur.out, look.calm),
-              curve: Ease.enter,
-              right: look.calm
-                  ? foeRight
-                  : hurt
-                  ? 40
-                  : foeRight - (_struck ? 8 : 0) - (_foeWind ? 6 : 0),
-              bottom: 4,
-              child: AnimatedRotation(
-                turns: _struck && !look.calm ? 0.012 : 0,
-                duration: Dur.of(Dur.out, look.calm),
-                alignment: Alignment.bottomCenter,
-                child: EnemySprite(
-                  sprite: en.sprite,
-                  tone: en.tone,
-                  size: foe,
-                  struck: _struck,
-                  beaten: _enemyHp <= 0 && !_charging,
                 ),
               ),
             ),
@@ -1228,7 +1232,13 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                         _swing,
                         style,
                         art: art,
-                        origin: Offset(startX + heroSize * .77, h - 6 - heroSize * .73),
+                        origin: style.ranged && !hurt
+                            ? spellOrigin(
+                                look.avatar.sprite(g.job.id),
+                                Offset(startX, h - 6 - heroSize * 1.125),
+                                heroSize,
+                              )
+                            : Offset(startX + heroSize * .77, h - 6 - heroSize * .73),
                         target: target,
                         scale: heroSize,
                         hurt: hurt,

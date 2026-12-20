@@ -57,7 +57,7 @@ class _Haft {
     'paragon': _Haft(.773, .373, .895, 0, .169, butt: .55),
     'f-paragon': _Haft(.817, .51, .883, .316, .154, butt: .942),
     'berserker': _Haft(.745, .36, .832, 0, .163, butt: .493),
-    'f-berserker': _Haft(.398, .512, .153, .887, .16),
+    'f-berserker': _Haft(.398, .512, .155, .879, .133),
 
     'scout': _Haft(.752, .39, .94, .257, .066),
     'f-scout': _Haft(.91, .465, .793, .675, .05),
@@ -85,7 +85,6 @@ class _Haft {
 /// Limbs and arrow shelf measured on each bow. The moving mesh and the
 /// string sample exactly the same points, including on the return stroke.
 class _Bow {
-  static const drawLength = .316;
   final Offset upper, shelf, lower, hand;
   const _Bow(this.upper, this.shelf, this.lower, this.hand);
   static const bows = {
@@ -100,17 +99,85 @@ class _Bow {
     'truthsayer': _Bow(Offset(0.831, 0.013), Offset(0.853, 0.397), Offset(0.81, 0.893), Offset(0.459, 0.563)),
     'f-truthsayer': _Bow(Offset(0.878, 0.141), Offset(0.919, 0.442), Offset(0.811, 0.91), Offset(0.542, 0.501)),
   };
-  void paint(Canvas canvas, _Rig rig, double h, double pull, Offset Function(double, double) point) {
+  // Shoulder, crook and glove in the original texture. The loose sleeve is
+  // redrawn as two links over the cloak when the string hand leaves the hip.
+  static const arms = {
+    'ranger': (Offset(.371, .265), Offset(.335, .389)),
+    'f-ranger': (Offset(.445, .267), Offset(.402, .374)),
+    'marksman': (Offset(.342, .30), Offset(.314, .407)),
+    'f-marksman': (Offset(.46, .276), Offset(.38, .374)),
+    'pathfinder': (Offset(.392, .305), Offset(.323, .423)),
+    'f-pathfinder': (Offset(.48, .258), Offset(.414, .397)),
+    'windrunner': (Offset(.435, .327), Offset(.348, .46)),
+    'f-windrunner': (Offset(.51, .253), Offset(.483, .405)),
+    'truthsayer': (Offset(.41, .34), Offset(.39, .453)),
+    'f-truthsayer': (Offset(.425, .285), Offset(.49, .407)),
+  };
+
+  void _drawArm(
+    Canvas canvas,
+    ui.Image image,
+    _Rig rig,
+    _Stance stance,
+    double h,
+    Offset Function(double, double) point,
+    Offset nock,
+  ) {
+    final (shoulder, elbow) = arms[rig.sprite]!;
+    Offset at(Offset p) => point(p.dx, p.dy);
+    final root = at(shoulder);
+    final relaxed = at(hand);
+    final lifted = _smooth(stance.aim * 1.65);
+    if (lifted <= 0) return;
+    final loose = (rig.pose == HeroPose.strike || rig.pose == HeroPose.windup) && rig.battle != null
+        ? _smooth((BattleFrame(rig.style, rig.battle!.value, art: rig.art).contact) / .13)
+        : 0.0;
+    final cheek = point(.56, .209) - Offset(.042 * stance.release * h, 0);
+    final fingers = Offset.lerp(relaxed, Offset.lerp(nock, cheek, loose), lifted)!;
+    final bend = _hinge(root, fingers, h * .151, h * .169);
+    final anchor = max(stance.pull, loose);
+    final drawn = Offset(fingers.dx - .164 * h, fingers.dy + .018 * h);
+    final joint = Offset.lerp(at(elbow), Offset.lerp(bend, drawn, _smooth(anchor)), lifted)!;
+
+    // A fold of the coat covers the vacated sleeve. Both endpoints follow
+    // the same skinned torso, including during a low Windrunner shot.
+    final crook = at(elbow);
+    final fold = Path()
+      ..moveTo(root.dx - .043 * h, root.dy)
+      ..lineTo(crook.dx - .047 * h, crook.dy)
+      ..lineTo(relaxed.dx - .047 * h, relaxed.dy + .082 * h)
+      ..lineTo(relaxed.dx + .039 * h, relaxed.dy + .039 * h)
+      ..lineTo(crook.dx + .045 * h, crook.dy)
+      ..lineTo(root.dx + .045 * h, root.dy)
+      ..close();
+    canvas.save();
+    canvas.clipPath(fold);
+    final bounds = fold.getBounds();
+    canvas.drawImageRect(
+      image,
+      Rect.fromLTWH(.19 * image.width, .5 * image.height, .18 * image.width, .24 * image.height),
+      bounds,
+      Paint()
+        ..filterQuality = FilterQuality.medium
+        ..color = Colors.white.withValues(alpha: lifted),
+    );
+    canvas.restore();
+    _sleeve(canvas, image, h, shoulder, elbow, root, joint, .041);
+    _sleeve(canvas, image, h, elbow, hand, joint, fingers, .033);
+  }
+
+  void paint(Canvas canvas, _Rig rig, double h, _Stance stance, Offset Function(double, double) point, ui.Image image) {
     if (h <= 0) return;
     final top = point(upper.dx, upper.dy);
     final bottom = point(lower.dx, lower.dy);
     final grip = point(shelf.dx, shelf.dy);
-    final resting = (top.dx + bottom.dx) * .5;
-    final nock = Offset(resting + (grip.dx - drawLength * h - resting) * pull, grip.dy);
+    final resting = Offset.lerp(top, bottom, _unit((grip.dy - top.dy) / (bottom.dy - top.dy)))!;
+    final anchor = point(.56, .209);
+    final nock = Offset.lerp(resting, Offset(anchor.dx, grip.dy), stance.pull)!;
     final line = Paint()
-      ..color = Gilt.paper.withValues(alpha: .58 + .42 * pull)
+      ..color = Gilt.paper.withValues(alpha: .64 + .30 * stance.pull)
       ..style = PaintingStyle.stroke
-      ..strokeWidth = h * .005;
+      ..strokeWidth = h * .0038;
     canvas.drawPath(
       Path()
         ..moveTo(top.dx, top.dy)
@@ -118,20 +185,19 @@ class _Bow {
         ..lineTo(bottom.dx, bottom.dy),
       line,
     );
+    _drawArm(canvas, image, rig, stance, h, point, nock);
     if (rig.battle == null || (rig.pose != HeroPose.windup && rig.pose != HeroPose.strike)) return;
     final frame = BattleFrame(rig.style, rig.battle!.value, art: rig.art);
-    final alpha = frame.contact == 0 ? min(1.0, frame.draw * 3) : max(0.0, 1 - frame.recovery * 2.7);
+    final alpha = frame.contact == 0 ? _smooth((frame.draw - .23) / .35) : 1 - _smooth(frame.recovery * 2.8);
     if (alpha <= 0) return;
-    // Both phases use the same nock. At release the arrow is still attached
-    // to the relaxed string, and its tail clears the bow as it flies.
-    final start = nock + Offset(.422 * h, 0);
+    final start = nock + Offset(.365 * h, 0);
     final path = (rig.bowTarget ?? start + Offset(h * .65, 0)) - start;
     void arrow(double progress, double lift) {
       final tip = start + path * progress - Offset(0, sin(progress * pi) * lift * h);
-      final angle = atan2(path.dy - pi * lift * h * cos(progress * pi), path.dx + h * .25);
+      final angle = atan2(path.dy - pi * lift * h * cos(progress * pi), max(.1 * h, path.dx));
       canvas.save();
       canvas.translate(tip.dx, tip.dy);
-      canvas.rotate(angle.clamp(-.43, .43) * _smooth(progress / .25));
+      canvas.rotate(angle.clamp(-.52, .52) * _smooth(progress / .25));
       canvas.scale(h);
       _drawArrow(canvas, rig.art.tint, alpha);
       canvas.restore();
@@ -146,24 +212,81 @@ class _Bow {
 
 void _drawArrow(Canvas canvas, Color tint, double alpha) {
   final paint = Paint()
-    ..color = tint.withValues(alpha: alpha)
-    ..strokeWidth = .021;
-  canvas.drawLine(const Offset(-.414, 0), Offset.zero, paint);
+    ..color = const Color(0xff382118).withValues(alpha: alpha)
+    ..strokeWidth = .013;
+  canvas.drawLine(const Offset(-.365, 0), Offset.zero, paint);
   paint
-    ..color = Colors.white.withValues(alpha: alpha)
-    ..strokeWidth = .008;
-  canvas.drawLine(const Offset(-.425, 0), Offset.zero, paint);
-  for (final x in [-.34, -.375]) {
-    canvas.drawLine(Offset(x, 0), Offset(x - .046, -.022), paint);
-    canvas.drawLine(Offset(x, 0), Offset(x - .046, .022), paint);
+    ..color = Gilt.light.withValues(alpha: alpha)
+    ..strokeWidth = .005;
+  canvas.drawLine(const Offset(-.365, -.002), Offset.zero, paint);
+  paint.color = tint.withValues(alpha: alpha);
+  for (final x in [-.30, -.326]) {
+    canvas.drawLine(Offset(x, 0), Offset(x - .036, -.014), paint);
+    canvas.drawLine(Offset(x, 0), Offset(x - .036, .014), paint);
   }
+  final tip = Path()
+    ..moveTo(0, 0)
+    ..lineTo(-.052, -.02)
+    ..lineTo(-.04, 0)
+    ..lineTo(-.052, .02)
+    ..close();
+  canvas.drawPath(tip, paint..color = Gilt.paper.withValues(alpha: alpha));
   canvas.drawPath(
-    Path()
-      ..moveTo(.012, 0)
-      ..lineTo(-.075, -.034)
-      ..lineTo(-.058, 0)
-      ..lineTo(-.075, .034)
-      ..close(),
-    paint,
+    tip,
+    paint
+      ..style = PaintingStyle.stroke
+      ..color = const Color(0xff573724).withValues(alpha: alpha),
   );
+}
+
+/// Grip, jewel and foot of the staff in the painted silhouette. The gem moves
+/// with the hand while the ferrule stays down, even inside a long robe.
+class _Staff {
+  final double x, y, gemX, gemY, foot;
+  const _Staff(this.x, this.y, this.gemX, this.gemY, this.foot);
+
+  static const grips = {
+    'mage': _Staff(.77, .40, .87, .135, .62),
+    'f-mage': _Staff(.86, .29, .89, .15, .72),
+    'wizard': _Staff(.81, .34, .88, .11, .68),
+    'f-wizard': _Staff(.83, .34, .88, .15, .75),
+    'bishop': _Staff(.80, .37, .84, .115, .71),
+    'f-bishop': _Staff(.83, .38, .88, .235, .72),
+    'mystic': _Staff(.805, .365, .88, .10, .736),
+    'f-mystic': _Staff(.83, .36, .875, .08, .77),
+    'alchemist': _Staff(.82, .37, .86, .12, .75),
+    'battlemage': _Staff(.814, .355, .88, .125, .71),
+    'f-battlemage': _Staff(.86, .38, .885, .20, .84),
+    'archmage': _Staff(.78, .38, .85, .13, .64),
+    'f-archmage': _Staff(.86, .34, .88, .135, .81),
+    'elder': _Staff(.79, .35, .85, .11, .7),
+    'f-elder': _Staff(.87, .35, .88, .1, .85),
+    'sage': _Staff(.83, .34, .87, .12, .71),
+    'f-sage': _Staff(.84, .32, .85, .17, .82),
+    'oracle': _Staff(.77, .40, .83, .13, .66),
+    'f-oracle': _Staff(.82, .30, .85, .1, .77),
+    'chronomancer': _Staff(.78, .40, .85, .13, .66),
+    'f-chronomancer': _Staff(.76, .34, .83, .15, .67),
+  };
+
+  double weight(double u, double v) {
+    final axis = v < y ? x + (gemX - x) * (y - v) / (y - gemY) : x + (foot - x) * (v - y) / (1 - y);
+    final width = .042 + .095 * (1 - _smooth((v - gemY) / .17));
+    return 1 - _smooth(((u - axis).abs() - width) / .087);
+  }
+}
+
+/// Emit at the raised focus or at the open pages, including the alchemist's flask.
+Offset spellOrigin(String sprite, Offset topLeft, double size) {
+  final staff = _Staff.grips[sprite];
+  if (staff == null) {
+    if (sprite == 'f-alchemist') return topLeft + Offset(.86, .22) * size;
+    return topLeft + Offset(.72, .405) * size;
+  }
+  final art = CombatArt.of(sprite.replaceFirst('f-', ''));
+  final (load, _) = art.beats;
+  final scale = (1 - staff.gemY) / (1 - staff.y);
+  final dx = (staff.gemX - .5) * .60 + (.47 * load.lean + load.reach) * scale;
+  final dy = staff.gemY + (.78 * load.sink - load.lift) * scale;
+  return topLeft + Offset(.5 + dx * 1.125, max(.03, dy) * 1.125) * size;
 }

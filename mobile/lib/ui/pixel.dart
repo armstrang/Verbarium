@@ -18,6 +18,8 @@ import 'theme.dart';
 part 'character_motion.dart';
 part 'weapon_motion.dart';
 part 'combat_art.dart';
+part 'skeleton.dart';
+part 'choreography.dart';
 
 // ---------------------------------------------------------------------------- tones and the board
 
@@ -1202,6 +1204,7 @@ class HeroSprite extends StatefulWidget {
   final HeroPose pose;
   final Animation<double>? battle;
   final Offset? bowTarget;
+  final double stride;
   final double size;
   final bool mirror;
 
@@ -1223,6 +1226,7 @@ class HeroSprite extends StatefulWidget {
     this.pose = HeroPose.idle,
     this.battle,
     this.bowTarget,
+    this.stride = 0,
     this.size = 72,
     this.mirror = false,
   });
@@ -1246,8 +1250,10 @@ class _HeroSpriteState extends State<HeroSprite> with TickerProviderStateMixin {
   void _syncMotion() {
     _calm = Look.of(context).calm || widget.shadow || (widget.size < 64 && widget.pose == HeroPose.idle);
     final arena = widget.battle != null && widget.jobId != null && !_calm;
-    if (!arena || (widget.pose != HeroPose.idle && widget.pose != HeroPose.cheer)) {
+    if (!arena) {
       _taunt.reset();
+    } else if (widget.pose != HeroPose.idle && widget.pose != HeroPose.cheer) {
+      _taunt.stop();
     } else if (!_inArena) {
       _taunt.forward(from: 0);
     }
@@ -1276,6 +1282,7 @@ class _HeroSpriteState extends State<HeroSprite> with TickerProviderStateMixin {
         oldWidget.pose != widget.pose ||
         oldWidget.jobId != widget.jobId ||
         oldWidget.battle != widget.battle) {
+      if (widget.pose == HeroPose.idle && !_taunt.isAnimating) _taunt.reset();
       _syncMotion();
       if (_inArena &&
           (widget.pose == HeroPose.cheer && oldWidget.pose != HeroPose.cheer ||
@@ -1337,6 +1344,7 @@ class _HeroSpriteState extends State<HeroSprite> with TickerProviderStateMixin {
             CombatArt.of(id!),
             _taunt,
             widget.bowTarget,
+            h > 0 ? widget.stride / h : 0,
           );
     Widget gear(Widget child, double x, double y, {bool guard = false}) =>
         rig?.accessory(child, x: x, y: y, guard: guard) ?? child;

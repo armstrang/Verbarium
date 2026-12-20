@@ -46,13 +46,13 @@ class WeaponTrail extends CustomPainter {
     } else if (style.ranged) {
       _projectile(canvas, end, color, frame);
     } else {
-      final sweep = ((frame.contact - .34) / .66).clamp(0.0, 1.0);
+      final sweep = frame.drive;
       final fade = max(0.0, 1 - frame.recovery * 1.8);
       canvas.translate(end.dx, end.dy);
       canvas.rotate(art.pitch);
       switch (style) {
         case FightingStyle.spear:
-          // The tip glint follows the actual shaft inside the hero mesh.
+          // The impact spreads from the point of contact.
           if (frame.recovery > 0) _ring(canvas, color, .31 * frame.recovery, fade);
         case FightingStyle.dagger:
           canvas.scale(.78);
@@ -63,7 +63,7 @@ class WeaponTrail extends CustomPainter {
           }
         default:
           if (rising || art == CombatArt.monk) canvas.scale(1, -1);
-          _slash(canvas, color, sweep, fade);
+          _slash(canvas, color, sweep, fade * .66);
           if (style == FightingStyle.mace && frame.recovery > 0) {
             _ring(canvas, color, frame.recovery * .52, fade);
           }

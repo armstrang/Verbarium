@@ -50,9 +50,10 @@ void main() {
     expect(Ease.seal, isA<Curve>());
   });
 
-  Widget host(Widget child, {bool calm = false, Pal pal = Pal.day}) => MaterialApp(
+  Widget host(Widget child, {bool calm = false, Pal pal = Pal.day, Avatar avatar = Avatar.male}) => MaterialApp(
     home: Look(
       pal: pal,
+      avatar: avatar,
       rank: 2,
       calm: calm,
       child: Material(child: Center(child: child)),
@@ -142,6 +143,97 @@ void main() {
     expect(step(CombatArt.guardian).dy, 0);
   });
 
+  test('fighters share a contact point even across a wide arena', () {
+    final cue = (Dur.windup + Dur.out + Dur.hold).inMicroseconds / Dur.swing.inMicroseconds;
+    for (final avatar in Avatar.values) {
+      for (final job in Jobs.all) {
+        final art = CombatArt.of(job.id);
+        final style = FightingStyle.of(job.garb);
+        for (final width in [95.0, 155.0]) {
+          const enemy = Offset(410, 180);
+          final spacing = CombatSpacing(
+            art: art,
+            style: style,
+            sprite: avatar.sprite(job.id),
+            origin: const Offset(18, 178),
+            width: width,
+            enemy: enemy,
+            foeSize: 165,
+          );
+          BattleFrame frame(double t) => BattleFrame(style, t, art: art);
+          expect(spacing.foeOffset(frame(0)), Offset.zero);
+          expect(spacing.foeOffset(frame(1)), Offset.zero);
+          expect(spacing.stride == 0, style.ranged || art.planted, reason: job.id);
+          expect(spacing.approach, greaterThanOrEqualTo(0));
+          final foeAtHit = enemy + spacing.foeOffset(frame(cue));
+          expect(foeAtHit.dx, closeTo(spacing.target.dx, .001), reason: job.id);
+          expect(spacing.target.dy, inInclusiveRange(0, enemy.dy), reason: job.id);
+          expect(frame(cue + .035).drive, closeTo(1, .001));
+        }
+      }
+    }
+  });
+
+  test('a heavy wind-up trails a quick cut and the release has no gap', () {
+    final heavy = BattleFrame(FightingStyle.mace, .14, art: CombatArt.ironclad);
+    final quick = BattleFrame(FightingStyle.dagger, .14, art: CombatArt.scout);
+    expect(heavy.draw, lessThan(quick.draw));
+    for (final job in Jobs.all) {
+      final style = FightingStyle.of(job.garb);
+      final art = CombatArt.of(job.id);
+      for (final fps in [60, 120]) {
+        final frames = (Dur.swing.inMicroseconds * fps / Duration.microsecondsPerSecond).ceil();
+        for (var i = 0; i <= frames; i++) {
+          final frame = BattleFrame(style, i / frames, art: art);
+          if (frame.contact > 0 && frame.contact < 1) {
+            expect(frame.draw + frame.drive, closeTo(1, .001), reason: job.id);
+          }
+        }
+      }
+    }
+  });
+
+  Future<List<int>?> pixels(WidgetTester tester, Key key) => tester.runAsync(() async {
+    final boundary = tester.renderObject<RenderRepaintBoundary>(find.byKey(key));
+    final frame = await boundary.toImage();
+    final bytes = await frame.toByteData(format: ui.ImageByteFormat.rawRgba);
+    frame.dispose();
+    return bytes!.buffer.asUint8List();
+  });
+
+  testWidgets('drawing a bow never drags the archer’s boots along with the string', (tester) async {
+    const key = ValueKey('archer');
+    final swing = AnimationController(vsync: tester, duration: Dur.swing);
+    addTearDown(swing.dispose);
+    for (final avatar in Avatar.values) {
+      for (final job in Jobs.all.where((job) => FightingStyle.of(job.garb) == FightingStyle.bow)) {
+        swing.value = 0;
+        await tester.pumpWidget(
+          host(
+            RepaintBoundary(
+              key: key,
+              child: HeroSprite(jobId: job.id, garb: job.garb, battle: swing, pose: HeroPose.windup, size: 160),
+            ),
+            avatar: avatar,
+          ),
+        );
+        final image = find.byType(Image);
+        final provider = tester.widget<Image>(image).image;
+        final context = tester.element(image);
+        await tester.runAsync(() => precacheImage(provider, context));
+        await tester.pump();
+        final rest = (await pixels(tester, key))!;
+        swing.value = Dur.windup.inMicroseconds / Dur.swing.inMicroseconds;
+        await tester.pump();
+        final drawn = (await pixels(tester, key))!;
+        final feet = rest.length - 160 * 4 * 6;
+        expect(drawn, isNot(equals(rest)));
+        expect(drawn.sublist(feet), rest.sublist(feet), reason: avatar.sprite(job.id));
+      }
+    }
+    await tester.pumpWidget(const SizedBox.shrink());
+  });
+
   testWidgets('breathing moves the illustration above planted boots and stops with calm motion', (tester) async {
     const key = ValueKey('figure');
     final hero = HeroSprite(jobId: 'blade', garb: Jobs.byId('blade').garb, size: 160);
@@ -156,25 +248,18 @@ void main() {
     await tester.runAsync(() => precacheImage(provider, context));
     await tester.pump();
 
-    Future<List<int>?> pixels() => tester.runAsync(() async {
-      final boundary = tester.renderObject<RenderRepaintBoundary>(find.byKey(key));
-      final frame = await boundary.toImage();
-      final bytes = await frame.toByteData(format: ui.ImageByteFormat.rawRgba);
-      frame.dispose();
-      return bytes!.buffer.asUint8List();
-    });
-    final first = (await pixels())!;
+    final first = (await pixels(tester, key))!;
     await tester.pump(Dur.breathing ~/ 8);
-    final next = (await pixels())!;
+    final next = (await pixels(tester, key))!;
     expect(next, isNot(equals(first)));
     final feet = first.length - 160 * 4 * 6;
     expect(next.sublist(feet), first.sublist(feet));
     await tester.pumpWidget(figure(true));
     await tester.pump();
     expect(tester.hasRunningAnimations, isFalse);
-    final still = await pixels();
+    final still = await pixels(tester, key);
     await tester.pump(Dur.breathing ~/ 4);
-    expect(await pixels(), still);
+    expect(await pixels(tester, key), still);
   });
 
   test('a blow is drawn back and swung through: two poses of their own', () {
