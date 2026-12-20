@@ -72,7 +72,8 @@ class BattleFrame {
     final through = _unit((contact - delay) / (1 - delay));
     final release = switch (style) {
       FightingStyle.bow => _smooth(contact / arrowRelease),
-      FightingStyle.staff || FightingStyle.book => _smooth(contact / (.38 + delay)),
+      FightingStyle.staff || FightingStyle.book => _castDrive(contact, delay),
+      FightingStyle.mace when art == CombatArt.berserker => _smooth(through),
       FightingStyle.mace => _smooth(through * through),
       FightingStyle.dagger => _smooth(through / .83),
       FightingStyle.spear when art == CombatArt.bulwark => _smooth(through / .58),
@@ -83,6 +84,7 @@ class BattleFrame {
     return BattleFrame._(style, art, draw, drive, travel, contact, recovery, 0);
   }
 
+  static double _castDrive(double contact, double delay) => _smooth(contact / (.38 + delay));
   static const arrowRelease = .24;
   // Keep the contact silhouette for a few frames before releasing the weight.
   static double _retreat(double recovery) => _smooth((recovery - .135) / .865);
@@ -119,11 +121,15 @@ class BattleFrame {
 class _Pin {
   final double x, y, head, hem, shaft, front, leg, knee, ankle, lumbar;
   final Offset rest;
-  _Pin(this.x, this.y, double aspect, _Staff? staff)
+  final double sleeve;
+  _Pin(this.x, this.y, double aspect, _Focus? staff)
     : rest = Offset((x - .5) * aspect, y),
       lumbar = _smooth((y - .34) / .12),
       head = 1 - _smooth((y - .165) / .095),
       shaft = staff?.weight(x, y) ?? 0,
+      sleeve = staff == null
+          ? 0
+          : 1 - _smooth((Offset((x - staff.x) * aspect + .075, y - staff.y - .048)).distance / .117),
       front = _smooth((x - .42) / .18),
       leg = _smooth((y - .47) / .145),
       knee = _smooth((y - .66) / .15),
@@ -138,6 +144,7 @@ class _Stance {
   final bool farHand;
   final double hip, aim, release, twist;
   final Footwork steps;
+  final SpellCast? cast;
   Offset get pelvis => steps.support(Offset(hip, rise));
 
   const _Stance({
@@ -159,6 +166,7 @@ class _Stance {
     required this.hip,
     required this.twist,
     required this.steps,
+    required this.cast,
   });
 }
 
@@ -229,6 +237,9 @@ class _Rig {
     final bow = style == FightingStyle.bow;
     final heavy = style == FightingStyle.mace;
     final spear = style == FightingStyle.spear;
+    final casting =
+        action != null && pose != HeroPose.hurt && (style == FightingStyle.book || style == FightingStyle.staff);
+    final cast = casting ? SpellCast(sprite, action) : null;
     final farHand = _Haft.grips[sprite]?.farHand ?? false;
     final feint = art.feints ? sin(back * pi) * back : 0.0;
     final contact = action?.contact ?? hit;
@@ -269,20 +280,26 @@ class _Rig {
     final lift = (first.lift * a + second.lift * b) * .53 + accent * .025;
     final sink = first.dip * a + second.dip * b + land.sink * transfer + load.sink * weighted;
     final ready = battle != null ? .016 * steady : 0.0;
-    final handDrive = hit + .24 * lead;
+    // The low grip must clear the hip before the mace head swings through.
+    final berserker = art == CombatArt.berserker;
+    final lowSwing = berserker && farHand;
+    final extension = art.gripExtension(farHand);
+    final handDrive = hit + (berserker ? .45 : .24) * lead;
     final reach =
-        load.reach * max(0.0, back - .24 * lead) +
+        (lowSwing ? -.07 : load.reach) * max(0.0, back - .24 * lead) +
         land.reach * handDrive +
-        (farHand ? .127 * hit : 0) +
+        extension.dx * (lowSwing ? handDrive : hit) +
         .006 * sway * steady +
         .055 * roll +
         feint * .079 +
         aim * .065;
     final sweep =
-        load.roll * back +
+        (lowSwing ? -.38 : load.roll) * back +
         land.roll * hit +
         (art.reverses
                 ? -.16
+                : berserker
+                ? .12
                 : heavy
                 ? .38
                 : .18) *
@@ -290,6 +307,7 @@ class _Rig {
     final pointing = spear || art.thrust;
     final turn = roll + .022 * sway * steady + .15 * flourish + (pointing ? load.roll * back : sweep) + .39 * feint;
     return _Stance(
+      cast: cast,
       lean: lean * .83 + ready,
       hip: lean * .115 + .018 * transfer + .017 * accent + .026 * lead - .015 * weighted,
       twist: .095 * lead - .04 * weighted + .035 * follow,
@@ -308,6 +326,7 @@ class _Rig {
           (first.nod * a + second.nod * b) * .68 +
           .105 * scanning * sin(4 * pi * t) +
           (reading ? .09 : .044) * gesture +
+          (casting ? (style == FightingStyle.book ? .11 : -.055) * back - .07 * hit : 0) +
           .016 * sin(phase * 2 - .55) -
           .085 * hurt -
           .07 * lead -
@@ -319,8 +338,13 @@ class _Rig {
           .012 * gesture * steady -
           load.lift * back -
           land.lift * hit -
-          (heavy ? .069 : .036) * arc -
-          (farHand ? .095 * hit : 0) -
+          (lowSwing
+                  ? -.026
+                  : heavy
+                  ? .069
+                  : .036) *
+              arc +
+          extension.dy * hit -
           .09 * cheer -
           .05 * aim +
           (heavy ? .05 : .019) * follow +
@@ -421,7 +445,7 @@ class _Skin {
   final _Blade? blade;
   final _Haft? haft;
   final _Bow? bow;
-  final _Staff? staff;
+  final _Focus? staff;
   late final Offset grip =
       bow?.shelf ?? Offset(haft?.x ?? blade?.x ?? staff?.x ?? .80, haft?.y ?? blade?.y ?? staff?.y ?? .38);
   _Pin pin(double x, double y) => _Pin(x, y, aspect, staff);
@@ -439,7 +463,7 @@ class _Skin {
     : blade = _Blade.cuts[rig.sprite],
       haft = _Haft.grips[rig.sprite],
       bow = _Bow.bows[rig.sprite],
-      staff = _Staff.grips[rig.sprite],
+      staff = _Focus.grips[rig.sprite],
       shader = ui.ImageShader(
         image,
         TileMode.clamp,
@@ -456,6 +480,7 @@ class _Skin {
     final ys = {
       for (int i = 0; i <= rows; i++) i / rows,
       if (cut != null) ...[cut.top, cut.bottom],
+      if (staff != null) ...[.185, .215, staff!.y, staff!.gemY],
       if (pole != null || bow != null) ...[grip.dy, top, bottom],
     }.toList()..sort();
     final indices = <int>[];
@@ -533,7 +558,12 @@ class _Skin {
         }
       }
     } else {
-      final xs = {for (int i = 0; i <= columns; i++) i / columns, if (cut != null) cut.edge}.toList()..sort();
+      final xs = {
+        for (int i = 0; i <= columns; i++) i / columns,
+        if (cut != null) cut.edge,
+        if (staff != null) ...[.711, .792, staff!.x, staff!.gemX],
+        if (staff?.crown case final edge?) ...[edge - .024, edge],
+      }.toList()..sort();
       for (final y in ys) {
         for (final x in xs) {
           final i = pins.length;

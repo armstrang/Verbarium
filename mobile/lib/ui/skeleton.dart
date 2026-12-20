@@ -127,6 +127,7 @@ class _Skeleton {
   late final _Leg front, rear;
   late final JointChain arm;
   late final Offset hand;
+  late final Offset elbowShift;
   late final double activity;
   static const hip = Offset(0, .528);
   static const waist = Offset(0, .394);
@@ -151,7 +152,7 @@ class _Skeleton {
     return JointChain(root, root + axis * radius, .151, .169);
   }
 
-  _Skeleton(this.stance, this.aspect, this.grip, _Bow? bow, _Staff? staff) {
+  _Skeleton(this.stance, this.aspect, this.grip, _Bow? bow, _Focus? staff) {
     final s = stance;
     final pelvis = s.pelvis;
     lumbar = lowerBack(pelvis, s.lean, s.twist);
@@ -166,24 +167,42 @@ class _Skeleton {
       final raised = shoulder + Offset(.352, -.024 + .017 * s.release);
       wanted = Offset.lerp(wanted, raised, _smooth(s.aim * 1.35))!;
     }
-    arm = reach(shoulder, wanted);
-    activity = _smooth((arm.end - body.place(wrist)).distance / .07);
-    if (staff != null) {
-      final foot = local(Offset(staff.foot, 1));
-      final angle = (arm.end - foot).direction - (wrist - foot).direction;
+    final reaching = reach(shoulder, wanted);
+    activity = _smooth((reaching.end - body.place(wrist)).distance / .07);
+    if (staff != null && staff.planted) {
+      final foot = local(Offset(staff.endX!, staff.endY!));
+      final angle = (reaching.end - foot).direction - (wrist - foot).direction;
       weapon = _Bone(foot, foot, angle);
-      hand = weapon.place(wrist);
+    } else if (staff != null) {
+      weapon = body;
     } else {
-      hand = arm.end;
-      weapon = _Bone(wrist, hand, s.lean * .34 - s.aim * .055 + s.release * .055);
+      weapon = _Bone(wrist, reaching.end, s.lean * .34 - s.aim * .055 + s.release * .055);
+    }
+    hand = staff == null ? reaching.end : _prop(wrist);
+    if (s.cast case final cast?) {
+      // Solve the sleeve from the actual grip, including a grounded staff's
+      // circular path. Only the elbow delta is projected onto the fabric.
+      final rest = reach(shoulder, body.place(wrist));
+      arm = reach(shoulder, hand);
+      elbowShift = (arm.hinge - rest.hinge) * (.52 * cast.strength);
+    } else {
+      arm = reaching;
+      elbowShift = Offset.zero;
     }
   }
 
   Offset local(Offset uv) => Offset((uv.dx - .5) * aspect, uv.dy);
 
+  Offset _prop(Offset rest) {
+    final cast = stance.cast;
+    if (cast == null) return weapon.place(rest);
+    if (cast.strength == 1) return cast._prop.place(rest);
+    return Offset.lerp(weapon.place(rest), cast._prop.place(rest), cast.strength)!;
+  }
+
   Offset project(_Pin p) {
     final rest = p.rest;
-    if (p.shaft == 1) return weapon.place(rest);
+    if (p.shaft == 1) return _prop(rest);
     if (p.head == 1 && p.shaft == 0) return head.place(rest);
     var result = body.place(rest);
     if (p.lumbar > 0 && p.leg < 1) result = Offset.lerp(result, lumbar.place(rest), p.lumbar)!;
@@ -197,7 +216,8 @@ class _Skeleton {
       result = Offset.lerp(result, leg, p.leg)!;
     }
     if (p.hem > 0) result += Offset(stance.flutter, -stance.flutter * .36) * p.hem;
-    if (p.shaft > 0) result = Offset.lerp(result, weapon.place(rest), p.shaft)!;
+    if (p.sleeve > 0) result += elbowShift * p.sleeve;
+    if (p.shaft > 0) result = Offset.lerp(result, _prop(rest), p.shaft)!;
     return result;
   }
 }
@@ -228,18 +248,28 @@ class CombatSpacing {
     final grip = Offset(pole?.x ?? blade?.x ?? .8, pole?.y ?? blade?.y ?? .38);
     final tip = Offset(pole?.tipX ?? blade?.tipX ?? .95, pole?.tipY ?? blade?.tip ?? 0);
     final far = pole?.farHand ?? false;
-    final aspect = sprite.startsWith('f-') ? .50 : .61;
+    final aspect = switch (sprite) {
+      'f-berserker' => 234 / 490,
+      'berserker' => 319 / 470,
+      _ => sprite.startsWith('f-') ? .50 : .61,
+    };
     final extension = Offset((tip.dx - grip.dx) * aspect, tip.dy - grip.dy).distance;
     final pelvis = Offset(.115 * strike.lean + .018, strike.sink * .43);
     final lean = strike.lean * .83;
     final torso = _Skeleton.chest(_Skeleton.lowerBack(pelvis, lean, 0), lean);
     final wanted =
         torso.place(Offset((grip.dx - .5) * aspect, grip.dy)) +
-        Offset(strike.reach + (far ? .127 : 0), -strike.lift - (far ? .095 : 0));
+        Offset(strike.reach, -strike.lift) +
+        art.gripExtension(far);
     final wrist = _Skeleton.reach(torso.place(_Skeleton.socket(far)), wanted).end;
     final contact = origin + Offset(width * .5, -h) + (wrist + Offset.fromDirection(art.pitch, extension)) * h;
     final gap = max(0.0, enemy.dx - contact.dx);
-    final step = art.planted ? 0.0 : min(gap, h * (art.leaps ? .31 : .23));
+    final strideLimit = art == CombatArt.berserker
+        ? .16
+        : art.leaps
+        ? .31
+        : .23;
+    final step = art.planted ? 0.0 : min(gap, h * strideLimit);
     return CombatSpacing._(step, gap - step, contact + Offset(step, 0));
   }
 

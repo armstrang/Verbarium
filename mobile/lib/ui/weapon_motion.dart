@@ -303,61 +303,125 @@ void _drawArrow(Canvas canvas, Color tint, double alpha) {
   );
 }
 
-/// Grip, jewel and foot of the staff in the painted silhouette. The gem moves
-/// with the hand while the ferrule stays down, even inside a long robe.
-class _Staff {
-  final double x, y, gemX, gemY, foot;
-  const _Staff(this.x, this.y, this.gemX, this.gemY, this.foot);
+/// Per-painting aspect, hand, emission point and (for shafts) lower end.
+/// Coordinates are fractions of the source texture. Only full-length staves
+/// pivot on the ground. Sceptres, the flask and books travel with the hand.
+class _Focus {
+  final double aspect, x, y, gemX, gemY;
+  final double? endX, endY, crown;
+  final bool isFlask;
+  const _Focus(this.aspect, this.x, this.y, this.gemX, this.gemY, [this.endX, this.endY, this.crown]) : isFlask = false;
+  const _Focus.flask(this.aspect, this.x, this.y, this.gemX, this.gemY)
+    : isFlask = true,
+      endX = null,
+      endY = null,
+      crown = null;
 
   static const grips = {
-    'mage': _Staff(.77, .40, .87, .135, .62),
-    'f-mage': _Staff(.86, .29, .89, .15, .72),
-    'wizard': _Staff(.81, .34, .88, .11, .68),
-    'f-wizard': _Staff(.83, .34, .88, .15, .75),
-    'bishop': _Staff(.80, .37, .84, .115, .71),
-    'f-bishop': _Staff(.83, .38, .88, .235, .72),
-    'mystic': _Staff(.805, .365, .88, .10, .736),
-    'f-mystic': _Staff(.83, .36, .875, .08, .77),
-    'alchemist': _Staff(.82, .37, .86, .12, .75),
-    'battlemage': _Staff(.814, .355, .88, .125, .71),
-    'f-battlemage': _Staff(.86, .38, .885, .20, .84),
-    'archmage': _Staff(.78, .38, .85, .13, .64),
-    'f-archmage': _Staff(.86, .34, .88, .135, .81),
-    'elder': _Staff(.79, .35, .85, .11, .7),
-    'f-elder': _Staff(.87, .35, .88, .1, .85),
-    'sage': _Staff(.83, .34, .87, .12, .71),
-    'f-sage': _Staff(.84, .32, .85, .17, .82),
-    'oracle': _Staff(.77, .40, .83, .13, .66),
-    'f-oracle': _Staff(.82, .30, .85, .1, .77),
-    'chronomancer': _Staff(.78, .40, .85, .13, .66),
-    'f-chronomancer': _Staff(.76, .34, .83, .15, .67),
+    'mage': _Focus(.6537, .7696, .3957, .8632, .1295, .6211, .9856, .733),
+    'f-mage': _Focus(.5772, .8553, .295, .8864, .1475, .7181, .9245, .782),
+    'wizard': _Focus(.6806, .8065, .3381, .8753, .1043, .7008, .9173, .767),
+    'f-wizard': _Focus(.5988, .8304, .3417, .8845, .1547, .7403, .9568, .754),
+    'bishop': _Focus(.6846, .7942, .3669, .8415, .1259, .7049, .9496, .686),
+    'f-bishop': _Focus(.5562, .8298, .3993, .8686, .2338, .791, .5, .747),
+    'mystic': _Focus(.6941, .8058, .3597, .8783, .0935, .7488, .9137, .753),
+    'f-mystic': _Focus(.5149, .8283, .259, .8703, .0899, .7794, .9604, .738),
+    'alchemist': _Focus(.5872, .8185, .3633, .8553, .1223, .7573, .8022, .714),
+    'f-alchemist': _Focus.flask(.4849, .8783, .241, .8709, .2014),
+    'battlemage': _Focus(.6801, .8068, .3525, .8597, .1187, .7645, .5288, .734),
+    'f-battlemage': _Focus(.5152, .8491, .3741, .8771, .1978, .8352, .554, .759),
+    'archmage': _Focus(.7415, .7717, .3849, .8541, .1331, .6892, .964, .724),
+    'f-archmage': _Focus(.5922, .8584, .3381, .8705, .1331, .7976, .964, .769),
+    'elder': _Focus(.6779, .7865, .3381, .8502, .0863, .7176, .8597, .709),
+    'f-elder': _Focus(.5783, .867, .3561, .8794, .0971, .8359, .9568, .764),
+    'sage': _Focus(.6742, .8254, .3345, .8735, .1151, .7241, .8597, .731),
+    'f-sage': _Focus(.5104, .8594, .3237, .8665, .1619, .8171, .9209, .754),
+    'oracle': _Focus(.6548, .7692, .3885, .8351, .1259, .6538, .982, .658),
+    'f-oracle': _Focus(.5255, .8286, .295, .8491, .1115, .7738, .964, .712),
+    'chronomancer': _Focus(.6713, .7733, .3957, .8429, .1295, .6661, .982, .674),
+    'f-chronomancer': _Focus(.5619, .7561, .3345, .8201, .1475, .628, .9496, .7),
+    'scribe': _Focus(.5618, .7113, .3561, .8009, .2482),
+    'f-scribe': _Focus(.4157, .751, .3885, .8375, .3022),
+    'enchanter': _Focus(.6283, .6946, .3813, .8206, .295),
+    'f-enchanter': _Focus(.5217, .7896, .3561, .8586, .2662),
+    'runekeeper': _Focus(.6349, .772, .3813, .8513, .2626),
+    'f-runekeeper': _Focus(.5472, .7826, .3741, .8287, .2878),
+    'loremaster': _Focus(.6482, .8163, .3849, .8718, .259),
+    'f-loremaster': _Focus(.5372, .7076, .3885, .721, .3094),
+    'lexicon': _Focus(.7134, .732, .3849, .8076, .2518),
+    'f-lexicon': _Focus(.4675, .8232, .3741, .8232, .2842),
+    'archivist': _Focus(.6373, .7032, .3705, .8048, .2338),
+    'f-archivist': _Focus(.4488, .8286, .3813, .8206, .2986),
+    'polymath': _Focus(.7008, .695, .3957, .8028, .2518),
+    'f-polymath': _Focus(.5323, .8581, .3885, .8852, .3273),
   };
 
+  Offset local(double u, double v) => Offset((u - .5) * aspect, v);
+  Offset get grip => local(x, y);
+  Offset get gem => local(gemX, gemY);
+  bool get planted => (endY ?? 0) > .75;
+
   double weight(double u, double v) {
-    final axis = v < y ? x + (gemX - x) * (y - v) / (y - gemY) : x + (foot - x) * (v - y) / (1 - y);
-    final width = .042 + .095 * (1 - _smooth((v - gemY) / .17));
-    return 1 - _smooth(((u - axis).abs() - width) / .087);
+    // The chin and hat often share a mesh row with the crystal or pages.
+    // Keep the head on the neck, fading to the held object across the gap.
+    if (endX == null) {
+      if (isFlask) {
+        return _smooth((u - .71) / .07) * (1 - _smooth((v - .283) / .115));
+      }
+      final clear = max(_smooth((v - .185) / .075), _smooth((u - .711) / .081));
+      // Keep the painted fingers and both covers together. Spread the
+      // remaining displacement down the sleeve, away from the face.
+      final edge = min(x, gemX) - .12;
+      return clear *
+          _smooth((u - edge + .16) / .16) *
+          _smooth((v - gemY + .115) / .075) *
+          (1 - _smooth((v - y - .022) / .11));
+    }
+    final axis = v < y ? x + (gemX - x) * _unit((y - v) / (y - gemY)) : x + (endX! - x) * _unit((v - y) / (endY! - y));
+    // The edge of each finial is measured in the transparent gap beside
+    // the hat. Carry its entire silhouette on one rigid transform.
+    final ornament = _smooth((u - crown! + .024) / .024);
+    final shaft = 1 - _smooth(((u - axis).abs() - .052) / .119);
+    final blend = _smooth((v - gemY - .075) / .103);
+    final tail = planted ? 1.0 : 1 - _smooth((v - endY!) / .08);
+    return tail * (ornament + (shaft - ornament) * blend);
   }
 }
 
-/// Emit at the raised focus or at the open pages, including the alchemist's flask.
-Offset spellOrigin(String sprite, Offset topLeft, double size) {
-  final staff = _Staff.grips[sprite];
-  if (staff == null) {
-    if (sprite == 'f-alchemist') return topLeft + Offset(.86, .22) * size;
-    return topLeft + Offset(.72, .405) * size;
+/// Both the mesh and the effects layer sample the same cast. The light follows
+/// the object until release. After release the projectile has its own origin.
+class SpellCast {
+  final _Bone _prop;
+  final Offset focus, origin;
+  final double flight, strength;
+  const SpellCast._(this._prop, this.focus, this.origin, this.flight, this.strength);
+
+  factory SpellCast(String sprite, BattleFrame frame) {
+    final item = _Focus.grips[sprite]!;
+    final book = frame.style == FightingStyle.book;
+    final art = frame.art ?? CombatArt.of(sprite.replaceFirst('f-', ''));
+    final (load, strike) = art.beats;
+    final release = (book ? .16 : .22) + art.delay * .28;
+    final flight = _unit((frame.contact - release) / (1 - release));
+
+    _Bone pose(double back, double drive) {
+      final arc = 4 * back * drive;
+      if (item.planted) {
+        final foot = item.local(item.endX!, item.endY!);
+        final turn = -(.036 + load.lift * .24) * back + (.066 + strike.reach * .40) * drive;
+        return _Bone(foot, foot, turn);
+      }
+      final grip = item.grip;
+      final lift = ((book ? .01 : .024) + load.lift * .24) * back + .012 * arc + .008 * drive;
+      final reach = (.033 + strike.reach * .29) * drive + (book ? .014 : -.012) * back;
+      final turn = book ? -.065 * back + .115 * drive : -.13 * back + .23 * drive;
+      return _Bone(grip, grip + Offset(reach, -lift), turn);
+    }
+
+    final prop = pose(frame.draw, frame.drive);
+    final focus = prop.place(item.gem);
+    final atRelease = BattleFrame._castDrive(release, frame.art?.delay ?? .16);
+    final origin = flight == 0 ? focus : pose(1 - atRelease, atRelease).place(item.gem);
+    return SpellCast._(prop, focus, origin, flight, _smooth((frame.draw + frame.drive) / .35));
   }
-  final art = CombatArt.of(sprite.replaceFirst('f-', ''));
-  final (load, _) = art.beats;
-  final foot = Offset((staff.foot - .5) * .60, 1);
-  final grip = Offset((staff.x - .5) * .60, staff.y);
-  final gem = Offset((staff.gemX - .5) * .60, staff.gemY);
-  final lean = .83 * load.lean;
-  final pelvis = Offset(.115 * load.lean - .015, .43 * load.sink);
-  final torso = _Skeleton.chest(_Skeleton.lowerBack(pelvis, lean, -.04), lean);
-  final wanted = torso.place(grip) + Offset(load.reach, -load.lift);
-  final wrist = _Skeleton.reach(torso.place(_Skeleton.socket(false)), wanted).end;
-  final axis = (wrist - foot).direction - (grip - foot).direction;
-  final focus = _Bone(foot, foot, axis).place(gem);
-  return topLeft + Offset(.5 + focus.dx * 1.125, max(.03, focus.dy) * 1.125) * size;
 }

@@ -84,7 +84,7 @@ enum CombatArt {
   sage(_Cue.read, _Cue.bless, .55, .21, -.24, .02, Color(0xff9be5ff)),
   paragon(_Cue.acknowledge, _Cue.vow, .50, .24, .23, 0, Color(0xffffeec3)),
   nightwatch(_Cue.search, _Cue.listen, .66, .33, -.08, .01, Color(0xff91b9ff)),
-  berserker(_Cue.stamp, _Cue.roar, .24, .04, .69, .15, Color(0xffff6134)),
+  berserker(_Cue.stamp, _Cue.roar, .24, .04, .27, 0, Color(0xffff6134)),
   lexicon(_Cue.read, _Cue.vow, .52, .19, .01, .02, Color(0xffe9b9ff)),
   oracle(_Cue.still, _Cue.search, .71, .46, .25, .05, Color(0xff91e2ff)),
   archivist(_Cue.seal, _Cue.read, .47, .28, .11, .01, Color(0xffa8dffe)),

@@ -134,7 +134,7 @@ void main() {
   test('the pelvis stays within both leg spans on takeoff, landing and recovery', () {
     for (final (style, art, stride) in [
       (FightingStyle.sword, CombatArt.blade, .23),
-      (FightingStyle.mace, CombatArt.berserker, .31),
+      (FightingStyle.sword, CombatArt.champion, .31),
       (FightingStyle.spear, CombatArt.guardian, .23),
     ]) {
       for (var i = 0; i <= 120; i++) {
@@ -211,6 +211,57 @@ void main() {
       expect(frame(contact).offset(120, 88).dx, closeTo(style.ranged || art.planted ? 0 : 120, .001));
       expect(frame(1).offset(120, 88), Offset.zero);
       expect(frame(1).drive, 0);
+    }
+  });
+
+  test('both Berserker grips land with a short grounded step and a continuous swing', () {
+    const art = CombatArt.berserker;
+    for (final avatar in Avatar.values) {
+      final spacing = CombatSpacing(
+        art: art,
+        style: FightingStyle.mace,
+        sprite: avatar.sprite(art.name),
+        origin: const Offset(0, 200),
+        width: 160,
+        enemy: const Offset(410, 202),
+        foeSize: 170,
+      );
+      expect(spacing.stride, inExclusiveRange(0, 30));
+      double previous = 0;
+      for (var i = 0; i <= 120; i++) {
+        final frame = BattleFrame(FightingStyle.mace, i / 120, art: art);
+        expect(frame.offset(spacing.stride, 160).dy, 0);
+        expect((frame.drive - previous).abs(), lessThan(.05));
+        previous = frame.drive;
+      }
+    }
+  });
+
+  test('all casters charge at the held object and detach before the hit cue', () {
+    final jobs = Jobs.all.where((j) => [FightingStyle.staff, FightingStyle.book].contains(FightingStyle.of(j.garb)));
+    for (final job in jobs) {
+      final art = CombatArt.of(job.id);
+      final style = FightingStyle.of(job.garb);
+      for (final avatar in Avatar.values) {
+        final sprite = avatar.sprite(job.id);
+        SpellCast at(double time) => SpellCast(sprite, BattleFrame(style, time, art: art));
+        SpellCast contact(double phase) =>
+            at((Dur.windup.inMicroseconds + phase * (Dur.out + Dur.hold).inMicroseconds) / Dur.swing.inMicroseconds);
+        expect((contact(0).focus - at(0).focus).distance, greaterThan(.005), reason: sprite);
+        expect(contact(.1).flight, 0, reason: sprite);
+        expect(contact(.1).origin, contact(.1).focus, reason: sprite);
+        expect(contact(.5).flight, inExclusiveRange(0, 1), reason: sprite);
+        expect(contact(.5).origin, contact(1).origin, reason: sprite);
+        expect(contact(1).flight, closeTo(1, 1e-6), reason: sprite);
+        expect((at(1).focus - at(0).focus).distance, lessThan(1e-6), reason: sprite);
+        var previous = contact(0);
+        for (var i = 1; i <= 60; i++) {
+          final cast = contact(i / 60);
+          expect(cast.flight, greaterThanOrEqualTo(previous.flight), reason: sprite);
+          expect((cast.origin - previous.origin).distance, lessThan(.018), reason: sprite);
+          previous = cast;
+        }
+      }
     }
   });
 

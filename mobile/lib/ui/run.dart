@@ -1232,12 +1232,9 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                         _swing,
                         style,
                         art: art,
+                        sprite: look.avatar.sprite(g.job.id),
                         origin: style.ranged && !hurt
-                            ? spellOrigin(
-                                look.avatar.sprite(g.job.id),
-                                Offset(startX, h - 6 - heroSize * 1.125),
-                                heroSize,
-                              )
+                            ? Offset(startX + heroSize * .5, h - 6 - heroSize * 1.125)
                             : Offset(startX + heroSize * .77, h - 6 - heroSize * .73),
                         target: target,
                         scale: heroSize,

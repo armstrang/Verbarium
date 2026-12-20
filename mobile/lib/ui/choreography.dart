@@ -50,7 +50,7 @@ extension _Score on CombatArt {
     CombatArt.inquisitor => const (_Beat(.04, .047, -.056, .015, .69), _Beat(.18, .053, .152, .003, 0)),
     CombatArt.ironclad => const (_Beat(-.105, .112, -.005, .08, -.38, 1), _Beat(.11, .115, .127, .014, 0, .85)),
     CombatArt.paragon => const (_Beat(-.04, .054, -.017, .112, -.24, .6), _Beat(.115, .057, .125, .019, 0, .45)),
-    CombatArt.berserker => const (_Beat(-.265, .11, -.018, .09, -.46), _Beat(.295, .146, .10, .085, 0)),
+    CombatArt.berserker => const (_Beat(-.145, .083, -.018, .063, -.31), _Beat(.225, .087, .135, .015, 0)),
     // Books stay close to the chest. Staff casters trace the spell outwards.
     CombatArt.scribe => const (_Beat(.15, .04, -.02, .042, 0), _Beat(.055, .027, .078, .055, 0)),
     CombatArt.enchanter => const (_Beat(-.11, .015, .016, .075, 0), _Beat(.15, .05, .061, .034, 0)),
@@ -63,7 +63,7 @@ extension _Score on CombatArt {
     CombatArt.wizard => const (_Beat(.09, .055, -.025, .01, .05), _Beat(-.07, .015, .048, .085, .20)),
     CombatArt.bishop => const (_Beat(.11, .071, 0, .034, .08), _Beat(.03, .005, .044, .098, .12)),
     CombatArt.mystic => const (_Beat(-.13, .01, .028, .072, -.21), _Beat(.08, .061, .053, .035, .28)),
-    CombatArt.alchemist => const (_Beat(.19, .055, -.01, .012, .18), _Beat(-.17, .048, .088, .063, .31)),
+    CombatArt.alchemist => const (_Beat(.063, .055, -.01, .012, .18), _Beat(.072, .048, .088, .063, .31)),
     CombatArt.battlemage => const (_Beat(.04, .084, -.046, .032, -.14, .6), _Beat(.22, .078, .10, .008, .41)),
     CombatArt.archmage => const (_Beat(-.16, .01, .01, .11, -.16), _Beat(.09, .084, .051, -.03, .25)),
     CombatArt.elder => const (_Beat(.055, .03, -.027, .01, -.04), _Beat(.01, .018, .065, .065, .17)),
@@ -71,6 +71,11 @@ extension _Score on CombatArt {
     CombatArt.oracle => const (_Beat(-.09, .018, .035, .086, .16), _Beat(-.02, .02, .014, .025, -.06)),
     CombatArt.chronomancer => const (_Beat(.08, .042, -.038, .02, -.18), _Beat(.115, .01, .082, .06, .36)),
   };
+
+  Offset gripExtension(bool far) {
+    if (!far) return Offset.zero;
+    return this == CombatArt.berserker ? const Offset(.182, -.103) : const Offset(.127, -.095);
+  }
 
   bool get thrust => this == CombatArt.duelist || this == CombatArt.inquisitor || this == CombatArt.assassin;
   bool get reverses => this == CombatArt.monk || this == CombatArt.warden || this == CombatArt.nightblade;
