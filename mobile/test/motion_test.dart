@@ -214,6 +214,72 @@ void main() {
     }
   });
 
+  test('lunges pivot on the rear toe and land the front foot before contact', () {
+    const toe = Offset(.065, .068);
+    for (final job in Jobs.all) {
+      final style = FightingStyle.of(job.garb);
+      final art = CombatArt.of(job.id);
+      if (!style.lunges || art.planted) continue;
+      for (final distance in [.045, .15]) {
+        Offset? landing;
+        for (var i = 0; i <= 120; i++) {
+          final frame = BattleFrame(style, i / 120, art: art);
+          final stage = frame.offset(distance, 1 / 1.125);
+          final feet = Footwork.step(frame, distance, height: 180);
+          final pivot = Offset.fromDirection(toe.direction + feet.rearRoll, toe.distance);
+          final why = '${job.id} at $i';
+          expect(stage.dy, 0, reason: why);
+          expect((stage + feet.rear + pivot - toe).distance, lessThan(1e-7), reason: why);
+          if (frame.contact >= .65 && frame.recovery < .25) {
+            final boot = stage + feet.front;
+            landing ??= boot;
+            expect(boot.dy, closeTo(0, 1e-7), reason: why);
+            expect(boot.dx, greaterThan(distance), reason: why);
+            expect((boot - landing).distance, lessThan(1e-7), reason: why);
+          }
+        }
+      }
+    }
+  });
+
+  test('swords, spears and daggers clear the floor and extend without locking the elbow', () {
+    for (final job in Jobs.all) {
+      final style = FightingStyle.of(job.garb);
+      if (!style.lunges) continue;
+      final art = CombatArt.of(job.id);
+      for (final avatar in Avatar.values) {
+        final sprite = avatar.sprite(job.id);
+        final spacing = CombatSpacing(
+          art: art,
+          style: style,
+          sprite: sprite,
+          origin: const Offset(0, 200),
+          width: 160,
+          enemy: const Offset(410, 202),
+          foeSize: 170,
+        );
+        MeleePose at(double t) =>
+            MeleePose.sample(art: art, style: style, sprite: sprite, time: t, stride: spacing.stride / 180);
+        for (var i = 0; i <= 120; i++) {
+          final pose = at(i / 120);
+          expect(pose.tip.dy, lessThanOrEqualTo(1), reason: '$sprite at $i');
+        }
+        final guard = at(Dur.windup.inMicroseconds / Dur.swing.inMicroseconds);
+        final hit = at((Dur.windup + Dur.out + Dur.hold).inMicroseconds / Dur.swing.inMicroseconds);
+        final reach = hit.grip - hit.arm.root;
+        expect(reach.distance, inExclusiveRange(.275, .319), reason: sprite);
+        expect(reach.dx - (guard.grip - guard.arm.root).dx, greaterThan(.075), reason: sprite);
+        if (style == FightingStyle.spear || art == CombatArt.duelist || art == CombatArt.assassin) {
+          final mid = at(
+            (Dur.windup.inMicroseconds + .5 * (Dur.out + Dur.hold).inMicroseconds) / Dur.swing.inMicroseconds,
+          );
+          expect((mid.tip - mid.grip).direction, closeTo((hit.tip - hit.grip).direction, 1e-6), reason: sprite);
+          expect(hit.tip.dx, greaterThan(mid.tip.dx), reason: sprite);
+        }
+      }
+    }
+  });
+
   test('melee grips keep the bones and the weapon rigid through the entire stroke', () {
     for (final job in Jobs.all) {
       final style = FightingStyle.of(job.garb);

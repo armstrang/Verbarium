@@ -16,6 +16,8 @@ enum FightingStyle {
 
   bool get ranged => this == bow || this == staff || this == book;
 
+  bool get lunges => this == sword || this == spear || this == dagger;
+
   bool get pole => this == stick || this == spear || this == staff || this == mace;
 
   double get leap => switch (this) {
@@ -58,20 +60,21 @@ class BattleFrame {
     final lift = _unit((elapsed / Dur.out.inMicroseconds + start) / (1 + start));
     // Time the stride separately from the weapon. Bias a quick step
     // forward and a heavy step back without skipping the support phase.
-    final bias = switch (style) {
-      FightingStyle.dagger => .35,
-      FightingStyle.mace => -.35,
-      _ => 0.0,
-    };
+    final bias = style == FightingStyle.mace ? -.35 : 0.0;
     final pace = bias + .5 - (art?.pivot ?? .5);
-    final travel = _smooth(lift + pace * lift * (1 - lift));
-    final contact = _unit(elapsed / (Dur.out + Dur.hold).inMicroseconds);
+    // Translate the centre of mass once, from push-off to extension.
+    // The lead heel settles earlier (see Footwork), before the arm finishes.
+    final phase = elapsed / (Dur.out + Dur.hold).inMicroseconds;
+    final travel = style.lunges
+        ? _smooth((phase + .20) / (style == FightingStyle.dagger ? 1.02 : 1.14))
+        : _smooth(lift + pace * lift * (1 - lift));
+    final contact = _unit(phase);
     final recovery = _unit((elapsed - (Dur.out + Dur.hold).inMicroseconds) / Dur.returnStep.inMicroseconds);
     final wind = _unit(1 + elapsed / Dur.windup.inMicroseconds);
     final anticipation = switch (style) {
       FightingStyle.bow => _smooth(wind / (art == CombatArt.marksman ? .68 : .95)),
       FightingStyle.mace => _smooth(wind * (.62 + .38 * wind)),
-      FightingStyle.dagger => _smooth(wind / .72),
+      FightingStyle.dagger => _smooth(wind / .92),
       _ => _smooth(wind),
     };
     final delay = art?.delay ?? .16;
@@ -101,7 +104,7 @@ class BattleFrame {
   static const arrowRelease = .24;
   // Keep the contact silhouette for a few frames before releasing the weight.
   static double _retreat(double recovery) => _smooth((recovery - .135) / .865);
-  double get retreat => _retreat(recovery);
+  double get retreat => style.lunges ? _smooth((recovery - .10) / .90) : _retreat(recovery);
   // Initiate with the hips, then the chest and finally the weapon.
   double get transfer {
     if (style.ranged || contact == 0) return drive;
@@ -119,7 +122,7 @@ class BattleFrame {
   double get stringPull => contact > 0 ? draw : _smooth((draw - .31) / .69);
   double get arrowFlight => _unit((contact - arrowRelease) / (1 - arrowRelease));
 
-  bool get airborne => !style.ranged && (art?.leaps ?? (style.leap >= .08));
+  bool get airborne => !style.lunges && !style.ranged && (art?.leaps ?? (style.leap >= .08));
 
   Offset offset(double distance, double height) {
     if (recoil > 0) return Offset(-min(14.0, height * .13) * recoil, 0);
@@ -161,6 +164,7 @@ class _Stance {
   final Footwork steps;
   final SpellCast? cast;
   final BattleFrame? melee;
+  final _Lunge? lunge;
   Offset get pelvis => steps.support(Offset(hip, rise));
 
   const _Stance({
@@ -184,6 +188,7 @@ class _Stance {
     required this.steps,
     required this.cast,
     required this.melee,
+    required this.lunge,
   });
 }
 
@@ -258,7 +263,7 @@ class _Rig {
         action != null && pose != HeroPose.hurt && (style == FightingStyle.book || style == FightingStyle.staff);
     final cast = casting ? SpellCast(sprite, action) : null;
     final farHand = _Haft.grips[sprite]?.farHand ?? false;
-    final feint = art.feints ? sin(back * pi) * back : 0.0;
+    final feint = art.feints && (action == null || action.contact == 0) ? sin(back * pi) * back : 0.0;
     final contact = action?.contact ?? hit;
     final recovery = action?.recovery ?? 0.0;
     final melee = style.ranged || pose == HeroPose.hurt ? null : action;
@@ -336,17 +341,21 @@ class _Rig {
             follow;
     final pointing = spear || art.thrust;
     final turn = roll + .022 * sway * steady + .15 * flourish + (pointing ? load.roll * back : sweep) + .39 * feint;
+    final lunge = melee != null && style.lunges ? _Lunge(melee, lowBlade, farHand) : null;
+    final balance = lunge?.balance ?? 0;
     return _Stance(
+      lunge: lunge,
       melee: melee,
       cast: cast,
-      lean: lean * .83 + ready,
-      hip: lean * .115 + .018 * transfer + .017 * accent + .026 * lead - .015 * weighted,
-      twist: .095 * lead - .04 * weighted + .035 * follow - .023 * settle,
+      lean: lean * .83 + ready + (lunge?.incline ?? 0),
+      hip: lean * .115 + .018 * transfer + .017 * accent + .026 * lead - .015 * weighted - .024 * balance,
+      twist: .095 * lead - .04 * weighted + .035 * follow - .023 * settle + (lunge?.coil ?? 0),
       steps: action == null
           ? Footwork._gesture(art, taunt.value, gallery ? 0 : accent)
           : Footwork.step(action, stride, height: height),
       rise:
           .43 * sink +
+          (lunge?.sink ?? 0) +
           (art.leaps ? .027 : .012) * plant +
           .008 * settle -
           .0075 * breath * steady +
@@ -357,6 +366,7 @@ class _Rig {
           .014 * accent,
       nod:
           (first.nod * a + second.nod * b) * .68 +
+          (lunge?.sight ?? 0) +
           .105 * scanning * sin(4 * pi * t) +
           (reading ? .09 : .044) * gesture +
           (casting ? (style == FightingStyle.book ? .11 : -.055) * back - .07 * hit : 0) +
@@ -366,35 +376,36 @@ class _Rig {
           .037 * plant -
           art.pitch * hit * .3 -
           .08 * accent,
-      wrist:
-          -.007 * sin(phase * 2 - .8) * steady -
-          lift -
-          .012 * gesture * steady -
-          pullBack * back -
-          land.lift * hit -
-          (raised
-                  ? .008
-                  : heavy
-                  ? .069
-                  : .036) *
-              arc +
-          extension.dy * hit -
-          .09 * cheer -
-          .05 * aim +
-          (raised
-                  ? -.022
-                  : heavy
-                  ? .035
-                  : .019) *
-              follow +
-          (bow ? .018 * recoil : 0),
-      reach: reach - (bow ? .024 * recoil : 0),
+      wrist: lunge != null
+          ? -.007 * sin(phase * 2 - .8) - lift - .012 * gesture
+          : -.007 * sin(phase * 2 - .8) * steady -
+                lift -
+                .012 * gesture * steady -
+                pullBack * back -
+                land.lift * hit -
+                (raised
+                        ? .008
+                        : heavy
+                        ? .069
+                        : .036) *
+                    arc +
+                extension.dy * hit -
+                .09 * cheer -
+                .05 * aim +
+                (raised
+                        ? -.022
+                        : heavy
+                        ? .035
+                        : .019) *
+                    follow +
+                (bow ? .018 * recoil : 0),
+      reach: lunge != null ? .006 * sway + .055 * roll : reach - (bow ? .024 * recoil : 0),
       sweep: .024 * sin(phase * 2 - .5) - .035 * gesture + .4 * turn,
-      flutter: .010 * cloth - .016 * hit + .016 * hurt - .016 * lean + .015 * follow,
+      flutter: .010 * cloth - .016 * hit + .016 * hurt - .016 * lean + .015 * follow + (lunge?.drag ?? 0),
       brace: brace,
       cut: turn + .13 * flourish + .16 * hurt,
       turn: turn,
-      idleTurn: roll + .022 * sway * steady + .39 * feint,
+      idleTurn: roll + .022 * sway * steady,
       pull: gallery ? 0 : max(action?.stringPull ?? 0.0, .65 * aim),
       aim: aimHold,
       release: bow ? recoil : 0,
@@ -701,9 +712,14 @@ class _FigurePainter extends CustomPainter {
       mesh.dispose();
     }
 
-    if (bow != null && bones.activity > 0) {
+    final cuff = _WeaponArm.cuffs[rig.sprite];
+    if ((bow != null || cuff != null) && bones.activity > 0) {
       canvas.save();
-      bow.trimSleeve(canvas, bones, rig.sprite, center, h, size);
+      if (bow != null) {
+        bow.trimSleeve(canvas, bones, rig.sprite, center, h, size);
+      } else {
+        _WeaponArm.trimCuff(canvas, bones, center, h, cuff!);
+      }
       layer(skin.triangles);
       canvas.restore();
     } else {

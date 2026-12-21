@@ -1,5 +1,132 @@
 part of 'pixel.dart';
 
+/// A single grounded step. The weapon hand moves in shoulder space, so the
+/// torso can turn underneath it without changing the elbow's bend direction.
+class _Lunge {
+  final BattleFrame frame;
+  final bool low, across;
+  _Lunge(this.frame, this.low, this.across);
+
+  CombatArt get art => frame.art!;
+  bool get dagger => frame.style == FightingStyle.dagger;
+  bool get point => frame.style == FightingStyle.spear || art.thrust;
+  double get out => frame.contact;
+  double get back => frame.recovery;
+  double get ready => back == 0 ? frame.draw + frame.drive : 1 - _smooth((back - .58) / .42);
+  double get balance => frame.load;
+  double get push => frame.transfer;
+  double get finish => sin(pi * _smooth(back / (dagger ? .38 : .52)));
+
+  // Counter-rotate the head over the collar. The leading shoulder rolls
+  // in after the hips and retracts before the weight leaves the front leg.
+  double get incline =>
+      .072 * balance +
+      (dagger
+              ? .18
+              : point
+              ? .13
+              : .106) *
+          push +
+      .025 * finish;
+  double get sink => (dagger ? .033 : .024) * balance + (dagger ? .048 : .035) * push;
+  double get sight => .088 * balance - .022 * push - .032 * finish + (low || point ? .075 * ready : 0);
+  double get coil => -.044 * balance + .072 * (push - frame.drive);
+  double get drag => -.026 * sin(pi * out) + .017 * sin(pi * back);
+  Offset get shoulder {
+    final roll = _smooth(out / .86) * (1 - _smooth((back - .15) / .64));
+    return Offset((across ? .056 : .021) * roll - .014 * balance, -.014 * roll + .01 * finish);
+  }
+
+  /// Chamber, extend, follow through and fold. The return is lower than
+  /// the attack on a high cut and higher on an underhand cut.
+  Offset wrist(Offset socket, Offset relaxed) {
+    final (_, hit) = art.beats;
+    final height = art.pitch * .054 - .45 * hit.lift;
+    final (guard, strike, bow, follow, fold) = switch ((point, dagger, low)) {
+      (true, _, _) => (
+        Offset(across ? .092 : .145, .148 + height),
+        Offset(.34, .098 + height),
+        const Offset(0, -.013),
+        const Offset(-.012, .003),
+        const Offset(.175, .126),
+      ),
+      (_, true, _) => (
+        Offset(across ? .051 : .141, low ? .205 : .106),
+        Offset(.30, (low ? .095 : .12) + height),
+        Offset(.025, low ? .042 : -.052),
+        Offset(-.024, low ? -.043 : .038),
+        Offset(.15, low ? .113 : .162),
+      ),
+      (_, _, true) => (
+        const Offset(.156, .068),
+        Offset(.294, .052 + height),
+        const Offset(.044, .038),
+        const Offset(-.021, -.046),
+        const Offset(.163, .102),
+      ),
+      _ => (
+        const Offset(.136, .066),
+        Offset(.302, .129 + height),
+        const Offset(.05, -.061),
+        const Offset(-.016, .058),
+        const Offset(.188, .18),
+      ),
+    };
+    final start = art.delay * .26;
+    final t = _smooth((out - start) / (1 - start));
+    final arc = Offset.lerp(guard, strike, t)! + bow * (4 * t * (1 - t));
+    final catchTime = point
+        ? .1
+        : dagger
+        ? .15
+        : .21;
+    final catchWeight = _smooth(back / catchTime);
+    final withdraw = _smooth((back - catchTime) / (dagger ? .47 : .59));
+    final held = Offset.lerp(arc + follow * catchWeight, fold, withdraw)!;
+    // Lift a hanging sword out of its vertical rest before the hips sink.
+    // Lower it back to the floor only after the body is upright again.
+    final lift = low && !dagger ? .036 * sin(pi * ready) : 0.0;
+    return Offset.lerp(relaxed, socket + held, ready)! - Offset(0, lift);
+  }
+
+  double rotation(Offset shaft, double idle) {
+    final aim = art.pitch - shaft.direction;
+    if (point) {
+      // Lower the point before extending, keeping it on the attack line
+      // as the elbow withdraws. Only then bring the shaft upright.
+      final alignment = _smooth(out / .47);
+      final chamber = aim + (low ? .18 : -.14);
+      final angle = chamber + (aim - chamber) * alignment;
+      final hold = back > 0 ? 1 - _smooth((back - .42) / .58) : ready;
+      return idle * (1 - hold) + angle * hold;
+    }
+    // Unwind the forearm after the hand starts moving. Keep angular
+    // velocity continuous at impact, then brake without a second swing.
+    // Present the low blade away from the boot before the knees bend.
+    final guard = low
+        ? (dagger ? -.35 : -.62)
+        : dagger
+        ? -.24
+        : -.38;
+    final start = (dagger ? .09 : .16) + art.delay * .24;
+    final duration = dagger ? .14 : .205;
+    final sweep = _sweep(frame, start, dagger ? 1.18 : 1.1, duration);
+    final hold = back > 0 ? 1 - _smooth((back - duration) / (1 - duration)) : ready;
+    return idle * (1 - hold) + (guard + (aim - guard) * sweep) * hold;
+  }
+}
+
+/// Match the angular speed across impact even when the two phases have
+/// different durations. Brake to a stop before folding the wrist back.
+double _sweep(BattleFrame frame, double start, double slope, double duration) {
+  final t = _unit((frame.contact - start) / (1 - start));
+  final sweep = _smooth(t) - slope * t * t * (1 - t);
+  final stop = _unit(frame.recovery / duration);
+  final momentum =
+      slope * duration * Dur.returnStep.inMicroseconds / ((1 - start) * (Dur.out + Dur.hold).inMicroseconds);
+  return sweep + momentum * stop * (1 - .5 * stop);
+}
+
 /// A rigid weapon in the moving fighter's local frame, in body heights.
 /// The same pose drives the texture, the edge trail and the Arena hit mark.
 class MeleePose {
@@ -12,9 +139,10 @@ class MeleePose {
   static Offset _guide(Offset shoulder, Offset wanted, _Stance stance) {
     final frame = stance.melee;
     if (frame == null) return wanted;
+    if (stance.lunge case final lunge?) return lunge.wrist(shoulder, wanted);
     final art = frame.art!;
     final (_, beat) = art.beats;
-    final point = frame.style == FightingStyle.spear || art.thrust;
+    final point = art.thrust;
     final heavy = frame.style == FightingStyle.mace;
     final low = stance.farHand;
     // A thrust reaches past the shoulder. Leave the elbow slightly folded
@@ -40,12 +168,14 @@ class MeleePose {
     final shaft = rest - bones.local(bones.grip);
     final frame = stance.melee;
     var angle = sign * (haft == null ? stance.cut : stance.turn);
-    if (frame != null) {
+    if (stance.lunge case final lunge?) {
+      angle = lunge.rotation(shaft, sign * stance.idleTurn);
+    } else if (frame != null) {
       final art = frame.art!;
       final (load, _) = art.beats;
       final style = frame.style;
       final heavy = style == FightingStyle.mace;
-      final point = style == FightingStyle.spear || art.thrust;
+      final point = art.thrust;
       final aim = art.pitch - shaft.direction;
       final wind = frame.draw + frame.drive;
       final restTurn = sign * stance.idleTurn;
@@ -64,20 +194,11 @@ class MeleePose {
         // Hand leads steel. Retain angular velocity at the hit, with a
         // smooth deceleration into the follow-through, then recover guard.
         final delay = art.delay * .4 + (heavy ? .125 : .064);
-        final t = _unit((frame.contact - delay) / (1 - delay));
-        final (slope, duration) = switch (style) {
-          FightingStyle.mace => (.94, .27),
-          FightingStyle.dagger => (.73, .14),
-          _ => (.86, .21),
-        };
-        final sweep = _smooth(t) - slope * t * t * (1 - t);
+        final duration = heavy ? .27 : .21;
+        final sweep = _sweep(frame, delay, heavy ? .94 : .86, duration);
         final guard = reverse ? (stance.farHand ? .17 : -.13) : load.roll.clamp(-.36, .86);
-        final u = _unit(recover / duration);
-        final momentum =
-            slope * duration * Dur.returnStep.inMicroseconds / ((1 - delay) * (Dur.out + Dur.hold).inMicroseconds);
-        final follow = momentum * (u - .5 * u * u);
         final reset = _smooth((recover - duration) / (1 - duration));
-        final arc = guard + (aim - guard) * (sweep + follow);
+        final arc = guard + (aim - guard) * sweep;
         angle = recover > 0 ? arc * (1 - reset) + restTurn * reset : arc * wind + restTurn;
       }
     }

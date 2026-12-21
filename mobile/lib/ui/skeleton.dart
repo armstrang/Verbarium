@@ -66,6 +66,21 @@ class Footwork {
     if (progress == 0) return planted;
     final center = distance * progress;
     final scale = _unit(distance / .16);
+    if (frame.style.lunges) {
+      // Only one foot travels. Pivot on the rear toe until the lead foot
+      // has come home. The weight starts to shift back before the foot lifts.
+      final retreat = frame.recovery > 0;
+      final stride = _smooth(progress / (retreat ? .83 : .74));
+      final lift = 4 * stride * (1 - stride);
+      final roll = -.12 * lift * scale;
+      final toe = .32 * scale * _smooth(progress);
+      return Footwork._(
+        Offset((distance + .028 * scale) * stride - center, -(retreat ? .024 : .039) * lift * scale) + _roll(roll),
+        Offset(-center, 0) + _roll(toe),
+        roll,
+        toe,
+      );
+    }
     final landing = frame.airborne && frame.recovery == 0 ? .78 : .50;
     final lead = _smooth(progress / landing);
     final trail = _smooth((progress - 1 + landing) / landing);
@@ -164,7 +179,7 @@ class _Skeleton {
     front = _Leg(.053, .127, pelvis, s.steps.front, s.steps.frontRoll);
     rear = _Leg(-.052, -.124, pelvis, s.steps.rear, s.steps.rearRoll);
     final wrist = local(grip);
-    final shoulder = body.place(socket(s.farHand));
+    final shoulder = body.place(socket(s.farHand)) + (s.lunge?.shoulder ?? Offset.zero);
     var wanted = body.place(wrist) + Offset(s.reach, s.wrist);
     if (bow != null) {
       final raised = shoulder + Offset(.352 - .008 * s.release, -.052 + .012 * s.release);
@@ -245,20 +260,26 @@ class CombatSpacing {
     if (style.ranged) {
       return CombatSpacing._(0, 0, enemy - Offset(0, min(foeSize * .69, h * .58)));
     }
+    final strideLimit = switch (style) {
+      FightingStyle.spear => .138,
+      FightingStyle.sword => .132,
+      FightingStyle.dagger => .15,
+      _ =>
+        art == CombatArt.berserker
+            ? .16
+            : art.leaps
+            ? .31
+            : .23,
+    };
     final hit = MeleePose.sample(
       art: art,
       style: style,
       sprite: sprite,
       time: (Dur.windup + Dur.out + Dur.hold).inMicroseconds / Dur.swing.inMicroseconds,
-      stride: art.planted ? 0 : .16,
+      stride: art.planted ? 0 : strideLimit,
     );
     final contact = origin + Offset(width * .5, -h) + hit.tip * h;
     final gap = max(0.0, enemy.dx - contact.dx);
-    final strideLimit = art == CombatArt.berserker
-        ? .16
-        : art.leaps
-        ? .31
-        : .23;
     final step = art.planted ? 0.0 : min(gap, h * strideLimit);
     return CombatSpacing._(step, gap - step, contact + Offset(step, 0));
   }
@@ -359,6 +380,28 @@ class _WeaponArm {
     'f-rogue': (Offset(.457, .251), Offset(.385, .385)),
     'f-trickster': (Offset(.448, .289), Offset(.373, .443)),
   };
+  // Exposed dagger arms have empty space behind the forearm. Trim the
+  // painted cuff at the torso as its articulated replacement takes over.
+  // Each pair is the side of the tunic and the lower edge of the sleeve.
+  static const cuffs = {
+    'rogue': (.786, .418),
+    'nightblade': (.774, .456),
+    'assassin': (.738, .494),
+    'phantom': (.796, .424),
+    'trickster': (.749, .452),
+    'f-scout': (.772, .532),
+  };
+
+  static void trimCuff(Canvas canvas, _Skeleton bones, Offset center, double h, (double, double) cuff) {
+    final (seam, bottom) = cuff;
+    final x = 1 - (1 - seam) * bones.activity;
+    Offset at(double x, double y) => center + bones.body.place(bones.local(Offset(x, y))) * h;
+    final top = bones.grip.dy - .103;
+    final edge = Path()..addPolygon([at(x, top), at(1.2, top), at(1.2, bottom), at(x, bottom)], true);
+    edge.fillType = PathFillType.evenOdd;
+    canvas.clipPath(edge..addRect(Rect.fromCircle(center: center, radius: h * 2)));
+  }
+
   static void paint(Canvas canvas, _Rig rig, ui.Image image, _Skeleton bones, double h, Offset center) {
     final grip = bones.grip;
     final sleeve = sleeves[rig.sprite];
