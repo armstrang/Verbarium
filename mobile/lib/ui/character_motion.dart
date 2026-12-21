@@ -18,6 +18,9 @@ enum FightingStyle {
 
   bool get lunges => this == sword || this == spear || this == dagger;
 
+  // Space above the helmet for the blade in high guard, in body heights.
+  double get headroom => this == sword ? .125 : 0;
+
   bool get pole => this == stick || this == spear || this == staff || this == mace;
 
   double get leap => switch (this) {
@@ -343,6 +346,13 @@ class _Rig {
     final turn = roll + .022 * sway * steady + .15 * flourish + (pointing ? load.roll * back : sweep) + .39 * feint;
     final lunge = melee != null && style.lunges ? _Lunge(melee, lowBlade, farHand) : null;
     final balance = lunge?.balance ?? 0;
+    // A planted cut already bends the front knee through weight transfer.
+    // Keep the impact dip small so the grip does not bounce up mid-cut.
+    final compression = lunge != null && !lunge.point
+        ? .003
+        : art.leaps
+        ? .027
+        : .012;
     return _Stance(
       lunge: lunge,
       melee: melee,
@@ -356,7 +366,7 @@ class _Rig {
       rise:
           .43 * sink +
           (lunge?.sink ?? 0) +
-          (art.leaps ? .027 : .012) * plant +
+          compression * plant +
           .008 * settle -
           .0075 * breath * steady +
           .037 * hurt +

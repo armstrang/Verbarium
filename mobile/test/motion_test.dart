@@ -308,7 +308,60 @@ void main() {
     }
   });
 
-  test('high and low blades pass through contact in opposite directions, thrusts stay level', () {
+  test('swords lift before the advance, then cut down or align for a thrust', () {
+    const style = FightingStyle.sword;
+    final ready = Dur.windup.inMicroseconds / Dur.swing.inMicroseconds;
+    final hit = (Dur.windup + Dur.out + Dur.hold).inMicroseconds / Dur.swing.inMicroseconds;
+    for (final job in Jobs.all.where((j) => FightingStyle.of(j.garb) == style)) {
+      final art = CombatArt.of(job.id);
+      for (final avatar in Avatar.values) {
+        final sprite = avatar.sprite(job.id);
+        MeleePose at(double t) => MeleePose.sample(art: art, style: style, sprite: sprite, time: t, stride: .132);
+        final rest = at(0), guard = at(ready), contact = at(hit);
+        expect(guard.grip.dy, lessThan(rest.grip.dy - .018), reason: sprite);
+        expect(guard.tip.dy, lessThan(guard.grip.dy), reason: sprite);
+        if (rest.tip.dy > rest.grip.dy) {
+          // The old low guard used to go straight from the floor into an upstroke.
+          expect(at(ready * .5).tip.dy, lessThan(rest.tip.dy - .15), reason: sprite);
+          expect(guard.tip.dy, lessThan(.18), reason: sprite);
+        }
+        for (var i = 0; i <= 120; i++) {
+          expect(at(i / 120).tip.dy, greaterThanOrEqualTo(-style.headroom), reason: '$sprite at $i');
+        }
+        if (art == CombatArt.duelist) continue;
+        expect(guard.tip.dy, lessThan(.03), reason: sprite);
+        expect(contact.tip.dy, greaterThan(guard.tip.dy + .35), reason: sprite);
+        for (final t in [hit - .03, hit, hit + .03]) {
+          final before = at(t - .015), after = at(t + .015);
+          expect(after.grip.dy, greaterThan(before.grip.dy), reason: sprite);
+          expect(after.tip.dy, greaterThan(before.tip.dy), reason: sprite);
+        }
+      }
+    }
+  });
+
+  test('a dagger travels with the forearm through the cut', () {
+    const style = FightingStyle.dagger;
+    final ready = Dur.windup.inMicroseconds / Dur.swing.inMicroseconds;
+    final hit = (Dur.windup + Dur.out + Dur.hold).inMicroseconds / Dur.swing.inMicroseconds;
+    for (final job in Jobs.all.where((j) => FightingStyle.of(j.garb) == style)) {
+      final art = CombatArt.of(job.id);
+      for (final avatar in Avatar.values) {
+        final sprite = avatar.sprite(job.id);
+        MeleePose at(double t) => MeleePose.sample(art: art, style: style, sprite: sprite, time: t, stride: .15);
+        for (var i = 0; i <= 40; i++) {
+          final pose = at(ready + (hit - ready) * i / 40);
+          final blade = pose.tip - pose.grip;
+          final forearm = pose.grip - pose.arm.hinge;
+          expect((blade.direction - forearm.direction).abs(), lessThan(.65), reason: '$sprite at $i');
+        }
+        final arm = at(hit).arm;
+        expect((arm.end - arm.root).distance, lessThan(.31), reason: sprite);
+      }
+    }
+  });
+
+  test('both sword guards cut down through contact, heavy weapons keep their arcs and thrusts stay level', () {
     final cue = (Dur.windup + Dur.out + Dur.hold).inMicroseconds / Dur.swing.inMicroseconds;
     double angle(String sprite, double time) {
       final id = sprite.replaceFirst('f-', '');
@@ -323,7 +376,7 @@ void main() {
     }
 
     for (final sprite in ['blade', 'berserker', 'f-blade', 'f-berserker']) {
-      final direction = sprite.startsWith('f-') ? -1 : 1;
+      final direction = sprite == 'f-berserker' ? -1 : 1;
       final hit = angle(sprite, cue);
       expect((hit - angle(sprite, cue - .03)) * direction, isPositive);
       expect((angle(sprite, cue + .03) - hit) * direction, isPositive);

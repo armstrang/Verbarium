@@ -19,17 +19,32 @@ class _Lunge {
 
   // Counter-rotate the head over the collar. The leading shoulder rolls
   // in after the hips and retracts before the weight leaves the front leg.
-  double get incline =>
-      .072 * balance +
-      (dagger
-              ? .18
-              : point
-              ? .13
-              : .106) *
-          push +
-      .025 * finish;
-  double get sink => (dagger ? .033 : .024) * balance + (dagger ? .048 : .035) * push;
-  double get sight => .088 * balance - .022 * push - .032 * finish + (low || point ? .075 * ready : 0);
+  bool get rising => low && dagger && !point;
+  double get incline {
+    final lean = dagger
+        ? .145
+        : point
+        ? .13
+        : .092;
+    return .072 * balance + lean * push + (rising ? -.025 : .025) * finish;
+  }
+
+  double get sink {
+    // Catch the weight on a bent knee, then stand into the rising cut.
+    if (rising) return .055 * balance + .018 * push + .033 * sin(pi * _smooth(out));
+    return (dagger ? .03 : .024) * balance + (dagger ? .036 : .035) * push;
+  }
+
+  double get sight {
+    // The near-side Rogue starts with her chin raised away from the target.
+    final focus = across && art == CombatArt.rogue
+        ? .23
+        : low || point
+        ? .075
+        : 0.0;
+    return .088 * balance - .022 * push - .032 * finish + focus * ready;
+  }
+
   double get coil => -.044 * balance + .072 * (push - frame.drive);
   double get drag => -.026 * sin(pi * out) + .017 * sin(pi * back);
   Offset get shoulder {
@@ -37,54 +52,45 @@ class _Lunge {
     return Offset((across ? .056 : .021) * roll - .014 * balance, -.014 * roll + .01 * finish);
   }
 
-  /// Chamber, extend, follow through and fold. The return is lower than
-  /// the attack on a high cut and higher on an underhand cut.
+  // Swing the arm about the shoulder. Elbow extension controls the radius
+  // independently so the hand keeps travelling through the hit, even at
+  // full reach. The blade trails the hand, then continues past the target.
+  double get brake => dagger ? .16 : .23;
+  double get start => .035 + art.delay * .16;
+  double get fold => _smooth((back - brake) / (dagger ? .48 : .58));
+
+  Offset _cut() {
+    final (guard, attack, radius) = switch ((dagger, low)) {
+      (false, true) => (-.155, .32 + .18 * art.pitch, .181),
+      (false, false) => (.033, .31 + .23 * art.pitch, .169),
+      (true, true) => (across ? 1.24 : .945, .25 + .21 * art.pitch, .211),
+      (true, false) => (.19, .41 + .24 * art.pitch, .161),
+    };
+    final arc = _sweep(frame, start, dagger ? 1.42 : 1.62, brake);
+    final angle = guard + (attack - guard) * arc;
+    final opening = _smooth(out / .94);
+    final reach = radius + ((dagger ? .312 : .324) - radius) * opening;
+    final follow = Offset.fromDirection(angle, reach);
+    final chamber = low ? const Offset(.162, .166) : const Offset(.176, .135);
+    return Offset.lerp(follow, chamber, fold)!;
+  }
+
   Offset wrist(Offset socket, Offset relaxed) {
+    if (!point) {
+      // Pick a vertical sword up by its grip before extending the arm.
+      // Keep the tip clear on the return as the wrist settles onto the hilt.
+      final clear = low && !dagger && back > 0 ? .046 * sin(pi * ready) : 0.0;
+      return Offset.lerp(relaxed, socket + _cut(), ready)! - Offset(0, clear);
+    }
     final (_, hit) = art.beats;
     final height = art.pitch * .054 - .45 * hit.lift;
-    final (guard, strike, bow, follow, fold) = switch ((point, dagger, low)) {
-      (true, _, _) => (
-        Offset(across ? .092 : .145, .148 + height),
-        Offset(.34, .098 + height),
-        const Offset(0, -.013),
-        const Offset(-.012, .003),
-        const Offset(.175, .126),
-      ),
-      (_, true, _) => (
-        Offset(across ? .051 : .141, low ? .205 : .106),
-        Offset(.30, (low ? .095 : .12) + height),
-        Offset(.025, low ? .042 : -.052),
-        Offset(-.024, low ? -.043 : .038),
-        Offset(.15, low ? .113 : .162),
-      ),
-      (_, _, true) => (
-        const Offset(.156, .068),
-        Offset(.294, .052 + height),
-        const Offset(.044, .038),
-        const Offset(-.021, -.046),
-        const Offset(.163, .102),
-      ),
-      _ => (
-        const Offset(.136, .066),
-        Offset(.302, .129 + height),
-        const Offset(.05, -.061),
-        const Offset(-.016, .058),
-        const Offset(.188, .18),
-      ),
-    };
-    final start = art.delay * .26;
-    final t = _smooth((out - start) / (1 - start));
-    final arc = Offset.lerp(guard, strike, t)! + bow * (4 * t * (1 - t));
-    final catchTime = point
-        ? .1
-        : dagger
-        ? .15
-        : .21;
-    final catchWeight = _smooth(back / catchTime);
-    final withdraw = _smooth((back - catchTime) / (dagger ? .47 : .59));
-    final held = Offset.lerp(arc + follow * catchWeight, fold, withdraw)!;
-    // Lift a hanging sword out of its vertical rest before the hips sink.
-    // Lower it back to the floor only after the body is upright again.
+    final guard = Offset(across ? .092 : .145, (frame.style == FightingStyle.sword ? .012 : .148) + height);
+    final strike = Offset(.34, .098 + height);
+    final delay = art.delay * .26;
+    final t = _smooth((out - delay) / (1 - delay));
+    final arc = Offset.lerp(guard, strike, t)! + Offset(0, -.052 * t * (1 - t));
+    final withdraw = _smooth((back - .1) / (dagger ? .47 : .59));
+    final held = Offset.lerp(arc + const Offset(-.012, .003) * _smooth(back / .1), const Offset(.175, .126), withdraw)!;
     final lift = low && !dagger ? .036 * sin(pi * ready) : 0.0;
     return Offset.lerp(relaxed, socket + held, ready)! - Offset(0, lift);
   }
@@ -95,24 +101,24 @@ class _Lunge {
       // Lower the point before extending, keeping it on the attack line
       // as the elbow withdraws. Only then bring the shaft upright.
       final alignment = _smooth(out / .47);
-      final chamber = aim + (low ? .18 : -.14);
+      final chamber = aim + (low && dagger ? .18 : -.14);
       final angle = chamber + (aim - chamber) * alignment;
       final hold = back > 0 ? 1 - _smooth((back - .42) / .58) : ready;
       return idle * (1 - hold) + angle * hold;
     }
-    // Unwind the forearm after the hand starts moving. Keep angular
-    // velocity continuous at impact, then brake without a second swing.
-    // Present the low blade away from the boot before the knees bend.
-    final guard = low
-        ? (dagger ? -.35 : -.62)
-        : dagger
-        ? -.24
-        : -.38;
-    final start = (dagger ? .09 : .16) + art.delay * .24;
-    final duration = dagger ? .14 : .205;
-    final sweep = _sweep(frame, start, dagger ? 1.18 : 1.1, duration);
-    final hold = back > 0 ? 1 - _smooth((back - duration) / (1 - duration)) : ready;
-    return idle * (1 - hold) + (guard + (aim - guard) * sweep) * hold;
+    // A sword hanging at rest is lifted to guard during anticipation.
+    // Long blades need less tilt to clear the head. Both guards cut down.
+    final (guard, contact) = switch ((dagger, low)) {
+      (false, true) => (-.746 + (shaft.distance - .52) * 1.5, .08 + .29 * art.pitch),
+      (false, false) => (-1.73, .115 + .45 * art.pitch),
+      (true, true) => (.74, -.065 + .43 * art.pitch),
+      (true, false) => (-1.14, .128 + .44 * art.pitch),
+    };
+    final arc = _sweep(frame, start + .095, dagger ? 1.31 : 1.57, brake);
+    final angle = guard + (contact - guard) * arc - shaft.direction;
+    final release = low && !dagger ? .36 : brake;
+    final hold = back > 0 ? 1 - _smooth((back - release) / (1 - release)) : ready;
+    return idle * (1 - hold) + angle * hold;
   }
 }
 

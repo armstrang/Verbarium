@@ -1137,9 +1137,9 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         final h = box.maxHeight;
         final foe = max(0.0, min(h - 7, box.maxWidth * (big ? .51 : .42)));
         final foeRight = big ? 0.0 : 10.0;
-        final heroSize = max(0.0, min((h - 10) / 1.125, box.maxWidth * .42));
-        const startX = 18.0;
         final style = FightingStyle.of(g.job.garb);
+        final heroSize = max(0.0, min((h - 10) / (1.125 * (1 + style.headroom)), box.maxWidth * .42));
+        const startX = 18.0;
         final art = CombatArt.of(g.job.id);
         final spacing = CombatSpacing(
           art: art,

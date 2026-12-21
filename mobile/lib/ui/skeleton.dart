@@ -380,10 +380,13 @@ class _WeaponArm {
     'f-rogue': (Offset(.457, .251), Offset(.385, .385)),
     'f-trickster': (Offset(.448, .289), Offset(.373, .443)),
   };
-  // Exposed dagger arms have empty space behind the forearm. Trim the
+  // Exposed sword and dagger arms have empty space behind the forearm. Trim the
   // painted cuff at the torso as its articulated replacement takes over.
   // Each pair is the side of the tunic and the lower edge of the sleeve.
   static const cuffs = {
+    'f-blade': (.773, .458),
+    'f-duelist': (.778, .46),
+    'f-spellblade': (.763, .45),
     'rogue': (.786, .418),
     'nightblade': (.774, .456),
     'assassin': (.738, .494),
