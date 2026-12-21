@@ -19,6 +19,7 @@ part 'character_motion.dart';
 part 'weapon_motion.dart';
 part 'combat_art.dart';
 part 'skeleton.dart';
+part 'melee.dart';
 part 'choreography.dart';
 
 // ---------------------------------------------------------------------------- tones and the board

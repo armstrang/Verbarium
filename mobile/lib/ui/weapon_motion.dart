@@ -3,25 +3,54 @@ part of 'pixel.dart';
 /// Coordinates in the cropped texture, before it is scaled for the stage.
 /// The head and butt share a rigid transform, even where the shaft crosses a boot.
 class _Haft {
-  final double x, y, tipX, tipY, width, butt;
-  final bool banner;
+  final double x, y, tipX, tipY, width, butt, aspect;
+  final bool banner, shield;
   final double? foot;
-  const _Haft(this.x, this.y, this.tipX, this.tipY, this.width, {this.butt = 0, this.banner = false, this.foot});
+  const _Haft(
+    this.x,
+    this.y,
+    this.tipX,
+    this.tipY,
+    this.width,
+    this.aspect, {
+    this.butt = 0,
+    this.banner = false,
+    this.shield = false,
+    this.foot,
+  });
 
   bool get reverse => tipY > y;
   bool get farHand => x < .50;
-  double get top => reverse ? y : tipY;
+  double get top => reverse ? y - butt : tipY;
   double get bottom => reverse ? tipY : max(y, butt);
-  double angle(double aspect) => atan2((y - tipY), (tipX - x) * aspect);
 
   (double, double) edges(double row) {
     final t = (row - y) / (tipY - y);
     final axis = t < 0 && foot != null ? x + (foot! - x) * (row - y) / (butt - y) : x + (tipX - x) * t;
+    // The duelist's shield starts just to the right of the guard.
+    if (shield) {
+      final guard = 1 - _smooth((row - .33).abs() / .061);
+      final half = .055 + .022 * guard;
+      return (
+        _unit(axis - half),
+        row < .235 ? 1 : min(_unit(axis + half), .765 + .03 * guard + .235 * _smooth((.32 - row) / .073)),
+      );
+    }
+    // A hanging dagger sits over the cloak. The wide crossguard and
+    // tapered point need separate contours so no second edge stays behind.
+    if (farHand && width < .10) {
+      final guard = 1 - _smooth((t - .21).abs() / .14);
+      final half = width * (1 - .8 * _smooth((t - .45) / .55)) + .042 * guard;
+      return (_unit(axis - half), _unit(axis + half));
+    }
     final flare = _smooth((t - .28) / .36);
-    final shaft = min(width, .042);
-    final half = farHand && width < .10
-        ? width * (1 - .92 * _smooth((t - .22) / .78)) + .027 * (1 - _smooth((t - .04) / .19))
-        : shaft + (width - shaft) * flare;
+    final shaft = min(width, .047);
+    final half = shaft + (width - shaft) * flare;
+    if (reverse && !farHand && tipY > .9 && x > .8) {
+      final guard = 1 - _smooth((t - .215).abs() / .12);
+      final left = axis - half - .085 * guard - .026 * (1 - _smooth(t / .14));
+      return (_unit(left), t < .35 ? 1.0 : _unit(axis + half));
+    }
     final flag = !reverse && x > .66 && t > .18 && width > .05;
     if (farHand && width > .1) {
       // The hanging mace passes in front of the fur cuff on the rear boot.
@@ -38,60 +67,61 @@ class _Haft {
   }
 
   static const grips = {
-    'guardian': _Haft(.811, .41, .973, 0, .105, butt: .99, foot: .614, banner: true),
-    'f-guardian': _Haft(.825, .341, .821, 0, .08, butt: .96, banner: true),
-    'sentinel': _Haft(.91, .343, .905, 0, .081, butt: .973),
-    'f-sentinel': _Haft(.821, .33, .82, 0, .077, butt: .97, banner: true),
-    'warden': _Haft(.841, .38, .957, 0, .094, butt: .94, foot: .734),
-    'f-warden': _Haft(.852, .33, .875, 0, .093, butt: .95, banner: true),
-    'bulwark': _Haft(.843, .439, .93, 0, .11, butt: .881, foot: .766),
-    'f-bulwark': _Haft(.84, .35, .84, 0, .161, butt: .916, banner: true),
-    'conqueror': _Haft(.818, .4, .927, 0, .125, butt: .94, banner: true, foot: .722),
-    'f-conqueror': _Haft(.846, .346, .893, 0, .084, butt: .926, banner: true),
-    'nightwatch': _Haft(.837, .404, .938, 0, .097, butt: 1, banner: true, foot: .74),
-    'f-nightwatch': _Haft(.90, .301, .948, .006, .09, butt: .965, foot: .81),
-    'peasant': _Haft(.855, .32, .818, .116, .098, butt: 1, foot: .959),
-    'f-peasant': _Haft(.895, .27, .889, .115, .084, butt: .984, foot: .96),
-    'monk': _Haft(.855, .349, .961, 0, .056, butt: .992, foot: .688),
-    'f-monk': _Haft(.898, .29, .947, .052, .048, butt: .96),
+    'duelist': _Haft(.715, .411, .989, 0, .054, 432 / 616, butt: .482, shield: true),
+    'guardian': _Haft(.811, .41, .973, 0, .105, 306 / 488, butt: .99, foot: .614, banner: true),
+    'f-guardian': _Haft(.825, .341, .821, 0, .08, 295 / 501, butt: .96, banner: true),
+    'sentinel': _Haft(.91, .343, .905, 0, .081, 242 / 495, butt: .973),
+    'f-sentinel': _Haft(.821, .33, .82, 0, .077, 255 / 514, butt: .97, banner: true),
+    'warden': _Haft(.841, .38, .957, 0, .094, 317 / 493, butt: .94, foot: .734),
+    'f-warden': _Haft(.852, .33, .875, 0, .093, 279 / 506, butt: .95, banner: true),
+    'bulwark': _Haft(.843, .439, .93, 0, .11, 303 / 503, butt: .881, foot: .766),
+    'f-bulwark': _Haft(.84, .35, .84, 0, .161, 280 / 499, butt: .916, banner: true),
+    'conqueror': _Haft(.818, .4, .927, 0, .125, 322 / 530, butt: .94, banner: true, foot: .722),
+    'f-conqueror': _Haft(.846, .346, .893, 0, .084, 282 / 530, butt: .926, banner: true),
+    'nightwatch': _Haft(.837, .404, .938, 0, .097, 306 / 493, butt: 1, banner: true, foot: .74),
+    'f-nightwatch': _Haft(.90, .301, .948, .006, .09, 263 / 489, butt: .965, foot: .81),
+    'peasant': _Haft(.855, .32, .818, .116, .098, 212 / 474, butt: 1, foot: .959),
+    'f-peasant': _Haft(.895, .27, .889, .115, .084, 210 / 478, butt: .984, foot: .96),
+    'monk': _Haft(.855, .349, .961, 0, .056, 274 / 467, butt: .992, foot: .688),
+    'f-monk': _Haft(.898, .29, .947, .052, .048, 239 / 507, butt: .96),
 
-    'cleric': _Haft(.789, .345, .892, 0, .132, butt: .47),
-    'f-cleric': _Haft(.82, .26, .82, .033, .163, butt: .972),
-    'paladin': _Haft(.784, .343, .898, 0, .14, butt: .474),
-    'f-paladin': _Haft(.864, .295, .878, .033, .143, butt: .46),
-    'warlord': _Haft(.811, .36, .885, .014, .156, butt: .49),
-    'f-warlord': _Haft(.839, .36, .878, .125, .137, butt: .87),
-    'templar': _Haft(.793, .35, .857, 0, .143, butt: .52),
-    'f-templar': _Haft(.828, .31, .84, 0, .139, butt: .945),
-    'inquisitor': _Haft(.81, .38, .89, .028, .143, butt: .54),
-    'f-inquisitor': _Haft(.863, .26, .897, .023, .109, butt: .934),
-    'ironclad': _Haft(.801, .34, .858, 0, .153, butt: .48),
-    'f-ironclad': _Haft(.876, .45, .851, .91, .121),
-    'paragon': _Haft(.773, .373, .895, 0, .169, butt: .55),
-    'f-paragon': _Haft(.817, .51, .883, .316, .154, butt: .942),
-    'berserker': _Haft(.745, .36, .832, 0, .163, butt: .493),
-    'f-berserker': _Haft(.398, .512, .151, .886, .152),
+    'cleric': _Haft(.789, .345, .892, 0, .132, 306 / 464, butt: .47),
+    'f-cleric': _Haft(.82, .26, .82, .033, .163, 242 / 498, butt: .972),
+    'paladin': _Haft(.784, .343, .898, 0, .14, 335 / 473, butt: .474),
+    'f-paladin': _Haft(.864, .295, .878, .033, .143, 290 / 514, butt: .46),
+    'warlord': _Haft(.811, .36, .885, .014, .156, 352 / 501, butt: .49),
+    'f-warlord': _Haft(.839, .36, .878, .125, .137, 294 / 516, butt: .87),
+    'templar': _Haft(.793, .35, .857, 0, .143, 322 / 473, butt: .52),
+    'f-templar': _Haft(.828, .31, .84, 0, .139, 278 / 498, butt: .945),
+    'inquisitor': _Haft(.81, .38, .89, .028, .143, 322 / 503, butt: .54),
+    'f-inquisitor': _Haft(.863, .26, .897, .023, .109, 271 / 530, butt: .934),
+    'ironclad': _Haft(.801, .34, .858, 0, .153, 322 / 467, butt: .48),
+    'f-ironclad': _Haft(.876, .45, .851, .91, .121, 279 / 496),
+    'paragon': _Haft(.773, .373, .895, 0, .169, 352 / 480, butt: .55),
+    'f-paragon': _Haft(.817, .51, .883, .316, .154, 294 / 530, butt: .942),
+    'berserker': _Haft(.745, .36, .832, 0, .163, 319 / 470, butt: .493),
+    'f-berserker': _Haft(.398, .512, .151, .886, .152, 234 / 490),
 
-    'scout': _Haft(.752, .39, .94, .257, .066),
-    'f-scout': _Haft(.91, .465, .793, .675, .05),
-    'rogue': _Haft(.907, .302, .958, .121, .071),
-    'f-rogue': _Haft(.368, .521, .247, .68, .036),
-    'nightblade': _Haft(.908, .347, .929, .065, .073),
-    'f-nightblade': _Haft(.46, .561, .578, .76, .035),
-    'assassin': _Haft(.892, .372, .932, .113, .076),
-    'f-assassin': _Haft(.338, .531, .218, .703, .037),
-    'trickster': _Haft(.854, .359, .982, .145, .057),
-    'f-trickster': _Haft(.353, .578, .448, .745, .035),
-    'phantom': _Haft(.894, .294, .988, .073, .056),
-    'f-phantom': _Haft(.871, .441, .791, .63, .036),
+    'scout': _Haft(.752, .39, .94, .257, .066, 267 / 474),
+    'f-scout': _Haft(.91, .465, .793, .675, .05, 217 / 469),
+    'rogue': _Haft(.907, .302, .958, .121, .071, 282 / 491),
+    'f-rogue': _Haft(.365, .501, .247, .679, .044, 241 / 513),
+    'nightblade': _Haft(.908, .347, .929, .065, .073, 297 / 466),
+    'f-nightblade': _Haft(.433, .545, .586, .755, .048, 259 / 512),
+    'assassin': _Haft(.892, .372, .932, .113, .076, 286 / 452),
+    'f-assassin': _Haft(.36, .519, .221, .704, .047, 248 / 483),
+    'trickster': _Haft(.854, .359, .982, .145, .057, 291 / 476),
+    'f-trickster': _Haft(.35, .563, .442, .744, .046, 254 / 507),
+    'phantom': _Haft(.894, .294, .988, .073, .056, 294 / 455),
+    'f-phantom': _Haft(.871, .441, .791, .63, .036, 242 / 489),
 
-    'f-crusader': _Haft(.865, .43, .851, .966, .04),
-    'f-blademaster': _Haft(.854, .482, .618, .973, .041),
-    'f-justicar': _Haft(.867, .538, .884, .987, .036),
-    'f-champion': _Haft(.837, .465, .848, .95, .042),
-    'f-spellblade': _Haft(.883, .41, .806, .966, .04),
-    'f-sovereign': _Haft(.609, .549, .606, .979, .034),
-    'f-fogbreaker': _Haft(.881, .417, .74, .975, .045),
+    'f-crusader': _Haft(.866, .386, .86, .973, .05, 248 / 518, butt: .093),
+    'f-blademaster': _Haft(.882, .393, .618, .973, .041, 264 / 506, butt: .094),
+    'f-justicar': _Haft(.854, .452, .887, .985, .052, 275 / 516, butt: .035),
+    'f-champion': _Haft(.842, .384, .835, .963, .049, 276 / 530, butt: .075),
+    'f-spellblade': _Haft(.898, .396, .80, .986, .048, 274 / 512, butt: .048),
+    'f-sovereign': _Haft(.609, .454, .606, .979, .038, 351 / 497, butt: .018),
+    'f-fogbreaker': _Haft(.881, .393, .74, .942, .045, 259 / 528),
   };
 }
 
@@ -205,7 +235,8 @@ class _Bow {
     final relaxed = at(hand);
     final lifted = _smooth(stance.aim * 2.25);
     if (lifted <= 0) return;
-    final cheek = at(const Offset(.56, .209)) - Offset(.032 * stance.release * h, 0);
+    final cheek =
+        center + bones.head.place(bones.local(const Offset(.56, .218))) * h - Offset(.042 * stance.release * h, 0);
     final released = rig.battle != null && (rig.pose == HeroPose.strike || rig.pose == HeroPose.windup)
         ? _smooth(BattleFrame(rig.style, rig.battle!.value, art: rig.art).contact / .09)
         : 0.0;
@@ -236,8 +267,8 @@ class _Bow {
     final bottom = at(lower);
     final grip = at(shelf);
     final resting = Offset.lerp(top, bottom, _unit((grip.dy - top.dy) / (bottom.dy - top.dy)))!;
-    final anchor = center + bones.head.place(bones.local(const Offset(.56, .209))) * h;
-    final nock = Offset.lerp(resting, Offset(anchor.dx, grip.dy), stance.pull)!;
+    final anchor = center + bones.head.place(bones.local(const Offset(.56, .218))) * h;
+    final nock = Offset.lerp(resting, anchor, stance.pull)!;
     final line = Paint()
       ..color = Gilt.paper.withValues(alpha: .64 + .30 * stance.pull)
       ..style = PaintingStyle.stroke
@@ -254,14 +285,27 @@ class _Bow {
     final frame = BattleFrame(rig.style, rig.battle!.value, art: rig.art);
     final alpha = frame.contact == 0 ? _smooth((frame.draw - .37) / .20) : 1 - _smooth(frame.recovery * 2.8);
     if (alpha <= 0) return;
-    final start = nock + Offset(.365 * h, 0);
+    // Before release the arrow lies across the shelf. After release, the
+    // bow arm can recoil without pulling the arrow off its flight path.
+    final shaft = (grip - nock).direction.clamp(-.32, .32) * stance.pull;
+    var origin = nock;
+    if (frame.arrowFlight > 0) {
+      final releaseTime =
+          (Dur.windup.inMicroseconds + (Dur.out + Dur.hold).inMicroseconds * BattleFrame.arrowRelease) /
+          Dur.swing.inMicroseconds;
+      final released = _Skeleton(rig.stanceAt(releaseTime), bones.aspect, shelf, this, null);
+      Offset point(Offset uv) => center + released.weapon.place(released.local(uv)) * h;
+      final high = point(upper), low = point(lower);
+      origin = Offset.lerp(high, low, _unit((point(shelf).dy - high.dy) / (low.dy - high.dy)))!;
+    }
+    final start = origin + Offset.fromDirection(shaft, .365 * h);
     final path = (rig.bowTarget ?? start + Offset(h * .65, 0)) - start;
     void arrow(double progress, double lift) {
       final tip = start + path * progress - Offset(0, sin(progress * pi) * lift * h);
       final angle = atan2(path.dy - pi * lift * h * cos(progress * pi), max(.1 * h, path.dx));
       canvas.save();
       canvas.translate(tip.dx, tip.dy);
-      canvas.rotate(angle.clamp(-.52, .52) * _smooth(progress / .25));
+      canvas.rotate(shaft + angle.clamp(-.52, .52) * _smooth(progress / .25));
       canvas.scale(h);
       _drawArrow(canvas, rig.art.tint, alpha);
       canvas.restore();

@@ -19,7 +19,7 @@ class WeaponTrail extends CustomPainter {
   final String sprite;
   final Offset origin, target;
   final double scale;
-  final bool hurt, rising;
+  final bool hurt;
 
   WeaponTrail(
     this.clock,
@@ -30,7 +30,6 @@ class WeaponTrail extends CustomPainter {
     required this.target,
     required this.scale,
     required this.hurt,
-    required this.rising,
   }) : super(repaint: clock);
 
   @override
@@ -60,29 +59,9 @@ class WeaponTrail extends CustomPainter {
         canvas.translate(start.dx, start.dy);
         _SpellPaint(canvas, art).launch(end - start, frame, cast);
       }
-    } else {
-      final sweep = frame.drive;
-      final fade = max(0.0, 1 - frame.recovery * 1.8);
+    } else if (frame.recovery > 0 && (style == FightingStyle.spear || style == FightingStyle.mace)) {
       canvas.translate(end.dx, end.dy);
-      canvas.rotate(art.pitch);
-      switch (style) {
-        case FightingStyle.spear:
-          // The impact spreads from the point of contact.
-          if (frame.recovery > 0) _ring(canvas, color, .31 * frame.recovery, fade);
-        case FightingStyle.dagger:
-          canvas.scale(.78);
-          _slash(canvas, color, min(1, sweep * 1.6), fade);
-          if (art.feints || art == CombatArt.scout) {
-            canvas.scale(1, -1);
-            _slash(canvas, color, max(0, sweep * 1.6 - .6), fade);
-          }
-        default:
-          if (rising || art == CombatArt.monk) canvas.scale(1, -1);
-          _slash(canvas, color, sweep, fade * .66);
-          if (style == FightingStyle.mace && frame.recovery > 0) {
-            _ring(canvas, color, frame.recovery * .52, fade);
-          }
-      }
+      _ring(canvas, color, .39 * frame.recovery, max(0, 1 - frame.recovery * 2.7));
     }
     canvas.restore();
   }
@@ -124,8 +103,7 @@ class WeaponTrail extends CustomPainter {
       origin != old.origin ||
       target != old.target ||
       scale != old.scale ||
-      hurt != old.hurt ||
-      rising != old.rising;
+      hurt != old.hurt;
 }
 
 /// Dust kicked up under a landing: a few square motes thrown sideways and up, fading as they settle.

@@ -66,16 +66,19 @@ class Footwork {
     if (progress == 0) return planted;
     final center = distance * progress;
     final scale = _unit(distance / .16);
-    final landing = frame.airborne ? .78 : .50;
+    final landing = frame.airborne && frame.recovery == 0 ? .78 : .50;
     final lead = _smooth(progress / landing);
     final trail = _smooth((progress - 1 + landing) / landing);
     final frontLift = 4 * lead * (1 - lead);
     final rearLift = 4 * trail * (1 - trail);
-    final heel = -.17 * frontLift * scale;
-    final toe = .27 * _smooth(progress / .47) * (1 - trail) * scale;
+    // A forward stride presents the heel. On withdrawal lead with the
+    // ball of the rear foot and clear the front toe more gently.
+    final returning = frame.recovery > 0;
+    final heel = (returning ? -.08 : -.17) * frontLift * scale;
+    final toe = (returning ? .18 : .27) * _smooth(progress / .47) * (1 - trail) * scale;
     return Footwork._(
-      Offset((distance + .028 * scale) * lead - center, -.042 * frontLift * scale) + _roll(heel),
-      Offset((distance - .055 * scale) * trail - center, -.032 * rearLift * scale) + _roll(toe),
+      Offset((distance + .028 * scale) * lead - center, -(returning ? .027 : .042) * frontLift * scale) + _roll(heel),
+      Offset((distance - .055 * scale) * trail - center, -(returning ? .046 : .032) * rearLift * scale) + _roll(toe),
       heel,
       toe,
     );
@@ -164,10 +167,10 @@ class _Skeleton {
     final shoulder = body.place(socket(s.farHand));
     var wanted = body.place(wrist) + Offset(s.reach, s.wrist);
     if (bow != null) {
-      final raised = shoulder + Offset(.352, -.024 + .017 * s.release);
+      final raised = shoulder + Offset(.352 - .008 * s.release, -.052 + .012 * s.release);
       wanted = Offset.lerp(wanted, raised, _smooth(s.aim * 1.35))!;
     }
-    final reaching = reach(shoulder, wanted);
+    final reaching = reach(shoulder, MeleePose._guide(shoulder, wanted, s));
     activity = _smooth((reaching.end - body.place(wrist)).distance / .07);
     if (staff != null && staff.planted) {
       final foot = local(Offset(staff.endX!, staff.endY!));
@@ -242,27 +245,14 @@ class CombatSpacing {
     if (style.ranged) {
       return CombatSpacing._(0, 0, enemy - Offset(0, min(foeSize * .69, h * .58)));
     }
-    final pole = _Haft.grips[sprite];
-    final blade = _Blade.cuts[sprite];
-    final (_, strike) = art.beats;
-    final grip = Offset(pole?.x ?? blade?.x ?? .8, pole?.y ?? blade?.y ?? .38);
-    final tip = Offset(pole?.tipX ?? blade?.tipX ?? .95, pole?.tipY ?? blade?.tip ?? 0);
-    final far = pole?.farHand ?? false;
-    final aspect = switch (sprite) {
-      'f-berserker' => 234 / 490,
-      'berserker' => 319 / 470,
-      _ => sprite.startsWith('f-') ? .50 : .61,
-    };
-    final extension = Offset((tip.dx - grip.dx) * aspect, tip.dy - grip.dy).distance;
-    final pelvis = Offset(.115 * strike.lean + .018, strike.sink * .43);
-    final lean = strike.lean * .83;
-    final torso = _Skeleton.chest(_Skeleton.lowerBack(pelvis, lean, 0), lean);
-    final wanted =
-        torso.place(Offset((grip.dx - .5) * aspect, grip.dy)) +
-        Offset(strike.reach, -strike.lift) +
-        art.gripExtension(far);
-    final wrist = _Skeleton.reach(torso.place(_Skeleton.socket(far)), wanted).end;
-    final contact = origin + Offset(width * .5, -h) + (wrist + Offset.fromDirection(art.pitch, extension)) * h;
+    final hit = MeleePose.sample(
+      art: art,
+      style: style,
+      sprite: sprite,
+      time: (Dur.windup + Dur.out + Dur.hold).inMicroseconds / Dur.swing.inMicroseconds,
+      stride: art.planted ? 0 : .16,
+    );
+    final contact = origin + Offset(width * .5, -h) + hit.tip * h;
     final gap = max(0.0, enemy.dx - contact.dx);
     final strideLimit = art == CombatArt.berserker
         ? .16
@@ -301,7 +291,19 @@ void _sleeve(
   canvas.translate(start.dx, start.dy);
   canvas.rotate(target.direction);
   final outline = RRect.fromRectAndRadius(Rect.fromLTRB(-r * .72, -r, length + r * .74, r), Radius.circular(r * .87));
-  canvas.drawRRect(outline, Paint()..color = const Color(0xff493023).withValues(alpha: opacity));
+  // Shade around the cylinder even on foreshortened sleeves whose rear
+  // seam is hidden by the original shoulder plate.
+  final lining = Paint()
+    ..shader = LinearGradient(
+      begin: Alignment.topCenter,
+      end: Alignment.bottomCenter,
+      colors: [
+        for (final tone in const [0xff3e302b, 0xff957555, 0xff664c39, 0xff291d1f])
+          Color(tone).withValues(alpha: opacity),
+      ],
+      stops: const [0, .22, .51, 1],
+    ).createShader(outline.outerRect);
+  canvas.drawRRect(outline, lining);
   canvas.clipRRect(outline);
   final scale = h / image.height;
   final visible = min(length, axis.distance * scale);
@@ -368,7 +370,7 @@ class _WeaponArm {
     if (sleeve != null) {
       final (socket, crook) = sleeve;
       final rest = center + bones.body.place(bones.local(crook)) * h;
-      final joint = Offset.lerp(rest, elbow, _smooth(bones.stance.strike))!;
+      final joint = Offset.lerp(rest, elbow, weight)!;
       final oldHand = center + bones.body.place(bones.local(grip)) * h;
       final fold = Path()
         ..moveTo(root.dx - .025 * h, root.dy)
@@ -382,7 +384,7 @@ class _WeaponArm {
       // glove onto the cloak again when the new arm swings forward.
       final cloth = rig.sprite == 'f-berserker'
           ? Rect.fromLTRB(image.width * .17, image.height * .27, image.width * .287, image.height * .55)
-          : null;
+          : Rect.fromLTRB(image.width * .126, image.height * .48, image.width * .229, image.height * .61);
       _cloakFold(canvas, image, fold, h, weight, cloth: cloth);
       _sleeve(canvas, image, h, socket, crook, root, joint, .039, weight);
       _sleeve(canvas, image, h, crook, grip, joint, hand, .031, weight);
@@ -393,17 +395,40 @@ class _WeaponArm {
       _sleeve(canvas, image, h, shoulder, crook, root, elbow, .035, weight);
       _sleeve(canvas, image, h, crook, bow.hand, elbow, hand, .03, weight);
     } else {
-      final forearm = Offset(grip.dx - .17, grip.dy + .017);
-      final upper = Offset(grip.dx - .29, grip.dy - .086);
-      _sleeve(canvas, image, h, upper, forearm, root, elbow, .035, weight);
-      _sleeve(canvas, image, h, forearm, grip, elbow, hand, .032, weight);
+      // Use the visible bracer as a material sample when the weapon
+      // hand rests against the torso or is hidden behind the guard.
+      final (upper, forearm, glove) = switch (rig.sprite) {
+        'champion' ||
+        'blademaster' ||
+        'crusader' ||
+        'duelist' => (const Offset(.52, .268), const Offset(.45, .402), const Offset(.73, .425)),
+        'f-champion' ||
+        'f-crusader' ||
+        'f-fogbreaker' ||
+        'f-justicar' => (const Offset(.54, .259), const Offset(.54, .366), Offset(.81, grip.dy)),
+        'f-sovereign' => (const Offset(.534, .29), const Offset(.446, .396), grip),
+        'f-ironclad' ||
+        'f-templar' ||
+        'f-inquisitor' ||
+        'f-paragon' => (const Offset(.44, .272), const Offset(.36, .385), const Offset(.45, .531)),
+        'f-blade' ||
+        'f-duelist' ||
+        'f-spellblade' ||
+        'f-scout' ||
+        'f-phantom' => (const Offset(.46, .245), const Offset(.38, .386), const Offset(.36, .516)),
+        _ => (Offset(grip.dx - .31, grip.dy - .11), Offset(grip.dx - .225, grip.dy + .036), grip),
+      };
+      _sleeve(canvas, image, h, upper, forearm, root, elbow, .038, weight);
+      _sleeve(canvas, image, h, forearm, glove, elbow, hand, .029, weight);
     }
   }
 
-  static void fist(Canvas canvas, ui.Image image, Offset grip, Offset hand, double h) {
+  static void fist(Canvas canvas, ui.Image image, Offset grip, Offset hand, double h, double turn) {
     final r = h * .033;
     canvas.save();
-    canvas.clipPath(Path()..addOval(Rect.fromCircle(center: hand, radius: r)));
+    canvas.translate(hand.dx, hand.dy);
+    canvas.rotate(turn);
+    canvas.clipPath(Path()..addOval(Rect.fromCircle(center: Offset.zero, radius: r)));
     canvas.drawImageRect(
       image,
       Rect.fromCenter(
@@ -411,7 +436,7 @@ class _WeaponArm {
         width: image.height * .066,
         height: image.height * .066,
       ),
-      Rect.fromCircle(center: hand, radius: r),
+      Rect.fromCircle(center: Offset.zero, radius: r),
       Paint()..filterQuality = FilterQuality.medium,
     );
     canvas.restore();

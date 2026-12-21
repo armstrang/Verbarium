@@ -1239,7 +1239,6 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                         target: target,
                         scale: heroSize,
                         hurt: hurt,
-                        rising: style == FightingStyle.sword && look.avatar == Avatar.female,
                       ),
                     ),
                   ),

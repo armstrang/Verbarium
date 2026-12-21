@@ -214,6 +214,71 @@ void main() {
     }
   });
 
+  test('melee grips keep the bones and the weapon rigid through the entire stroke', () {
+    for (final job in Jobs.all) {
+      final style = FightingStyle.of(job.garb);
+      if (style.ranged) continue;
+      for (final avatar in Avatar.values) {
+        final sprite = avatar.sprite(job.id);
+        MeleePose at(double time) =>
+            MeleePose.sample(art: CombatArt.of(job.id), style: style, sprite: sprite, time: time, stride: .23);
+        final rest = at(0);
+        final length = (rest.tip - rest.grip).distance;
+        var last = rest;
+        for (var i = 1; i <= 120; i++) {
+          final pose = at(i / 120);
+          final arm = pose.arm;
+          final why = '$sprite at $i';
+          expect((arm.root - arm.hinge).distance, closeTo(.151, 1e-7), reason: why);
+          expect((arm.hinge - pose.grip).distance, closeTo(.169, 1e-7), reason: why);
+          expect((pose.tip - pose.grip).distance, closeTo(length, 1e-7), reason: why);
+          expect((pose.turn - last.turn).abs(), lessThan(.16), reason: why);
+          expect((arm.hinge - last.arm.hinge).distance, lessThan(.05), reason: why);
+          last = pose;
+        }
+        expect((last.grip - rest.grip).distance, lessThan(1e-7), reason: sprite);
+        expect((last.tip - rest.tip).distance, lessThan(1e-7), reason: sprite);
+      }
+    }
+  });
+
+  test('high and low blades pass through contact in opposite directions, thrusts stay level', () {
+    final cue = (Dur.windup + Dur.out + Dur.hold).inMicroseconds / Dur.swing.inMicroseconds;
+    double angle(String sprite, double time) {
+      final id = sprite.replaceFirst('f-', '');
+      final pose = MeleePose.sample(
+        art: CombatArt.of(id),
+        style: FightingStyle.of(Jobs.byId(id).garb),
+        sprite: sprite,
+        time: time,
+        stride: .16,
+      );
+      return (pose.tip - pose.grip).direction;
+    }
+
+    for (final sprite in ['blade', 'berserker', 'f-blade', 'f-berserker']) {
+      final direction = sprite.startsWith('f-') ? -1 : 1;
+      final hit = angle(sprite, cue);
+      expect((hit - angle(sprite, cue - .03)) * direction, isPositive);
+      expect((angle(sprite, cue + .03) - hit) * direction, isPositive);
+    }
+    for (final sprite in ['guardian', 'f-guardian', 'duelist', 'f-duelist']) {
+      expect(angle(sprite, cue + .05), closeTo(angle(sprite, cue - .05), 1e-6), reason: sprite);
+    }
+  });
+
+  test('a leaping attack returns on foot after landing', () {
+    for (final job in Jobs.all) {
+      final style = FightingStyle.of(job.garb);
+      final art = CombatArt.of(job.id);
+      if (!art.leaps || style.ranged) continue;
+      for (final t in [.63, .72, .83, .95]) {
+        final frame = BattleFrame(style, t, art: art);
+        expect(frame.offset(35, 145).dy, 0, reason: job.id);
+      }
+    }
+  });
+
   test('both Berserker grips land with a short grounded step and a continuous swing', () {
     const art = CombatArt.berserker;
     for (final avatar in Avatar.values) {
@@ -313,6 +378,18 @@ void main() {
           final foeAtHit = enemy + spacing.foeOffset(frame(cue));
           expect(foeAtHit.dx, closeTo(spacing.target.dx, .001), reason: job.id);
           expect(spacing.target.dy, inInclusiveRange(0, enemy.dy), reason: job.id);
+          if (!style.ranged) {
+            final h = width * 1.125;
+            final pose = MeleePose.sample(
+              art: art,
+              style: style,
+              sprite: avatar.sprite(job.id),
+              time: cue,
+              stride: spacing.stride / h,
+            );
+            final tip = Offset(18 + width / 2 + spacing.stride, 178 - h) + pose.tip * h;
+            expect((tip - spacing.target).distance, lessThan(.001), reason: avatar.sprite(job.id));
+          }
           expect(frame(cue + .035).drive, closeTo(1, .001));
         }
       }
