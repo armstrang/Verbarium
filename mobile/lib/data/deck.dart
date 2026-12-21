@@ -10,7 +10,15 @@ import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 
 import '../app/lang.dart';
 
+/// One set per loaded deck. IDs (e.g. "dire") can mean different things across kingdoms.
+class DeckText {
+  final moreSentences = <String, List<(String, List<String>)>>{};
+  final glosses = <String, List<String>>{};
+  final sentences = <String, List<String>>{};
+}
+
 class Word {
+  final DeckText? text;
   final String id;
   final List<String> forms;
   final String pos;
@@ -36,13 +44,14 @@ class Word {
     this.gap = const [],
     this.def = '',
     this.banner = false,
+    this.text,
   ]);
 
-  Word withDef(String d) => Word(id, forms, pos, meaning, sentence, tier, gap, d, banner);
-  Word asBanner() => Word(id, forms, pos, meaning, sentence, tier, gap, def, true);
+  Word withDef(String d) => Word(id, forms, pos, meaning, sentence, tier, gap, d, banner, text);
+  Word asBanner() => Word(id, forms, pos, meaning, sentence, tier, gap, def, true, text);
 
   /// what the word means, in the language the learner learns through
-  String get gloss => glossOf(id, def, meaning);
+  String get gloss => glossOf(text?.glosses[id], def, meaning);
 
   bool get inflected => gap.isNotEmpty;
   List<String> get wanted => gap.isEmpty ? forms : gap;
@@ -61,16 +70,16 @@ class Word {
   /// The word in another of its sentences (`assets/deck/more/`): [n] 0 is the sentence of the deck itself, then each
   /// extra one in turn, round again. Reviews go through them, so a word is known and not only one sentence.
   Word variant(int n) {
-    final more = moreSentences[id];
+    final more = text?.moreSentences[id];
     if (more == null || more.isEmpty) return this;
     final k = n % (more.length + 1);
     if (k == 0) return this;
     final (s, g) = more[k - 1];
-    return Word(id, forms, pos, meaning, s, tier, g, def, banner);
+    return Word(id, forms, pos, meaning, s, tier, g, def, banner, text);
   }
 
   /// the sentence in the language the learner learns through (kingdoms of other languages only; empty otherwise)
-  String get trans => transOf(id);
+  String get trans => transOf(text?.sentences[id]);
 
   /// the sentence before and after the gap
   List<String> get parts {
@@ -89,10 +98,7 @@ class Word {
 
 /// More sentences for a word, from `assets/deck/more/<same file name>` (`word|sentence[=form]|sentence[=form]`):
 /// each with what its gap wants when that is not the headword
-final moreSentences = <String, List<(String, List<String>)>>{};
-
-/// reads one file of more sentences into [moreSentences]
-void parseMore(String text) {
+void parseMore(String text, DeckText target) {
   final re = RegExp(r'^(.*___.*?)(?:=([a-z]+(?:/[a-z]+)?))?$');
   for (final raw in text.split('\n')) {
     final line = raw.trim();
@@ -105,7 +111,7 @@ void parseMore(String text) {
       if (m == null || '___'.allMatches(m.group(1)!).length != 1) continue;
       out.add((m.group(1)!.trim(), m.group(2)?.split('/') ?? const <String>[]));
     }
-    if (out.isNotEmpty) moreSentences[id] = out;
+    if (out.isNotEmpty) target.moreSentences[id] = out;
   }
 }
 
@@ -114,22 +120,18 @@ class Colloc {
   final int tier;
   final String before, correct, after, meaning, def;
   final List<String> wrong;
-  const Colloc(this.tier, this.before, this.correct, this.after, this.wrong, this.meaning, [this.def = '']);
+  final DeckText? text;
+  const Colloc(this.tier, this.before, this.correct, this.after, this.wrong, this.meaning, [this.def = '', this.text]);
   String get id => 'c:$before$correct$after';
-  String get gloss => glossOf(id, def, meaning);
+  String get gloss => glossOf(text?.glosses[id], def, meaning);
 }
-
-/// Spanish, French, German and Portuguese meanings, from `assets/deck/es/`, `fr/`, `de/` and `pt/` (`word|meaning`;
-/// for collocations `phrase with [answer]|meaning`), keyed by word id or collocation id: [es, fr, de, pt]
-final glosses = <String, List<String>>{};
 
 /// what a word means in the language meanings are shown in ([meaning]): Indonesian meaning, English definition, or
 /// the Spanish, French, German or Portuguese meaning (the English definition stands in while one is missing)
-String glossOf(String id, String def, String indonesian) {
+String glossOf(List<String>? g, String def, String indonesian) {
   final m = meaning;
   final i = fourOf(m);
   if (i >= 0) {
-    final g = glosses[id];
     if (g != null && i < g.length && g[i].isNotEmpty) return g[i];
   }
   return m != 'id' && def.isNotEmpty ? def : indonesian;
@@ -137,10 +139,7 @@ String glossOf(String id, String def, String indonesian) {
 
 /// The sentence of a kingdom's word in the languages it is learned through, keyed by word id: Indonesian, English,
 /// Spanish, French, German, Portuguese (empty where it is the language being learned)
-final sentences = <String, List<String>>{};
-
-String transOf(String id) {
-  final s = sentences[id];
+String transOf(List<String>? s) {
   if (s == null) return '';
   final m = meaning;
   final t = s[m == 'id' ? 0 : (fourOf(m) < 0 ? 1 : 2 + fourOf(m))];
@@ -184,7 +183,7 @@ class Deck {
 
   List<Word> tier(int t) => t < 1 || t > tiers ? const [] : _tier[t];
 
-  static List<Word> parse(String text, {int? tier}) {
+  static List<Word> parse(String text, {int? tier, DeckText? extras}) {
     final out = <Word>[];
     for (final raw in text.split('\n')) {
       final line = raw.trim();
@@ -199,46 +198,45 @@ class Deck {
       final forms = f[0].split('/');
       var gap = const <String>[];
       if (f.length > 4 && f[4].startsWith('=')) gap = f[4].substring(1).split('/');
-      out.add(Word(forms[0], forms, f[1], f[2], f[3], t, gap));
+      out.add(Word(forms[0], forms, f[1], f[2], f[3], t, gap, '', false, extras));
     }
     return out;
   }
 
   static Future<Deck> load(String banner) async {
     final words = <Word>[];
+    final extras = DeckText();
     // a rank's words may be spread over several files: 1-squire.txt, 1-squire-b.txt, …; 1 Squire … 6 King
     final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
     final all = manifest.listAssets();
     final files = all.where((a) => RegExp(r'^assets/deck/[1-6]-[^/]+$').hasMatch(a)).toList()..sort();
     for (final f in files) {
-      words.addAll(parse(await rootBundle.loadString(f), tier: int.parse(f.split('/').last[0])));
+      words.addAll(parse(await rootBundle.loadString(f), extras: extras, tier: int.parse(f.split('/').last[0])));
     }
     final seen = <String>{};
     words.retainWhere((w) => seen.add(w.id));
-    for (final w in parse(await rootBundle.loadString('assets/deck/$banner.txt'))) {
+    for (final w in parse(await rootBundle.loadString('assets/deck/$banner.txt'), extras: extras)) {
       if (seen.add(w.id)) words.add(w.asBanner());
     }
-    moreSentences.clear();
     for (final f in all.where((a) => a.startsWith('assets/deck/more/'))) {
-      parseMore(await rootBundle.loadString(f));
+      parseMore(await rootBundle.loadString(f), extras);
     }
     final defs = <String, String>{};
     for (final f in all.where((a) => a.startsWith('assets/deck/en/'))) {
       defs.addAll(parseDefs(await rootBundle.loadString(f)));
     }
-    glosses.clear();
     for (final (i, l) in const [(0, 'es'), (1, 'fr'), (2, 'de'), (3, 'pt')]) {
       for (final f in all.where((a) => a.startsWith('assets/deck/$l/'))) {
         final text = await rootBundle.loadString(f);
         final m = f.endsWith('/collocations.txt')
             ? parseDefs(text).map((k, v) => MapEntry('c:${k.replaceAll('[', '').replaceAll(']', '')}', v))
             : parseDefs(text);
-        m.forEach((k, v) => (glosses[k] ??= ['', '', '', ''])[i] = v);
+        m.forEach((k, v) => (extras.glosses[k] ??= ['', '', '', ''])[i] = v);
       }
     }
     return Deck(
       [for (final w in words) defs.containsKey(w.id) ? w.withDef(defs[w.id]!) : w],
-      parseCollocs(await rootBundle.loadString('assets/deck/collocations.txt')),
+      parseCollocs(await rootBundle.loadString('assets/deck/collocations.txt'), extras),
       banner,
     );
   }
@@ -252,16 +250,18 @@ class Deck {
     final files = manifest.listAssets().where((a) => RegExp(r'^assets/realm/[1-7]-[^/]+$').hasMatch(a)).toList()
       ..sort();
     final words = <Word>[];
+    final extras = DeckText();
     for (final f in files) {
       final n = int.parse(f.split('/').last[0]);
-      words.addAll(parseRealm(await rootBundle.loadString(f), lang, n <= 2 ? 1 : n - 1));
+      words.addAll(parseRealm(await rootBundle.loadString(f), lang, n <= 2 ? 1 : n - 1, extras));
     }
     final seen = <String>{};
     words.retainWhere((w) => seen.add(w.id));
     return Deck(words, const [], '');
   }
 
-  static List<Word> parseRealm(String text, String lang, int tier) {
+  static List<Word> parseRealm(String text, String lang, int tier, [DeckText? target]) {
+    final extras = target ?? DeckText();
     const cols = {'es': 3, 'fr': 4, 'de': 5, 'pt': 6};
     final col = cols[lang]!;
     String plain(String s) => s.replaceAll('[', '').replaceAll(']', '').replaceAll('~', '').trim();
@@ -277,8 +277,15 @@ class Deck {
       final id = f[col].trim();
       // every language's sentence and word, but not the one being learned
       String other(int i, String l) => lang == l ? '' : plain(f[i]);
-      sentences[id] = [plain(f[7]), plain(f[8]), other(9, 'es'), other(10, 'fr'), other(11, 'de'), other(12, 'pt')];
-      glosses[id] = [other(3, 'es'), other(4, 'fr'), other(5, 'de'), other(6, 'pt')];
+      extras.sentences[id] = [
+        plain(f[7]),
+        plain(f[8]),
+        other(9, 'es'),
+        other(10, 'fr'),
+        other(11, 'de'),
+        other(12, 'pt'),
+      ];
+      extras.glosses[id] = [other(3, 'es'), other(4, 'fr'), other(5, 'de'), other(6, 'pt')];
       out.add(
         Word(
           id,
@@ -289,6 +296,8 @@ class Deck {
           tier,
           const [],
           plain(f[2]),
+          false,
+          extras,
         ),
       );
     }
@@ -308,7 +317,7 @@ class Deck {
   }
 
   /// `tier|[make] a decision|do,take,give|mengambil keputusan[|to decide]`
-  static List<Colloc> parseCollocs(String text) {
+  static List<Colloc> parseCollocs(String text, [DeckText? extras]) {
     final out = <Colloc>[];
     for (final raw in text.split('\n')) {
       final line = raw.trim();
@@ -326,6 +335,7 @@ class Deck {
           f[2].split(','),
           f[3],
           f.length > 4 ? f[4] : '',
+          extras,
         ),
       );
     }

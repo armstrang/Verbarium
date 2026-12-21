@@ -1,6 +1,7 @@
 /// The app's state: the store, the deck for the chosen banner, the engine, settings, sound.
 library;
 
+import 'dart:convert';
 import 'dart:io';
 import 'dart:ui' as ui;
 
@@ -46,6 +47,9 @@ class App extends ChangeNotifier {
     var b = backend;
     if (b == null) {
       final dir = await Native.filesDir();
+      if (dir == null && Platform.isAndroid && !Native.off) {
+        throw const FileSystemException('App storage unavailable');
+      }
       b = dir == null ? MemoryBackend() : FileBackend(Directory('$dir/store'));
     }
     final app = App._(Store(b), clock);
@@ -58,15 +62,17 @@ class App extends ChangeNotifier {
   /// the phone's language; a new learner starts in it when Verbarium speaks it, otherwise in English
   static String Function() phoneLanguage = () => ui.PlatformDispatcher.instance.locale.languageCode;
 
-  Future<void> _load() async {
+  Future<void> _load({bool staging = false}) async {
     if (!onboarded && _set['lang'] == null) {
       final p = phoneLanguage();
       _set['lang'] = const ['id', 'en', 'es', 'fr', 'de', 'pt'].contains(p) ? p : 'en';
     }
     // the widget's look: a newcomer starts on glass that follows the wallpaper, a learner from before keeps paper
     _set['wg'] ??= onboarded ? 'paper' : 'auto';
-    lang.code = langCode;
-    lang.via = via;
+    if (!staging) {
+      lang.code = langCode;
+      lang.via = via;
+    }
     final k = realm;
     if (k == 'en') {
       store = root;
@@ -293,17 +299,52 @@ class App extends ChangeNotifier {
   }
 
   /// a backup read back in place of everything on this phone: every kingdom, the settings and the chronicle
-  Future<void> restore(Map<String, dynamic> data) async {
-    root.replace(data);
-    await _load();
-    engine.checkDemotion();
-    syncMusic();
-    notifyListeners();
+  Future<bool> restore(Map<String, dynamic> data) => _replace(data, erase: false);
+
+  /// The confirmation covers every kingdom and the shared streak. Keep preferences and donations.
+  Future<bool> resetProgress() =>
+      _replace({'v': Store.schema, 'set': Map<String, dynamic>.of(_set)..remove('wd')}, erase: true);
+
+  /// Keep the shared settings, widget days and the other kingdoms intact.
+  Future<bool> resetRealm() async {
+    final selected = realm;
+    await syncWidget();
+    if (realm != selected) return false;
+    final realms = Map<String, dynamic>.of(root.map('realms'))..remove(realm);
+    return _replace({if (realm != 'en') ...root.data, 'v': Store.schema, 'set': _set, 'realms': realms}, erase: true);
   }
 
-  Future<void> resetProgress() async {
-    engine.reset();
-    await _load();
+  Future<bool> _replace(Map<String, dynamic> data, {required bool erase}) async {
+    final Map<String, dynamic>? candidate;
+    try {
+      candidate = Store.fromBackup(jsonEncode(data));
+    } on JsonUnsupportedObjectError {
+      return false;
+    }
+    if (candidate == null) return false;
+    final staged = App._(Store(MemoryBackend())..data = candidate, clock);
+    try {
+      await staged._load(staging: true);
+      staged.engine.checkDemotion();
+    } catch (_) {
+      return false;
+    } finally {
+      staged.root.flush(); // cancel deferred writes from the staged engine
+    }
+    await _widgetSync;
+    // A deck issued before this replacement must never credit the new save.
+    candidate['widgetEpoch'] = DateTime.now().microsecondsSinceEpoch.toString();
+    candidate.remove('widgetBatch');
+    if (!root.replace(candidate, erase: erase)) return false;
+    lang.code = langCode;
+    lang.via = via;
+    store = realm == 'en' ? root : root.realm(realm);
+    deck = staged.deck;
+    engine = Engine(store, deck, clock: clock);
+    game = Game(store, engine);
+    syncMusic();
     notifyListeners();
+    await syncWidget();
+    return true;
   }
 }

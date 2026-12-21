@@ -19,7 +19,11 @@ enum FightingStyle {
   bool get lunges => this == sword || this == spear || this == dagger;
 
   // Space above the helmet for the blade in high guard, in body heights.
-  double get headroom => this == sword ? .125 : 0;
+  double get headroom => switch (this) {
+    sword => .125,
+    mace => .15,
+    _ => 0,
+  };
 
   bool get pole => this == stick || this == spear || this == staff || this == mace;
 

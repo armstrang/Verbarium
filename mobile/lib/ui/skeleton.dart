@@ -243,9 +243,9 @@ class _Skeleton {
 /// Stage coordinates shared by the caster, enemy, sparks and dust.
 /// A guard receives the charge. For a long arena both fighters close the gap.
 class CombatSpacing {
-  final double stride, approach;
+  final double width, stride, approach;
   final Offset target;
-  const CombatSpacing._(this.stride, this.approach, this.target);
+  const CombatSpacing._(this.width, this.stride, this.approach, this.target);
 
   factory CombatSpacing({
     required CombatArt art,
@@ -256,9 +256,8 @@ class CombatSpacing {
     required Offset enemy,
     required double foeSize,
   }) {
-    final h = width * 1.125;
     if (style.ranged) {
-      return CombatSpacing._(0, 0, enemy - Offset(0, min(foeSize * .69, h * .58)));
+      return CombatSpacing._(width, 0, 0, enemy - Offset(0, min(foeSize * .69, width * 1.125 * .58)));
     }
     final strideLimit = switch (style) {
       FightingStyle.spear => .138,
@@ -278,10 +277,15 @@ class CombatSpacing {
       time: (Dur.windup + Dur.out + Dur.hold).inMicroseconds / Dur.swing.inMicroseconds,
       stride: art.planted ? 0 : strideLimit,
     );
-    final contact = origin + Offset(width * .5, -h) + hit.tip * h;
+    // On a narrow stage the weapon may already reach past the foe at zero stride.
+    // Fit the whole figure, leaving room for a short step, so the tip and impact agree.
+    final reach = .5 + 1.125 * (hit.tip.dx + (art.planted ? 0 : .03));
+    final fitted = min(width, max(0.0, enemy.dx - origin.dx) / reach);
+    final h = fitted * 1.125;
+    final contact = origin + Offset(fitted * .5, -h) + hit.tip * h;
     final gap = max(0.0, enemy.dx - contact.dx);
     final step = art.planted ? 0.0 : min(gap, h * strideLimit);
-    return CombatSpacing._(step, gap - step, contact + Offset(step, 0));
+    return CombatSpacing._(fitted, step, gap - step, contact + Offset(step, 0));
   }
 
   Offset foeOffset(BattleFrame frame) {

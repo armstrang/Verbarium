@@ -113,7 +113,9 @@ class HomeWidget {
             if (m is Map<String, dynamic> &&
                 m['id'] is String &&
                 m['ok'] is bool &&
-                m['t'] is num &&
+                m['t'] is int &&
+                m['t'] >= 0 &&
+                m['t'] < 8640000000000000 &&
                 m['k'] is String) {
               return [m];
             }
@@ -138,44 +140,68 @@ class HomeWidget {
   }) {
     var xp = 0;
     final days = root.map('set').putIfAbsent('wd', () => <String, dynamic>{}) as Map;
-    final byId = {for (final w in deck.words) w.id: w};
-    for (final a in answers) {
-      final day = Engine.dayKey((a['t'] as num).toInt());
+    final ordered = List.of(answers)..sort((a, b) => (a['t'] as int).compareTo(b['t'] as int));
+    for (final a in ordered) {
+      if ((a['epoch'] ?? '') != (root.data['widgetEpoch'] ?? '')) continue;
+      final t = a['t'] as int;
+      final day = Engine.dayKey(t);
       days[day] = ((days[day] as num?) ?? 0) + 1;
       if (a['k'] != realm) continue;
-      final w = byId[a['id']];
+      final w = deck.byId[a['id']];
       if (w == null || engine.mem(w) == null) continue;
       final ok = a['ok'] as bool;
-      engine.answer(w, ok ? Grade.clean : Grade.wrong, count: false, quiz: Quiz.choice);
+      engine.answer(w, ok ? Grade.clean : Grade.wrong, count: false, quiz: Quiz.choice, answeredAt: t);
       if (ok) xp += game.bonus(xpFor(w)).xp;
     }
-    // keep two weeks of widget days
-    final keep = Engine.dayKey(engine.now() - 14 * Engine.day);
+    // Streaks can start yesterday and use seven prior days to determine a rest.
+    final keep = Engine.dayKey(engine.now() - (Engine.streakLimit + 8) * Engine.day);
     days.removeWhere((k, _) => (k as String).compareTo(keep) < 0);
     root.touch();
     return xp;
   }
 
-  /// reads and clears what the widget answered, then writes today's questions for the kingdom being played and asks
-  /// the widget to redraw. Does nothing where there is no files folder (tests).
+  /// Claim a batch by renaming it. Its filename survives a restart, and its receipt is
+  /// committed in the same state.json as its XP. Process only one outstanding batch at a time.
+  static Future<bool> drain(App app, Directory folder) async {
+    Future<bool> consume(File pending) async {
+      final id = pending.uri.pathSegments.last;
+      if (app.root.data['widgetBatch'] != id) {
+        final answers = parseAnswers(await pending.readAsString());
+        if (answers.isNotEmpty) apply(app, answers);
+        app.root.data['widgetBatch'] = id;
+      }
+      if (!app.root.flush()) return false;
+      await pending.delete();
+      return true;
+    }
+
+    await for (final f in folder.list()) {
+      if (f is File && f.uri.pathSegments.last.startsWith('answers.pending-')) {
+        if (!await consume(f)) return false;
+      }
+    }
+    // Old builds could leave answers.taken behind before applying its contents.
+    for (final name in ['answers.taken', 'answers.jsonl']) {
+      final log = File('${folder.path}/$name');
+      if (!await log.exists()) continue;
+      final id = '${DateTime.now().microsecondsSinceEpoch}-${Random.secure().nextInt(1 << 32)}';
+      final pending = await log.rename('${folder.path}/answers.pending-$id');
+      if (!await consume(pending)) return false;
+    }
+    return true;
+  }
+
   static Future<void> sync(App app) async {
     final dir = await Native.filesDir();
     if (dir == null) return;
     final folder = Directory('$dir/widget');
     await folder.create(recursive: true);
-    final log = File('${folder.path}/answers.jsonl');
-    if (await log.exists()) {
-      final taken = File('${folder.path}/answers.taken');
-      await log.rename(taken.path);
-      final read = parseAnswers(await taken.readAsString());
-      await taken.delete();
-      if (read.isNotEmpty) {
-        apply(app, read);
-        app.store.flush();
-      }
-    }
+    await drain(app, folder);
     final day = Engine.dayKey(app.engine.now());
-    final deck = deckFor(app.engine, app.deck, app.kingdom, day, british: app.british)..['glass'] = app.glassForWidget;
+    final deck = deckFor(app.engine, app.deck, app.kingdom, day, british: app.british)
+      ..['glass'] = app.glassForWidget
+      ..['epoch'] = app.root.data['widgetEpoch'] ?? ''
+      ..['count'] = app.root.widgetDays()[day] ?? 0;
     final tmp = File('${folder.path}/deck.tmp');
     await tmp.writeAsString(json.encode(deck), flush: true);
     await tmp.rename('${folder.path}/deck.json');

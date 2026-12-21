@@ -243,20 +243,24 @@ class Engine {
   bool hard(Word w) => (_mem[w.id]?.lapses ?? 0) >= nemesisLapses;
 
   /// the exam day (`set.exam`, yyyymmdd) for the English kingdom: no interval goes past it
-  int? get examAt {
+  int? get examAt => _examAt(now());
+
+  int? _examAt(int t) {
     if (store.isRealm) return null;
     final v = '${store.map('set')['exam'] ?? ''}';
     if (v.length != 8) return null;
     final y = int.tryParse(v.substring(0, 4)), mo = int.tryParse(v.substring(4, 6)), d = int.tryParse(v.substring(6));
     if (y == null || mo == null || d == null) return null;
     final at = DateTime(y, mo, d, 4).millisecondsSinceEpoch;
-    return at > now() ? at : null;
+    return at > t ? at : null;
   }
 
   /// days until the exam (null without one)
-  int? get examDays {
-    final at = examAt;
-    return at == null ? null : ((at - studyStart(now())) / day).round();
+  int? get examDays => _examDays(now());
+
+  int? _examDays(int t) {
+    final at = _examAt(t);
+    return at == null ? null : ((at - studyStart(t)) / day).round();
   }
 
   /// the last two weeks before the exam: no new words, the weak ones first
@@ -278,11 +282,12 @@ class Engine {
   bool lastRepeat = false;
 
   /// Records one answer. [count] = false keeps it out of the daily log (placement). [ms] is the time taken.
-  void answer(Word w, Grade g, {bool count = true, Quiz quiz = Quiz.cloze, int ms = 0}) {
-    final t = now();
+  void answer(Word w, Grade g, {bool count = true, Quiz quiz = Quiz.cloze, int ms = 0, int? answeredAt}) {
+    final t = answeredAt ?? now();
     final old = _mem[w.id];
     lastCounted = false;
     lastRepeat = false;
+    if (answeredAt != null && old != null && t < old.last) return;
     if (old == null) {
       // a word met for the first time (its meaning is chosen): not rated yet, its gap comes later
       _put(w, Mem(0, t, 0, 0, t, false, 5));
@@ -330,7 +335,7 @@ class Engine {
       ivl *= 0.92 + 0.16 * h / 999;
     }
     var days = max(1, ivl.round());
-    final exam = examDays;
+    final exam = _examDays(t);
     if (exam != null && exam > 1) days = min(days, exam - 1);
     days = min(days, 36500);
     return studyStart(t) + days * day;
@@ -421,6 +426,8 @@ class Engine {
   /// answers in the home-screen widget that keep a day of the streak (HomeWidget.forStreak)
   static const widgetStreak = 10;
 
+  static const streakLimit = 4000;
+
   /// days in a row with at least one answer in any kingdom, counting today or yesterday as the latest: one streak
   /// for the whole realm, whichever language was learned that day. One missed day a week is forgiven (a spare
   /// candle) when at least four of the seven days before it were studied: earned, never bought, never stored up.
@@ -452,7 +459,7 @@ class Engine {
     var n = 0, walked = 0;
     int? lastRest;
     final rests = <String>{};
-    while (walked < 4000) {
+    while (walked < streakLimit) {
       if (active(d)) {
         n++;
       } else {
@@ -647,9 +654,9 @@ class Engine {
   bool get subOpen => rank < maxRank && stage < 2 && subCooldown <= now() && stat(rank + 1).share >= stageShare[stage];
 
   /// words for a sub-boss: the ones already met in the tier being learned
-  List<Word> subWords() {
+  List<Word> subWords({int extraLives = 0}) {
     final l = deck.tier(learning).where(seen).toList()..shuffle(Random(now()));
-    return l.take(subSize).toList();
+    return l.take(subSize + extraLives).toList();
   }
 
   bool finishSub(int right, int total) {
@@ -763,19 +770,6 @@ class Engine {
       _event('holdfail', rank, right, total);
     }
     return pass;
-  }
-
-  /// start again from nothing in this kingdom (Settings); the other kingdoms keep their road
-  void reset() {
-    _mem.clear();
-    final set = store.map('set');
-    final realms = store.data['realms'];
-    store.data
-      ..clear()
-      ..['v'] = Store.schema
-      ..['set'] = set;
-    if (realms != null) store.data['realms'] = realms;
-    store.flush();
   }
 }
 

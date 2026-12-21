@@ -867,10 +867,13 @@ class Game {
   /// share of solid words the next fight needs
   double get fightNeeds => enemyIsBoss ? Engine.openShare : Engine.stageShare[e.stage];
 
+  /// Extra lives also grant enough cards to land the last required blow.
+  int get subCards => Engine.subSize + perk('subHp');
+
   /// rough chance to win the next fight from recent accuracy (binomial)
   int winChance() {
     final p = max(0.05, min(0.99, accuracy / 100));
-    final n = enemyIsBoss ? Engine.trialSize : Engine.subSize;
+    final n = enemyIsBoss ? Engine.trialSize : subCards;
     final need = enemyIsBoss ? Engine.trialPass : Engine.subPass;
     double c(int n, int k) {
       var r = 1.0;

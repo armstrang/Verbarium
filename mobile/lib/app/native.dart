@@ -62,8 +62,11 @@ class Native {
   static Future<String> backupSave(String name, String text) async =>
       await _call<String>('backupSave', {'name': name, 'text': text}) ?? 'error';
 
-  /// the text of a backup file the learner picks; null when nothing was picked or it could not be read
-  static Future<String?> backupOpen() => _call<String>('backupOpen');
+  /// A cancelled picker is silent. Distinguish oversized files from unreadable backups.
+  static Future<({String status, String? text})> backupOpen() async {
+    final result = await _call<Map>('backupOpen');
+    return (status: result?['status'] as String? ?? 'cancel', text: result?['text'] as String?);
+  }
 
   /// asks the practice widget on the home screen to read widget/deck.json again
   static Future<void> widgetRefresh() => _call<void>('widgetRefresh');

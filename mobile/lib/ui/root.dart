@@ -81,7 +81,59 @@ class VerbariumApp extends StatelessWidget {
                       statusBarIconBrightness: pal.dark ? Brightness.light : Brightness.dark,
                       systemNavigationBarIconBrightness: pal.dark ? Brightness.light : Brightness.dark,
                     ),
-                    child: ColoredBox(color: pal.bg, child: child!),
+                    child: ColoredBox(
+                      color: pal.bg,
+                      child: ValueListenableBuilder<bool>(
+                        valueListenable: App.I.root.saveFailed,
+                        child: child,
+                        builder: (context, failed, navigator) => Column(
+                          children: [
+                            Expanded(child: navigator!),
+                            if (failed)
+                              Material(
+                                color: pal.field,
+                                child: SafeArea(
+                                  top: false,
+                                  child: Padding(
+                                    padding: const EdgeInsets.symmetric(horizontal: 12),
+                                    child: Row(
+                                      children: [
+                                        Expanded(
+                                          child: Text(
+                                            tr(
+                                              'Kemajuan belum tersimpan.',
+                                              'Progress not saved.',
+                                              'Progreso sin guardar.',
+                                              'Progression non enregistrée.',
+                                              'Fortschritt nicht gespeichert.',
+                                              'Progresso não salvo.',
+                                            ),
+                                            style: T.body(14, pal.ink),
+                                          ),
+                                        ),
+                                        TextButton(
+                                          onPressed: App.I.root.flush,
+                                          child: Text(
+                                            tr(
+                                              'Coba lagi',
+                                              'Retry',
+                                              'Reintentar',
+                                              'Réessayer',
+                                              'Erneut versuchen',
+                                              'Tentar de novo',
+                                            ),
+                                            style: T.body(14, pal.ink),
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                ),
+                              ),
+                          ],
+                        ),
+                      ),
+                    ),
                   );
                 },
               ),
@@ -1526,12 +1578,12 @@ class FightCard extends StatelessWidget {
                         '${Engine.trialSize} palavras, ${Engine.trialSeconds} segundos cada, sem dicas. Ele cai com ${Engine.trialPass} golpes; você perde no quinto golpe errado. Quando perde metade da vida, fica furioso: ${Engine.rageCut} segundos a menos por palavra.',
                       )
                     : tr(
-                        '${Engine.subSize} kata, ${Engine.trialSeconds + g.perk('subTime')} detik tiap kata. Tumbang pada ${Engine.subPass} pukulan; kamu punya ${Engine.subSize - Engine.subPass + 1 + g.perk('subHp')} nyawa.',
-                        '${Engine.subSize} words, ${Engine.trialSeconds + g.perk('subTime')} seconds each. It falls at ${Engine.subPass} blows; you have ${Engine.subSize - Engine.subPass + 1 + g.perk('subHp')} lives.',
-                        '${Engine.subSize} palabras, ${Engine.trialSeconds + g.perk('subTime')} segundos cada una. Cae con ${Engine.subPass} golpes; tienes ${Engine.subSize - Engine.subPass + 1 + g.perk('subHp')} vidas.',
-                        '${Engine.subSize} mots, ${Engine.trialSeconds + g.perk('subTime')} secondes chacun. Il tombe après ${Engine.subPass} coups ; tu as ${Engine.subSize - Engine.subPass + 1 + g.perk('subHp')} vies.',
-                        '${Engine.subSize} Wörter, je ${Engine.trialSeconds + g.perk('subTime')} Sekunden. Er fällt nach ${Engine.subPass} Hieben; du hast ${Engine.subSize - Engine.subPass + 1 + g.perk('subHp')} Leben.',
-                        '${Engine.subSize} palavras, ${Engine.trialSeconds + g.perk('subTime')} segundos cada. Ele cai com ${Engine.subPass} golpes; você tem ${Engine.subSize - Engine.subPass + 1 + g.perk('subHp')} vidas.',
+                        '${g.subCards} kata, ${Engine.trialSeconds + g.perk('subTime')} detik tiap kata. Tumbang pada ${Engine.subPass} pukulan; kamu punya ${g.subCards - Engine.subPass + 1} nyawa.',
+                        '${g.subCards} words, ${Engine.trialSeconds + g.perk('subTime')} seconds each. It falls at ${Engine.subPass} blows; you have ${g.subCards - Engine.subPass + 1} lives.',
+                        '${g.subCards} palabras, ${Engine.trialSeconds + g.perk('subTime')} segundos cada una. Cae con ${Engine.subPass} golpes; tienes ${g.subCards - Engine.subPass + 1} vidas.',
+                        '${g.subCards} mots, ${Engine.trialSeconds + g.perk('subTime')} secondes chacun. Il tombe après ${Engine.subPass} coups ; tu as ${g.subCards - Engine.subPass + 1} vies.',
+                        '${g.subCards} Wörter, je ${Engine.trialSeconds + g.perk('subTime')} Sekunden. Er fällt nach ${Engine.subPass} Hieben; du hast ${g.subCards - Engine.subPass + 1} Leben.',
+                        '${g.subCards} palavras, ${Engine.trialSeconds + g.perk('subTime')} segundos cada. Ele cai com ${Engine.subPass} golpes; você tem ${g.subCards - Engine.subPass + 1} vidas.',
                       ),
                 style: T.body(15.5, pal.muted, height: 1.4),
               ),

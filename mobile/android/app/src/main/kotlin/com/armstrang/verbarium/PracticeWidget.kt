@@ -72,6 +72,10 @@ class PracticeWidget : AppWidgetProvider() {
         fun refresh(context: Context) {
             val p = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
             val deck = deck(context)
+            if (deck != null && p.getString("epoch", "") != deck.optString("epoch")) {
+                p.edit().clear().putString("epoch", deck.optString("epoch"))
+                    .putString("day", deck.optString("day")).putInt("n", deck.optInt("count")).apply()
+            }
             // new questions of another day or kingdom start from the first
             val key = deck?.let { it.optString("day") + "/" + it.optString("k") } ?: ""
             if (p.getString("deck", "") != key) p.edit().putString("deck", key).putInt("idx", 0).apply()
@@ -115,6 +119,7 @@ class PracticeWidget : AppWidgetProvider() {
             val ok = opts.getString(pick) == item.getString("ans")
             val line = JSONObject()
                 .put("k", deck.optString("k"))
+                .put("epoch", deck.optString("epoch"))
                 .put("id", item.getString("id"))
                 .put("ok", ok)
                 .put("t", System.currentTimeMillis())

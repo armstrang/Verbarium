@@ -176,6 +176,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
   int _firstKey = 0, _edits = 0, _lastLen = 0;
   bool _honest = false;
   bool _finished = false;
+  bool _closing = false;
   bool _passed = false;
   Timer? _pause;
   Timer? _blowT;
@@ -265,8 +266,9 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         _q.addAll([for (final w in _e.trialWords(widget.s.tier, Engine.trialSize)) _Item(w, Quiz.cloze, false)]);
         _startFight(Engine.trialPass, Engine.trialSize - Engine.trialPass + 1);
       case RunKind.sub:
-        _q.addAll([for (final w in _e.subWords()) _Item(w, Quiz.cloze, false)]);
-        _startFight(Engine.subPass, Engine.subSize - Engine.subPass + 1 + _g.perk('subHp'));
+        final bonus = _g.perk('subHp');
+        _q.addAll([for (final w in _e.subWords(extraLives: bonus)) _Item(w, Quiz.cloze, false)]);
+        _startFight(Engine.subPass, Engine.subSize - Engine.subPass + 1 + bonus);
         _clock.duration = Duration(seconds: _seconds); // a clock, not motion
       case RunKind.defence:
         _q.addAll([for (final w in _e.trialWords(widget.s.tier, Engine.defenceSize)) _Item(w, Quiz.cloze, false)]);
@@ -317,7 +319,10 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     _watch
       ..reset()
       ..start();
-    if (_timed) _clock.forward(from: 0);
+    if (_timed) {
+      _clock.reset();
+      if (!_closing) _clock.forward();
+    }
   }
 
   static String _plain(String t) => t.toLowerCase().replaceAll(RegExp(r'[^a-z\-]'), '');
@@ -726,7 +731,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
 
   void _advance() {
     _pause?.cancel();
-    if (!mounted) return;
+    if (!mounted || _finished) return;
     _done++;
     if (_fight && (_enemyHp <= 0 || _heroHp <= 0)) {
       _finish();
@@ -778,6 +783,9 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
   }
 
   void _finish() {
+    if (_finished) return;
+    _finished = true;
+    _pause?.cancel();
     _clock.stop();
     final total = max(_done, 1);
     switch (_kind) {
@@ -799,7 +807,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
           _news.insertAll(0, lines);
         }
       case RunKind.sub:
-        _passed = _e.finishSub(_enemyHp <= 0 ? Engine.subPass : min(_right, Engine.subPass - 1), Engine.subSize);
+        _passed = _e.finishSub(_enemyHp <= 0 ? Engine.subPass : min(_right, Engine.subPass - 1), _q.length);
         if (_passed) _news.insertAll(0, _g.onVictory(_rankBefore, _stageBefore, false, _wrongN == 0));
         App.I.sfx(_passed ? 'victory' : 'defeat');
       case RunKind.defence:
@@ -817,10 +825,13 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     }
     if (_kind == RunKind.trial) App.I.sfx('defeat');
     _focus.unfocus();
-    setState(() => _finished = true);
+    setState(() {});
   }
 
   Future<void> _close() async {
+    if (_closing) return;
+    // The deciding blow has landed, but its animation is still playing.
+    if (!_finished && _fight && (_enemyHp <= 0 || _heroHp <= 0)) return;
     if (_finished || !_test) {
       if (!_finished && _kind == RunKind.learn && !widget.s.practice) {
         _g.onSitting(_done, _q.length);
@@ -829,6 +840,10 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
       Navigator.of(context).pop();
       return;
     }
+    _closing = true;
+    final resumeClock = _clock.isAnimating;
+    final card = _i;
+    _clock.stop();
     final leave = await confirm(
       context,
       title: _fight
@@ -903,11 +918,20 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
               'Seguir com o teste',
             ),
     );
-    if (!leave || !mounted) return;
+    if (!mounted) return;
+    _closing = false;
+    if (_finished) return;
+    if (!leave) {
+      if (resumeClock || (_timed && card != _i)) _clock.forward();
+      return;
+    }
+    _finished = true;
+    _pause?.cancel();
+    _clock.stop();
     if (_kind == RunKind.trial && _done >= 5) {
       _e.finishTrial(widget.s.tier, min(_right, Engine.trialPass - 1), Engine.trialSize);
     }
-    if (_kind == RunKind.sub && _done >= 5) _e.finishSub(min(_right, Engine.subPass - 1), Engine.subSize);
+    if (_kind == RunKind.sub && _done >= 5) _e.finishSub(min(_right, Engine.subPass - 1), _q.length);
     if (_kind == RunKind.placement) _e.finishPlacement(_tiersPassed, _right, max(_done, 1));
     App.I.store.flush();
     App.I.changed();
@@ -1138,7 +1162,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         final foe = max(0.0, min(h - 7, box.maxWidth * (big ? .51 : .42)));
         final foeRight = big ? 0.0 : 10.0;
         final style = FightingStyle.of(g.job.garb);
-        final heroSize = max(0.0, min((h - 10) / (1.125 * (1 + style.headroom)), box.maxWidth * .42));
+        final maxHeroSize = max(0.0, min((h - 10) / (1.125 * (1 + style.headroom)), box.maxWidth * .42));
         const startX = 18.0;
         final art = CombatArt.of(g.job.id);
         final spacing = CombatSpacing(
@@ -1146,10 +1170,11 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
           style: style,
           sprite: look.avatar.sprite(g.job.id),
           origin: Offset(startX, h - 6),
-          width: heroSize,
+          width: maxHeroSize,
           enemy: Offset(box.maxWidth - foeRight - foe * .54, h - 4),
           foeSize: foe,
         );
+        final heroSize = spacing.width;
         final target = spacing.target;
         final leapX = startX + spacing.stride;
         final hurt = _pose == HeroPose.hurt;

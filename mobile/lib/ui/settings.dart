@@ -390,6 +390,44 @@ class SettingsPage extends StatelessWidget {
                       [
                         InkButton(
                           tr(
+                            'Ulangi ${app.kingdom.name}',
+                            'Restart ${app.kingdom.name}',
+                            'Reiniciar ${app.kingdom.name}',
+                            'Recommencer ${app.kingdom.name}',
+                            '${app.kingdom.name} neu starten',
+                            'Recomeçar ${app.kingdom.name}',
+                          ),
+                          outline: true,
+                          onTap: () async {
+                            final name = app.kingdom.name;
+                            final yes = await confirm(
+                              context,
+                              title: tr(
+                                'Ulangi $name?',
+                                'Restart $name?',
+                                '¿Reiniciar $name?',
+                                'Recommencer $name ?',
+                                '$name neu starten?',
+                                'Recomeçar $name?',
+                              ),
+                              text: tr(
+                                'Hanya kemajuan di $name yang dihapus permanen. Kerajaan lain dan catatan widget tetap tersimpan.',
+                                'Only progress in $name will be erased permanently. Other kingdoms and widget history stay.',
+                                'Solo se borrará para siempre el progreso en $name. Se conservan los demás reinos y el historial del widget.',
+                                'Seule ta progression en $name sera effacée définitivement. Les autres royaumes et l’historique du widget restent.',
+                                'Nur der Fortschritt in $name wird endgültig gelöscht. Andere Königreiche und der Widget-Verlauf bleiben erhalten.',
+                                'Só o progresso em $name será apagado para sempre. Os outros reinos e o histórico do widget ficam.',
+                              ),
+                              yes: tr('Hapus', 'Erase', 'Borrar', 'Effacer', 'Löschen', 'Apagar'),
+                            );
+                            if (yes && app.kingdom.name == name && !await app.resetRealm() && context.mounted) {
+                              await _unchanged(context);
+                            }
+                          },
+                        ),
+                        const SizedBox(height: 12),
+                        InkButton(
+                          tr(
                             'Hapus semua kemajuan',
                             'Erase all progress',
                             'Borrar todo el progreso',
@@ -410,16 +448,16 @@ class SettingsPage extends StatelessWidget {
                                 'Apagar todo o progresso?',
                               ),
                               text: tr(
-                                'Gelar, kata yang sudah kukuh dan seluruh kronikmu hilang. Ini tidak bisa dibatalkan.',
-                                'Your title, your solid words and your whole chronicle will be gone. This cannot be undone.',
-                                'Tu título, tus palabras firmes y toda tu crónica desaparecerán. No se puede deshacer.',
-                                'Ton titre, tes mots ancrés et toute ta chronique disparaîtront. C’est irréversible.',
-                                'Dein Titel, deine gefestigten Wörter und deine ganze Chronik sind dann weg. Das lässt sich nicht rückgängig machen.',
-                                'Seu título, suas palavras firmes e toda a sua crônica vão sumir. Não dá para desfazer.',
+                                'Semua kerajaan akan dimulai ulang. Gelar, kata, kronik, streak dan jawaban widget akan dihapus. Pengaturan tetap tersimpan. Ini tidak bisa dibatalkan.',
+                                'All kingdoms will start over. Titles, words, chronicles, streaks and widget answers will be erased. Settings stay. This cannot be undone.',
+                                'Se reiniciarán todos los reinos. Se borrarán títulos, palabras, crónicas, rachas y respuestas del widget. Se conservarán los ajustes. Es irreversible.',
+                                'Tous les royaumes repartiront à zéro. Titres, mots, chroniques, séries et réponses du widget seront effacés. Tes réglages seront conservés. C’est irréversible.',
+                                'Alle Königreiche beginnen neu. Titel, Wörter, Chroniken, Serien und Widget-Antworten werden unwiderruflich gelöscht. Die Einstellungen bleiben erhalten.',
+                                'Todos os reinos recomeçarão. Títulos, palavras, crônicas, sequências e respostas do widget serão apagados. As configurações ficam. Não dá para desfazer.',
                               ),
                               yes: tr('Hapus', 'Erase', 'Borrar', 'Effacer', 'Löschen', 'Apagar'),
                             );
-                            if (yes) await app.resetProgress();
+                            if (yes && !await app.resetProgress() && context.mounted) await _unchanged(context);
                           },
                         ),
                       ],
@@ -498,11 +536,53 @@ String backupSummary(Map<String, dynamic> d) {
   ].join('\n');
 }
 
+Future<void> _unchanged(BuildContext context) => notice(
+  context,
+  title: tr(
+    'Kemajuan tidak diubah',
+    'Progress unchanged',
+    'Progreso sin cambios',
+    'Progression inchangée',
+    'Fortschritt unverändert',
+    'Progresso inalterado',
+  ),
+  text: tr(
+    'Perubahan gagal disimpan. Periksa ruang penyimpanan dan coba lagi.',
+    'Could not save changes. Check storage space and try again.',
+    'No se guardaron los cambios. Comprueba el espacio y vuelve a intentarlo.',
+    'Échec de l’enregistrement. Vérifie l’espace libre et réessaie.',
+    'Speichern fehlgeschlagen. Prüfe den Speicherplatz und versuche es erneut.',
+    'Não foi possível salvar. Verifique o espaço e tente novamente.',
+  ),
+);
+
 /// Cadangan: a backup file read back, checked, and put in place of this phone's progress after a yes
 Future<void> restoreBackup(BuildContext context) async {
-  final text = await Native.backupOpen();
-  if (!context.mounted || text == null) return;
-  final d = Store.fromBackup(text);
+  final file = await Native.backupOpen();
+  if (!context.mounted || file.status == 'cancel') return;
+  if (file.status == 'large') {
+    await notice(
+      context,
+      title: tr(
+        'Berkas terlalu besar',
+        'File too large',
+        'Archivo demasiado grande',
+        'Fichier trop volumineux',
+        'Datei zu groß',
+        'Arquivo muito grande',
+      ),
+      text: tr(
+        'Pilih cadangan berukuran maksimal 32 MiB.',
+        'Choose a backup of at most 32 MiB.',
+        'Elige una copia de hasta 32 MiB.',
+        'Choisis une sauvegarde de 32 MiB maximum.',
+        'Wähle eine Sicherung mit höchstens 32 MiB.',
+        'Escolha um backup de até 32 MiB.',
+      ),
+    );
+    return;
+  }
+  final d = Store.fromBackup(file.text ?? '');
   if (d == null) {
     await notice(
       context,
@@ -541,7 +621,7 @@ Future<void> restoreBackup(BuildContext context) async {
     yes: tr('Pulihkan', 'Restore', 'Restaurar', 'Restaurer', 'Wiederherstellen', 'Restaurar'),
   );
   if (!yes) return;
-  await App.I.restore(d);
+  if (!await App.I.restore(d) && context.mounted) await _unchanged(context);
 }
 
 /// a group of settings on its own card, with its name above it
