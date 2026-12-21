@@ -4,8 +4,11 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import '../app/lang.dart';
 import 'pixel.dart';
 import 'theme.dart';
+
+part 'elemental_magic.dart';
 
 /// Trails are drawn in hero-height units. Only this transparent layer updates
 /// during a swing; the backdrop and the question stay out of the repaint.
@@ -55,7 +58,7 @@ class WeaponTrail extends CustomPainter {
         final cast = SpellCast(sprite, frame);
         final start = cast.origin * 1.125;
         canvas.translate(start.dx, start.dy);
-        _projectile(canvas, end - start, color, frame, cast);
+        _SpellPaint(canvas, art).launch(end - start, frame, cast);
       }
     } else {
       final sweep = frame.drive;
@@ -110,114 +113,6 @@ class WeaponTrail extends CustomPainter {
       ..strokeWidth = .012
       ..color = color.withValues(alpha: opacity);
     canvas.drawCircle(Offset.zero, radius, paint);
-  }
-
-  Offset _spellPath(Offset end, double time) {
-    // Each spell leaves the hand at zero and meets the hit cue at one.
-    final t = switch (art) {
-      CombatArt.chronomancer => time + sin(time * 2 * pi) * .15,
-      CombatArt.archmage || CombatArt.runekeeper => time * time,
-      CombatArt.battlemage || CombatArt.lexicon => 1 - (1 - time) * (1 - time),
-      _ => time,
-    };
-    final wave = sin(pi * t);
-    final rise = switch (art) {
-      CombatArt.mystic || CombatArt.enchanter => .17 * sin(t * 3 * pi),
-      CombatArt.archmage => .24 * wave,
-      CombatArt.archivist => .18 * sin(t * 2 * pi),
-      CombatArt.scribe => .09 * sin(t * 4 * pi) * wave,
-      _ => art.pitch * wave,
-    };
-    return end * t - Offset(0, rise);
-  }
-
-  void _projectile(Canvas canvas, Offset end, Color color, BattleFrame frame, SpellCast cast) {
-    final flight = cast.flight;
-    final fade = max(0.0, 1 - frame.recovery * 2.7);
-    if (fade == 0) return;
-    if (art == CombatArt.oracle) {
-      canvas.save();
-      canvas.translate(end.dx, end.dy);
-      _ring(canvas, color, .16 * (1 - flight), fade * frame.draw);
-      canvas.restore();
-    }
-    final tip = _spellPath(end, flight);
-    final charge = frame.contact == 0 ? max(0.0, (frame.draw - .35) / .65) : 1.0;
-    if (charge == 0) return;
-    final spark = min(1.0, flight / .24);
-    final halo = (.095 + .035 * spark) * charge;
-    if (halo > 0) {
-      canvas.drawCircle(
-        tip,
-        halo,
-        Paint()
-          ..shader = RadialGradient(
-            colors: [
-              color.withValues(alpha: .82 * fade),
-              color.withValues(alpha: 0),
-            ],
-          ).createShader(Rect.fromCircle(center: tip, radius: halo)),
-      );
-    }
-    if (style == FightingStyle.book) {
-      canvas.save();
-      // Unfold the seal beyond the page edge so the reader's face stays clear.
-      final seal = art == CombatArt.runekeeper ? end : (cast.focus - cast.origin) * 1.125 + Offset(.089 * charge, 0);
-      canvas.translate(seal.dx, seal.dy);
-      canvas.rotate(clock.value * pi);
-      final radius = .12 * charge;
-      _ring(canvas, color, radius, fade * .72);
-      final paint = Paint()
-        ..color = color.withValues(alpha: fade * .83)
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = .005;
-      for (var i = 0; i < 12; i++) {
-        canvas.rotate(pi / 6);
-        canvas.drawLine(Offset(radius * .88, 0), Offset(radius * (i.isEven ? 1.18 : 1.04), 0), paint);
-      }
-      final seals = switch (art) {
-        CombatArt.scribe || CombatArt.lexicon => 1,
-        CombatArt.polymath => 4,
-        CombatArt.enchanter || CombatArt.archivist => 3,
-        _ => 2,
-      };
-      for (int i = 0; i < seals; i++) {
-        canvas.rotate(pi / (2 * seals));
-        canvas.drawRect(Rect.fromCircle(center: Offset.zero, radius: radius * .63), paint);
-      }
-      canvas.restore();
-    }
-    if (style == FightingStyle.staff) {
-      canvas.save();
-      canvas.translate(tip.dx, tip.dy);
-      canvas.rotate((art.pivot + flight) * 2 * pi);
-      final motes = switch (art) {
-        CombatArt.chronomancer => 12,
-        CombatArt.bishop || CombatArt.battlemage => 4,
-        CombatArt.archmage || CombatArt.wizard => 8,
-        CombatArt.alchemist || CombatArt.mage => 3,
-        _ => 6,
-      };
-      final light = Paint()..color = color.withValues(alpha: fade);
-      for (var i = 0; i < motes; i++) {
-        canvas.rotate(2 * pi / motes);
-        canvas.drawCircle(Offset(.091 * charge, 0), .009 * charge, light);
-      }
-      canvas.restore();
-    }
-    final paint = Paint()..strokeCap = StrokeCap.round;
-    // A tapered trail ends at the release point, never in front of the hand.
-    for (int i = 12; i > 0; i--) {
-      final p = flight - i * .021;
-      if (p + .021 <= 0) continue;
-      final weight = 1 - (i - 1) / 12;
-      paint
-        ..color = color.withValues(alpha: fade * .75 * weight)
-        ..strokeWidth = .055 * weight;
-      canvas.drawLine(_spellPath(end, max(0, p)), _spellPath(end, p + .021), paint);
-    }
-    paint.color = Colors.white.withValues(alpha: fade);
-    canvas.drawCircle(tip, (.019 + .014 * spark) * charge, paint);
   }
 
   @override

@@ -1261,7 +1261,22 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                   ),
                 ),
               ),
-            if (!look.calm && _hitN > 0)
+            if (!look.calm && _hitN > 0 && spellElements.containsKey(art)) ...[
+              if (_struck)
+                Positioned.fill(
+                  child: IgnorePointer(
+                    child: RepaintBoundary(
+                      child: TweenAnimationBuilder<double>(
+                        key: ValueKey('spell$_hitN'),
+                        tween: Tween(begin: 0, end: 1),
+                        duration: Dur.slow,
+                        builder: (context, t, _) =>
+                            CustomPaint(painter: SpellImpact(art, target, heroSize, t, critical: _hitCrit)),
+                      ),
+                    ),
+                  ),
+                ),
+            ] else if (!look.calm && _hitN > 0)
               Positioned(
                 left: target.dx + 8 - 32,
                 top: target.dy - 32,

@@ -1324,6 +1324,7 @@ class _ArenaGate extends StatelessWidget {
                           mainAxisSize: MainAxisSize.min,
                           children: [
                             Text(g.job.name, textAlign: TextAlign.center, style: T.display(21, Gilt.paper)),
+                            SpellAffinities(CombatArt.of(g.job.id), color: Gilt.paper),
                             if (foe != null)
                               Text(
                                 '“${LoreBook.job(g.job.id).quote}”',

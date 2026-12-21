@@ -9,6 +9,7 @@ import '../app/lang.dart';
 import '../engine/jobs.dart';
 import '../engine/lore.dart';
 import 'pixel.dart';
+import 'fx.dart' show SpellAffinities;
 import 'run.dart' show runRoute;
 import 'art.dart';
 import 'theme.dart';
@@ -88,6 +89,7 @@ class JobIntro extends StatelessWidget {
                   Center(child: _figure(context, job, pose: HeroPose.cheer)),
                   const SizedBox(height: 18),
                   Text(job.name, textAlign: TextAlign.center, style: T.display(34, pal.ink)),
+                  SpellAffinities(CombatArt.of(job.id), color: pal.ink),
                   Text(
                     rankNames[rank],
                     textAlign: TextAlign.center,
@@ -188,6 +190,7 @@ class LorePage extends StatelessWidget {
                 Center(child: _figure(context, job, size: 136)),
                 const SizedBox(height: 14),
                 Text(job.name, textAlign: TextAlign.center, style: T.display(30, pal.ink)),
+                SpellAffinities(CombatArt.of(job.id), color: pal.ink),
                 Text(
                   rankNames[rank],
                   textAlign: TextAlign.center,

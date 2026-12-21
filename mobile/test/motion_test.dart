@@ -346,6 +346,52 @@ void main() {
     return bytes!.buffer.asUint8List();
   });
 
+  test('staff and book affinities cover all schools and grow with job tier', () {
+    final single = <SpellElement>{};
+    for (final job in Jobs.all) {
+      final style = FightingStyle.of(job.garb);
+      final art = CombatArt.of(job.id);
+      final elements = spellElements[art];
+      if (style != FightingStyle.book && style != FightingStyle.staff) {
+        expect(elements, isNull, reason: job.id);
+        continue;
+      }
+      final count = switch (job.tier) {
+        <= 3 => 1,
+        4 || 5 => 2,
+        _ => art == CombatArt.polymath ? 6 : 3,
+      };
+      expect(elements, hasLength(count), reason: job.id);
+      expect(elements!.toSet(), hasLength(count), reason: job.id);
+      if (count == 1) single.add(elements.single);
+    }
+    expect(single, unorderedEquals(SpellElement.values));
+  });
+
+  testWidgets('each elemental impact leaves a distinct afterimage and then clears', (tester) async {
+    const key = ValueKey('impact');
+    Future<List<int>> render(CombatArt art, double t) async {
+      await tester.pumpWidget(
+        host(
+          RepaintBoundary(
+            key: key,
+            child: CustomPaint(size: const Size(120, 120), painter: SpellImpact(art, const Offset(60, 60), 96, t)),
+          ),
+        ),
+      );
+      return (await pixels(tester, key))!;
+    }
+
+    final images = <int>{};
+    for (final art in spellElements.keys) {
+      final data = await render(art, .68);
+      expect(data.any((v) => v != 0), isTrue, reason: art.name);
+      images.add(Object.hashAll(data));
+    }
+    expect(images, hasLength(spellElements.values.map((elements) => elements.join()).toSet().length));
+    expect((await render(CombatArt.polymath, 1)).every((v) => v == 0), isTrue);
+  });
+
   testWidgets('drawing a bow never drags the archer’s boots along with the string', (tester) async {
     const key = ValueKey('archer');
     final swing = AnimationController(vsync: tester, duration: Dur.swing);
