@@ -47,9 +47,14 @@ class ChronicleTab extends StatelessWidget {
     final pal = Look.of(context).pal;
     final e = App.I.engine;
     final now = e.now();
-    final days = [for (var i = 27; i >= 0; i--) e.dayLog(Engine.studyDay(now - i * Engine.day))];
-    final counts = [for (final d in days) d[0] + d[1]];
+    final dayKeys = [for (var i = 27; i >= 0; i--) Engine.studyDay(now - i * Engine.day)];
+    final days = [for (final k in dayKeys) e.dayLog(k)];
+    final gRoot = App.I.store.data['guild'];
+    final gDone = gRoot is Map && gRoot['doneDay'] is Map ? gRoot['doneDay'] as Map : const {};
+    final guildCounts = [for (final k in dayKeys) ((gDone[k] as num?)?.toInt() ?? 0)];
+    final counts = [for (var i = 0; i < days.length; i++) days[i][0] + days[i][1] + guildCounts[i]];
     final today = days.last;
+    final todayGuild = guildCounts.last;
     final events = e.events;
     final job = App.I.game.job;
     return TabBody(
@@ -88,14 +93,23 @@ class ChronicleTab extends StatelessWidget {
         // the day's line opens with an illuminated initial, like a page of a chronicle
         Illuminated(
           today[0] + today[1] == 0
-              ? tr(
-                  'Hari ini belum ada catatan.',
-                  'Nothing is noted for today yet.',
-                  'Hoy aún no hay nada anotado.',
-                  'Rien n’est encore noté aujourd’hui.',
-                  'Für heute ist noch nichts verzeichnet.',
-                  'Nada registrado hoje ainda.',
-                )
+              ? (todayGuild > 0
+                    ? tr(
+                        'Tercatat hari ini, $todayGuild latihan Balai Serikat diselesaikan.',
+                        'Noted today: $todayGuild Training Guild exercises completed.',
+                        'Anotado hoy: $todayGuild ejercicios del Gremio completados.',
+                        'Noté aujourd’hui : $todayGuild exercices de la Guilde terminés.',
+                        'Heute verzeichnet: $todayGuild Gilden-Übungen abgeschlossen.',
+                        'Registrado hoje: $todayGuild treinos da Guilda concluídos.',
+                      )
+                    : tr(
+                        'Hari ini belum ada catatan.',
+                        'Nothing is noted for today yet.',
+                        'Hoy aún no hay nada anotado.',
+                        'Rien n’est encore noté aujourd’hui.',
+                        'Für heute ist noch nichts verzeichnet.',
+                        'Nada registrado hoje ainda.',
+                      ))
               : tr(
                   'Tercatat hari ini, ${today[2]} kata dijawab benar.',
                   'Noted today: ${today[2]} words answered right.',

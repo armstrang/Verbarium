@@ -80,6 +80,12 @@ void main() {
 
     g.recordExam(mode: 'quick', tier: 0, score: 85, skills: const {'s': 85});
     expect(backend.saves, 2, reason: 'recordExam() must flush immediately');
+
+    final deck = Deck(coreWords(), Deck.parseCollocs(File('assets/deck/collocations.txt').readAsStringSync()));
+    final eng = Engine(store, deck, clock: () => now);
+    final game = Game(store, eng);
+    game.recordGuild('exam', score: 85, xp: 20, examDone: true, examLabel: 'IELTS Academic');
+    expect(backend.saves, 3, reason: 'recordGuild() must flush XP and guild_exam Chronicle event immediately');
   });
 
   test('late-night (01:30 AM) HomeWidget answers and Game.daily stay aligned on 04:00 studyDay', () {

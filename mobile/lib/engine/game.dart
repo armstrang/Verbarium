@@ -825,7 +825,7 @@ class Game {
     }
     final bonus = (xp * (100 + perk('xpAll')) ~/ 100).clamp(0, 100);
     final up = bonus > 0 && _gain(bonus);
-    store.touch();
+    store.flush();
     return Reward(bonus, combo, false, up, up ? [_levelNews] : const []);
   }
 

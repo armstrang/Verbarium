@@ -1,6 +1,6 @@
 # Kebijakan privasi Verbarium
 
-Berlaku untuk aplikasi Android **Verbarium** (`com.armstrang.verbarium`) oleh Armstrang. Terakhir diperbarui 1 Desember 2026. Isinya sama dengan halaman Pengaturan → Privasi di aplikasi.
+Berlaku untuk aplikasi Android **Verbarium** (`com.armstrang.verbarium`) oleh Armstrang. Terakhir diperbarui 23 Desember 2026. Isinya sama dengan halaman Pengaturan → Privasi di aplikasi.
 
 ## Yang disimpan
 
@@ -9,6 +9,10 @@ Kemajuanmu (kata yang sudah dipelajari, gelar, kronik, pengaturan) dan watak bel
 ## Yang dikirim
 
 Tidak ada. Verbarium tidak memakai iklan, analitik, laporan kerusakan, atau pelacak apa pun, dan tidak mengirim data ke server mana pun. Semua kata, musik, dan suara sudah ada di dalam aplikasi. Lafal kata memakai mesin suara bawaan ponselmu; Verbarium hanya memberinya kata yang diucapkan.
+
+## Mikrofon
+
+Izin mikrofon (`RECORD_AUDIO`) bersifat opsional dan hanya diminta jika kamu memakai latihan bicara di Panggung Tutur. Suara diproses langsung di perangkat untuk pencocokan pelafalan luring atau disimpan sementara di cache perangkat selama mode Shadowing untuk diputar ulang, lalu dihapus saat latihan ditutup. Tidak ada audio yang dikirim ke mana pun.
 
 ## Widget
 
@@ -42,10 +46,11 @@ Pertanyaan tentang privasi: lewat halaman isu repositori github.com/armstrang/Ve
 
 # Verbarium privacy policy (English)
 
-Applies to the Android app **Verbarium** (`com.armstrang.verbarium`) by Armstrang. Last updated 1 December 2026.
+Applies to the Android app **Verbarium** (`com.armstrang.verbarium`) by Armstrang. Last updated 23 December 2026.
 
 - **What is kept:** your progress (words, title, chronicle, settings) in one file in the app's internal storage, on this phone only. No account, no name, no email.
 - **What is sent:** nothing. No ads, no analytics, no crash reports, no trackers; no data goes to any server.
+- **Microphone:** the microphone permission (`RECORD_AUDIO`) is optional and requested only if you use speaking practice in the Speaking Stage. Audio is processed strictly on-device for offline pronunciation matching or held temporarily in the device cache during Shadowing playback, then deleted when the exercise closes. No audio is ever uploaded.
 - **Widget:** the home-screen widget's glass asks Android for your wallpaper's three main colours, to decide how dense the glass must be for the words to read; the Widget page in Settings asks too, for its preview. Only a summary of its colours is read, never the picture; it is neither kept nor sent anywhere.
 - **Backups:** Settings → Backup → Save a backup writes one file to a place you choose through Android's file picker; Verbarium sends it nowhere. Android's own backup, when it is on in your phone, keeps the progress file in your own Google account; that is done by Android, not by Verbarium, and can be turned off in the phone's settings.
 - **Internet permission:** requested only because Google Play needs it for donations. The connection is opened only while the Support Verbarium page is open, only to Google Play, and closed when the page is left. Verbarium itself sends and collects nothing.

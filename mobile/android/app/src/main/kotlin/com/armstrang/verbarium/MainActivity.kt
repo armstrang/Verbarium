@@ -160,8 +160,13 @@ class MainActivity : FlutterActivity() {
             putExtra(RecognizerIntent.EXTRA_CALLING_PACKAGE, packageName)
         }
         recognizer = sr
-        sr.startListening(intent)
-        return "ok"
+        return try {
+            sr.startListening(intent)
+            "ok"
+        } catch (_: Exception) {
+            stopStt()
+            "unavailable"
+        }
     }
 
     private fun stopStt() {
@@ -561,6 +566,7 @@ class MainActivity : FlutterActivity() {
         super.onPause()
         stopStt()
         stopShadowRecord()
+        stopShadowPlay()
         music?.let { if (it.isPlaying) it.pause() }
     }
 

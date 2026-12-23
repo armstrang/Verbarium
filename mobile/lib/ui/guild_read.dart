@@ -232,7 +232,7 @@ class _GuildReadPageState extends State<GuildReadPage> {
   Widget _buildList(BuildContext context, App app, Look look, GuildBook book) {
     final pal = look.pal;
     final eng = GuildEngine(app.store, book, clock: app.engine.now);
-    final maxOpen = app.engine.rank.clamp(0, GuildEngine.maxRank);
+    final maxOpen = min(app.engine.rank + 1, GuildEngine.maxRank);
     if (_tier > maxOpen) _tier = maxOpen;
     final units = book.readFor(_tier, banner: app.banner);
     final tierDue = units.where((u) => eng.isDue(u.id)).length;

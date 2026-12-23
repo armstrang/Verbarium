@@ -28,7 +28,7 @@ class GuildSpeakPage extends StatefulWidget {
   State<GuildSpeakPage> createState() => _GuildSpeakPageState();
 }
 
-class _GuildSpeakPageState extends State<GuildSpeakPage> {
+class _GuildSpeakPageState extends State<GuildSpeakPage> with WidgetsBindingObserver {
   GuildBook? _book;
   int _tier = 0;
   SpeakUnit? _active;
@@ -48,6 +48,7 @@ class _GuildSpeakPageState extends State<GuildSpeakPage> {
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     _tier = App.I.engine.rank;
     _init();
   }
@@ -74,7 +75,21 @@ class _GuildSpeakPageState extends State<GuildSpeakPage> {
   }
 
   @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if ((state == AppLifecycleState.paused || state == AppLifecycleState.inactive) && (_listening || _recording)) {
+      if (mounted) {
+        setState(() {
+          _listening = false;
+          _recording = false;
+          _rms = 0;
+        });
+      }
+    }
+  }
+
+  @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
     Native.setSttListener(null);
     Native.speakStop();
     Native.sttStop();
@@ -297,7 +312,7 @@ class _GuildSpeakPageState extends State<GuildSpeakPage> {
             : tr(
                 'Mesin STT luring tidak tersedia; silakan rekam & bandingkan sendiri lewat Shadowing di bawah.',
                 'Offline recognizer unavailable; use Shadowing below to record and compare alongside the model voice.',
-                'Reconocedor luring no disponible; usa Shadowing abajo.',
+                'Reconocedor sin conexión no disponible; usa Shadowing abajo.',
                 'Reconnaissance indisponible ; utilise le mode Shadowing ci-dessous.',
                 'Spracherkennung nicht verfügbar; nutze Shadowing unten.',
                 'Reconhecimento indisponível; use o Shadowing abaixo.',
@@ -373,7 +388,7 @@ class _GuildSpeakPageState extends State<GuildSpeakPage> {
   Widget _buildList(BuildContext context, App app, Look look, GuildBook book) {
     final pal = look.pal;
     final eng = GuildEngine(app.store, book, clock: app.engine.now);
-    final maxOpen = app.engine.rank.clamp(0, GuildEngine.maxRank);
+    final maxOpen = min(app.engine.rank + 1, GuildEngine.maxRank);
     if (_tier > maxOpen) _tier = maxOpen;
     final units = book.speakFor(_tier, banner: app.banner);
     final tierDue = units.where((u) => eng.isDue(u.id)).length;

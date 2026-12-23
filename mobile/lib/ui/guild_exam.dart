@@ -74,7 +74,14 @@ class _GuildExamPageState extends State<GuildExamPage> {
   @override
   void initState() {
     super.initState();
+    _ctrl.addListener(_onText);
     _init();
+  }
+
+  void _onText() {
+    if (mounted && _active != null && !_finished && _idx < _items.length && _items[_idx].type == _ExamItemType.write) {
+      setState(() {});
+    }
   }
 
   Future<void> _init() async {
@@ -92,6 +99,7 @@ class _GuildExamPageState extends State<GuildExamPage> {
   void dispose() {
     _clock?.cancel();
     Native.speakStop();
+    _ctrl.removeListener(_onText);
     _ctrl.dispose();
     super.dispose();
   }
@@ -532,9 +540,13 @@ class _GuildExamPageState extends State<GuildExamPage> {
 
   Widget _buildQuestion(BuildContext context, App app, Look look) {
     final pal = look.pal;
-    final item = _items[_idx];
+    if (_items.isEmpty) return const SizedBox.shrink();
+    final item = _items[_idx.clamp(0, _items.length - 1)];
     final mm = (_secondsLeft ~/ 60).toString().padLeft(2, '0');
     final ss = (_secondsLeft % 60).toString().padLeft(2, '0');
+    final writeL1 = item.type == _ExamItemType.write && item.writeRule != null
+        ? WritingCheck.checkLayer1(_ctrl.text, item.writeRule!, prompt: item.prompt)
+        : null;
 
     return SingleChildScrollView(
       child: Column(
@@ -618,23 +630,74 @@ class _GuildExamPageState extends State<GuildExamPage> {
               ),
           ] else ...[
             FolioCard(
-              child: TextField(
-                controller: _ctrl,
-                readOnly: _answered,
-                minLines: item.type == _ExamItemType.write ? 3 : 1,
-                maxLines: item.type == _ExamItemType.write ? 6 : 2,
-                textInputAction: item.type == _ExamItemType.write ? TextInputAction.newline : TextInputAction.done,
-                onSubmitted: item.type == _ExamItemType.write
-                    ? null
-                    : (_) {
-                        if (!_answered) _submitTyped();
-                      },
-                style: T.body(17, pal.ink),
-                decoration: InputDecoration(
-                  border: InputBorder.none,
-                  hintText: tr('Ketik jawaban…', 'Type answer…', 'Escribe…', 'Saisis…', 'Antwort…', 'Digite…'),
-                  hintStyle: T.body(15, pal.muted),
-                ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  TextField(
+                    controller: _ctrl,
+                    readOnly: _answered,
+                    minLines: item.type == _ExamItemType.write ? 3 : 1,
+                    maxLines: item.type == _ExamItemType.write ? 6 : 2,
+                    textInputAction: item.type == _ExamItemType.write ? TextInputAction.newline : TextInputAction.done,
+                    onSubmitted: item.type == _ExamItemType.write
+                        ? null
+                        : (_) {
+                            if (!_answered) _submitTyped();
+                          },
+                    style: T.body(17, pal.ink),
+                    decoration: InputDecoration(
+                      border: InputBorder.none,
+                      hintText: tr('Ketik jawaban…', 'Type answer…', 'Escribe…', 'Saisis…', 'Antwort…', 'Digite…'),
+                      hintStyle: T.body(15, pal.muted),
+                    ),
+                  ),
+                  if (writeL1 != null && item.writeRule != null) ...[
+                    const CodexDivider(vertical: Space.xs),
+                    Row(
+                      children: [
+                        Text(
+                          '${writeL1.words} / ${item.writeRule!.minWords}–${item.writeRule!.maxWords} ${tr('kata', 'words', 'palabras', 'mots', 'Wörter', 'palavras')}',
+                          style: T.numeric(13.5, writeL1.lengthOk ? pal.good : pal.muted, w: FontWeight.w700),
+                        ),
+                        if (!writeL1.antiCopyOk) ...[
+                          const SizedBox(width: Space.xs),
+                          Flexible(
+                            child: Align(
+                              alignment: Alignment.centerRight,
+                              child: StatusRibbon(
+                                text: tr(
+                                  'Jangan menyalin soal',
+                                  'Do not copy prompt',
+                                  'No copies la consigna',
+                                  'Ne recopie pas la consigne',
+                                  'Nicht abschreiben',
+                                  'Não copie o enunciado',
+                                ),
+                                color: pal.bad,
+                                icon: Glyph.crossMark,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ],
+                    ),
+                    if (writeL1.keywords.isNotEmpty) ...[
+                      const SizedBox(height: Space.xs),
+                      Wrap(
+                        spacing: 6,
+                        runSpacing: 6,
+                        children: [
+                          for (final kw in writeL1.keywords)
+                            StatusRibbon(
+                              text: kw.label,
+                              color: kw.met ? pal.good : pal.muted,
+                              icon: kw.met ? Glyph.waxCheck : null,
+                            ),
+                        ],
+                      ),
+                    ],
+                  ],
+                ],
               ),
             ),
             if (!_answered && app.kingdom.letters.isNotEmpty) ...[
@@ -734,7 +797,7 @@ class _GuildExamPageState extends State<GuildExamPage> {
               tint: look.accent,
               child: Text(
                 tr(
-                  'Saran latihan lanjutan: perkuat ${labels[weakestKey]!} di Balai Guild (${(weakestRatio * 100).round()}%).',
+                  'Saran latihan lanjutan: perkuat ${labels[weakestKey]!} di Balai Serikat (${(weakestRatio * 100).round()}%).',
                   'Recommended next focus: reinforce ${labels[weakestKey]!} in the Guild (${(weakestRatio * 100).round()}%).',
                   'Enfoque sugerido: refuerza ${labels[weakestKey]!} en el Gremio (${(weakestRatio * 100).round()}%).',
                   'Conseil de suite : renforce ${labels[weakestKey]!} dans la Guilde (${(weakestRatio * 100).round()}%).',

@@ -1116,9 +1116,11 @@ class _ShellState extends State<Shell> {
     if (mounted) setState(() {});
   }
 
+  String _guildKeyOf(App app) =>
+      '${app.realm}:${app.banner}:${app.engine.rank}:${app.root.data['widgetEpoch'] ?? ''}';
+
   void _syncGuildDue() {
-    final app = App.I;
-    final nextKey = '${app.realm}:${app.banner}:${app.engine.rank}';
+    final nextKey = _guildKeyOf(App.I);
     if (nextKey == _guildKey) return;
     _guildKey = nextKey;
     GuildDue.refresh();
@@ -1143,7 +1145,7 @@ class _ShellState extends State<Shell> {
   @override
   Widget build(BuildContext context) {
     final app = App.I;
-    final nextKey = '${app.realm}:${app.banner}:${app.engine.rank}';
+    final nextKey = _guildKeyOf(app);
     if (nextKey != _guildKey) {
       _guildKey = nextKey;
       WidgetsBinding.instance.addPostFrameCallback((_) => GuildDue.refresh());

@@ -107,7 +107,7 @@ void main() {
     await tester.tap(find.byIcon(Icons.arrow_back));
     await s.beat(tester, 600);
 
-    // Open Panggung Tutur -> verify StoryCover list view
+    // Open Panggung Tutur -> verify StoryCover list view & rank+1 tier unlock (Knight open for Squire)
     await tester.scrollUntilVisible(
       find.text('Panggung Tutur'),
       -250,
@@ -119,6 +119,11 @@ void main() {
     await s.beat(tester, 700);
     expect(find.byType(GuildSpeakPage), findsOneWidget);
     expect(find.byType(StoryCover), findsOneWidget);
+    await tester.tap(find.byIcon(Icons.keyboard_arrow_down));
+    await s.beat(tester, 350);
+    expect(find.text('Squire'), findsWidgets);
+    await tester.tap(find.text('Squire').last);
+    await s.beat(tester, 300);
     await tester.tap(find.byIcon(Icons.arrow_back));
     await s.beat(tester, 600);
 

@@ -925,6 +925,17 @@ class PrivacyPage extends StatelessWidget {
       ),
     ),
     (
+      tr('Mikrofon', 'Microphone', 'Micrófono', 'Microphone', 'Mikrofon', 'Microfone'),
+      tr(
+        'Izin mikrofon bersifat opsional dan hanya diminta jika kamu memakai latihan bicara di Panggung Tutur. Suara diproses langsung di perangkat untuk pencocokan pelafalan luring atau disimpan sementara di cache selama Shadowing lalu dihapus saat latihan ditutup. Tidak ada audio yang dikirim ke mana pun.',
+        'Microphone access is optional and requested only if you use speaking practice in the Speaking Stage. Audio is processed strictly on-device for offline pronunciation matching or held temporarily in the device cache during Shadowing, then deleted when the exercise closes. No audio is ever uploaded.',
+        'El permiso de micrófono es opcional y solo se pide si usas la práctica oral. El audio se procesa únicamente en tu teléfono para comparar la pronunciación o se guarda de forma temporal durante Shadowing y se borra al salir. Nunca se envía audio a la red.',
+        'L’accès au microphone est facultatif et demandé uniquement si tu utilises l’entraînement oral. L’audio est traité sur l’appareil pour la reconnaissance hors ligne ou conservé temporairement en cache pendant le Shadowing, puis effacé à la fermeture. Aucun audio n’est envoyé.',
+        'Der Mikrofonzugriff ist optional und wird nur beim Sprechtraining angefragt. Audio wird ausschließlich lokal für die Offline-Ausspracheprüfung verarbeitet oder im Shadowing-Modus kurz zwischengespeichert und beim Schließen gelöscht. Nichts wird übertragen.',
+        'A permissão de microfone é opcional e pedida apenas no treino de fala. O áudio é processado só no aparelho para reconhecimento off-line ou guardado temporariamente no cache durante o Shadowing e apagado ao sair. Nenhum áudio é enviado.',
+      ),
+    ),
+    (
       tr('Widget', 'Widget', 'Widget', 'Widget', 'Widget', 'Widget'),
       tr(
         'Kaca pada widget menanyakan kepada Android tiga warna utama wallpapermu, untuk menentukan seberapa pekat kacanya agar tulisan tetap terbaca; halaman Widget di Pengaturan menanyakannya juga untuk pratinjau. Hanya ringkasan warnanya yang dibaca, bukan gambarnya; tidak disimpan dan tidak dikirim ke mana pun.',

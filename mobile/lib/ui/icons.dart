@@ -10,7 +10,6 @@ import 'theme.dart';
 
 enum Glyph {
   quill,
-  guild,
   scales,
   speaking,
   exam,
@@ -112,26 +111,6 @@ class _GlyphPainter extends CustomPainter {
         canvas.drawPath(p, stroke);
         canvas.drawLine(const Offset(5, 19), const Offset(15, 9), stroke);
         canvas.drawLine(const Offset(3.5, 20.5), const Offset(8.5, 20.5), stroke);
-
-      case Glyph.guild:
-        final arch = Path()
-          ..moveTo(4, 20)
-          ..lineTo(4, 11)
-          ..quadraticBezierTo(4, 4, 12, 3)
-          ..quadraticBezierTo(20, 4, 20, 11)
-          ..lineTo(20, 20);
-        if (active) canvas.drawPath(arch, fill);
-        canvas.drawPath(arch, stroke);
-        canvas.drawLine(const Offset(2.5, 20), const Offset(21.5, 20), stroke);
-        final pennant = Path()
-          ..moveTo(9, 10)
-          ..lineTo(15, 10)
-          ..lineTo(15, 17)
-          ..lineTo(12, 14.5)
-          ..lineTo(9, 17)
-          ..close();
-        if (active) canvas.drawPath(pennant, solid..color = color.withValues(alpha: 0.24));
-        canvas.drawPath(pennant, stroke);
 
       case Glyph.scales:
         canvas.drawLine(const Offset(12, 4), const Offset(12, 20), stroke);
