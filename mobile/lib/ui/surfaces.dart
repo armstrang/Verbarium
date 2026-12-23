@@ -34,44 +34,17 @@ class FolioCard extends StatelessWidget {
     final look = Look.of(context);
     final pal = look.pal;
     final bg = elevated ? pal.elevated : pal.field;
-    final borderColor = (goldRim || strong) ? pal.gold : pal.line;
+    final borderColor = (goldRim || strong) ? pal.gold : (accentEdge ?? pal.line);
     final inner = AnimatedContainer(
       duration: Dur.of(Dur.out, look.calm),
       curve: Ease.ink,
+      padding: padding,
       decoration: BoxDecoration(
         color: bg,
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: borderColor, width: (strong || goldRim) ? 1.5 : 1),
-        boxShadow: pal.dark
-            ? [
-                if (strong || goldRim)
-                  BoxShadow(color: pal.gold.withValues(alpha: 0.14), blurRadius: 10, spreadRadius: 0),
-                const BoxShadow(color: Color(0x40000000), offset: Offset(0, 2), blurRadius: 6),
-              ]
-            : [
-                const BoxShadow(color: Color(0x141B1917), offset: Offset(0, 1.5), blurRadius: 3),
-                BoxShadow(
-                  color: const Color(0x0D1B1917),
-                  offset: Offset(0, strong ? 5 : 3),
-                  blurRadius: strong ? 12 : 8,
-                ),
-              ],
+        border: Border.all(color: borderColor, width: (strong || goldRim) ? 1.4 : 1),
       ),
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(11),
-        child: DecoratedBox(
-          decoration: BoxDecoration(
-            border: Border(
-              top: BorderSide(
-                color: pal.dark ? pal.gold.withValues(alpha: 0.08) : const Color(0x99FFFDF8),
-                width: 1,
-              ),
-              left: accentEdge == null ? BorderSide.none : BorderSide(color: accentEdge!, width: 3.5),
-            ),
-          ),
-          child: Padding(padding: padding, child: child),
-        ),
-      ),
+      child: child,
     );
     if (onTap == null) return inner;
     return Press(onTap: onTap, label: label, child: inner);

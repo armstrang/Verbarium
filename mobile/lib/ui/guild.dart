@@ -160,6 +160,379 @@ class _GuildCardState extends State<GuildCard> {
   }
 }
 
+void _launchGuildPriority(
+  BuildContext context,
+  App app,
+  List<Decree> lawDueList,
+  GuildEngine? guildEngine,
+  GuildBook? guildBook,
+  VoidCallback onDone,
+) {
+  if (lawDueList.isNotEmpty) {
+    openLawHall(context).then((_) {
+      GuildDue.refresh();
+      onDone();
+    });
+    return;
+  }
+  final next = guildEngine?.nextPriority(app.engine.rank, banner: app.banner);
+  if (next == null) {
+    Navigator.of(context).push(paperRoute(context, GuildSpeakPage(book: guildBook))).then((_) {
+      GuildDue.refresh();
+      onDone();
+    });
+    return;
+  }
+  switch (next.$1) {
+    case GuildWing.speak:
+      Navigator.of(context)
+          .push(paperRoute(context, GuildSpeakPage(book: guildBook, initialUnitId: next.$2)))
+          .then((_) {
+            GuildDue.refresh();
+            onDone();
+          });
+    case GuildWing.listen:
+      Navigator.of(context)
+          .push(paperRoute(context, GuildListenPage(book: guildBook, initialUnitId: next.$2)))
+          .then((_) {
+            GuildDue.refresh();
+            onDone();
+          });
+    case GuildWing.read:
+      Navigator.of(context)
+          .push(pageTurnRoute(context, GuildReadPage(book: guildBook, initialUnitId: next.$2)))
+          .then((_) {
+            GuildDue.refresh();
+            onDone();
+          });
+    case GuildWing.write:
+      Navigator.of(context)
+          .push(paperRoute(context, GuildWritePage(book: guildBook, initialUnitId: next.$2)))
+          .then((_) {
+            GuildDue.refresh();
+            onDone();
+          });
+    default:
+      openLawHall(context).then((_) {
+        GuildDue.refresh();
+        onDone();
+      });
+  }
+}
+
+/// Guild section embedded directly inside Arena below FightCard:
+/// compact status/priority row, 2x2 skill wings, Exam Hall, Hall of Laws, and Training Ground.
+class ArenaGuildSection extends StatefulWidget {
+  const ArenaGuildSection({super.key});
+
+  @override
+  State<ArenaGuildSection> createState() => _ArenaGuildSectionState();
+}
+
+class _ArenaGuildSectionState extends State<ArenaGuildSection> {
+  String _modeKey = '';
+  LawBook? _law;
+  GuildBook? _guild;
+
+  void _syncMode(App app) {
+    final nextKey = '${app.realm}:${app.banner}:${app.langCode}:${app.via}';
+    if (nextKey == _modeKey && _law != null && _guild != null) return;
+    _modeKey = nextKey;
+    _loadBooks(app, nextKey);
+  }
+
+  Future<void> _loadBooks(App app, String key) async {
+    final lb = await LawBook.load(app.realm);
+    final gb = await GuildLoader.load(app.realm);
+    if (!mounted || key != _modeKey) return;
+    final lawDue = LawEngine(app.store, lb, clock: app.engine.now).due().length;
+    GuildDue.count.value =
+        GuildEngine(app.store, gb, clock: app.engine.now).dueTotal(app.engine.rank, banner: app.banner, lawDue: lawDue);
+    setState(() {
+      _law = lb;
+      _guild = gb;
+    });
+  }
+
+  void _refresh() {
+    GuildDue.refresh();
+    if (mounted) setState(() {});
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return ListenableBuilder(
+      listenable: App.I,
+      builder: (context, _) {
+        final app = App.I;
+        final look = Look.of(context);
+        final pal = look.pal;
+        _syncMode(app);
+
+        final lawBook = _law;
+        final guildBook = _guild;
+        final lawEngine = lawBook == null ? null : LawEngine(app.store, lawBook, clock: app.engine.now);
+        final guildEngine = guildBook == null ? null : GuildEngine(app.store, guildBook, clock: app.engine.now);
+        final lawDueList = lawEngine?.due() ?? const <Decree>[];
+        final spkStat = guildEngine?.wingStat(GuildWing.speak, app.engine.rank, banner: app.banner);
+        final lisStat = guildEngine?.wingStat(GuildWing.listen, app.engine.rank, banner: app.banner);
+        final readStat = guildEngine?.wingStat(GuildWing.read, app.engine.rank, banner: app.banner);
+        final wrtStat = guildEngine?.wingStat(GuildWing.write, app.engine.rank, banner: app.banner);
+        final totalDue =
+            guildEngine?.dueTotal(app.engine.rank, banner: app.banner, lawDue: lawDueList.length) ?? lawDueList.length;
+        final examLabel = _guildExamLabel(app);
+        final nemeses = app.game.nemeses.length;
+
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            ChapterLabel(_guildName()),
+            const SizedBox(height: 10),
+            Container(
+              padding: const EdgeInsets.fromLTRB(12, 10, 10, 10),
+              decoration: BoxDecoration(
+                color: pal.field,
+                border: Border.all(color: totalDue > 0 ? pal.gold : pal.line, width: totalDue > 0 ? 1.4 : 1),
+                borderRadius: BorderRadius.circular(12),
+              ),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: Press(
+                      onTap: () => openGuildHub(context).then((_) => _refresh()),
+                      label: _guildName(),
+                      child: Row(
+                        children: [
+                          const Art('books', size: 36),
+                          const SizedBox(width: 10),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text(
+                                  totalDue > 0
+                                      ? tr(
+                                          '$totalDue latihan siap diulang',
+                                          '$totalDue items due for review',
+                                          '$totalDue ejercicios pendientes',
+                                          '$totalDue exercices à revoir',
+                                          '$totalDue Übungen fällig',
+                                          '$totalDue exercícios pendentes',
+                                        )
+                                      : '${app.kingdom.name} · $examLabel',
+                                  style: T.body(15, pal.ink, w: FontWeight.w700),
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                ),
+                                Text(
+                                  totalDue > 0
+                                      ? '${app.kingdom.name} · $examLabel'
+                                      : tr(
+                                          'Empat sayap keterampilan siap dilatih',
+                                          'Four skill wings ready to train',
+                                          'Cuatro salas listas para entrenar',
+                                          'Quatre ailes prêtes à s’entraîner',
+                                          'Vier Übungsflügel stehen bereit',
+                                          'Quatro alas prontas para treinar',
+                                        ),
+                                  style: T.body(13, pal.muted),
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                ),
+                              ],
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 8),
+                  Press(
+                    onTap: () => _launchGuildPriority(context, app, lawDueList, guildEngine, guildBook, _refresh),
+                    label: tr('Mulai', 'Start', 'Empezar', 'Démarrer', 'Starten', 'Iniciar'),
+                    child: Container(
+                      constraints: const BoxConstraints(minHeight: 48, minWidth: 74),
+                      padding: const EdgeInsets.symmetric(horizontal: 12),
+                      alignment: Alignment.center,
+                      decoration: BoxDecoration(
+                        color: look.accent,
+                        borderRadius: BorderRadius.circular(10),
+                      ),
+                      child: Text(
+                        tr('Mulai →', 'Start →', 'Ir →', 'Go →', 'Los →', 'Ir →'),
+                        style: T.body(13.5, pal.onAccent, w: FontWeight.w700),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 12),
+            Row(
+              children: [
+                Expanded(
+                  child: _SkillTile(
+                    icon: Glyph.speaking,
+                    title: tr('Panggung Tutur', 'Speaking', 'Expresión oral', 'Oral', 'Sprechen', 'Fala'),
+                    progress: spkStat != null && spkStat.total > 0 ? '${spkStat.solid}/${spkStat.total}' : '—',
+                    due: spkStat?.due ?? 0,
+                    onTap: () => Navigator.of(context)
+                        .push(paperRoute(context, GuildSpeakPage(book: guildBook)))
+                        .then((_) => _refresh()),
+                  ),
+                ),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: _SkillTile(
+                    icon: Glyph.horn,
+                    title: tr('Balai Dengar', 'Listening', 'Escucha', 'Écoute', 'Hören', 'Escuta'),
+                    progress: lisStat != null && lisStat.total > 0 ? '${lisStat.solid}/${lisStat.total}' : '—',
+                    due: lisStat?.due ?? 0,
+                    onTap: () => Navigator.of(context)
+                        .push(paperRoute(context, GuildListenPage(book: guildBook)))
+                        .then((_) => _refresh()),
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 10),
+            Row(
+              children: [
+                Expanded(
+                  child: _SkillTile(
+                    icon: Glyph.tome,
+                    title: tr('Balai Baca', 'Reading', 'Lectura', 'Lecture', 'Lesen', 'Leitura'),
+                    progress: readStat != null && readStat.total > 0 ? '${readStat.solid}/${readStat.total}' : '—',
+                    due: readStat?.due ?? 0,
+                    onTap: () => Navigator.of(context)
+                        .push(pageTurnRoute(context, GuildReadPage(book: guildBook)))
+                        .then((_) => _refresh()),
+                  ),
+                ),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: _SkillTile(
+                    icon: Glyph.quill,
+                    title: tr('Balai Tulis', 'Writing', 'Escritura', 'Écriture', 'Schreiben', 'Escrita'),
+                    progress: wrtStat != null && wrtStat.total > 0 ? '${wrtStat.solid}/${wrtStat.total}' : '—',
+                    due: wrtStat?.due ?? 0,
+                    onTap: () => Navigator.of(context)
+                        .push(paperRoute(context, GuildWritePage(book: guildBook)))
+                        .then((_) => _refresh()),
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 20),
+            ChapterLabel(
+              tr(
+                'Ujian & latihan',
+                'Exams & drills',
+                'Exámenes y práctica',
+                'Examens et exercices',
+                'Prüfungen & Übung',
+                'Exames e treinos',
+              ),
+            ),
+            const SizedBox(height: 10),
+            FolioCard(
+              onTap: () => Navigator.of(context)
+                  .push(paperRoute(context, GuildExamPage(book: guildBook, lawBook: lawBook)))
+                  .then((_) => _refresh()),
+              label: tr('Balai Ujian', 'Exam Hall', 'Sala de examen', 'Salle d’examen', 'Prüfungssaal', 'Sala de Exame'),
+              padding: const EdgeInsets.fromLTRB(12, 12, 14, 12),
+              child: Row(
+                children: [
+                  const Art('journal', size: 36),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          tr('Balai Ujian', 'Exam Hall', 'Sala de examen', 'Salle d’examen', 'Prüfungssaal', 'Sala de Exame'),
+                          style: T.display(20, pal.ink),
+                        ),
+                        Text(
+                          '$examLabel · ${tr('10m cepat · 25m penuh', '10m quick · 25m full', '10m rápido · 25m completo', '10 min rapide · 25 min complet', '10 Min. kurz · 25 Min. voll', '10m rápido · 25m completo')}',
+                          style: T.body(14, pal.muted),
+                        ),
+                      ],
+                    ),
+                  ),
+                  Icon(Icons.chevron_right, color: pal.muted),
+                ],
+              ),
+            ),
+            const SizedBox(height: 10),
+            const LawCard(),
+            const SizedBox(height: 10),
+            FolioCard(
+              onTap: () => Navigator.of(context)
+                  .push(runRoute(const RunScreen(kind: RunKind.learn, practice: true)))
+                  .then((_) => _refresh()),
+              label: tr(
+                'Lapangan Latihan & Buronan',
+                'Training Ground & Bounties',
+                'Campo de práctica',
+                'Terrain d’exercice',
+                'Übungsfeld',
+                'Campo de Treino',
+              ),
+              padding: const EdgeInsets.fromLTRB(12, 12, 14, 12),
+              child: Row(
+                children: [
+                  const Art('swords', size: 34),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          tr(
+                            'Lapangan Latihan & Buronan',
+                            'Training Ground & Bounties',
+                            'Campo de práctica',
+                            'Terrain d’exercice',
+                            'Übungsfeld',
+                            'Campo de Treino',
+                          ),
+                          style: T.body(15, pal.ink, w: FontWeight.w700),
+                        ),
+                        Text(
+                          nemeses > 0
+                              ? tr(
+                                  '$nemeses kata buronan siap diulang bebas',
+                                  '$nemeses bounty words ready for free practice',
+                                  '$nemeses palabras difíciles listas',
+                                  '$nemeses mots fragiles prêts',
+                                  '$nemeses schwierige Wörter bereit',
+                                  '$nemeses palavras difíceis prontas',
+                                )
+                              : tr(
+                                  'Ulangi kata lemah tanpa mengubah jadwal FSRS',
+                                  'Drill weak words without altering your FSRS schedule',
+                                  'Repasa palabras débiles sin alterar tu calendario',
+                                  'Entraîne les mots fragiles sans toucher au FSRS',
+                                  'Schwache Wörter frei üben ohne FSRS-Änderung',
+                                  'Treine palavras difíceis sem mudar o FSRS',
+                                ),
+                          style: T.body(13, pal.muted),
+                        ),
+                      ],
+                    ),
+                  ),
+                  Icon(Icons.chevron_right, color: pal.muted),
+                ],
+              ),
+            ),
+          ],
+        );
+      },
+    );
+  }
+}
+
 class GuildHub extends StatefulWidget {
   final VoidCallback? onGoToRealm;
   const GuildHub({super.key, this.onGoToRealm});

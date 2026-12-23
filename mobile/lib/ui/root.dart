@@ -25,7 +25,7 @@ import 'settings.dart';
 import 'motion.dart';
 import 'fx.dart';
 import 'art.dart';
-import 'guild.dart' show GuildCard, GuildDue;
+import 'guild.dart' show ArenaGuildSection, GuildCard, GuildDue;
 import 'avatar_picker.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -1401,6 +1401,7 @@ class _ArenaGate extends StatelessWidget {
             ),
           ),
           const Padding(padding: EdgeInsets.fromLTRB(18, 26, 18, 20), child: FightCard(inArena: true)),
+          const Padding(padding: EdgeInsets.fromLTRB(18, 2, 18, 28), child: ArenaGuildSection()),
         ],
       ),
     );

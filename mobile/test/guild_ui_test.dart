@@ -6,6 +6,7 @@ import 'package:verbarium/app/app.dart';
 import 'package:verbarium/app/native.dart';
 import 'package:verbarium/data/store.dart';
 import 'package:verbarium/ui/guild.dart';
+import 'package:verbarium/ui/guild_speak.dart';
 import 'package:verbarium/ui/root.dart';
 
 import 'screens_test.dart' as s;
@@ -72,6 +73,47 @@ void main() {
       scrollable: find.byType(Scrollable).first,
     );
     expect(find.text('Hikayat Beaumarais'), findsOneWidget);
+
+    await tester.pumpWidget(const SizedBox.shrink());
+    await s.beat(tester);
+  });
+
+  testWidgets('Arena mounts ArenaGuildSection below FightCard and opens Panggung Tutur', (tester) async {
+    s.phone(tester);
+    await s.learner(tester, rank: 1, stage: 0, share: 0.3, banner: 'ielts');
+    await tester.pumpWidget(const VerbariumApp());
+    await s.beat(tester, 900);
+
+    await tester.tap(find.text('Arena'));
+    await s.beat(tester, 700);
+
+    expect(find.text('Lawan Bandit Jalanan'), findsOneWidget);
+    expect(find.byType(ArenaGuildSection), findsOneWidget);
+    expect(find.text('BALAI SERIKAT'), findsOneWidget);
+    expect(find.text('Panggung Tutur'), findsOneWidget);
+    expect(find.text('Balai Dengar'), findsOneWidget);
+    expect(find.text('Balai Baca'), findsOneWidget);
+    expect(find.text('Balai Tulis'), findsOneWidget);
+
+    await tester.scrollUntilVisible(
+      find.text('Lapangan Latihan & Buronan'),
+      250,
+      scrollable: find.byType(Scrollable).first,
+    );
+    expect(find.text('Balai Ujian'), findsOneWidget);
+    expect(find.text('Balai Hukum'), findsOneWidget);
+    expect(find.text('Lapangan Latihan & Buronan'), findsOneWidget);
+
+    await tester.scrollUntilVisible(
+      find.text('Panggung Tutur'),
+      -250,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await tester.ensureVisible(find.text('Panggung Tutur'));
+    await s.beat(tester, 200);
+    await tester.tap(find.text('Panggung Tutur'));
+    await s.beat(tester, 700);
+    expect(find.byType(GuildSpeakPage), findsOneWidget);
 
     await tester.pumpWidget(const SizedBox.shrink());
     await s.beat(tester);
