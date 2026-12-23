@@ -167,8 +167,8 @@ class T {
   static TextStyle body(double size, Color c, {FontWeight w = FontWeight.w400, double height = 1.35}) =>
       TextStyle(fontFamily: sans, fontSize: size, height: height, color: c, fontWeight: w);
 
-  static TextStyle smallCaps(double size, Color c, {double tracking = 1.4, FontWeight w = FontWeight.w400}) =>
-      TextStyle(fontFamily: sc, fontSize: size, height: 1.2, letterSpacing: tracking, color: c, fontWeight: w);
+  static TextStyle smallCaps(double size, Color c, {double tracking = 1.4, FontWeight w = FontWeight.w600}) =>
+      TextStyle(fontFamily: sans, fontSize: size, height: 1.2, letterSpacing: tracking, color: c, fontWeight: w);
 
   static TextStyle numeric(double size, Color c, {bool serif = false, FontWeight w = FontWeight.w600, double height = 1.15}) =>
       TextStyle(
