@@ -1,0 +1,146 @@
+# Guild speak · es · 0-peasant
+
+@ es-spk-greet-0
+banner|both
+mode|read_aloud
+title|id|Salam pagi di toko roti
+title|en|Morning greeting at a Spanish bakery
+title|es|Saludo en la panadería
+title|fr|Salutation à la boulangerie
+title|de|Morgengruß in der Bäckerei
+title|pt|Saudação na padaria
+prompt|id|Baca keras dengan lafal vokal pendek yang jernih.
+prompt|en|Read aloud with crisp pure vowels.
+prompt|es|Lee en voz alta con vocales limpias.
+prompt|fr|Lis à voix haute avec des voyelles nettes.
+prompt|de|Lies laut vor mit klaren Vokalen.
+prompt|pt|Leia em voz alta com vogais limpas.
+say|Buenos días, ¿me da dos barras de pan por favor?
+accept|buenos días me da dos barras de pan por favor|hola quiero dos barras de pan por favor
+tip|id|Jaga bunyi semua huruf vokal tetap jelas tanpa diftong tambahan.
+tip|en|Keep Spanish vowels short and clean.
+tip|es|Mantén las vocales cortas y nítidas.
+tip|fr|Garde des voyelles brèves et nettes.
+tip|de|Halte alle Vokale kurz und klar.
+tip|pt|Mantenha vogais curtas e nítidas.
+
+@ es-spk-name-0
+banner|both
+mode|respond
+title|id|Memperkenalkan nama dan asal
+title|en|Saying name and town
+title|es|Presentar nombre y ciudad
+title|fr|Présenter son nom et sa ville
+title|de|Name und Herkunft nennen
+title|pt|Dizer nome e cidade
+prompt|id|Jawab siapa namamu dan dari kota mana kamu berasal.
+prompt|en|Reply with your name and hometown.
+prompt|es|Di cómo te llamas y de dónde vienes.
+prompt|fr|Donne ton prénom et ta ville d’origine.
+prompt|de|Sag deinen Namen und deinen Wohnort.
+prompt|pt|Diga seu nome e sua cidade.
+say|Hola, me llamo Clara y soy de Valencia.
+accept|hola me llamo clara y soy de valencia|me llamo clara y vengo de valencia
+tip|id|Ingat verba 'soy de' untuk menyatakan asal tempat tetap.
+tip|en|Use 'soy de' for origin cleanly.
+tip|es|Usa 'soy de' para expresar origen.
+tip|fr|Emploie « soy de » pour l’origine.
+tip|de|Nutze „soy de“ für die Herkunft.
+tip|pt|Use 'soy de' para indicar origem.
+
+@ es-spk-metro-0
+banner|both
+mode|respond
+title|id|Menanyakan jalur kereta kota
+title|en|Asking metro direction
+title|es|Preguntar la línea de metro
+title|fr|Demander la ligne de métro
+title|de|Nach der U-Bahn fragen
+title|pt|Perguntar pela linha do metrô
+prompt|id|Tanyakan apakah jalur ini menuju ke pusat kota.
+prompt|en|Ask a passenger if this train reaches the center.
+prompt|es|Pregunta si este tren va al centro.
+prompt|fr|Demande si ce train dessert le centre.
+prompt|de|Frage höflich nach der Richtung zum Zentrum.
+prompt|pt|Pergunte se este trem vai ao centro.
+say|Disculpe, ¿este tren va hacia la plaza mayor?
+accept|disculpe este tren va hacia la plaza mayor|perdón va este tren al centro
+tip|id|Huruf 'h' pada 'hacia' tidak berbunyi sama sekali.
+tip|en|'H' in 'hacia' stays silent.
+tip|es|Recuerda que la 'h' en 'hacia' es muda.
+tip|fr|Le « h » de « hacia » est muet.
+tip|de|Das „h“ in „hacia“ bleibt stumm.
+tip|pt|O 'h' em 'hacia' é mudo.
+
+@ es-spk-cafe-0
+banner|both
+mode|read_aloud
+title|id|Memesan kopi susu hangat
+title|en|Ordering coffee with milk
+title|es|Pedir café con leche
+title|fr|Commander un café au lait
+title|de|Milchkaffee bestellen
+title|pt|Pedir café com leite
+prompt|id|Ucapkan pesanan sarapan singkat secara santun.
+prompt|en|Order your morning cup smoothly.
+prompt|es|Haz tu pedido con naturalidad.
+prompt|fr|Passe ta commande avec naturel.
+prompt|de|Bestelle freundlich auf Spanisch.
+prompt|pt|Faça o pedido com naturalidade.
+say|Para mí un café con leche caliente y un vaso de agua.
+accept|para mí un café con leche caliente y un vaso de agua
+tip|id|Tekankan suku kata akhir pada 'café' dan 'mí'.
+tip|en|Stress final syllables on 'mí' and 'café'.
+tip|es|Marca el acento agudo en 'mí' y 'café'.
+tip|fr|Appuie sur « mí » et « café ».
+tip|de|Betone die Endsilbe bei „café“.
+tip|pt|Acentue o final de 'mí' e 'café'.
+
+
+@ es-spk-farmacia-v2-0
+banner|both
+mode|read_aloud
+title|id|Bertanya di apotek
+title|en|Asking at the pharmacy
+title|es|Preguntar en la farmacia
+title|fr|À la pharmacie
+title|de|In der Apotheke
+title|pt|Na farmácia
+prompt|id|Baca dengan jelas untuk meminta madu atau teh.
+prompt|en|Read clearly to ask for honey or tea.
+prompt|es|Lee claro para pedir miel o té.
+prompt|fr|Lis clairement pour demander du miel.
+prompt|de|Lies klar, um Honig oder Tee zu erbitten.
+prompt|pt|Leia claro para pedir mel ou chá.
+say|Disculpe, ¿tiene té caliente o miel para el dolor de garganta?
+accept|disculpe tiene te caliente o miel para el dolor de garganta
+tip|id|Naikkan nada lembut pada akhir pertanyaan.
+tip|en|Lift your intonation gently at the end.
+tip|es|Eleva suavemente el tono al final.
+tip|fr|Monte la voix en fin de question.
+tip|de|Hebe die Stimme am Satzende.
+tip|pt|Eleve o tom ao fim da pergunta.
+
+@ es-spk-clima-v2-0
+banner|both
+mode|respond
+title|id|Menanyakan cuaca sore
+title|en|Afternoon weather
+title|es|El tiempo por la tarde
+title|fr|Météo de l’après-midi
+title|de|Wetter am Nachmittag
+title|pt|Clima à tarde
+prompt|id|Sarankan teman membawa payung.
+prompt|en|Advise a friend to bring an umbrella.
+prompt|es|Aconseja llevar paraguas.
+prompt|fr|Conseille de prendre un parapluie.
+prompt|de|Rate zu einem Regenschirm.
+prompt|pt|Aconselhe levar guarda-chuva.
+say|Sí, lleva un paraguas ligero porque vienen nubes oscuras.
+accept|si lleva un paraguas ligero porque vienen nubes oscuras
+tip|id|Ucapkan 'paraguas ligero' tanpa tergesa.
+tip|en|Speak 'paraguas ligero' smoothly.
+tip|es|Pronuncia 'paraguas ligero' fluido.
+tip|fr|Prononce « paraguas ligero » avec aisance.
+tip|de|Sprich „paraguas ligero“ fließend.
+tip|pt|Fale 'paraguas ligero' com fluidez.

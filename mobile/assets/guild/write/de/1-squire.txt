@@ -1,0 +1,147 @@
+# Guild write · de · 1-squire
+
+@ de-wrt-paket-1
+banner|both
+kind|structured
+title|id|Menanyakan paket yang belum sampai
+title|en|Asking about a delayed parcel
+title|es|Consultar un envío retrasado
+title|fr|Demander des nouvelles d’un colis
+title|de|Nach einem Paket fragen
+title|pt|Perguntar sobre pacote atrasado
+prompt|id|Tulis 25–60 kata kepada toko buku menanyakan pesanan yang terlambat memakai 'bestellt' dan 'weil'.
+prompt|en|Write 25–60 words asking a bookshop about a late order using 'bestellt' and 'weil'.
+prompt|es|Escribe 25–60 palabras sobre un pedido retrasado con 'bestellt' y 'weil'.
+prompt|fr|Écris 25 à 60 mots à une librairie avec « bestellt » et « weil ».
+prompt|de|Schreibe 25–60 Wörter wegen einer Bestellung mit „bestellt“ und „weil“.
+prompt|pt|Escreva 25–60 palavras à livraria com 'bestellt' e 'weil'.
+must|min=22|max=70|kw=bestellt|kw=weil
+model|Guten Tag, ich habe letzte Woche ein kleines Wörterbuch bei Ihnen bestellt. Leider ist das Paket noch nicht da, weil in meiner Straße gebaut wird. Könnten Sie mir bitte bald das neue Lieferdatum schicken?
+rubric|id|Menyebut barang dan waktu pemesanan;Memakai 'bestellt' dan 'weil' (verba di akhir);Sapaan 'Sie/Ihnen' sopan dan konsisten
+rubric|en|Identifies order clearly;Uses 'bestellt' and 'weil' verb-final;Polite 'Sie' register
+rubric|es|Identifica bien el pedido;Usa 'bestellt' y 'weil' al final;Tratamiento 'Sie' cortés
+rubric|fr|Précise la commande ;Utilise « bestellt » et « weil » en fin de clause ;Vouvoiement cohérent
+rubric|de|Nennt Bestellung klar;Nutzt „bestellt“ und „weil“ richtig;Höfliche „Sie“-Form
+rubric|pt|Especifica o pedido;Usa 'bestellt' e 'weil' no fim;Tratamento formal 'Sie'
+
+@ de-wrt-see-1
+banner|both
+kind|structured
+title|id|Cerita hari Minggu di tepi danau
+title|en|Sunday story at the lake
+title|es|Relato del domingo junto al lago
+title|fr|Récit du dimanche au bord du lac
+title|de|Ausflug an den See
+title|pt|Passeio de domingo ao lago
+prompt|id|Tulis 25–60 kata dalam bentuk lampau 'Perfekt' memakai 'gegangen' dan 'sehr'.
+prompt|en|Write 25–60 words about a lakeside Sunday in Perfekt tense using 'gegangen' and 'sehr'.
+prompt|es|Escribe 25–60 palabras en Perfekt con 'gegangen' y 'sehr'.
+prompt|fr|Écris 25 à 60 mots au Perfekt avec « gegangen » et « sehr ».
+prompt|de|Schreibe 25–60 Wörter im Perfekt mit „gegangen“ und „sehr“.
+prompt|pt|Escreva 25–60 palavras no Perfekt com 'gegangen' e 'sehr'.
+must|min=22|max=70|kw=gegangen|kw=sehr
+model|Am Sonntag bin ich mit meiner Schwester früh zum stillen See gefahren. Wir sind lange am Ufer entlang gegangen und haben bunte Boote gesehen. Das kühle Wasser und die Sonne haben uns sehr gefallen.
+rubric|id|Memakai bantu 'bin/sind ... gegangen' tepat;Memakai 'gegangen' dan 'sehr';Menutup kesan hari dengan apik
+rubric|en|Uses 'sind ... gegangen' accurately;Includes 'gegangen' and 'sehr';Warm closing thought
+rubric|es|Usa bien 'sind ... gegangen';Incluye 'gegangen' y 'sehr';Cierre agradable
+rubric|fr|Emploie « sind … gegangen » ;Inclut « gegangen » et « sehr » ;Fin chaleureuse
+rubric|de|Perfekt mit „sein“ korrekt;Nutzt „gegangen“ und „sehr“;Schöner Abschluss
+rubric|pt|Usa 'sind ... gegangen' certo;Inclui 'gegangen' e 'sehr';Fechamento vivo
+
+@ de-wrt-kurs-1
+banner|both
+kind|structured
+title|id|Memohon izin tidak masuk kelas kursus
+title|en|Explaining a brief class absence
+title|es|Disculparse por ausencia breve
+title|fr|S’excuser d’une absence au cours
+title|de|Kurze Entschuldigung im Kurs
+title|pt|Justificar ausência na aula
+prompt|id|Tulis 25–60 kata ke pengajar bahasa Jerman menjelaskan kamu sakit ringan memakai 'leider' dan 'deshalb'.
+prompt|en|Write 25–60 words explaining an absence due to a cold using 'leider' and 'deshalb'.
+prompt|es|Escribe 25–60 palabras explicando tu ausencia con 'leider' y 'deshalb'.
+prompt|fr|Écris 25 à 60 mots pour justifier ton absence avec « leider » et « deshalb ».
+prompt|de|Schreibe 25–60 Wörter als Entschuldigung mit „leider“ und „deshalb“.
+prompt|pt|Escreva 25–60 palavras justificando falta com 'leider' e 'deshalb'.
+must|min=22|max=70|kw=leider|kw=deshalb
+model|Liebe Frau Brandt, ich bin heute Morgen leider stark erkältet und kann nicht zum Unterricht kommen. Deshalb bleibe ich zu Hause und wiederhole die neuen Wörter später im Buch. Bis Donnerstag!
+rubric|id|Alasan disampaikan sopan dan langsung;Memakai 'leider' dan 'deshalb' dengan inversi benar;Salam penutup sesuai konteks kursus
+rubric|en|Explains reason politely;Uses 'leider' and inverted 'deshalb';Friendly sign-off
+rubric|es|Motivo claro y cortés;Usa 'leider' y 'deshalb' con inversión;Despedida adecuada
+rubric|fr|Motif clair ;Utilise « leider » et « deshalb » inversé ;Formule finale juste
+rubric|de|Begründung höflich;Nutzt „leider“ und „deshalb“ mit Inversion;Passender Gruß
+rubric|pt|Motivo educado;Usa 'leider' e 'deshalb' invertido;Despedida cordial
+
+@ de-wrt-stadt-1
+banner|both
+kind|structured
+title|id|Menilai jalur bus desa atau kota
+title|en|Evaluating local bus transit
+title|es|Opinar sobre el autobús local
+title|fr|Décrire le bus de la commune
+title|de|Über den Linienbus schreiben
+title|pt|Descrever o ônibus local
+prompt|id|Tulis 25–60 kata tentang layanan bus daerahmu memakai 'pünktlich' dan 'aber'.
+prompt|en|Write 25–60 words describing local buses using 'pünktlich' and 'aber'.
+prompt|es|Escribe 25–60 palabras sobre el bus con 'pünktlich' y 'aber'.
+prompt|fr|Écris 25 à 60 mots sur le bus local avec « pünktlich » et « aber ».
+prompt|de|Schreibe 25–60 Wörter über den Bus mit „pünktlich“ und „aber“.
+prompt|pt|Escreva 25–60 palavras sobre o ônibus usando 'pünktlich' e 'aber'.
+must|min=22|max=70|kw=pünktlich,puenktlich|kw=aber
+model|Unser kleiner Bus ins Stadtzentrum fährt am Morgen fast immer pünktlich und sauber. Ich lese darin gern Zeitung, aber am Abend fährt leider nach acht Uhr keine Linie mehr zurück ins Dorf.
+rubric|id|Menyebut satu sisi positif dan satu sisi kurang;Memakai 'pünktlich' dan 'aber';Kalimat terhubung jelas
+rubric|en|States a clear pro and con;Uses 'pünktlich' and 'aber';Clean connector flow
+rubric|es|Une ventaja y límite claros;Usa 'pünktlich' y 'aber';Enlace fluido
+rubric|fr|Donne atout et limite ;Utilise « pünktlich » et « aber » ;Lien fluide
+rubric|de|Nennt Stärke und Schwäche;Nutzt „pünktlich“ und „aber“;Flüssiger Satzbau
+rubric|pt|Apresenta mérito e falha;Usa 'pünktlich' e 'aber';Fluxo limpo
+
+
+@ de-wrt-trip-w-v2-1
+banner|both
+kind|structured
+title|id|Cerita perjalanan singkat
+title|en|Short weekend trip story
+title|es|Breve relato de viaje
+title|fr|Court récit de voyage
+title|de|Kurzer Reisebericht
+title|pt|Breve relato de viagem
+prompt|id|Schreibe 25–60 Wörter über einen ruhigen Tagesausflug mit dem Zug mit „Bahnhof“ und „Blick“.
+prompt|en|Schreibe 25–60 Wörter über einen ruhigen Tagesausflug mit dem Zug mit „Bahnhof“ und „Blick“.
+prompt|es|Schreibe 25–60 Wörter über einen ruhigen Tagesausflug mit dem Zug mit „Bahnhof“ und „Blick“.
+prompt|fr|Schreibe 25–60 Wörter über einen ruhigen Tagesausflug mit dem Zug mit „Bahnhof“ und „Blick“.
+prompt|de|Schreibe 25–60 Wörter über einen ruhigen Tagesausflug mit dem Zug mit „Bahnhof“ und „Blick“.
+prompt|pt|Schreibe 25–60 Wörter über einen ruhigen Tagesausflug mit dem Zug mit „Bahnhof“ und „Blick“.
+must|min=22|max=70|kw=bahnhof|kw=blick
+model|Am letzten Samstag nahm ich einen frühen Zug am alten Bahnhof. Entlang des Flusses war der Blick auf die Berge klar und ruhig, deshalb schrieb ich kurze Notizen in mein Reisetagebuch.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ de-wrt-hobby-w-v2-1
+banner|both
+kind|structured
+title|id|Hobi sore yang menenangkan
+title|en|A calming evening hobby
+title|es|Una afición tranquila
+title|fr|Un loisir apaisant
+title|de|Ein ruhiges Hobby
+title|pt|Um passatempo calmo
+prompt|id|Schreibe 25–60 Wörter über ein Hobby zur Entspannung mit „Übung“ und „ruhig“.
+prompt|en|Schreibe 25–60 Wörter über ein Hobby zur Entspannung mit „Übung“ und „ruhig“.
+prompt|es|Schreibe 25–60 Wörter über ein Hobby zur Entspannung mit „Übung“ und „ruhig“.
+prompt|fr|Schreibe 25–60 Wörter über ein Hobby zur Entspannung mit „Übung“ und „ruhig“.
+prompt|de|Schreibe 25–60 Wörter über ein Hobby zur Entspannung mit „Übung“ und „ruhig“.
+prompt|pt|Schreibe 25–60 Wörter über ein Hobby zur Entspannung mit „Übung“ und „ruhig“.
+must|min=22|max=70|kw=ubung,übung|kw=ruhig,ruhige
+model|Nach langen Arbeitstagen zeichne ich gern Bäume in ein kleines Heft. Zwanzig Minuten tägliche Übung halten meinen Kopf ruhig und lassen mich feine Details in meiner Straße entdecken.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

@@ -1,0 +1,146 @@
+# Guild speak · pt · 2-knight
+
+@ pt-spk-prazo-2
+banner|both
+mode|respond
+title|id|Meminta perpanjangan tenggat laporan
+title|en|Requesting an extension until Monday
+title|es|Pedir prórroga hasta el lunes
+title|fr|Demander un délai jusqu’à lundi
+title|de|Fristverlängerung bis Montag anfragen
+title|pt|Pedir prazo até segunda
+prompt|id|Jelaskan bahwa pengujian laboratorium masih butuh satu pengecekan akhir.
+prompt|en|Explain laboratory numbers still need one final check.
+prompt|es|Explica que faltan comprobaciones del laboratorio.
+prompt|fr|Explique qu’il manque une dernière vérification.
+prompt|de|Erkläre kurz die noch laufende Prüfung.
+prompt|pt|Explique que falta uma checagem final.
+say|Seria possível entregar o relatório na segunda para concluir os dados?
+accept|seria possível entregar o relatório na segunda para concluir os dados|podemos entregar o relatório na segunda
+tip|id|Pemisahan napas kecil di 'na segunda' memperjelas maksud kalimat.
+tip|en|Pause lightly around 'na segunda' for clarity.
+tip|es|Haz una pausa leve en 'na segunda'.
+tip|fr|Marque une légère pause après « na segunda ».
+tip|de|Kurze Pause nach „na segunda“.
+tip|pt|Pausa breve após 'na segunda'.
+
+@ pt-spk-bici-2
+banner|both
+mode|read_aloud
+title|id|Kebiasaan bersepeda pagi ke tempat kerja
+title|en|Daily cycling to stay alert
+title|es|Ventajas de ir en bici al trabajo
+title|fr|Bienfaits du vélo matinal
+title|de|Vorteile des morgendlichen Radfahrens
+title|pt|Benefícios de pedalar de manhã
+prompt|id|Baca lancar sampai kata 'porque' lalu tekankan manfaatnya.
+prompt|en|Read smoothly through 'porque' and highlight alertness.
+prompt|es|Lee fluido hasta 'porque'.
+prompt|fr|Lis avec aisance jusqu’à « porque ».
+prompt|de|Lies flüssig durch bis „porque“.
+prompt|pt|Leia com fluidez até 'porque'.
+say|Eu prefiro ir de bicicleta toda manhã porque chego mais disposto ao trabalho.
+accept|eu prefiro ir de bicicleta toda manhã porque chego mais disposto ao trabalho
+tip|id|'Disposto' di sini berarti segar dan bersemangat bekerja.
+tip|en|'Disposto' translates naturally to alert and energized.
+tip|es|'Disposto' equivale a despierto y animoso.
+tip|fr|« Disposto » signifie vif et plein d’allant.
+tip|de|„Disposto“ meint wach und tatkräftig.
+tip|pt|'Disposto' significa animado e alerta.
+
+@ pt-spk-serra-2
+banner|both
+mode|respond
+title|id|Membandingkan dua rencana akhir pekan
+title|en|Comparing mountain walk vs museum
+title|es|Comparar excursión o museo
+title|fr|Comparer balade en montagne et musée
+title|de|Bergtour oder Museum abwägen
+title|pt|Comparar trilha e museu
+prompt|id|Pilih berjalan di bukit bila matahari bersinar.
+prompt|en|Prefer the hill trail if sunny skies hold.
+prompt|es|Prefiere la sierra si hace sol.
+prompt|fr|Préfère la colline s’il fait soleil.
+prompt|de|Wähle die Wanderung bei sonnigem Wetter.
+prompt|pt|Escolha a trilha se fizer sol.
+say|Embora o museu seja ótimo, prefiro caminhar na serra quando faz sol.
+accept|embora o museu seja ótimo prefiro caminhar na serra quando faz sol
+tip|id|Kata hubung 'Embora' diikuti subjungtif ('seja') sangat khas B1.
+tip|en|'Embora + subjunctive' elevates B1 contrast.
+tip|es|'Embora' rige subjuntivo ('seja').
+tip|fr|« Embora » entraîne le subjonctif « seja ».
+tip|de|Nach „Embora“ folgt Konjunktiv „seja“.
+tip|pt|'Embora' exige subjuntivo ('seja').
+
+@ pt-spk-chuva-2
+banner|both
+mode|read_aloud
+title|id|Berteduh saat hujan deras turun mendadak
+title|en|Taking cover from sudden rain
+title|es|Refugiarse de un chaparrón
+title|fr|S’abriter d’une averse soudaine
+title|de|Schutz vor plötzlichem Regen
+title|pt|Abrigar-se da chuva repentina
+prompt|id|Bedakan bentuk imperfek 'chovia' dengan lampau sempurna 'resolvemos'.
+prompt|en|Separate continuous 'chovia' from decisive 'resolvemos'.
+prompt|es|Separa la acción continua 'chovia' de 'resolvemos'.
+prompt|fr|Distingue l’imparfait « chovia » du passé « resolvemos ».
+prompt|de|Trenne Verlauf „chovia“ von „resolvemos“.
+prompt|pt|Distinga o fundo 'chovia' da decisão 'resolvemos'.
+say|Como chovia muito sobre a praça, resolvemos esperar debaixo dos arcos antigos.
+accept|como chovia muito sobre a praça resolvemos esperar debaixo dos arcos antigos
+tip|id|Perhatikan lafal 'ch-' yang selalu berbunyi 'sy-' lembut dalam bahasa Portugis.
+tip|en|Keep 'ch-' soft as 'sh' in 'chovia'.
+tip|es|Pronuncia 'ch-' suave como 'sh'.
+tip|fr|Prononce « ch- » comme « ch » français.
+tip|de|Sprich „ch-“ weich wie „sch“.
+tip|pt|Pronuncie 'ch-' suave em 'chovia'.
+
+
+@ pt-spk-reuniao-v2-2
+banner|both
+mode|respond
+title|id|Menggeser jadwal rapat
+title|en|Rescheduling a meeting
+title|es|Mover reunión
+title|fr|Décaler une réunion
+title|de|Meeting verschieben
+title|pt|Remarcar reunião
+prompt|id|Usulkan pemindahan jadwal ke Kamis pagi.
+prompt|en|Propose moving the review to Thursday morning.
+prompt|es|Propón mover la reunión al jueves.
+prompt|fr|Propose de décaler au jeudi.
+prompt|de|Schlage Donnerstagmorgen vor.
+prompt|pt|Proponha mudar para quinta.
+say|Poderíamos mudar a revisão da tarde para quinta de manhã para que todos se preparem bem?
+accept|poderiamos mudar a revisao da tarde para quinta de manha para que todos se preparem bem
+tip|id|Tekankan 'quinta de manhã'.
+tip|en|Emphasize 'quinta de manhã'.
+tip|es|Enfatiza 'quinta de manhã'.
+tip|fr|Insiste sur « quinta de manhã ».
+tip|de|Betone „quinta de manhã“.
+tip|pt|Enfatize 'quinta de manhã'.
+
+@ pt-spk-oficina-v2-2
+banner|both
+mode|read_aloud
+title|id|Masukan lokakarya
+title|en|Workshop feedback
+title|es|Opinión del taller
+title|fr|Retour sur l’atelier
+title|de|Workshop-Feedback
+title|pt|Retorno sobre a oficina
+prompt|id|Gabungkan pujian dan saran praktis.
+prompt|en|Combine praise with a practical tip.
+prompt|es|Combina elogio y mejora.
+prompt|fr|Allie compliment et conseil.
+prompt|de|Verbinde Lob und Tipp.
+prompt|pt|Combine elogio e sugestão.
+say|A oficina foi muito prática, embora apostilas impressas ajudassem os iniciantes a acompanhar mais rápido.
+accept|a oficina foi muito pratica embora apostilas impressas ajudassem os iniciantes a acompanhar mais rapido
+tip|id|Beri jeda tipis sebelum 'embora'.
+tip|en|Pause briefly before 'embora'.
+tip|es|Pausa breve antes de 'embora'.
+tip|fr|Pause courte avant « embora ».
+tip|de|Kurze Pause vor „embora“.
+tip|pt|Pausa leve antes de 'embora'.

@@ -1,0 +1,117 @@
+# Guild listen · de · 2-knight
+
+@ de-lis-bib-2
+banner|both
+rate|0.85|1.0
+title|id|Pengumuman jam malam ruang baca
+title|en|Library study hall extension
+title|es|Ampliación de horario de sala
+title|fr|Prolongation de la salle de lecture
+title|de|Abendöffnung des Lesesaals
+title|pt|Prorrogação da sala de leitura
+audio|Während der Prüfungszeit im Juni bleibt der ruhige Lesesaal bis zweiundzwanzig Uhr geöffnet; kalte Getränke sind dort jedoch nicht erlaubt.
+ex|fill|Im Juni bleibt der ruhige [Lesesaal] länger offen.|Raum
+ex|choose|Was ist im Lesesaal nicht erlaubt?|Kalte Getränke.|Leise Gespräche am Ausgang.,Eigene Hefte.,Stofftaschen.
+note|id|'Jedoch' berfungsi sebagai penanda pengecualian aturan penting.
+note|en|'Jedoch' marks the key rule exception.
+note|es|'Jedoch' introduce la excepción clave.
+note|fr|« Jedoch » signale l’exception importante.
+note|de|„Jedoch“ markiert eine wichtige Ausnahme.
+note|pt|'Jedoch' marca a exceção à regra.
+
+@ de-lis-garten-2
+banner|both
+rate|0.85|1.0
+title|id|Kiat merawat tanaman balkon di musim panas
+title|en|Balcony herb care in summer
+title|es|Cuidado veraniego de macetas
+title|fr|Soin des plantes de balcon
+title|de|Pflege von Balkonkräutern
+title|pt|Cuidado de ervas na varanda
+audio|Gießen Sie Kräuter auf dem Balkon möglichst frühmorgens, damit das Wasser bei kühlem Boden bis zu den Wurzeln gelangt.
+ex|fill|Gießen Sie frühmorgens bei kühlem [Boden].|Erde
+ex|choose|Welchen Nutzen hat frühes Gießen?|Wasser erreicht die Wurzeln besser.|Blätter werden sofort größer.,Bienen fliegen schneller weg.,Töpfe trocknen schneller aus.
+note|id|Klausa 'damit...' menyatakan tujuan teknis di balik anjuran pagi hari.
+note|en|'Damit...' expresses practical purpose cleanly.
+note|es|'Damit...' expresa la finalidad práctica.
+note|fr|« Damit… » indique le but technique.
+note|de|„Damit…“ nennt den fachlichen Zweck.
+note|pt|'Damit...' expressa a finalidade prática.
+
+@ de-lis-umzug-2
+banner|both
+rate|0.85|1.0
+title|id|Membantu teman pindahan buku
+title|en|Helping a friend move books
+title|es|Ayudar con una mudanza
+title|fr|Aider pour un déménagement
+title|de|Hilfe beim Bücherumzug
+title|pt|Ajuda na mudança de livros
+audio|Pack schwere Romane lieber in kleine Kartons, sonst bricht beim Tragen über die enge Holztreppe der Boden durch.
+ex|fill|Nutzen Sie für schwere Bücher kleine [Kartons].|Kisten
+ex|choose|Was könnte auf der Holztreppe passieren?|Der Kartonboden bricht durch.|Der Fahrstuhl bleibt stehen.,Die Nachbarn rufen Musik.,Der Regen macht Tinte nass.
+note|id|Kata 'sonst' menghubungkan peringatan dengan akibat negatif jika diabaikan.
+note|en|'Sonst' warns clearly of the consequence.
+note|es|'Sonst' advierte de la consecuencia.
+note|fr|« Sonst » prévient du risque encouru.
+note|de|„Sonst“ warnt vor der Folge.
+note|pt|'Sonst' alerta para a consequência.
+
+@ de-lis-kaffee-2
+banner|both
+rate|0.85|1.0
+title|id|Bengkel perbaikan peralatan rumah tangga
+title|en|Neighborhood repair cafe notice
+title|es|Café de reparación vecinal
+title|fr|Café réparation de quartier
+title|de|Nachbarschafts-Reparaturcafé
+title|pt|Café de consertos do bairro
+audio|Jeden ersten Samstag helfen ehrenamtliche Techniker im Bürgerhaus bei defekten Lampen oder wackeligen Stühlen, ganz ohne feste Gebühr.
+ex|fill|Ehrenamtliche helfen jeden ersten [Samstag].|Wochentag
+ex|choose|Wo findet die Hilfe statt?|Im Bürgerhaus.|In einer Fabrikhalle.,Auf dem Flughafen.,In einer Apotheke.
+note|id|'Ehrenamtlich' berarti sukarela tanpa pamrih upah.
+note|en|'Ehrenamtlich' describes unpaid community volunteers.
+note|es|'Ehrenamtlich' indica labor voluntaria.
+note|fr|« Ehrenamtlich » signifie bénévole.
+note|de|„Ehrenamtlich“ steht für freiwillige Hilfe.
+note|pt|'Ehrenamtlich' significa trabalho voluntário.
+
+
+@ de-lis-workshop-v2-2
+banner|both
+rate|0.85|1.0
+title|id|Ringkasan jadwal lokakarya
+title|en|Workshop schedule update
+title|es|Cambio de taller
+title|fr|Programme de l’atelier
+title|de|Workshop-Programm
+title|pt|Mudança na oficina
+audio|Da der Projektor in Raum B repariert wird, zieht der Design-Workshop nach dem Mittagessen ins Glasstudio um.
+ex|fill|Der Workshop zieht ins [Glasstudio] um.|Raum
+ex|choose|Warum wird der Raum gewechselt?|Der Projektor wird repariert.|Das Dach ist undicht.,Der Redner fehlt.,Der Raum ist zu.
+note|id|Achte auf den Grund im da-Satz.
+note|en|Achte auf den Grund im da-Satz.
+note|es|Achte auf den Grund im da-Satz.
+note|fr|Achte auf den Grund im da-Satz.
+note|de|Achte auf den Grund im da-Satz.
+note|pt|Achte auf den Grund im da-Satz.
+
+
+@ de-lis-volunteer-v2-2
+banner|both
+rate|0.85|1.0
+title|id|Koordinasi relawan taman
+title|en|Park volunteer briefing
+title|es|Reunión de voluntarios
+title|fr|Briefing des bénévoles
+title|de|Freiwilligen-Briefing
+title|pt|Orientação de voluntários
+audio|Freiwillige, die junge Eichen pflanzen, holen sich Handschuhe am Schuppen, bevor sie Vierergruppen bilden.
+ex|fill|Die Freiwilligen holen [Handschuhe] am Schuppen.|Ausrüstung
+ex|choose|Wie groß ist jede Gruppe?|Vier Personen.|Zwei Personen.,Acht Personen.,Zehn Personen.
+note|id|Achte auf die Reihenfolge mit bevor.
+note|en|Achte auf die Reihenfolge mit bevor.
+note|es|Achte auf die Reihenfolge mit bevor.
+note|fr|Achte auf die Reihenfolge mit bevor.
+note|de|Achte auf die Reihenfolge mit bevor.
+note|pt|Achte auf die Reihenfolge mit bevor.

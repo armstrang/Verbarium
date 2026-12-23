@@ -1,0 +1,147 @@
+# Guild write · pt · 4-count
+
+@ pt-wrt-nota4-4
+banner|both
+kind|guided
+title|id|Bahaya menilai sekolah hanya lewat satu skor ujian
+title|en|Risks of single-score school evaluation
+title|es|Peligros de evaluar con nota única
+title|fr|Dérives d’une note scolaire unique
+title|de|Gefahren einzelner Schulkennzahlen
+title|pt|Riscos de avaliar escolas por nota única
+prompt|id|Tulis 45–105 kata menganalisis bagaimana ketergantungan pada satu skor ujian menyempitkan pengajaran memakai 'incentivo' dan 'estreitar'.
+prompt|en|Write 45–105 words analyzing why single-score targets narrow teaching using 'incentivo' and 'estreitar'.
+prompt|es|Escribe 45–105 palabras sobre distorsión de nota única con 'incentivo' y 'estreitar'.
+prompt|fr|Écris 45 à 105 mots sur la dérive d’une note unique avec « incentivo » et « estreitar ».
+prompt|de|Schreibe 45–105 Wörter über Fehlanreize mit „incentivo“ und „estreitar“.
+prompt|pt|Escreva 45–105 palavras sobre distorção de nota única com 'incentivo' e 'estreitar'.
+must|min=40|max=110|kw=incentivo,incentivos|kw=estreitar,estreitam
+model|Índices comparativos ajudam redes públicas a enxergar escolas carentes, mas atrelar verbas a uma única prova anual altera todo incentivo pedagógico de imediato. Em vez de cultivar curiosidade ou debate paciente, currículos acabam por estreitar o ensino a modelos treinados só para o dia do exame. Avaliar bem requer somar provas comuns e portfólios anuais.
+rubric|id|Menghargai manfaat awal data pembanding sebelum kritik;Memakai 'incentivo' dan 'estreitar';Menyarankan perpaduan ujian dan portofolio
+rubric|en|Recognizes initial transparency before critique;Uses 'incentivo' and 'estreitar';Proposes portfolio blend
+rubric|es|Valora la detección inicial antes de criticar;Usa 'incentivo' y 'estreitar';Propone portafolios
+rubric|fr|Salue le repérage puis critique ;Utilise « incentivo » et « estreitar » ;Propose un mix
+rubric|de|Nennt Nutzen vor Kritik;Nutzt „incentivo“ und „estreitar“;Portfolio-Lösung
+rubric|pt|Reconhece mérito antes da crítica;Usa 'incentivo' e 'estreitar';Sugere portfólios
+
+@ pt-wrt-ling4-4
+banner|both
+kind|guided
+title|id|Merawat bahasa lokal melalui media anak sehari-hari
+title|en|Preserving local tongues via daily children's media
+title|es|Preservar lenguas con cuentos y radio
+title|fr|Sauver une langue par les médias jeunesse
+title|de|Alltagsmedien statt bloßer Schilder
+title|pt|Preservar línguas na mídia cotidiana
+prompt|id|Tulis 45–105 kata menjelaskan mengapa buku anak dan radio lebih memelihara bahasa ketimbang papan nama memakai 'cotidiano' dan 'viva'.
+prompt|en|Write 45–105 words explaining why children's books and radio sustain languages better than street signs using 'cotidiano' and 'viva'.
+prompt|es|Escribe 45–105 palabras sobre medios vivos frente a rótulos con 'cotidiano' y 'viva'.
+prompt|fr|Écris 45 à 105 mots sur les médias vivants avec « cotidiano » et « viva ».
+prompt|de|Schreibe 45–105 Wörter über Alltagsmedien mit „cotidiano“ und „viva“.
+prompt|pt|Escreva 45–105 palavras sobre mídia viva com 'cotidiano' e 'viva'.
+must|min=40|max=110|kw=cotidiano,cotidiana|kw=viva,vivo
+model|Gravar nomes de ruas numa língua regional serve apenas de ornamento se a fala desaparece dentro de casa. Um idioma permanece de fato viva herança quando anima cantigas infantis, novelas de rádio e livros ilustrados ligados ao cotidiano das famílias. Apoiar narrativas sonoras próximas gera raízes muito mais fundas que placas festivas.
+rubric|id|Membedakan hiasan seremonial vs pemakaian harian;Memakai 'cotidiano' dan 'viva';Menyebutkan bentuk media anak konkret
+rubric|en|Distinguishes ornament from spoken habit;Uses 'cotidiano' and 'viva';Concrete cultural media
+rubric|es|Distingue ornamento y uso vivo;Usa 'cotidiano' y 'viva';Ejemplos concretos
+rubric|fr|Distingue décor et usage vivant ;Utilise « cotidiano » et « viva » ;Exemples concrets
+rubric|de|Trennt Symbolik von Alltag;Nutzt „cotidiano“ und „viva“;Konkrete Medien
+rubric|pt|Separa placa e fala viva;Usa 'cotidiano' e 'viva';Exemplos concretos
+
+@ pt-wrt-trem4-4
+banner|both
+kind|guided
+title|id|Prioritas kereta regional sebelum melebarkan jalan tol
+title|en|Regional rail ahead of highway widening
+title|es|Ferrocarril regional antes de más carriles
+title|fr|Train régional avant d’élargir la route
+title|de|Regionalbahn vor Straßenausbau
+title|pt|Trens regionais antes de ampliar rodovias
+prompt|id|Tulis 45–105 kata menjelaskan mengapa penambahan lajur tol kerap kembali macet memakai 'capacidade' dan 'alternativa'.
+prompt|en|Write 45–105 words explaining induced highway demand vs frequent rail using 'capacidade' and 'alternativa'.
+prompt|es|Escribe 45–105 palabras sobre demanda inducida con 'capacidade' y 'alternativa'.
+prompt|fr|Écris 45 à 105 mots sur le trafic induit avec « capacidade » et « alternativa ».
+prompt|de|Schreibe 45–105 Wörter über induzierten Verkehr mit „capacidade“ und „alternativa“.
+prompt|pt|Escreva 45–105 palavras explicando demanda induzida usando 'capacidade' e 'alternativa'.
+must|min=40|max=110|kw=capacidade|kw=alternativa
+model|Alargar pistas de saída metropolitana alivia filas só por alguns meses, pois essa nova capacidade atrai loteamentos distantes e novos automóveis até travar tudo outra vez. Já trens regionais frequentes integrados a linhas locais criam uma alternativa sólida para transportar multidões no mesmo espaço urbano.
+rubric|id|Menjelaskan mekanisme permintaan terinduksi dengan jernih;Memakai 'capacidade' dan 'alternativa';Perbandingan ruang rel vs aspal kuat
+rubric|en|Explains induced demand cleanly;Uses 'capacidade' and 'alternativa';Sharp rail-vs-road contrast
+rubric|es|Explica demanda inducida;Usa 'capacidade' y 'alternativa';Contraste firme
+rubric|fr|Explique la demande induite ;Utilise « capacidade » et « alternativa » ;Contraste net
+rubric|de|Erklärt induzierten Verkehr;Nutzt „capacidade“ und „alternativa“;Starker Kontrast
+rubric|pt|Explica demanda induzida;Usa 'capacidade' e 'alternativa';Contraste firme
+
+@ pt-wrt-fonte4-4
+banner|both
+kind|guided
+title|id|Membaca naskah utama di era ringkasan instan
+title|en|Reading primary texts despite auto-digests
+title|es|Leer fuentes directas pese a resúmenes
+title|fr|Lire les sources face aux synthèses auto
+title|de|Quellenprüfung neben Zusammenfassungen
+title|pt|Ler fontes primárias além de resumos
+prompt|id|Tulis 45–105 kata mengevaluasi ketergantungan berlebih pada ringkasan otomatis di kampus memakai 'síntese' dan 'verificar'.
+prompt|en|Write 45–105 words critiquing over-reliance on automated summaries using 'síntese' and 'verificar'.
+prompt|es|Escribe 45–105 palabras sobre abuso de resúmenes con 'síntese' y 'verificar'.
+prompt|fr|Écris 45 à 105 mots sur les résumés auto avec « síntese » et « verificar ».
+prompt|de|Schreibe 45–105 Wörter über maschinelle Auszüge mit „síntese“ und „verificar“.
+prompt|pt|Escreva 45–105 palavras sobre dependência de resumos usando 'síntese' e 'verificar'.
+must|min=40|max=110|kw=síntese,sintese|kw=verificar
+model|Resumos automáticos agilizam de fato a triagem inicial entre centenas de artigos novos. Entretanto, confiar apenas nessa síntese pronta apaga limitações estatísticas decisivas e impede o estudante de verificar métodos diretamente nas tabelas originais. A formação madura nasce exatamente ao confrontar dados brutos.
+rubric|id|Membatasi peran ringkasan pada penyaringan awal;Memakai 'síntese' dan 'verificar';Nada akademik C1 terkendali
+rubric|en|Restricts digests to screening;Uses 'síntese' and 'verificar';Crisp C1 academic voice
+rubric|es|Limita el resumen al cribado inicial;Usa 'síntese' y 'verificar';Registro C1 firme
+rubric|fr|Cantonne la synthèse au tri ;Utilise « síntese » et « verificar » ;Style C1 juste
+rubric|de|Beschränkt Auszüge auf Vorauswahl;Nutzt „síntese“ und „verificar“;C1-Stil sauber
+rubric|pt|Limita resumos à triagem;Usa 'síntese' e 'verificar';Voz C1 firme
+
+
+@ pt-wrt-energy-w-v2-4
+banner|both
+kind|guided
+title|id|Transisi energi daerah
+title|en|Regional clean energy transition
+title|es|Transición energética regional
+title|fr|Transition énergétique régionale
+title|de|Regionale Energiewende
+title|pt|Transição energética regional
+prompt|id|Escreva 45–105 palavras analisando a transição energética com 'armazenamento' e 'portanto'.
+prompt|en|Escreva 45–105 palavras analisando a transição energética com 'armazenamento' e 'portanto'.
+prompt|es|Escreva 45–105 palavras analisando a transição energética com 'armazenamento' e 'portanto'.
+prompt|fr|Escreva 45–105 palavras analisando a transição energética com ’armazenamento’ e ’portanto’.
+prompt|de|Escreva 45–105 palavras analisando a transição energética com 'armazenamento' e 'portanto'.
+prompt|pt|Escreva 45–105 palavras analisando a transição energética com 'armazenamento' e 'portanto'.
+must|min=36|max=120|kw=armazenamento|kw=portanto
+model|Ampliar usinas solares e eólicas reduz emissões de modo constante, mas mudanças climáticas ainda provocam oscilações diárias na oferta. Portanto, planejadores regionais devem investir em armazenamento de rede e linhas flexíveis junto à nova geração. Essa combinação garante energia estável para hospitais e oficinas o ano todo.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ pt-wrt-mentoring-w-v2-4
+banner|both
+kind|guided
+title|id|Magang vokasi dan kesiapan kerja
+title|en|Apprenticeships and career readiness
+title|es|Aprendizaje práctico y empleo
+title|fr|Apprentissage et insertion
+title|de|Ausbildung und Berufseinstieg
+title|pt|Aprendizagem e emprego
+prompt|id|Escreva 45–105 palavras avaliando programas de aprendizagem com 'prático' e 'enquanto'.
+prompt|en|Escreva 45–105 palavras avaliando programas de aprendizagem com 'prático' e 'enquanto'.
+prompt|es|Escreva 45–105 palavras avaliando programas de aprendizagem com 'prático' e 'enquanto'.
+prompt|fr|Escreva 45–105 palavras avaliando programas de aprendizagem com ’prático’ e ’enquanto’.
+prompt|de|Escreva 45–105 palavras avaliando programas de aprendizagem com 'prático' e 'enquanto'.
+prompt|pt|Escreva 45–105 palavras avaliando programas de aprendizagem com 'prático' e 'enquanto'.
+must|min=36|max=120|kw=pratico,prático,prática,práticas|kw=enquanto
+model|Programas estruturados de aprendizagem ligam a teoria da sala aos padrões reais ao permitir que jovens resolvam tarefas técnicas com tutores experientes. Enquanto cursos apenas teóricos deixam dúvidas na rotina diária, vivências práticas cultivam competência e critério. Ampliar vagas remuneradas fortalece empresas e estudantes.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

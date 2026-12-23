@@ -407,7 +407,7 @@ class Engine {
   }
 
   void _log(bool fresh, bool right) {
-    final key = dayKey(now());
+    final key = studyDay(now());
     final l = dayLog(key);
     if (fresh) {
       l[0]++;
@@ -436,16 +436,21 @@ class Engine {
 
   /// yesterday was forgiven by the spare candle (said once on Today)
   bool get restedYesterday => _streak().$2.contains(
-    dayKey(DateTime.fromMillisecondsSinceEpoch(now()).subtract(const Duration(days: 1)).millisecondsSinceEpoch),
+    dayKey(DateTime.fromMillisecondsSinceEpoch(now() - dayTurn).subtract(const Duration(days: 1)).millisecondsSinceEpoch),
   );
 
   (int, Set<String>) _streak() {
     final logs = store.allLogs();
     final widget = store.widgetDays();
+    final guildDays = store.allGuildDays();
     bool active(DateTime x) {
       final key = dayKey(x.millisecondsSinceEpoch);
       // ten answers in the home-screen widget keep a day too
       if (((widget[key] as num?) ?? 0) >= widgetStreak) return true;
+      // one completed Guild unit or exam keeps a day across all kingdoms
+      for (final m in guildDays) {
+        if (((m[key] as num?) ?? 0) >= 1) return true;
+      }
       for (final m in logs) {
         final v = m[key];
         if (v is List && v.length >= 2 && (v[0] as num) + (v[1] as num) > 0) return true;
@@ -454,7 +459,7 @@ class Engine {
     }
 
     const one = Duration(days: 1);
-    var d = DateTime.fromMillisecondsSinceEpoch(now());
+    var d = DateTime.fromMillisecondsSinceEpoch(now() - dayTurn);
     if (!active(d)) d = d.subtract(one);
     var n = 0, walked = 0;
     int? lastRest;
@@ -532,7 +537,7 @@ class Engine {
   /// new words allowed today: the pace set (`perDay`), halved over 50 waiting reviews, none over 100 and none in
   /// the two weeks before the exam
   int get freshToday {
-    final today = dayLog(dayKey(now()));
+    final today = dayLog(studyDay(now()));
     final due = dueCount;
     if (due > gateShut || raidPrep) return 0;
     final pace = due > gateHalf ? perDay ~/ 2 : perDay;
@@ -559,7 +564,7 @@ class Engine {
   }
 
   Plan plan() {
-    final today = dayLog(dayKey(now()));
+    final today = dayLog(studyDay(now()));
     return Plan(dueCount, freshWords(freshToday).length, today[0] + today[1]);
   }
 

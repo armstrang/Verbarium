@@ -1,0 +1,117 @@
+# Guild listen · fr · 4-count
+
+@ fr-lis-eponge-4
+banner|both
+rate|0.85|1.0
+title|id|Rancangan kota spons untuk badai deras
+title|en|Sponge cities retaining storm water
+title|es|Ciudades esponja frente a riadas
+title|fr|La ville éponge face aux orages
+title|de|Schwammstadt gegen Starkregen
+title|pt|Cidade-esponja frente a temporais
+audio|Plutôt que d’accélérer l’eau vers des tuyaux rigides, les chaussées perméables infiltrent l’orage progressivement vers des nappes souterraines.
+ex|fill|L’eau s’infiltre vers des nappes [souterraines].|lieu
+ex|choose|Que remplace la chaussée perméable ?|L’évacuation brutale en tuyaux rigides.|La fermeture des ponts.,L’arrosage nocturne des rues.,Le blocage des ports.
+note|id|Urutan kausal C1: ’Plutôt que de...’ menunjukkan metode lama yang ditinggalkan.
+note|en|’Plutôt que de...’ flags the replaced practice.
+note|es|’Plutôt que de...’ marca lo que se sustituye.
+note|fr|« Plutôt que de… » écarte l’ancienne méthode.
+note|de|„Plutôt que de…“ benennt die verworfene Lösung.
+note|pt|’Plutôt que de...’ aponta o método superado.
+
+@ fr-lis-poche-4
+banner|both
+rate|0.85|1.0
+title|id|Kertas murah dan lahirnya buku saku abad kelima belas
+title|en|Rag paper and portable editions
+title|es|Papel económico y libro portátil
+title|fr|Essor du papier et livre portatif
+title|de|Papierpreis und Handbuch
+title|pt|Papel acessível e livros portáteis
+audio|À mesure que le papier de chiffon devint moins coûteux au quinzième siècle, les imprimeurs réduisirent les lourds volumes en formats légers de voyage.
+ex|fill|Les imprimeurs ont créé des formats légers de [voyage].|usage
+ex|choose|Quel changement technique a permis ces petits livres ?|Le papier de chiffon moins cher.|La presse électrique.,L’encre synthétique bleue.,Le rail métallique.
+note|id|Ungkapan ’À mesure que...’ berarti selangkah demi selangkah bersamaan.
+note|en|’À mesure que’ links gradual cause and result.
+note|es|’À mesure que’ une causa gradual y efecto.
+note|fr|« À mesure que » relie progrès parallèle et effet.
+note|de|„À mesure que“ verknüpft schrittweisen Wandel.
+note|pt|’À mesure que’ liga causa e efeito graduais.
+
+@ fr-lis-panel-4
+banner|both
+rate|0.85|1.0
+title|id|Perbandingan survei sesaat vs panel sepuluh tahun
+title|en|Snapshot polls vs decade cohorts
+title|es|Encuesta puntual frente a seguimiento
+title|fr|Enquête ponctuelle vs suivi de cohorte
+title|de|Momentaufnahme vs Langzeitstudie
+title|pt|Pesquisa pontual vs painel de dez anos
+audio|Un sondage instantané saisit vite de larges habitudes, tandis que suivre une même cohorte dix ans éclaire l’évolution intime des convictions.
+ex|fill|Le suivi sur dix ans éclaire l’évolution intime des [convictions].|idées
+ex|choose|Quel est l’atout du sondage instantané ?|Il saisit vite de larges habitudes.|Il supprime tout biais.,Il prouve les causes biologiques.,Il évite toute perte d’adresse.
+note|id|Kata ’éclaire’ dalam wacana ilmiah berarti menerangi / menjelaskan duduk perkara.
+note|en|’Éclaire’ means illuminates clearly here.
+note|es|’Éclaire’ significa aclara o ilumina.
+note|fr|« Éclaire » signifie met clairement en lumière.
+note|de|„Éclaire“ heißt verständlich erhellen.
+note|pt|’Éclaire’ significa esclarece com precisão.
+
+@ fr-lis-ambre-4
+banner|both
+rate|0.85|1.0
+title|id|Cahaya jalan kuning amber bagi ngengat malam
+title|en|Amber lamps protecting night moths
+title|es|Farolas ámbar e insectos nocturnos
+title|fr|Lampadaires ambrés et papillons
+title|de|Bernsteinlicht schont Nachtfalter
+title|pt|Luz âmbar e mariposas noturnas
+audio|Passer des lampes blanc-bleu aux faisceaux ambrés a divisé presque par deux la confusion des papillons nocturnes sans nuire à la visibilité piétonne.
+ex|fill|La lumière ambrée divise par deux la [confusion] des insectes.|effet
+ex|choose|Qu’en est-il de la visibilité pour les piétons ?|Elle n’a subi aucun dommage.|Elle a diminué de moitié.,Elle dépend de la pluie.,Elle reste coupée la nuit.
+note|id|’Sans nuire à’ memastikan keamanan jalan tetap utuh sepenuhnya.
+note|en|’Sans nuire à’ confirms pedestrian visibility held.
+note|es|’Sans nuire à’ asegura visibilidad íntegra.
+note|fr|« Sans nuire à » écarte toute perte de sûreté.
+note|de|„Sans nuire à“ garantiert Sicherheit.
+note|pt|’Sans nuire à’ confirma segurança preservada.
+
+
+@ fr-lis-wetland-v2-4
+banner|both
+rate|0.85|1.0
+title|id|Restorasi lahan basah pesisir
+title|en|Coastal wetland restoration
+title|es|Restauración de humedales
+title|fr|Restauration des zones humides
+title|de|Wiederherstellung von Feuchtgebieten
+title|pt|Restauração de zonas úmidas
+audio|Les marais côtiers restaurés absorbent les tempêtes bien plus économiquement que les murs de béton tout en ravivant l’habitat des oiseaux migrateurs.
+ex|fill|Les marais absorbent les [tempêtes] efficacement.|phénomène
+ex|choose|Quel bénéfice écologique est cité ?|L’habitat des oiseaux migrateurs.|L’énergie éolienne.,Le sel marin.,Les canaux portuaires.
+note|id|Note la comparaison avec les murs de béton.
+note|en|Note la comparaison avec les murs de béton.
+note|es|Note la comparaison avec les murs de béton.
+note|fr|Note la comparaison avec les murs de béton.
+note|de|Note la comparaison avec les murs de béton.
+note|pt|Note la comparaison avec les murs de béton.
+
+
+@ fr-lis-sleep-v2-4
+banner|both
+rate|0.85|1.0
+title|id|Tidur dan konsolidasi memori
+title|en|Sleep and memory consolidation
+title|es|Sueño y memoria
+title|fr|Sommeil et mémoire
+title|de|Schlaf und Gedächtnis
+title|pt|Sono e memória
+audio|Des études cognitives montrent qu’espacer les révisions sur trois nuits surpasse le bachotage car le sommeil profond stabilise le vocabulaire.
+ex|fill|Le sommeil profond stabilise le [vocabulaire].|concept
+ex|choose|Pourquoi espacer vaut mieux que bachoter ?|Le sommeil profond fixe la mémoire.|On lit moins.,On évite les mots rares.,On gagne du papier.
+note|id|Saisis le lien causal entre sommeil profond et mémorisation.
+note|en|Saisis le lien causal entre sommeil profond et mémorisation.
+note|es|Saisis le lien causal entre sommeil profond et mémorisation.
+note|fr|Saisis le lien causal entre sommeil profond et mémorisation.
+note|de|Saisis le lien causal entre sommeil profond et mémorisation.
+note|pt|Saisis le lien causal entre sommeil profond et mémorisation.

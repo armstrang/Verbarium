@@ -1,0 +1,147 @@
+# Guild write · es · 3-baron
+
+@ es-wrt-papel-3
+banner|both
+kind|guided
+title|id|Membaca mendalam: kertas versus layar digital
+title|en|Deep reading on paper vs screens
+title|es|Papel frente a pantalla en textos largos
+title|fr|Papier ou écran en lecture longue
+title|de|Papier gegen Bildschirm im Studium
+title|pt|Papel vs tela na leitura longa
+prompt|id|Tulis 40–90 kata menguraikan keunggulan kertas cetak dalam memetakan argumen panjang memakai 'atención' dan 'memoria'.
+prompt|en|Write 40–90 words on why print supports deep focus and spatial recall using 'atención' and 'memoria'.
+prompt|es|Escribe 40–90 palabras sobre ventajas del papel con 'atención' y 'memoria'.
+prompt|fr|Écris 40 à 90 mots sur le papier en lecture longue avec « atención » et « memoria ».
+prompt|de|Schreibe 40–90 Wörter über Lesen auf Papier mit „atención“ und „memoria“.
+prompt|pt|Escreva 40–90 palavras sobre leitura em papel com 'atención' e 'memoria'.
+must|min=38|max=95|kw=atención,atencion|kw=memoria
+model|Las pantallas facilitan búsquedas rápidas, aunque deslizar páginas continuas rompe nuestra memoria espacial de dónde aparecía cada idea. En cambio, las hojas impresas anclan conceptos en esquinas concretas y evitan avisos constantes. Por consiguiente, muchos estudiantes sostienen mejor la atención al analizar ensayos filosóficos complejos.
+rubric|id|Mengakui kecepatan pencarian digital terlebih dulu;Memakai 'atención' dan 'memoria';Konektor logis ('En cambio', 'Por consiguiente') tepat
+rubric|en|Notes digital speed before spatial drawback;Uses 'atención' and 'memoria';Strong B2 connectors
+rubric|es|Reconoce utilidad digital antes de criticarla;Usa 'atención' y 'memoria';Nexos B2 sólidos
+rubric|fr|Note l’atout numérique puis sa limite ;Utilise « atención » et « memoria » ;Connecteurs B2 nets
+rubric|de|Nennt Vorteil vor Kritik;Nutzt „atención“ und „memoria“;B2-Konnektoren
+rubric|pt|Cita mérito digital antes da falha;Usa 'atención' e 'memoria';Conectivos B2
+
+@ es-wrt-piezas-3
+banner|both
+kind|guided
+title|id|Kewajiban ketersediaan suku cadang elektronik
+title|en|Spare-part access to curb e-waste
+title|es|Derecho a repuestos en electrónica
+title|fr|Accès aux pièces détachées
+title|de|Pflicht zu Ersatzteilen
+title|pt|Obrigatoriedade de peças de reposição
+prompt|id|Tulis 40–90 kata membela aturan suku cadang standar untuk menekan sampah elektronik memakai 'residuos' dan 'piezas'.
+prompt|en|Write 40–90 words backing spare-part laws to cut waste using 'residuos' and 'piezas'.
+prompt|es|Escribe 40–90 palabras defendiendo repuestos con 'residuos' y 'piezas'.
+prompt|fr|Écris 40 à 90 mots sur les pièces détachées avec « residuos » et « piezas ».
+prompt|de|Schreibe 40–90 Wörter über Ersatzteilpflicht mit „residuos“ und „piezas“.
+prompt|pt|Escreva 40–90 palavras defendendo peças de reposição com 'residuos' e 'piezas'.
+must|min=38|max=95|kw=residuos|kw=piezas
+model|Las baterías pegadas convierten averías menores en reemplazos costosos y multiplican los residuos electrónicos innecesarios. Exigir a los fabricantes vender piezas estandarizadas permite que talleres locales reparen equipos en minutos. Así las familias reducen gastos domésticos sin frenar en absoluto la innovación técnica legítima.
+rubric|id|Menghubungkan desain tertutup dengan limbah elektronik;Memakai 'residuos' dan 'piezas';Menjawab kekhawatiran inovasi industri
+rubric|en|Connects glued design to e-waste;Uses 'residuos' and 'piezas';Answers innovation concern
+rubric|es|Liga diseño cerrado y basura;Usa 'residuos' y 'piezas';Responde sobre innovación
+rubric|fr|Relie collage et déchets ;Utilise « residuos » et « piezas » ;Répond sur l’innovation
+rubric|de|Verbindet Verklebung mit Schrott;Nutzt „residuos“ und „piezas“;Innovationseinwand gelöst
+rubric|pt|Liga design selado ao lixo;Usa 'residuos' e 'piezas';Responde sobre inovação
+
+@ es-wrt-sabatico-3
+banner|both
+kind|guided
+title|id|Menimbang tahun kerja sebelum masuk universitas
+title|en|Weighing a gap year before college
+title|es|Valorar un año laboral preuniversitario
+title|fr|Peser une année de césure
+title|de|Vor- und Nachteile eines Zwischenjahres
+title|pt|Avaliar um ano prático pré-faculdade
+prompt|id|Tulis 40–90 kata membandingkan masuk kuliah langsung dengan bekerja setahun sebelum studi memakai 'madurez' dan 'objetivo'.
+prompt|en|Write 40–90 words balancing immediate college vs a pre-college work year using 'madurez' and 'objetivo'.
+prompt|es|Escribe 40–90 palabras sopesando un año previo laboral con 'madurez' y 'objetivo'.
+prompt|fr|Écris 40 à 90 mots sur une année de césure avec « madurez » et « objetivo ».
+prompt|de|Schreibe 40–90 Wörter über ein Praxisjahr vor dem Studium mit „madurez“ und „objetivo“.
+prompt|pt|Escreva 40–90 palavras avaliando ano prático pré-faculdade usando 'madurez' e 'objetivo'.
+must|min=38|max=95|kw=madurez|kw=objetivo,objetivos
+model|Entrar directamente en la facultad conserva el hábito continuo del estudio académico. Sin embargo, dedicar un año estructurado a trabajar o colaborar en proyectos aporta madurez práctica y aclara el verdadero objetivo profesional del alumno. Quien planifica metas concretas regresa con mayor impulso.
+rubric|id|Menyeimbangkan kedua opsi secara adil;Memakai 'madurez' dan 'objetivo';Menyebut pentingnya rencana terarah
+rubric|en|Balances both tracks objectively;Uses 'madurez' and 'objetivo';Adds planning condition
+rubric|es|Sopesa ambas vías;Usa 'madurez' y 'objetivo';Señala plan concreto
+rubric|fr|Pèse les deux voies ;Utilise « madurez » et « objetivo » ;Condition de plan claire
+rubric|de|Wägt beide Wege ab;Nutzt „madurez“ und „objetivo“;Bedingung klar
+rubric|pt|Equilibra os dois caminhos;Usa 'madurez' e 'objetivo';Condição clara
+
+@ es-wrt-tiendas-3
+banner|both
+kind|guided
+title|id|Nilai toko mandiri di jalan utama kota
+title|en|Small independent shops on main streets
+title|es|Comercios locales en calles céntricas
+title|fr|Petits commerces de centre-ville
+title|de|Kleine Läden in Innenstädten
+title|pt|Pequenas lojas nas ruas centrais
+prompt|id|Tulis 40–90 kata membahas peran toko kecil mandiri bagi karakter kota memakai 'carácter' dan 'local'.
+prompt|en|Write 40–90 words on how independent shops shape local identity using 'carácter' and 'local'.
+prompt|es|Escribe 40–90 palabras sobre tiendas propias con 'carácter' y 'local'.
+prompt|fr|Écris 40 à 90 mots sur les boutiques propres avec « carácter » et « local ».
+prompt|de|Schreibe 40–90 Wörter über unabhängige Läden mit „carácter“ und „local“.
+prompt|pt|Escreva 40–90 palavras sobre comércio independente usando 'carácter' e 'local'.
+must|min=38|max=95|kw=carácter,caracter|kw=local,locales
+model|Las franquicias idénticas ofrecen previsibilidad inmediata, pero vuelven parecidas las avenidas de ciudades lejanas. Las librerías y panaderías propias otorgan carácter singular a cada calle mientras retienen dinero dentro de la economía local. Alquileres estables suelen decidir si esos oficios sobreviven o cierran.
+rubric|id|Membandingkan waralaba seragam dengan karakter khas;Memakai 'carácter' dan 'local';Menyinggung peran harga sewa
+rubric|en|Contrasts chains with unique character;Uses 'carácter' and 'local';Mentions rent stability
+rubric|es|Contrasta franquicias y carácter;Usa 'carácter' y 'local';Alude al alquiler
+rubric|fr|Oppose enseignes et caractère ;Utilise « carácter » et « local » ;Évoque les loyers
+rubric|de|Vergleicht Ketten mit Eigenart;Nutzt „carácter“ und „local“;Nennt Miete
+rubric|pt|Contrasta redes e caráter;Usa 'carácter' e 'local';Cita aluguéis
+
+
+@ es-wrt-transit-w-v2-3
+banner|both
+kind|guided
+title|id|Opini transportasi umum gratis
+title|en|Opinion on low-fare transit
+title|es|Opinión sobre transporte público
+title|fr|Avis sur les transports publics
+title|de|Meinung zum Nahverkehr
+title|pt|Opinião sobre transporte público
+prompt|id|Escribe 40–90 palabras valorando el transporte asequible con 'sin embargo' y 'viajeros'.
+prompt|en|Escribe 40–90 palabras valorando el transporte asequible con 'sin embargo' y 'viajeros'.
+prompt|es|Escribe 40–90 palabras valorando el transporte asequible con 'sin embargo' y 'viajeros'.
+prompt|fr|Escribe 40–90 palabras valorando el transporte asequible con ’sin embargo’ y ’viajeros’.
+prompt|de|Escribe 40–90 palabras valorando el transporte asequible con 'sin embargo' y 'viajeros'.
+prompt|pt|Escribe 40–90 palabras valorando el transporte asequible con 'sin embargo' y 'viajeros'.
+must|min=35|max=105|kw=sin embargo|kw=viajeros
+model|Un transporte urbano asequible ayuda a los viajeros diarios a ahorrar mientras reduce el tráfico del centro. Sin embargo, bajar tarifas no basta si la ciudad no invierte también en puntualidad y paradas limpias. Cuando la fiabilidad mejora junto al precio, muchos conductores cambian con gusto.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ es-wrt-library-w-v2-3
+banner|both
+kind|guided
+title|id|Peran perpustakaan umum modern
+title|en|Role of modern public libraries
+title|es|Papel de las bibliotecas públicas
+title|fr|Rôle des bibliothèques publiques
+title|de|Rolle öffentlicher Bibliotheken
+title|pt|Papel das bibliotecas públicas
+prompt|id|Escribe 40–90 palabras defendiendo las bibliotecas públicas con 'comunidad' y 'aunque'.
+prompt|en|Escribe 40–90 palabras defendiendo las bibliotecas públicas con 'comunidad' y 'aunque'.
+prompt|es|Escribe 40–90 palabras defendiendo las bibliotecas públicas con 'comunidad' y 'aunque'.
+prompt|fr|Escribe 40–90 palabras defendiendo las bibliotecas públicas con ’comunidad’ y ’aunque’.
+prompt|de|Escribe 40–90 palabras defendiendo las bibliotecas públicas con 'comunidad' y 'aunque'.
+prompt|pt|Escribe 40–90 palabras defendiendo las bibliotecas públicas con 'comunidad' y 'aunque'.
+must|min=35|max=105|kw=comunidad|kw=aunque
+model|Aunque muchos textos digitales abundan en internet, las bibliotecas públicas siguen siendo pilares insustituibles para cada comunidad. Ofrecen mesas silenciosas, conexión fiable y talleres abiertos sin cobrar entrada. Cuidar estos espacios compartidos protege la igualdad de oportunidades entre generaciones.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

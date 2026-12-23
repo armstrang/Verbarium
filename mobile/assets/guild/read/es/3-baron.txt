@@ -1,0 +1,93 @@
+# Guild read · es · 3-baron
+
+@ es-read-bib3-3
+banner|both
+title|id|Perpustakaan umum sebagai ruang berbagi alat
+title|en|Public libraries beyond printed books
+title|es|Bibliotecas más allá de los estantes
+title|fr|Bibliothèques comme ateliers partagés
+title|de|Bibliotheken jenseits der Bücher
+title|pt|Bibliotecas além das estantes
+passage|Las bibliotecas municipales han [evolucionado] de salas silenciosas a talleres cívicos donde el vecindario toma prestadas herramientas junto a novelas clásicas. Al brindar mesas gratuitas de arreglo y audio, estos edificios [tienden] puentes entre edades que el comercio suele [separar].
+gloss|evolucionado|id=berevolusi|en=evolved|es=evolucionado|fr=évolué|de=entwickelt|pt=evoluído
+gloss|tienden|id=membentangkan jembatan|en=bridge / extend|es=tienden|fr=jettent|de=schlagen|pt=estendem
+gloss|separar|id=memisahkan|en=separate|es=separar|fr=séparer|de=trennen|pt=separar
+q|id|Benda apa selain buku yang bisa dipinjam warga?|en|What non-book items can patrons borrow?|es|¿Qué prestan además de libros?|fr|Que prêtent-elles hors livres ?|de|Was kann man dort sonst leihen?|pt|O que mais se empresta lá?|Herramientas prácticas.|Bicicletas de carreras.,Muebles de hotel.,Equipos médicos caros.
+q|id|Dampak sosial apa yang dihasilkan?|en|What social bridge do these spaces build?|es|¿Qué unión social generan?|fr|Quel lien social créent-elles ?|de|Welche Brücke schlagen sie?|pt|Que ponte social elas criam?|Unen a distintas generaciones.|Suben los precios del centro.,Aíslan a los lectores jóvenes.,Eliminan el silencio total.
+
+@ es-read-mano-3
+banner|both
+title|id|Mencatat dengan tangan versus mengetik cepat
+title|en|Handwritten notes vs verbatim typing
+title|es|Apuntes manuales frente a teclado
+title|fr|Notes manuscritas ou clavier
+title|de|Handschrift vs schnelles Mittippen
+title|pt|Notas à mão vs digitação literal
+passage|Diversos estudios cognitivos [demuestran] que copiar una clase palabra por palabra en portátil suele procesar las ideas solo en superficie. Quien redacta a mano con ritmo más lento debe [sintetizar] las tesis centrales con voz propia, [logrando] mejor recuerdo días más tarde.
+gloss|demuestran|id=membuktikan|en=demonstrate|es=demuestran|fr=démontrent|de=belegen|pt=demonstram
+gloss|sintetizar|id=menyaring inti|en=synthesize|es=sintetizar|fr=synthétiser|de=verdichten|pt=sintetizar
+gloss|logrando|id=meraih / menghasilkan|en=achieving|es=logrando|fr=obtenant|de=erreichend|pt=alcançando
+q|id|Apa kelemahan menyalin kuliah secara verbatim di laptop?|en|What weakness comes with verbatim typing?|es|¿Qué fallo tiene copiar literal?|fr|Quel défaut a la frappe littérale ?|de|Wo liegt die Schwäche beim Mittippen?|pt|Qual a falha de digitar palavra por palavra?|La información queda en un nivel superficial.|Las teclas hacen ruido musical.,Los archivos borran tildes.,Las pantallas cansan en dos minutos.
+q|id|Mengapa kecepatan tulis yang lebih pelan justru menolong?|en|How does slower handwriting help understanding?|es|¿Por qué beneficia escribir más lento?|fr|En quoi la lenteur manuelle aide-t-elle ?|de|Warum hilft das langsamere Schreiben?|pt|Como escrever mais devagar ajuda?|Obliga a sintetizar las tesis centrales.|Permite dibujar márgenes anchos.,Evita mirar al profesor.,Reduce el uso de bolígrafos.
+
+@ es-read-patio-3
+banner|both
+title|id|Pendinginan pasif rumah berhalaman dalam
+title|en|Passive cooling in traditional courtyards
+title|es|Clima pasivo en casas de patio
+title|fr|Fraîcheur passive des maisons à patio
+title|de|Passive Kühlung alter Innenhofhäuser
+title|pt|Resfriamento passivo em pátios
+passage|Siglos antes del aire eléctrico, las casas de patio en zonas cálidas [aprovechaban] muros espesos y brisas sombreadas. Durante el día la tierra gruesa [absorbe] el calor despacio, y por la noche altas celosías [expulsan] el aire templado hacia el cielo frío.
+gloss|aprovechaban|id=memanfaatkan|en=harnessed|es=aprovechaban|fr=exploitaient|de=nutzten|pt=aproveitavam
+gloss|absorbe|id=menyerap|en=absorbs|es=absorbe|fr=absorbe|de=nimmt auf|pt=absorve
+gloss|expulsan|id=mengalirkan keluar|en=vent out|es=expulsan|fr=évacuent|de=leiten ab|pt=expulsam
+q|id|Kapan udara panas dilepaskan keluar lewat kisi tinggi?|en|When do high vents expel warm air?|es|¿Cuándo sale el aire caliente?|fr|Quand l’air chaud s’évacue-t-il ?|de|Wann entweicht die warme Luft?|pt|Quando o ar quente sai pelo alto?|Por la noche.|Al mediodía en punto.,Solo durante tormentas.,Con celosías cerradas.
+q|id|Apa peran tembok tanah yang tebal pada siang hari?|en|What do thick earthen walls do during the day?|es|¿Qué hacen los muros de día?|fr|Que font les murs épais le jour ?|de|Was leisten dicke Wände tagsüber?|pt|O que fazem paredes grossas de dia?|Absorben el calor despacio.|Generan viento frío artificial.,Reflejan lluvia al jardín.,Bloquean toda luz matinal.
+
+@ es-read-marisma-3
+banner|both
+title|id|Rawa bakau sebagai penahan gelombang badai
+title|en|Coastal marshes buffering storm surges
+title|es|Marismas costeras frente a temporales
+title|fr|Marais côtiers et tempêtes
+title|de|Küstenmoore gegen Sturmfluten
+title|pt|Mangues contra ressacas
+passage|La ingeniería antigua desecaba marismas para ganar suelo, pero mediciones por satélite [confirman] ahora que juncos vivos frenan oleajes mucho mejor que muros rígidos de hormigón. Además, el manto vegetal [retiene] sedimentos y se [eleva] lentamente con el nivel del mar.
+gloss|confirman|id=mengonfirmasi|en=confirm|es=confirman|fr=confirment|de=bestätigen|pt=confirmam
+gloss|retiene|id=menahan|en=traps|es=retiene|fr=retient|de=hält zurück|pt=retém
+gloss|eleva|id=naik bertumbuh|en=rises|es=se eleva|fr=s’élève|de=steigt|pt=se eleva
+q|id|Mengapa vegetasi rawa mengungguli dinding beton?|en|Why do reeds outlast rigid concrete barriers?|es|¿Por qué aventajan al hormigón rígido?|fr|Pourquoi surpassent-ils le béton ?|de|Warum übertreffen Schilfgürtel Beton?|pt|Por que juncos superam muros de concreto?|Atrapan sedimentos y suben con el nivel marino.|Se pintan de blanco en verano.,Congelan las olas nocturnas.,Impidan el paso de peces.
+q|id|Kesalahan kebijakan apa yang dilakukan teknik masa silam?|en|What older practice proved shortsighted?|es|¿Qué práctica antigua se superó?|fr|Quelle erreur passée est corrigée ?|de|Was tat frühere Technik falsch?|pt|Que erro antigo foi revisto?|Desecar marismas para construir suelo.|Medir olas desde satélites.,Sembrar juncos en puertos.,Levantar mapas digitales.
+
+
+@ es-read-shade-v2-3
+banner|both
+title|id|Koridor pohon peneduh kota
+title|en|Urban tree-canopy corridors
+title|es|Corredores de sombra urbana
+title|fr|Corridors d’arbres urbains
+title|de|Städtische Schattenkorridore
+title|pt|Corredores de sombra urbana
+passage|Plantar árboles nativos en avenidas asfaltadas reduce la temperatura del [pavimento] hasta seis grados en verano. Aceras más frescas animan a los [peatones] a caminar y reducen [emisiones].
+gloss|pavimento|id=trotoar / aspal|en=pavement|es=pavimento|fr=chaussée|de=Belag|pt=pavimento
+gloss|peatones|id=pejalan kaki|en=pedestrians|es=peatones|fr=piétons|de=Fußgänger|pt=pedestres
+gloss|emisiones|id=emisi|en=emissions|es=emisiones|fr=émissions|de=Emissionen|pt=emissões
+q|id|¿Cuánto refrescan los árboles el pavimento?|en|¿Cuánto refrescan los árboles el pavimento?|es|¿Cuánto refrescan los árboles el pavimento?|fr|¿Cuánto refrescan los árboles el pavimento?|de|¿Cuánto refrescan los árboles el pavimento?|pt|¿Cuánto refrescan los árboles el pavimento?|Hasta seis grados.|Hasta veinte grados.,Medio grado.,Nada.
+q|id|¿Cómo bajan las emisiones?|en|¿Cómo bajan las emisiones?|es|¿Cómo bajan las emisiones?|fr|¿Cómo bajan las emisiones?|de|¿Cómo bajan las emisiones?|pt|¿Cómo bajan las emisiones?|Más vecinos caminan trayectos cortos.|Los coches corren más.,Los buses paran.,Las tiendas cierran.
+
+
+@ es-read-craft-v2-3
+banner|both
+title|id|Kebangkitan perbaikan barang
+title|en|The rise of repair cafés
+title|es|Auge de los cafés de reparación
+title|fr|Essor des cafés de réparation
+title|de|Aufschwung der Reparaturcafés
+title|pt|Alta dos cafés de reparo
+passage|En muchas ciudades, los cafés de reparación reúnen a [técnicos] expertos con vecinos que traen tostadoras o abrigos rotos. Además de evitar [residuos], devuelven la [confianza] práctica en las herramientas.
+gloss|técnicos|id=teknisi|en=technicians|es=técnicos|fr=techniciens|de=Techniker|pt=técnicos
+gloss|residuos|id=limbah|en=waste|es=residuos|fr=déchets|de=Abfall|pt=lixo
+gloss|confianza|id=percaya diri|en=confidence|es=confianza|fr=confiance|de=Vertrauen|pt=confiança
+q|id|¿Quién ayuda en estos cafés?|en|¿Quién ayuda en estos cafés?|es|¿Quién ayuda en estos cafés?|fr|¿Quién ayuda en estos cafés?|de|¿Quién ayuda en estos cafés?|pt|¿Quién ayuda en estos cafés?|Técnicos expertos.|Pilotos.,Cantantes.,Auditores.
+q|id|¿Qué beneficio extra se destaca?|en|¿Qué beneficio extra se destaca?|es|¿Qué beneficio extra se destaca?|fr|¿Qué beneficio extra se destaca?|de|¿Qué beneficio extra se destaca?|pt|¿Qué beneficio extra se destaca?|Confianza práctica en herramientas.|Internet veloz.,Vuelos baratos.,Más horarios.

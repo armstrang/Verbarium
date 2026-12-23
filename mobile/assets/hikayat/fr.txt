@@ -1,0 +1,53 @@
+# Hikayat de Beaumarais : un court récit par titre, écrit pour Verbarium, lisible dès que le titre est acquis.
+# Format : "== rank|Title" ouvre un récit ; les lignes suivantes en sont les paragraphes.
+
+== 0|La Lanterne du Marais
+Dans un petit village de Beaumarais, il y a une jeune fille appelée Claire. Chaque matin, elle vend du pain frais et du lait sur la place. Le soir, ses mains sont fatiguées, mais son cœur reste calme.
+Un jour de pluie, un vieil homme arrive au village. Il porte un long manteau gris et un grand sac en cuir. « Je suis le Chroniqueur », dit-il. « J’écris l’histoire de chaque personne qui apprend. »
+Claire sourit. « Personne n’écrit sur moi. Je fais seulement du pain et je garde la maison. »
+Le vieil homme ouvre son sac. Il en sort un petit cahier aux pages blanches. « Voici ton livre », dit-il. « Chaque mot nouveau sera une lumière sur ta route. »
+Cette nuit-là, Claire allume une lanterne près de la fenêtre. Elle écrit trois mots simples : pain, rivière, ami. Dehors, le Chroniqueur salue la lumière et continue son chemin dans le brouillard.
+
+== 1|La Route de l'Écuyère
+Claire est désormais écuyère. Elle suit une vieille chevalière nommée Dame Jeanne le long de la route de l’ouest. Son devoir est de préparer le cheval, de vérifier les cartes et d’écouter attentivement.
+« Une bonne écuyère observe tout », lui répète Dame Jeanne. « Le vent, les traces dans la boue, et surtout les visages des voyageurs. »
+Au troisième matin, elles arrivent devant un pont en pierre. Un homme barre le passage et demande une pièce d’argent à chaque passant.
+Dame Jeanne ne lève pas la voix. Elle lui demande calmement pourquoi il agit ainsi. L’homme avoue que l’orage du printemps a détruit son jardin et qu’il n’a plus rien pour nourrir sa famille.
+Au lieu de se battre, Dame Jeanne lui propose un travail : réparer les pierres du pont et protéger les voyageurs pour le village. « Une parole juste ouvre un chemin », dit-elle à Claire, « là où l’épée ne fait que le fermer. »
+Le soir même, Claire note cette phrase dans son cahier.
+
+== 2|La Tour des Miroirs
+Devenue chevalière, Claire voyage seule à travers les terres humides de Beaumarais. Sa réputation la précède jusqu’à la Tour des Miroirs, où les habitants l’attendent déjà.
+Cette tour appartient à un savant qui refuse de parler à quiconque. Dix ans plus tôt, il s’était trompé lors d’un grand débat à la cour, et depuis ce jour il préfère écrire sur des feuilles plutôt que d’ouvrir la bouche.
+Les villageois craignent son silence. Ils racontent que des lampes bleues brillent tard la nuit et qu’une voix récite des poèmes à minuit.
+Claire monte l’escalier et frappe doucement. La porte s’entrouvre et un billet glisse sur le sol : « Que veux-tu ? »
+Claire répond au dos du papier : « Te comprendre. » Le savant lit ces deux mots plusieurs fois. Puis, pour la première fois depuis dix ans, il ouvre largement la porte.
+Sur tous les murs sont classés des milliers de mots soigneusement rangés par sens. « J’avais peur de mal parler », confie enfin le savant. « Alors j’ai voulu collectionner tous les mots parfaits avant d’oser dire une phrase. »
+
+== 3|Le Registre de la Baronne
+Nommée baronne, Claire découvre des responsabilités bien plus vastes qu’elle ne l’avait imaginé. Les récoltes, les canaux, les querelles entre voisins exigent désormais son jugement, et chaque décision est consignée dans un registre public.
+Cet automne-là, deux familles se disputent une parcelle de verger près de la digue. Chacune affirme que ses grands-parents y plantaient des pommiers, et chacune présente un vieux parchemin à l’appui.
+Claire examine les deux documents à la lueur de la bougie. Les écritures paraissent authentiques, les sceaux semblent intacts, et pourtant les limites décrites se contredisent complètement.
+Plutôt que de donner raison à un seul camp, elle propose un accord équitable : le verger sera entretenu ensemble, les fruits partagés à chaque saison, et le plus vieil arbre conservé comme témoin du pacte.
+Aucune des deux familles ne repart entièrement satisfaite, ce qui, selon le Chroniqueur, prouve souvent la justesse d’un arbitrage. Claire inscrit le règlement en termes simples afin qu’aucun lecteur habile ne puisse en déformer le sens.
+
+== 4|L'Ambassade de la Comtesse
+Élevée au rang de comtesse, Claire est envoyée négocier un accord commercial avec les marchands d’un royaume voisin, dont elle maîtrise la langue dans les livres mais qu’elle a rarement parlée sous pression.
+Dès la première séance, l’atmosphère est tendue. Ses interlocuteurs parlent vite, multiplient les tournures idiomatiques et profitent de ses brèves hésitations pour orienter les clauses à leur avantage.
+Le deuxième soir, épuisée, elle s’apprête à signer un article qu’elle ne saisit qu’à moitié. Au dernier instant, elle s’arrête et demande qu’on le reformule en mots plus clairs. Un silence étonné traverse la salle ; une telle franchise y est rare.
+Le chef des marchands finit par sourire et réécrit la clause sans détour. Une fois limpide, son effet se révèle bien moins généreux qu’il n’y paraissait.
+Le traité conclu reste modeste mais solide. Claire comprend alors qu’avouer un doute n’affaiblit pas une position : cela empêche simplement autrui d’en tirer profit.
+
+== 5|La Duchesse qui Écoutait
+Lorsque Claire devient duchesse, son éloquence est célèbre dans toute la province, et les citoyens parcourent de longues distances rien que pour l’entendre plaider devant l’assemblée.
+Pourtant, son acte le plus décisif cette année-là tient presque entièrement à son silence. Une crue tardive avait endommagé les digues du sud, et le conseil envisageait d’imposer une taxe d’urgence qui aurait frappé les hameaux les plus pauvres.
+Claire fait ajourner le vote et passe deux semaines sur place, à écouter. Elle entend les paysans décrire avec une précision remarquable quels fossés avaient été négligés, quelles écluses cédaient et quels intendants avaient détourné les matériaux prévus.
+À la reprise de la séance, elle ne prononce pas un discours solennel : elle expose un dossier rigoureux fondé sur leurs témoignages vérifiés et chiffrés.
+La taxe est abandonnée, les digues sont consolidées et deux responsables sont écartés sans bruit. Le Chroniqueur note que les paroles les plus convaincantes de l’assemblée appartenaient à des gens qui n’y avaient jamais mis les pieds.
+
+== 6|La Reine et la Dernière Page
+Le couronnement de Claire est annoncé avec une splendeur rare, mais la veille de la cérémonie elle choisit de revenir dans le village humble où son parcours a commencé.
+La lanterne repose toujours sur le rebord de la fenêtre, un peu ternie par les hivers, mais intacte. À côté se trouve le cahier offert par le Chroniqueur, désormais rempli d’annotations serrées, de nuances éclaircies et de désaccords apaisés.
+Elle tourne vers la dernière page en pensant la trouver vierge. À sa surprise, une seule phrase y figure, tracée de l’écriture fine du Chroniqueur : « Chaque souverain croit que le récit s’achève avec la couronne ; il recommence avec celle qui suit. »
+À l’aube, un enfant de la ferme voisine s’approche de la porte, curieux et intimidé, et demande pourquoi tant de messagers arrivent. Claire ne lui parle pas du trône.
+Elle dépose simplement un cahier neuf entre ses mains et lui demande de choisir trois mots qu’il aimerait apprendre en premier. Sur la route du marais, le Chroniqueur ouvre un nouveau volume.

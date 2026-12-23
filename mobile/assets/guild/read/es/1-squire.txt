@@ -1,0 +1,93 @@
+# Guild read · es · 1-squire
+
+@ es-read-bici-1
+banner|both
+title|id|Jalur sepeda menyusuri sungai
+title|en|Rented bikes along the river
+title|es|Bicicletas junto al río
+title|fr|Vélos au bord du fleuve
+title|de|Leihräder am Flussufer
+title|pt|Bicicletas ao longo do rio
+passage|Alquilar una bicicleta permite a los visitantes [recorrer] pueblos tranquilos sin ruido de motores. La tienda entrega siempre un [casco] ligero y un mapa plegado para [seguir] senderos seguros con sombra.
+gloss|recorrer|id=menjelajahi|en=explore / travel through|es=recorrer|fr=parcourir|de=erkunden|pt=percorrer
+gloss|casco|id=helm|en=helmet|es=casco|fr=casque|de=Helm|pt=capacete
+gloss|seguir|id=mengikuti|en=follow|es=seguir|fr=suivre|de=folgen|pt=seguir
+q|id|Barang apa yang selalu disertakan penyewaan?|en|What does the shop always provide?|es|¿Qué entrega la tienda?|fr|Que fournit la boutique ?|de|Was gibt der Laden mit?|pt|O que a loja entrega sempre?|Un casco y un mapa plegado.|Una tienda de campaña.,Zapatos de montaña.,Dos botellas térmicas.
+q|id|Mengapa rute tepi sungai disukai?|en|Why are the river trails popular?|es|¿Por qué gustan estos caminos?|fr|Pourquoi ces chemins plaisent-ils ?|de|Warum schätzt man diese Wege?|pt|Por que essas trilhas agradam?|Evitan el tráfico y tienen sombra.|Suben picos nevados.,Cruzan puertos industriales.,Abren solo de madrugada.
+
+@ es-read-sopa-1
+banner|both
+title|id|Kedai sup hangat keluarga
+title|en|Corner family soup kitchen
+title|es|La casa de sopas del barrio
+title|fr|La maison des soupes du quartier
+title|de|Die Familiensuppenküche
+title|pt|A casa de sopas do bairro
+passage|Cada mañana muy temprano, Elena corta zanahorias y cebollas para [preparar] caldo fresco para los trabajadores de la zona. Aunque la carta es [sencilla], muchos clientes [vuelven] a diario por su sabor casero.
+gloss|preparar|id=menyiapkan|en=prepare|es=preparar|fr=préparer|de=zubereiten|pt=preparar
+gloss|sencilla|id=sederhana|en=simple|es=sencilla|fr=simple|de=einfach|pt=simples
+gloss|vuelven|id=kembali lagi|en=return|es=vuelven|fr=reviennent|de=kommen zurück|pt=voltam
+q|id|Kapan Elena mulai memotong sayuran?|en|When does Elena slice vegetables?|es|¿Cuándo corta verduras Elena?|fr|Quand Elena coupe-t-elle les légumes ?|de|Wann schneidet Elena Gemüse?|pt|Quando Elena corta os legumes?|Cada mañana muy temprano.|Por la noche tarde.,Solo los sábados.,Después de cerrar.
+q|id|Mengapa pelanggan datang berulang setiap hari?|en|Why do customers return daily?|es|¿Por qué vuelven cada día?|fr|Pourquoi reviennent-ils chaque jour ?|de|Warum kommen Gäste täglich wieder?|pt|Por que os clientes voltam sempre?|Por su sabor casero.|Porque regalan libros.,Por el ruido alegre.,Porque abre a medianoche.
+
+@ es-read-arbol-1
+banner|both
+title|id|Relawan muda menanam pohon jalanan
+title|en|Youth tree-planting morning
+title|es|Voluntarios plantando árboles
+title|fr|Bénévoles plantant des arbres
+title|de|Jugendliche pflanzen Stadtbäume
+title|pt|Voluntários plantando árvores
+passage|El mes pasado, treinta jóvenes se reunieron pronto para [plantar] árboles jóvenes en la avenida norte. Los jardineros municipales les mostraron cómo [regar] bien la tierra para que los brotes [resistan] el calor de julio.
+gloss|plantar|id=menanam|en=plant|es=plantar|fr=planter|de=pflanzen|pt=plantar
+gloss|regar|id=menyiram|en=water|es=regar|fr=arroser|de=gießen|pt=regar
+gloss|resistan|id=bertahan kuat|en=endure|es=resistan|fr=résistent|de=überstehen|pt=resistam
+q|id|Siapa yang mengajari teknik penyiraman yang benar?|en|Who taught proper watering?|es|¿Quién enseñó a regar bien?|fr|Qui a appris aux jeunes à arroser ?|de|Wer zeigte das Gießen?|pt|Quem ensinou a regar direito?|Los jardineros municipales.|Los conductores de metro.,Los médicos escolares.,Los pescadores del puerto.
+q|id|Untuk menghadapi musim apa bibit perlu kuat?|en|What season must the saplings survive?|es|¿Qué época deben resistir?|fr|Quelle saison doivent-ils passer ?|de|Was müssen die Bäumchen überstehen?|pt|Que estação precisam suportar?|El calor de julio.|La nieve de enero.,Las lluvias de abril.,El viento de octubre.
+
+@ es-read-correo-1
+banner|both
+title|id|Kantor pos desa sekaligus toko buku mini
+title|en|Village post office doubling as bookshop
+title|es|Correos rural y librería
+title|fr|Poste rurale et librairie
+title|de|Dorfpost mit kleiner Bücherei
+title|pt|Correio rural com livraria
+passage|En varias aldeas pequeñas, la oficina postal [funciona] además como librería de bolsillo. Los vecinos pasan a [recoger] sus envíos, comentan el tiempo y compran algún [cuaderno] para los niños.
+gloss|funciona|id=berfungsi|en=operates|es=funciona|fr=sert|de=dient|pt=funciona
+gloss|recoger|id=mengambil|en=pick up|es=recoger|fr=retirer|de=abholen|pt=retirar
+gloss|cuaderno|id=buku tulis|en=notebook|es=cuaderno|fr=cahier|de=Heft|pt=caderno
+q|id|Fungsi tambahan apa yang dimiliki kantor pos ini?|en|What second role does this post office have?|es|¿Qué otra tarea cumple la oficina?|fr|Quel second rôle joue cette poste ?|de|Was bietet das Postamt noch?|pt|Que outro papel cumpre esse correio?|Funciona como librería de bolsillo.|Vende bicicletas eléctricas.,Cose zapatos viejos.,Alquila barcos de pesca.
+q|id|Untuk siapa warga sering membeli buku tulis?|en|Who do neighbors buy notebooks for?|es|¿Para quién compran cuadernos?|fr|Pour qui achètent-ils des cahiers ?|de|Für wen kaufen Nachbarn Hefte?|pt|Para quem compram cadernos?|Para los niños.|Para los turistas.,Para los carteros.,Para los hoteles.
+
+
+@ es-read-bicycle-v2-1
+banner|both
+title|id|Bengkel sepeda komunitas
+title|en|Community bicycle repair shop
+title|es|Taller vecinal de bicicletas
+title|fr|Atelier vélo de quartier
+title|de|Nachbarschafts-Fahrradwerkstatt
+title|pt|Oficina comunitária de bicicletas
+passage|Cada jueves por la tarde, los vecinos abren un [taller] gratuito para arreglar bicicletas. Los voluntarios revisan [frenos], engrasan cadenas y enseñan a parchar [neumáticos].
+gloss|taller|id=bengkel|en=workshop|es=taller|fr=atelier|de=Werkstatt|pt=oficina
+gloss|frenos|id=rem|en=brakes|es=frenos|fr=freins|de=Bremsen|pt=freios
+gloss|neumáticos|id=ban|en=tires|es=neumáticos|fr=pneus|de=Reifen|pt=pneus
+q|id|¿Cuándo abre el taller gratuito?|en|¿Cuándo abre el taller gratuito?|es|¿Cuándo abre el taller gratuito?|fr|¿Cuándo abre el taller gratuito?|de|¿Cuándo abre el taller gratuito?|pt|¿Cuándo abre el taller gratuito?|Cada jueves por la tarde.|Los lunes.,Una vez al año.,Solo domingos.
+q|id|¿Qué aprenden los niños allí?|en|¿Qué aprenden los niños allí?|es|¿Qué aprenden los niños allí?|fr|¿Qué aprenden los niños allí?|de|¿Qué aprenden los niños allí?|pt|¿Qué aprenden los niños allí?|A parchar neumáticos.|A soldar acero.,A conducir buses.,A pintar muros.
+
+
+@ es-read-ferry-read-v2-1
+banner|both
+title|id|Perjalanan pagi menyeberang selat
+title|en|Morning crossing by ferry
+title|es|Travesía matinal en ferri
+title|fr|Traversée matinale en ferry
+title|de|Morgendliche Fährüberfahrt
+title|pt|Travessia matinal de balsa
+passage|Quienes toman el [ferri] de las siete disfrutan del aire fresco del mar antes de trabajar. En días despejados, la [cubierta] de madera se llena de lectores tomando [café].
+gloss|ferri|id=feri|en=ferry|es=ferri|fr=ferry|de=Fähre|pt=balsa
+gloss|cubierta|id=dek|en=deck|es=cubierta|fr=pont|de=Deck|pt=convés
+gloss|café|id=kopi|en=coffee|es=café|fr=café|de=Kaffee|pt=café
+q|id|¿Qué disfrutan los viajeros?|en|¿Qué disfrutan los viajeros?|es|¿Qué disfrutan los viajeros?|fr|¿Qué disfrutan los viajeros?|de|¿Qué disfrutan los viajeros?|pt|¿Qué disfrutan los viajeros?|El aire fresco del mar.|Música alta.,Tormentas.,Mapas gratis.
+q|id|¿Qué pasa en días despejados?|en|¿Qué pasa en días despejados?|es|¿Qué pasa en días despejados?|fr|¿Qué pasa en días despejados?|de|¿Qué pasa en días despejados?|pt|¿Qué pasa en días despejados?|Lectores llenan la cubierta.|El barco no sale.,El café cierra.,Se cancela el viaje.

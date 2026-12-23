@@ -1,0 +1,93 @@
+# Guild read · de · 3-baron
+
+@ de-read-bib3-3
+banner|both
+title|id|Perpustakaan sebagai bengkel sosial kota
+title|en|Public libraries as social workshops
+title|es|Bibliotecas como talleres sociales
+title|fr|Bibliothèques comme ateliers civiques
+title|de|Bibliotheken als offene Werkstätten
+title|pt|Bibliotecas como oficinas cívicas
+passage|Kommunale Bibliotheken haben sich längst vom reinen Lesesaal zum offenen Nachbarschaftslabor [gewandelt], in dem Bürger Werkzeuge genauso ausleihen wie Romane. Indem sie kostenfreie Reparaturtische anbieten, [verbinden] diese Häuser Generationen, die im Konsumalltag oft aneinander [vorbeileben].
+gloss|gewandelt|id=berubah peran|en=transformed|es=transformado|fr=transformées|de=gewandelt|pt=transformado
+gloss|verbinden|id=menghubungkan|en=connect|es=conectan|fr=relient|de=verbinden|pt=conectam
+gloss|vorbeileben|id=hidup saling terasing|en=live past each other|es=se ignoran|fr=se croisent sans lien|de=vorbeileben|pt=vivem isolados
+q|id|Apa layanan baru yang ada di samping peminjaman buku?|en|What new offering sits beside book lending?|es|¿Qué más ofrecen estas bibliotecas?|fr|Que proposent-elles en plus des livres ?|de|Was bieten Bibliotheken zusätzlich an?|pt|O que há além dos livros?|Werkzeugverleih und Reparaturtische.|Autovermietung am Wochenende.,Steuerberatung für Banken.,Flugbuchungen ins Ausland.
+q|id|Masalah sosial apa yang coba dijembatani?|en|What urban gap do these halls bridge?|es|¿Qué brecha social reducen?|fr|Quel fossé social réduisent-elles ?|de|Welche Lücke schließen diese Räume?|pt|Que distância social reduzem?|Den Kontakt zwischen verschiedenen Generationen.|Den Streit über Parkplätze.,Den Mangel an Schulkreide.,Die Breite neuer Brücken.
+
+@ de-read-handschrift-3
+banner|both
+title|id|Mengapa catatan tangan memperdalam pemahaman
+title|en|Why handwriting deepens synthesis
+title|es|Escribir a mano y comprensión
+title|fr|Écriture manuelle et synthèse
+title|de|Handschrift fördert tiefes Verstehen
+title|pt|Escrever à mão aprofunda o estudo
+passage|Lernstudien [belegen], dass wortwörtliches Tippen auf dem Laptop Vorträge häufig nur oberflächlich speichert. Wer hingegen langsamer mit dem Stift notiert, muss Kernaussagen sofort [verdichten] und eigene Begriffe ordnen, was Tage später zu stabilerer [Orientierung] in Transferfragen führt.
+gloss|belegen|id=membuktikan|en=prove|es=demuestran|fr=prouvent|de=belegen|pt=comprovam
+gloss|verdichten|id=memadatkan inti|en=condense|es=sintetizar|fr=condenser|de=verdichten|pt=condensar
+gloss|Orientierung|id=kejelasan arah ingat|en=clarity|es=claridad|fr=repères|de=Orientierung|pt=clareza
+q|id|Apa kelemahan mengetik persis seluruh ucapan dosen?|en|Why can verbatim laptop typing fall short?|es|¿Por qué falla copiar literal?|fr|Pourquoi la frappe littérale limite-t-elle ?|de|Was ist das Risiko schnellen Mittippens?|pt|Por que digitar palavra por palavra falha?|Inhalte bleiben nur oberflächlich verarbeitet.|Die Tasten brechen zu schnell.,Papier fehlt im Hörsaal.,Dozenten sprechen immer leiser.
+q|id|Mengapa kecepatan pena yang lebih lambat justru menguntungkan?|en|Why does slower pen speed help?|es|¿Por qué ayuda ir más lento con pluma?|fr|Pourquoi la lenteur du stylo aide-t-elle ?|de|Warum hilft das langsamere Mitschreiben?|pt|Por que escrever mais devagar ajuda?|Es zwingt zur Verdichtung der Kernaussagen.|Man zeichnet nur bunte Bilder.,Man schläft im Vortrag besser.,Man braucht weniger Tinte.
+
+@ de-read-passiv-3
+banner|both
+title|id|Pendinginan alami pada arsitektur berveranda
+title|en|Passive cooling in traditional homes
+title|es|Frescor pasivo en casas antiguas
+title|fr|Rafraîchissement passif traditionnel
+title|de|Natürliche Kühlung alter Häuser
+title|pt|Resfriamento passivo tradicional
+passage|Lange vor elektrischer Klimaanlagen nutzten Wohnhäuser in warmen Regionen [gezielt] Lehmwände und schattige Innenhöfe. Tagsüber nehmen dicke Mauern Hitze langsam auf, während hohe Luken in den kühlen Nachtstunden angestaute Wärme leise nach draußen [ableiten] und so ein [angenehmes] Raumklima sichern.
+gloss|gezielt|id=secara terencana|en=deliberately|es=con acierto|fr=délibérément|de=gezielt|pt=intencionalmente
+gloss|ableiten|id=mengalirkan keluar|en=vent out|es=evacuan|fr=évacuent|de=ableiten|pt=dissipam
+gloss|angenehmes|id=nyaman|en=pleasant|es=agradable|fr=agréable|de=angenehmes|pt=agradável
+q|id|Kapan lubang atas membuka jalan bagi udara panas keluar?|en|When do high vents flush heat out?|es|¿Cuándo evacuan el calor las aberturas?|fr|Quand les ouvertures hautes évacuent-elles l’air ?|de|Wann entweicht die gespeicherte Wärme?|pt|Quando as aberturas altas soltam o calor?|In den kühlen Nachtstunden.|Punkt zwölf Uhr mittags.,Nur im starken Wintersturm.,Bei geschlossenen Fenstern am Abend.
+q|id|Mengapa dinding tanah yang tebal efektif?|en|How do thick earthen walls behave by day?|es|¿Cómo actúan los muros gruesos de día?|fr|Quel rôle jouent les murs épais le jour ?|de|Was bewirken dicke Mauern tagsüber?|pt|O que fazem paredes grossas de dia?|Sie nehmen Hitze nur sehr langsam auf.|Sie erzeugen elektrischen Strom.,Sie speichern kaltes Flusswasser.,Sie reflektieren Schneeflocken.
+
+@ de-read-kueste-3
+banner|both
+title|id|Rawa pesisir sebagai peredam gelombang pasang
+title|en|Salt marshes softening storm surges
+title|es|Marismas frente a mareas vivas
+title|fr|Marais côtiers et ondes de tempête
+title|de|Salzwiesen als lebendiger Küstenschutz
+title|pt|Marismas como barreira natural
+passage|Früher legten Ingenieure Küstensümpfe trocken, doch aktuelle Messdaten [bestätigen], dass dichte Schilfgürtel Sturmwellen weitaus günstiger abbremsen als starre Betonwände. Anders als unbeweglicher Stein fängt lebendiges Gras Schlick auf und [wächst] mit langsamen Pegeländerungen stückweise [mit].
+gloss|bestätigen|id=mengonfirmasi|en=confirm|es=confirman|fr=confirment|de=bestätigen|pt=confirmam
+gloss|wächst|id=tumbuh|en=grows|es=crece|fr=pousse|de=wächst|pt=cresce
+gloss|mit|id=ikut serta naik|en=alongside|es=a la par|fr=au rythme|de=mit|pt=junto
+q|id|Apa keunggulan rumput rawa dibanding dinding beton kaku?|en|Why can marshes adapt better than concrete?|es|¿Por qué superan al hormigón?|fr|Pourquoi s’adaptent-ils mieux que le béton ?|de|Warum passen sich Salzwiesen besser an?|pt|Por que marismas se adaptam melhor?|Sie fangen Schlick und wachsen mit dem Pegel.|Sie kosten zehnmal mehr Stahl.,Sie trocknen den gesamten Ozean.,Sie frieren im Sommer ein.
+q|id|Apa yang dilakukan teknik masa lalu pada rawa pantai?|en|What did past engineers do to coastal marshes?|es|¿Qué hacían antes los ingenieros?|fr|Que faisaient jadis les ingénieurs ?|de|Wie ging man früher mit Sümpfen um?|pt|O que engenheiros faziam antigamente?|Man legte sie trocken.|Man malte sie blau an.,Man füllte sie mit Glas.,Man zäunte Boote ein.
+
+
+@ de-read-shade-v2-3
+banner|both
+title|id|Koridor pohon peneduh kota
+title|en|Urban tree-canopy corridors
+title|es|Corredores de sombra urbana
+title|fr|Corridors d’arbres urbains
+title|de|Städtische Schattenkorridore
+title|pt|Corredores de sombra urbana
+passage|Heimische Schattenbäume entlang asphaltierter Straßen senken die [Belag]-Temperatur im Sommer um bis zu sechs Grad. Kühlere Wege motivieren [Fußgänger], kurze Wege zu laufen, und senken [Emissionen].
+gloss|Belag|id=trotoar / aspal|en=pavement|es=pavimento|fr=chaussée|de=Belag|pt=pavimento
+gloss|Fußgänger|id=pejalan kaki|en=pedestrians|es=peatones|fr=piétons|de=Fußgänger|pt=pedestres
+gloss|Emissionen|id=emisi|en=emissions|es=emisiones|fr=émissions|de=Emissionen|pt=emissões
+q|id|Um wie viel kühlen Bäume den Belag?|en|Um wie viel kühlen Bäume den Belag?|es|Um wie viel kühlen Bäume den Belag?|fr|Um wie viel kühlen Bäume den Belag?|de|Um wie viel kühlen Bäume den Belag?|pt|Um wie viel kühlen Bäume den Belag?|Bis zu sechs Grad.|Bis zu zwanzig Grad.,Ein halbes Grad.,Gar nicht.
+q|id|Wie sinken dadurch Emissionen?|en|Wie sinken dadurch Emissionen?|es|Wie sinken dadurch Emissionen?|fr|Wie sinken dadurch Emissionen?|de|Wie sinken dadurch Emissionen?|pt|Wie sinken dadurch Emissionen?|Mehr Menschen gehen zu Fuß.|Autos fahren schneller.,Busse halten an.,Läden schließen.
+
+
+@ de-read-craft-v2-3
+banner|both
+title|id|Kebangkitan perbaikan barang
+title|en|The rise of repair cafés
+title|es|Auge de los cafés de reparación
+title|fr|Essor des cafés de réparation
+title|de|Aufschwung der Reparaturcafés
+title|pt|Alta dos cafés de reparo
+passage|In vielen Städten bringen Reparaturcafés erfahrene [Techniker] mit Bürgern zusammen, deren Toaster oder Mäntel defekt sind. Neben weniger [Abfall] stärken sie praktisches [Vertrauen] im Umgang mit Werkzeug.
+gloss|Techniker|id=teknisi|en=technicians|es=técnicos|fr=techniciens|de=Techniker|pt=técnicos
+gloss|Abfall|id=limbah|en=waste|es=residuos|fr=déchets|de=Abfall|pt=lixo
+gloss|Vertrauen|id=percaya diri|en=confidence|es=confianza|fr=confiance|de=Vertrauen|pt=confiança
+q|id|Wer hilft in Reparaturcafés?|en|Wer hilft in Reparaturcafés?|es|Wer hilft in Reparaturcafés?|fr|Wer hilft in Reparaturcafés?|de|Wer hilft in Reparaturcafés?|pt|Wer hilft in Reparaturcafés?|Erfahrene Techniker.|Piloten.,Opernsänger.,Bankprüfer.
+q|id|Welcher Nutzen entsteht neben weniger Abfall?|en|Welcher Nutzen entsteht neben weniger Abfall?|es|Welcher Nutzen entsteht neben weniger Abfall?|fr|Welcher Nutzen entsteht neben weniger Abfall?|de|Welcher Nutzen entsteht neben weniger Abfall?|pt|Welcher Nutzen entsteht neben weniger Abfall?|Praktisches Vertrauen mit Werkzeug.|Schnelleres Netz.,Billige Flüge.,Längere Schichten.

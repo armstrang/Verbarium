@@ -20,9 +20,14 @@ void main() {
         'ink on paper': [p.ink, p.bg],
         'ink on deep': [p.ink, p.deep],
         'ink on field': [p.ink, p.field],
+        'ink on elevated': [p.ink, p.elevated],
         'muted on paper': [p.muted, p.bg],
         'muted on deep': [p.muted, p.deep],
         'muted on field': [p.muted, p.field],
+        'muted on elevated': [p.muted, p.elevated],
+        'goldInk on paper': [p.goldInk, p.bg],
+        'goldInk on field': [p.goldInk, p.field],
+        'goldInk on elevated': [p.goldInk, p.elevated],
         'good on paper': [p.good, p.bg],
         'bad on paper': [p.bad, p.bg],
         'bad on field': [p.bad, p.field],
@@ -37,10 +42,13 @@ void main() {
       expect(low, isEmpty);
     });
 
-    test('${entry.key}: lines and tinctures stand out from the paper (3:1 for shapes)', () {
+    test('${entry.key}: lines, strong borders and tinctures stand out from the paper (3:1 for shapes)', () {
       final low = [
         for (var r = 0; r < p.tinctures.length; r++)
           if (ratio(p.tincture(r), p.bg) < 3) 'tincture $r',
+        if (ratio(p.borderStrong, p.bg) < 3) 'borderStrong on bg',
+        if (ratio(p.borderStrong, p.field) < 3) 'borderStrong on field',
+        if (ratio(p.gold, p.bg) < 3) 'gold on bg',
       ];
       expect(low, isEmpty);
     });
@@ -65,10 +73,7 @@ void main() {
       expect(WidgetGlass.need(l, null), l.min);
     }
     // and the rule is the one this file checks the app with
-    expect(
-      WidgetGlass.ratio(const Color(0xFF1C1B19), const Color(0xFFF5F2EA)),
-      closeTo(ratio(Pal.day.ink, Pal.day.bg), 0.05),
-    );
+    expect(WidgetGlass.ratio(Pal.day.ink, Pal.day.bg), closeTo(ratio(Pal.day.ink, Pal.day.bg), 0.05));
   });
 
   test('widget glass: over a known wallpaper the glass is as clear as its colours allow, and still reads', () {

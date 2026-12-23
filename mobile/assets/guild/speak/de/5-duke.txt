@@ -1,0 +1,146 @@
+# Guild speak · de · 5-duke
+
+@ de-spk-ethics-5
+banner|both
+mode|respond
+title|id|Mengkritik penghematan berlebihan dalam logistik
+title|en|Critiquing fragile lean logistics
+title|es|Criticar cadenas demasiado tensas
+title|fr|Critiquer le flux trop tendu
+title|de|Fragile Lieferketten hinterfragen
+title|pt|Criticar margens enxutas demais
+prompt|id|Jelaskan bahaya tidak menyisakan cadangan demi memaksimalkan laba jangka pendek.
+prompt|en|Explain why eliminating reserves threatens stability during shocks.
+prompt|es|Explica por qué eliminar reservas compromete la estabilidad.
+prompt|fr|Explique pourquoi supprimer les réserves fragilise tout.
+prompt|de|Erkläre, warum fehlende Reserven Krisen verschärfen.
+prompt|pt|Explique por que eliminar reservas cria fragilidade.
+say|Wer aus reiner Kostensicht jede Reserve streicht, handelt sich bei Störungen Stillstand ein.
+accept|wer aus reiner kostensicht jede reserve streicht handelt sich bei störungen stillstand ein
+tip|id|Konstruksi umum 'Wer..., handelt sich...' bertenaga khas bahasa esai C1.
+tip|en|'Wer..., handelt sich...' conveys idiomatic precision.
+tip|es|'Wer..., handelt sich...' suena muy idiomático.
+tip|fr|La tournure « Wer…, handelt sich… » est très idiomatique.
+tip|de|Das Satzmuster „Wer…, handelt sich…“ wirkt souverän.
+tip|pt|A estrutura 'Wer..., handelt sich...' soa muito natural.
+
+@ de-spk-press-5
+banner|both
+mode|read_aloud
+title|id|Membaca komentar budaya kecepatan berita
+title|en|Reading commentary on news speed
+title|es|Leer comentario sobre la prisa informativa
+title|fr|Lire une réflexion sur la vitesse médiatique
+title|de|Kommentar zur Nachrichteneile vorlesen
+title|pt|Ler comentário sobre pressa noticiosa
+prompt|id|Baca dengan intonasi kritis tenang seperti tajuk rencana.
+prompt|en|Read with poised editorial authority.
+prompt|es|Lee con serenidad editorial.
+prompt|fr|Lis avec une autorité posée d’éditorialiste.
+prompt|de|Lies wie einen ruhigen Leitartikel.
+prompt|pt|Leia com serenidade editorial.
+say|Eilmeldungen verwechseln häufig den ersten Eindruck mit verlässlicher Erkenntnis.
+accept|eilmeldungen verwechseln häufig den ersten eindruck mit verlässlicher erkenntnis
+tip|id|Beri penekanan ringan pada 'ersten Eindruck' vs 'Erkenntnis'.
+tip|en|Contrast 'ersten Eindruck' against 'Erkenntnis'.
+tip|es|Contrasta 'ersten Eindruck' y 'Erkenntnis'.
+tip|fr|Oppose « ersten Eindruck » à « Erkenntnis ».
+tip|de|Betone den Gegensatz von „Eindruck“ und „Erkenntnis“.
+tip|pt|Contraste 'ersten Eindruck' e 'Erkenntnis'.
+
+@ de-spk-law-5
+banner|both
+mode|respond
+title|id|Pentingnya aturan yang dapat ditebak warga
+title|en|Why predictable procedure breeds trust
+title|es|Previsibilidad procesal y confianza
+title|fr|Règles prévisibles et confiance
+title|de|Verlässliche Regeln schaffen Vertrauen
+title|pt|Regras previsíveis e confiança
+prompt|id|Jelaskan mengapa perubahan aturan mendadak melemahkan kepercayaan publik.
+prompt|en|Explain why shifting rules quietly weakens public confidence.
+prompt|es|Explica cómo cambiar reglas de improviso resta fe pública.
+prompt|fr|Explique comment changer les règles affaiblit la confiance.
+prompt|de|Erkläre, warum willkürliche Regelwechsel Vertrauen schaden.
+prompt|pt|Explique como mudanças bruscas minam a confiança.
+say|Vertrauen wächst nicht durch bloße Versprechen, sondern durch verlässliche Verfahren im Konfliktfall.
+accept|vertrauen wächst nicht durch bloße versprechen sondern durch verlässliche verfahren im konfliktfall
+tip|id|Struktur 'nicht durch..., sondern durch...' menegaskan inti pernyataan.
+tip|en|'Nicht..., sondern...' sharpens your thesis.
+tip|es|'Nicht..., sondern...' afila el argumento.
+tip|fr|« Nicht…, sondern… » affûte l’argument.
+tip|de|„Nicht…, sondern…“ schärft die Aussage.
+tip|pt|'Nicht..., sondern...' aguça a tese.
+
+@ de-spk-lang-5
+banner|both
+mode|respond
+title|id|Mengapa bahasa daerah butuh ruang baca modern
+title|en|Why dialects need contemporary media
+title|es|Por qué el habla local necesita medios
+title|fr|Pourquoi les parlers locaux exigent des médias
+title|de|Warum Mundart moderne Medien braucht
+title|pt|Por que falares locais precisam de mídia
+prompt|id|Tekankan bahwa pelestarian membutuhkan produksi karya baru, bukan museum semata.
+prompt|en|Argue preservation needs living books and radio, not museums alone.
+prompt|es|Defiende que preservar exige obras vivas, no solo vitrinas.
+prompt|fr|Soutiens que préserver exige des œuvres vivantes.
+prompt|de|Betone, dass lebendige Sprache neue Texte braucht.
+prompt|pt|Defenda que preservar exige obras vivas, não vitrines.
+say|Eine Sprache überlebt erst dort wirklich, wo Kinder neue Lieder und Geschichten in ihr erfinden.
+accept|eine sprache überlebt erst dort wirklich wo kinder neue lieder und geschichten in ihr erfinden
+tip|id|Korelat 'dort..., wo...' menyatukan ruang dan perbuatan secara indah.
+tip|en|'Dort..., wo...' links place and living use gracefully.
+tip|es|'Dort..., wo...' une lugar y uso vivo.
+tip|fr|« Dort…, wo… » relie lieu et pratique.
+tip|de|„Dort…, wo…“ verbindet Ort und Gebrauch elegant.
+tip|pt|'Dort..., wo...' liga espaço e uso vivo.
+
+
+@ de-spk-ethik-v2-5
+banner|both
+mode|read_aloud
+title|id|Transparansi layanan otomatis
+title|en|Transparency in automation
+title|es|Transparencia automática
+title|fr|Transparence publique
+title|de|Transparenz bei Automatisierung
+title|pt|Transparência pública
+prompt|id|Bacakan pernyataan hak banding manusia.
+prompt|en|Read a policy statement on human appeal.
+prompt|es|Lee la postura de revisión humana.
+prompt|fr|Lis la déclaration sur le recours humain.
+prompt|de|Trage die Stellungnahme klar vor.
+prompt|pt|Leia a declaração sobre revisão humana.
+say|Sobald automatisierte Systeme öffentliche Leistungen prüfen, müssen Bürger stets ein transparentes Recht auf menschliche Prüfung behalten.
+accept|sobald automatisierte systeme offentliche leistungen prufen mussen burger stets ein transparentes recht auf menschliche prufung behalten
+tip|id|Beri jeda jelas setelah 'prüfen'.
+tip|en|Pause clearly after 'prüfen'.
+tip|es|Pausa clara tras 'prüfen'.
+tip|fr|Pause nette après « prüfen ».
+tip|de|Klare Pause nach „prüfen“.
+tip|pt|Pausa clara após 'prüfen'.
+
+@ de-spk-oekologie-v2-5
+banner|both
+mode|respond
+title|id|Pertumbuhan dan daya dukung
+title|en|Growth and ecological limits
+title|es|Crecimiento y límites
+title|fr|Croissance et limites
+title|de|Wachstum und Grenzen
+title|pt|Crescimento e limites
+prompt|id|Jelaskan biaya jangka panjang eksploitasi alam.
+prompt|en|Explain the long-term cost of short-term extraction.
+prompt|es|Explica el costo a largo plazo.
+prompt|fr|Explique le coût à long terme.
+prompt|de|Erkläre die Langzeitkosten.
+prompt|pt|Explique o custo de longo prazo.
+say|Kurzfristiger Raubbau steigert zwar rasche Gewinne, untergräbt jedoch die natürlichen Grundlagen künftiger Generationen.
+accept|kurzfristiger raubbau steigert zwar rasche gewinne untergrabt jedoch die naturlichen grundlagen kunftiger generationen
+tip|id|Tekankan pasangan kontras 'zwar ... jedoch'.
+tip|en|Highlight the contrast pair 'zwar ... jedoch'.
+tip|es|Marca el contraste 'zwar ... jedoch'.
+tip|fr|Souligne le contraste « zwar ... jedoch ».
+tip|de|Betone „zwar ... jedoch“.
+tip|pt|Destaque o contraste 'zwar ... jedoch'.

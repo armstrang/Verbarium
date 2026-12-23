@@ -1,0 +1,93 @@
+# Guild read · fr · 2-knight
+
+@ fr-read-nuit2-2
+banner|both
+title|id|Kembalinya kereta tidur lintas negara
+title|en|Return of cross-border night trains
+title|es|El regreso de los trenes de noche
+title|fr|Le retour des trains de nuit
+title|de|Rückkehr der Nachtzüge
+title|pt|O retorno dos trens noturnos
+passage|Soucieux de limiter leur empreinte carbone, de nombreux voyageurs adoptent à nouveau le train de nuit entre capitales voisines. Monter le soir permet de [se réveiller] reposé près d’un nouveau centre sans perdre d’heures diurnes dans les [files] interminables des [aéroports].
+gloss|se réveiller|id=terbangun|en=wake up|es=despertarse|fr=se réveiller|de=aufwachen|pt=acordar
+gloss|files|id=antrean|en=queues|es=colas|fr=files|de=Schlangen|pt=filas
+gloss|aéroports|id=bandara|en=airports|es=aeropuertos|fr=aéroports|de=Flughäfen|pt=aeroportos
+q|id|Mengapa peminat kereta malam kembali meningkat?|en|Why are night trains growing popular again?|es|¿Por qué crece su atractivo?|fr|Pourquoi les trains de nuit reviennent-ils ?|de|Warum werden Nachtzüge wieder beliebt?|pt|Por que os trens noturnos crescem?|Les voyageurs veulent réduire leur empreinte carbone.|Les avions sont interdits en Europe.,Les gares offrent le dîner gratuit.,Les routes ferment en été.
+q|id|Keuntungan waktu apa yang diperoleh penumpang?|en|What time advantage do passengers gain?|es|¿Qué ganancia de tiempo logran?|fr|Quel gain de temps offrent-ils ?|de|Welchen Zeitvorteil genießen Fahrgäste?|pt|Que ganho de tempo trazem?|On évite de perdre la journée aux files d’aéroport.|Le trajet dure dix minutes.,On dort à la gare routière.,On évite le réveil matinal.
+
+@ fr-read-bois2-2
+banner|both
+title|id|Bengkel pemulihan kursi warisan
+title|en|Restoring wooden family chairs
+title|es|Restaurar sillas antiguas en el taller
+title|fr|Restaurer des chaises de famille
+title|de|Alte Stühle fachgerecht pflegen
+title|pt|Restaurar cadeiras familiares
+passage|Au lieu de jeter des chaises bancales, les voisins confient leurs meubles de famille à l’atelier d’Hélène. Armée de patience et d’outils manuels, elle [recolle] les assemblages fatigués et protège la teinte d’origine pour laisser les [souvenirs] intacts d’une [génération] à l’autre.
+gloss|recolle|id=mengelem kembali|en=glues back|es=encola|fr=recolle|de=verleimt|pt=recola
+gloss|souvenirs|id=kenangan|en=memories|es=recuerdos|fr=souvenirs|de=Erinnerungen|pt=lembranças
+gloss|génération|id=generasi|en=generation|es=generación|fr=génération|de=Generation|pt=geração
+q|id|Bagaimana Hélène memperbaiki kursi warga?|en|How does Hélène repair worn chairs?|es|¿Cómo arregla Hélène las sillas?|fr|Comment Hélène répare-t-elle les chaises ?|de|Wie arbeitet Hélène in ihrer Werkstatt?|pt|Como Hélène restaura as cadeiras?|Avec patience et des outils manuels.|Avec de la peinture plastique épaisse.,En remplaçant le bois par du fer.,Avec des machines industrielles.
+q|id|Mengapa pemilik memilih memperbaiki mebel tersebut?|en|Why do owners restore instead of discarding?|es|¿Por qué los conservan?|fr|Pourquoi répare-t-on ces meubles ?|de|Warum werden die Stühle bewahrt?|pt|Por que restauram os móveis?|Ce sont des meubles chargés de souvenirs.|Les chaises neuves sont interdites.,La mairie paye chaque pièce.,Le bois coûte dix fois plus.
+
+@ fr-read-abeille2-2
+banner|both
+title|id|Taman atap untuk lebah liar kota
+title|en|Rooftop wildflowers for wild bees
+title|es|Azoteas floridas para abejas silvestres
+title|fr|Des toits fleuris pour les abeilles
+title|de|Dachgärten für Wildbienen
+title|pt|Terraços floridos para abelhas
+passage|Même les quartiers denses peuvent [accueillir] des pollinisateurs sauvages dès qu’une terrasse cultive des fleurs locales. Contrairement aux ruches domestiques, l’abeille solitaire pique très rarement et cherche seulement des tiges creuses où [élever] sa discrète [nichée].
+gloss|accueillir|id=menyambut / menampung|en=host|es=acoger|fr=accueillir|de=beherbergen|pt=acolher
+gloss|élever|id=membesarkan|en=raise|es=criar|fr=élever|de=aufziehen|pt=criar
+gloss|nichée|id=keturunan|en=brood|es=cría|fr=nichée|de=Brut|pt=ninhada
+q|id|Apa ciri lebah penyendiri dibanding lebah peternak?|en|How do solitary bees differ from hive bees?|es|¿En qué difieren de las de colmena?|fr|En quoi diffèrent-elles des ruches ?|de|Wie unterscheiden sich Wildbienen?|pt|Como diferem das de colmeia?|Elles piquent très rarement.|Elles produisent dix kilos de miel.,Elles voyagent mille kilomètres.,Elles cassent le verre.
+q|id|Tempat apa yang mereka pakai bertelur?|en|Where do they shelter their brood?|es|¿Dónde crían a sus larvas?|fr|Où installent-elles leur nichée ?|de|Wo legen sie ihre Brut ab?|pt|Onde abrigam a ninhada?|Dans des tiges creuses.|Dans de grands coffres d’acier.,Sur les phares des voitures.,Au fond des caves.
+
+@ fr-read-bain2-2
+banner|both
+title|id|Perenang air dingin pagi hari
+title|en|Cold-water swimmers at dawn
+title|es|Nadadores en agua fría de madrugada
+title|fr|Nageurs matinaux en eau vive
+title|de|Frühschwimmen im kalten Becken
+title|pt|Nadadores matinais em água fria
+passage|Dans plusieurs villes, des bénévoles ont rouvert des bassins historiques à ciel ouvert pour nager dès l’aube. Les habitués [affirment] que plonger dans l’eau vive éclaircit l’[esprit] et tisse de solides [amitiés] avant de commencer la journée.
+gloss|affirment|id=menegaskan|en=affirm|es=afirman|fr=affirment|de=versichern|pt=afirmam
+gloss|esprit|id=pikiran|en=mind|es=mente|fr=esprit|de=Geist|pt=mente
+gloss|amitiés|id=persahabatan|en=friendships|es=amistades|fr=amitiés|de=Freundschaften|pt=amizades
+q|id|Siapa yang mengaktifkan lagi kolam terbuka itu?|en|Who reopened those outdoor pools?|es|¿Quién reabrió las piscinas?|fr|Qui a rouvert ces bassins ?|de|Wer öffnete die Bäder wieder?|pt|Quem reabriu as piscinas?|Des bénévoles locaux.|Des compagnies aériennes.,Des banques étrangères.,Des garages automobiles.
+q|id|Manfaat apa yang dirasakan para perenang?|en|What do regular swimmers gain?|es|¿Qué ganan los nadadores?|fr|Qu’y gagnent les habitués ?|de|Welche Wirkung nennen Schwimmer?|pt|O que os nadadores ganham?|Un esprit clair et de solides amitiés.|Des billets gratuits.,Moins d’heures de sommeil.,Plus de pluie en été.
+
+
+@ fr-read-seed-v2-2
+banner|both
+title|id|Perpustakaan benih lokal
+title|en|A neighborhood seed library
+title|es|Biblioteca vecinal de semillas
+title|fr|Grainothèque de quartier
+title|de|Saatgutbibliothek im Viertel
+title|pt|Biblioteca comunitária de sementes
+passage|Dans la bibliothèque, une [armoire] en bois abrite des sachets de semences anciennes au lieu de livres. Les habitants plantent les [graines] au printemps et rapportent une nouvelle [récolte] à l’automne.
+gloss|armoire|id=lemari|en=cabinet|es=armario|fr=armoire|de=Schrank|pt=armário
+gloss|graines|id=benih|en=seeds|es=semillas|fr=graines|de=Samen|pt=sementes
+gloss|récolte|id=panen|en=harvest|es=cosecha|fr=récolte|de=Ernte|pt=colheita
+q|id|Que contient l’armoire en bois ?|en|Que contient l’armoire en bois ?|es|Que contient l’armoire en bois ?|fr|Que contient l’armoire en bois ?|de|Que contient l’armoire en bois ?|pt|Que contient l’armoire en bois ?|Des sachets de semences anciennes.|Des pièces d’argent.,Des billets de cinéma.,De vieux violons.
+q|id|Que rapportent les habitants à l’automne ?|en|Que rapportent les habitants à l’automne ?|es|Que rapportent les habitants à l’automne ?|fr|Que rapportent les habitants à l’automne ?|de|Que rapportent les habitants à l’automne ?|pt|Que rapportent les habitants à l’automne ?|Une nouvelle récolte de graines.|Un essai.,Un seau.,Deux cartes.
+
+
+@ fr-read-mentorship-v2-2
+banner|both
+title|id|Program mentor mahasiswa baru
+title|en|Peer mentoring for freshmen
+title|es|Mentoría entre estudiantes
+title|fr|Tutorat étudiant
+title|de|Mentoring für Erstsemester
+title|pt|Mentoria entre estudantes
+passage|Les universités qui associent les nouveaux à des [mentors] aînés constatent une meilleure assiduité aux examens. Des [rencontres] hebdomadaires lèvent les [obstacles] avant que le stress ne s’installe.
+gloss|mentors|id=mentor|en=mentors|es=mentores|fr=mentors|de=Mentoren|pt=mentores
+gloss|rencontres|id=pertemuan|en=meetings|es=reuniones|fr=rencontres|de=Treffen|pt=encontros
+gloss|obstacles|id=hambatan|en=obstacles|es=obstáculos|fr=obstacles|de=Hürden|pt=obstáculos
+q|id|Quel résultat observe-t-on ?|en|Quel résultat observe-t-on ?|es|Quel résultat observe-t-on ?|fr|Quel résultat observe-t-on ?|de|Quel résultat observe-t-on ?|pt|Quel résultat observe-t-on ?|Meilleure assiduité aux examens.|Vacances courtes.,Repas gratuits.,Grands amphis.
+q|id|Comment aident les rencontres hebdomadaires ?|en|Comment aident les rencontres hebdomadaires ?|es|Comment aident les rencontres hebdomadaires ?|fr|Comment aident les rencontres hebdomadaires ?|de|Comment aident les rencontres hebdomadaires ?|pt|Comment aident les rencontres hebdomadaires ?|Elles lèvent les obstacles tôt.|Elles suppriment l’examen.,Elles ajoutent des frais.,Elles ferment la salle.

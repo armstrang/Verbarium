@@ -1,0 +1,147 @@
+# Guild write · en · 1-squire
+
+@ en-wrt-shop-1
+banner|both
+kind|structured
+title|id|Menanyakan paket buku yang terlambat
+title|en|Checking a delayed parcel
+title|es|Consultar un paquete retrasado
+title|fr|Suivre un colis en retard
+title|de|Verzögertes Paket anfragen
+title|pt|Verificar encomenda atrasada
+prompt|id|Tulis 25–60 kata menanyakan paket buku yang belum tiba memakai 'ordered' dan 'because'.
+prompt|en|Write 25–60 words asking about a missing book parcel using 'ordered' and 'because'.
+prompt|es|Escribe 25–60 palabras preguntando por un pedido con 'ordered' y 'because'.
+prompt|fr|Écris 25 à 60 mots à propos d’un colis avec « ordered » et « because ».
+prompt|de|Schreibe 25–60 Wörter wegen eines Pakets mit „ordered“ und „because“.
+prompt|pt|Escreva 25–60 palavras sobre um pacote usando 'ordered' e 'because'.
+must|min=22|max=70|kw=order,ordered|kw=because
+model|Hello, I am writing to check on the dictionary I ordered last Tuesday. The package has not arrived yet because heavy storms closed two bridges nearby. Could you share the updated delivery date soon?
+rubric|id|Menyatakan barang yang dipesan secara spesifik;Memakai kata 'ordered' dan 'because';Meminta langkah lanjutan dengan sopan
+rubric|en|Identifies the item clearly;Uses 'ordered' and 'because';Asks politely for an update
+rubric|es|Identifica bien el artículo;Usa 'ordered' y 'because';Pide respuesta con cortesía
+rubric|fr|Identifie l’article ;Utilise « ordered » et « because » ;Demande une suite poliment
+rubric|de|Nennt den Artikel klar;Nutzt „ordered“ und „because“;Bittet höflich um Auskunft
+rubric|pt|Especifica o pedido;Usa 'ordered' e 'because';Pede retorno com educação
+
+@ en-wrt-trip-1
+banner|both
+kind|structured
+title|id|Cerita singkat akhir pekan di pantai
+title|en|Short story of a coastal day
+title|es|Breve relato en la costa
+title|fr|Récit d’une journée à la côte
+title|de|Kurzer Bericht von der Küste
+title|pt|Breve relato no litoral
+prompt|id|Tulis 25–60 kata menceritakan kunjungan pantai memakai bentuk lampau 'walked' dan 'until'.
+prompt|en|Write 25–60 words describing a beach visit in the past tense using 'walked' and 'until'.
+prompt|es|Escribe 25–60 palabras en pasado usando 'walked' y 'until'.
+prompt|fr|Écris 25 à 60 mots au passé avec « walked » et « until ».
+prompt|de|Schreibe 25–60 Wörter in der Vergangenheit mit „walked“ und „until“.
+prompt|pt|Escreva 25–60 palavras no passado usando 'walked' e 'until'.
+must|min=22|max=70|kw=walk,walked|kw=until
+model|Last Sunday my cousin and I took an early train to the harbor. We walked slowly along the quiet sand and watched small boats return until dusk turned the water orange.
+rubric|id|Memakai kata kerja bentuk lampau konsisten;Memakai 'walked' dan 'until' dengan tepat;Menutup cerita dengan rincian suasana
+rubric|en|Uses consistent past tense;Uses 'walked' and 'until' naturally;Closes with clear imagery
+rubric|es|Mantiene el tiempo pasado;Usa 'walked' y 'until';Cierra con detalle visual
+rubric|fr|Garde le temps du passé ;Utilise « walked » et « until » ;Clôt avec précision
+rubric|de|Bleibt konsequent in der Vergangenheit;Nutzt „walked“ und „until“;Anschaulicher Schluss
+rubric|pt|Mantém o tempo passado;Usa 'walked' e 'until';Fecha com imagem clara
+
+@ en-wrt-advisor-1
+banner|toefl
+kind|structured
+title|id|Mengubah jadwal kelas minggu depan
+title|en|Asking to switch a lab section
+title|es|Solicitar cambio de grupo práctico
+title|fr|Changer de groupe de travaux pratiques
+title|de|Labortermin wechseln
+title|pt|Pedir troca de turma prática
+prompt|id|Tulis 25–60 kata ke asisten dosen untuk pindah jadwal lab memakai 'schedule' dan 'if'.
+prompt|en|Write 25–60 words asking a teaching assistant to switch lab sections using 'schedule' and 'if'.
+prompt|es|Escribe 25–60 palabras pidiendo cambio de horario con 'schedule' y 'if'.
+prompt|fr|Écris 25 à 60 mots pour changer de séance avec « schedule » et « if ».
+prompt|de|Schreibe 25–60 Wörter für einen Gruppenwechsel mit „schedule“ und „if“.
+prompt|pt|Escreva 25–60 palavras pedindo troca de horário com 'schedule' e 'if'.
+must|min=22|max=70|kw=schedule|kw=if
+model|Dear Sam, my part-time library shift conflicts with Tuesday afternoon lab on my schedule. Could you let me know if there is an open seat in Thursday morning lab instead? Thank you very much.
+rubric|id|Menjelaskan alasan bentrok jadwal dengan sopan;Memakai 'schedule' dan 'if';Kalimat tanya penutup sopan dan lengkap
+rubric|en|Explains conflict concisely;Uses 'schedule' and 'if';Ends with a polite request
+rubric|es|Explica el conflicto con claridad;Usa 'schedule' y 'if';Petición final cortés
+rubric|fr|Explique le conflit ;Utilise « schedule » et « if » ;Requête finale polie
+rubric|de|Erklärt Terminkollision knapp;Nutzt „schedule“ und „if“;Höfliche Abschlussfrage
+rubric|pt|Explica o conflito de horário;Usa 'schedule' e 'if';Encerra com pedido educado
+
+@ en-wrt-bus-1
+banner|ielts
+kind|structured
+title|id|Mengomentari layanan bus desa
+title|en|Describing local bus service
+title|es|Opinar sobre el autobús local
+title|fr|Décrire le bus local
+title|de|Den örtlichen Bus beschreiben
+title|pt|Descrever o ônibus local
+prompt|id|Tulis 25–60 kata tentang manfaat bus desa memakai 'village' dan 'however'.
+prompt|en|Write 25–60 words describing a village bus service using 'village' and 'however'.
+prompt|es|Escribe 25–60 palabras sobre el autobús rural con 'village' y 'however'.
+prompt|fr|Écris 25 à 60 mots sur le bus du village avec « village » et « however ».
+prompt|de|Schreibe 25–60 Wörter über den Dorfbus mit „village“ und „however“.
+prompt|pt|Escreva 25–60 palavras sobre o ônibus local com 'village' e 'however'.
+must|min=22|max=70|kw=village|kw=however
+model|The morning bus helps families in our village reach the market without driving. Every ride stays affordable and clean; however, buses stop running early at six, which makes evening visits hard.
+rubric|id|Menyebutkan satu kelebihan dan satu kekurangan rute;Memakai 'village' dan 'however';Tanda baca sebelum 'however' tepat
+rubric|en|Balances strength and drawback;Uses 'village' and 'however';Punctuates transition accurately
+rubric|es|Equilibra ventaja y límite;Usa 'village' y 'however';Puntúa bien la transición
+rubric|fr|Présente atout et limite ;Utilise « village » et « however » ;Transition bien ponctuée
+rubric|de|Wägt Vorteil und Mangel ab;Nutzt „village“ und „however“;Saubere Interpunktion
+rubric|pt|Equilibra mérito e limite;Usa 'village' e 'however';Pontua bem a transição
+
+
+@ en-wrt-trip-w-v2-1
+banner|both
+kind|structured
+title|id|Cerita perjalanan singkat
+title|en|Short weekend trip story
+title|es|Breve relato de viaje
+title|fr|Court récit de voyage
+title|de|Kurzer Reisebericht
+title|pt|Breve relato de viagem
+prompt|id|Write 25–60 words describing a calm day trip by train using 'station' and 'view'.
+prompt|en|Write 25–60 words describing a calm day trip by train using 'station' and 'view'.
+prompt|es|Write 25–60 words describing a calm day trip by train using 'station' and 'view'.
+prompt|fr|Write 25–60 words describing a calm day trip by train using ’station’ and ’view’.
+prompt|de|Write 25–60 words describing a calm day trip by train using 'station' and 'view'.
+prompt|pt|Write 25–60 words describing a calm day trip by train using 'station' and 'view'.
+must|min=22|max=70|kw=station|kw=view
+model|Last Saturday I caught an early train from the old stone station. Along the river, the mountain view was bright and peaceful, so I took notes in my travel journal before returning home.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ en-wrt-hobby-w-v2-1
+banner|toefl
+kind|structured
+title|id|Hobi sore yang menenangkan
+title|en|A calming evening hobby
+title|es|Una afición tranquila
+title|fr|Un loisir apaisant
+title|de|Ein ruhiges Hobby
+title|pt|Um passatempo calmo
+prompt|id|Write 25–60 words explaining a hobby that helps you relax using 'practice' and 'calm'.
+prompt|en|Write 25–60 words explaining a hobby that helps you relax using 'practice' and 'calm'.
+prompt|es|Write 25–60 words explaining a hobby that helps you relax using 'practice' and 'calm'.
+prompt|fr|Write 25–60 words explaining a hobby that helps you relax using ’practice’ and ’calm’.
+prompt|de|Write 25–60 words explaining a hobby that helps you relax using 'practice' and 'calm'.
+prompt|pt|Write 25–60 words explaining a hobby that helps you relax using 'practice' and 'calm'.
+must|min=22|max=70|kw=practice|kw=calm
+model|After busy weekdays, I enjoy sketching trees in a small notebook. Twenty minutes of quiet practice keeps my mind calm and helps me notice small details around my neighborhood.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

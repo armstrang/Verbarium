@@ -1,0 +1,117 @@
+# Guild listen · en · 6-king
+
+@ en-lis-hist-6
+banner|both
+rate|0.85|1.0
+title|id|Kesaksian lisan vs arsip resmi negara
+title|en|Oral testimony vs state archives
+title|es|Testimonio oral frente a archivo oficial
+title|fr|Témoignage oral contre archive d’État
+title|de|Mündliche Quellen vs Staatsarchiv
+title|pt|Relato oral vs arquivo estatal
+audio|State ledgers preserve tax precision while scrubbing dissent; vernacular songs conversely preserve emotional texture even as exact dates blur.
+ex|fill|Official ledgers often scrub [dissent].|protest
+ex|choose|What weakness do vernacular songs carry?|Exact dates often blur.|Taxes are doubled silently.,Ink fades within weeks.,Paper shrinks in vaults.
+note|id|'Conversely' membuka perbandingan simetris C2 antara kekuatan dan batas tiap sumber.
+note|en|'Conversely' balances the merit and flaw of each source.
+note|es|'Conversely' contrapone el valor y límite de cada fuente.
+note|fr|« Conversely » oppose atouts et biais de chaque source.
+note|de|„Conversely“ stellt Stärken und Schwächen gegenüber.
+note|pt|'Conversely' contrapõe méritos e limites das fontes.
+
+@ en-lis-ai-6
+banner|both
+rate|0.85|1.0
+title|id|Ilusi kepastian dalam prakiraan statistik
+title|en|False precision in probabilistic forecasts
+title|es|Falsa precisión en pronósticos
+title|fr|Fausse précision des prévisions
+title|de|Scheingenauigkeit bei Prognosen
+title|pt|Falsa precisão em previsões
+audio|Presenting a seventy-two percent forecast as seventy-two point four lulls audiences into forgetting that underlying assumptions remain fragile.
+ex|fill|Extra decimals mask [fragile] assumptions.|uncertain
+ex|choose|What effect do excessive decimals have on audiences?|They create false confidence.|They speed up printing.,They fix model biases.,They shorten reports.
+note|id|Verba kausatif 'lulls audiences into...' menyiratkan kritik halus.
+note|en|Hear the subtle critique embedded in 'lulls ... into forgetting'.
+note|es|Percibe la crítica sutil en 'lulls into forgetting'.
+note|fr|Saisis la critique subtile dans « lulls into forgetting ».
+note|de|Erkenne die feine Kritik in „lulls into forgetting“.
+note|pt|Perceba a crítica sutil em 'lulls into forgetting'.
+
+@ en-lis-eco-6
+banner|toefl
+rate|0.85|1.0
+title|id|Paradoks efisiensi energi jangka panjang
+title|en|Jevons paradox in energy policy
+title|es|La paradoja de Jevons energética
+title|fr|Le paradoxe de Jevons énergétique
+title|de|Jevons-Paradoxon in der Energie
+title|pt|O paradoxo de Jevons na energia
+audio|Whenever engines grow radically cheaper to run, aggregate consumption frequently rebounds unless policy prices the saved capacity directly.
+ex|fill|Aggregate consumption frequently [rebounds].|rises back
+ex|choose|What stops consumption from rebounding?|Pricing the saved capacity directly.|Painting factories white.,Slowing train timetables.,Closing rural stations.
+note|id|Pahami logika ekonomi paradoks sebelum menjawab detail.
+note|en|Grasp the counter-intuitive rebound mechanism.
+note|es|Capta la lógica paradójica del rebote.
+note|fr|Saisis le mécanisme paradoxal de rebond.
+note|de|Verstehe den unerwarteten Rebound-Effekt.
+note|pt|Capte a lógica paradoxal do efeito rebote.
+
+@ en-lis-crit-6
+banner|ielts
+rate|0.85|1.0
+title|id|Monolog tentang desain kota yang tahan lama
+title|en|Essay on durable civic architecture
+title|es|Ensayo sobre arquitectura cívica
+title|fr|Essai sur l’architecture durable
+title|de|Essay über beständige Baukunst
+title|pt|Ensaio sobre arquitetura durável
+audio|Grandiose civic monuments flatter donors at ribbon-cuttings, whereas modest neighborhood halls earn devotion through decades of improvised daily adaptation.
+ex|fill|Neighborhood halls invite daily [adaptation].|flexible use
+ex|choose|Who do grandiose monuments mainly satisfy at first?|Wealthy donors at openings.|Subway mechanics.,Library archivists.,Postal couriers.
+note|id|Nada kontras C2 menempatkan gengsi jangka pendek vs ketahanan sehari-hari.
+note|en|Contrast ceremonial vanity against everyday longevity.
+note|es|Contrasta vanidad ceremonial y uso cotidiano duradero.
+note|fr|Oppose prestige éphémère et usage durable.
+note|de|Stelle Prunk gegen gelebte Beständigkeit.
+note|pt|Contraste pompa momentânea e uso duradouro.
+
+
+@ en-lis-rhetoric-v2-6
+banner|both
+rate|0.85|1.0
+title|id|Retorika kebijakan publik
+title|en|Rhetoric of public policy
+title|es|Retórica de políticas públicas
+title|fr|Rhétorique publique
+title|de|Rhetorik öffentlicher Debatten
+title|pt|Retórica de políticas públicas
+audio|When public debates reduce complex trade-offs to slogans, voters lose the vocabulary needed to hold institutions accountable for measurable outcomes.
+ex|fill|Slogans erode the vocabulary needed for [accountable] institutions.|nuance
+ex|choose|What is the danger of reducing policy to slogans?|Voters cannot scrutinize measurable outcomes.|Speeches become too long.,Newspapers print fewer charts.,Meetings start too early.
+note|id|Notice the high-register causality.
+note|en|Notice the high-register causality.
+note|es|Notice the high-register causality.
+note|fr|Notice the high-register causality.
+note|de|Notice the high-register causality.
+note|pt|Notice the high-register causality.
+
+
+@ en-lis-historiography-v2-6
+banner|ielts
+rate|0.85|1.0
+title|id|Bias sumber sejarah primer
+title|en|Primary source historiography
+title|es|Historiografía de fuentes
+title|fr|Critique des sources historiques
+title|de|Quellenkritik in der Geschichte
+title|pt|Crítica de fontes históricas
+audio|Scrupulous historians read royal chronicles alongside humble tax ledgers, since what an official narrative omits often reveals as much as what it celebrates.
+ex|fill|Historians pair chronicles with humble tax [ledgers].|source
+ex|choose|Why compare chronicles with tax ledgers?|Omissions reveal as much as official praise.|Ledgers have brighter ink.,Chronicles are always lost.,Tax records are shorter.
+note|id|Track the subtle C2 antithesis between omits and celebrates.
+note|en|Track the subtle C2 antithesis between omits and celebrates.
+note|es|Track the subtle C2 antithesis between omits and celebrates.
+note|fr|Track the subtle C2 antithesis between omits and celebrates.
+note|de|Track the subtle C2 antithesis between omits and celebrates.
+note|pt|Track the subtle C2 antithesis between omits and celebrates.

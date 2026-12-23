@@ -1,0 +1,146 @@
+# Guild speak · fr · 5-duke
+
+@ fr-spk-flux-5
+banner|both
+mode|respond
+title|id|Kerapuhan rantai pasok tanpa stok penyangga
+title|en|Weakness of zero-buffer supply lines
+title|es|Fragilidad del stock cero
+title|fr|Fragilité du flux trop tendu
+title|de|Risiko von Null-Puffer-Ketten
+title|pt|Fragilidade do estoque mínimo
+prompt|id|Jelaskan bahwa meniadakan stok cadangan melumpuhkan pabrik saat satu jalur terhambat.
+prompt|en|Show how cutting every reserve stalls production on one blocked canal.
+prompt|es|Explica cómo eliminar reservas frena toda fábrica.
+prompt|fr|Explique comment supprimer les stocks bloque l’usine.
+prompt|de|Erkläre, warum fehlende Reserven Krisen verschärfen.
+prompt|pt|Explique como suprimir estoques paralisa fábricas.
+say|Supprimer toute marge fonctionne par temps calme, puis un seul canal fermé bloque les usines.
+accept|supprimer toute marge fonctionne par temps calme puis un seul canal fermé bloque les usines
+tip|id|Kontras ’par temps calme’ dan ’un seul canal’ terdengar jurnalistik C1.
+tip|en|’Par temps calme’ carries natural editorial tone.
+tip|es|’Par temps calme’ suena muy natural.
+tip|fr|« Par temps calme » sonne très idiomatique.
+tip|de|„Par temps calme“ klingt idiomatisch.
+tip|pt|’Par temps calme’ soa muito idiomático.
+
+@ fr-spk-actu-5
+banner|both
+mode|read_aloud
+title|id|Komentar budaya berita kilat instan
+title|en|Essay on nonstop breaking news
+title|es|Reflexión sobre noticias al minuto
+title|fr|Réflexion sur l’info continue
+title|de|Kommentar zur Nachrichteneile
+title|pt|Reflexão sobre notícias contínuas
+prompt|id|Baca dengan ketenangan komentator radio.
+prompt|en|Deliver with steady radio commentator poise.
+prompt|es|Lee con calma de comentarista.
+prompt|fr|Lis avec l’assurance calme d’un chroniqueur.
+prompt|de|Lies wie ein ruhiger Radiokommentar.
+prompt|pt|Leia com serenidade de cronista.
+say|Les alertes permanentes récompensent l’urgence tout en érodant le temps de vérifier.
+accept|les alertes permanentes récompensent l’urgence tout en érodant le temps de vérifier
+tip|id|Gerundif ’tout en érodant’ memadatkan sebab-akibat simultan.
+tip|en|’Tout en + gérondif’ captures simultaneous contrast.
+tip|es|’Tout en + gerundio’ une dos efectos.
+tip|fr|« Tout en + gérondif » marque la simultanéité.
+tip|de|„Tout en + Gerundium“ drückt Gleichzeitigkeit aus.
+tip|pt|’Tout en + gerúndio’ expressa simultaneidade.
+
+@ fr-spk-regle-5
+banner|both
+mode|respond
+title|id|Kejelasan prosedur membangun wibawa hukum
+title|en|Why predictable procedure guards trust
+title|es|Por qué reglas claras dan confianza
+title|fr|Clarté des règles et confiance
+title|de|Verlässliche Verfahren und Vertrauen
+title|pt|Clareza processual e confiança
+prompt|id|Jelaskan peran jalur keberatan yang terbuka ketika warga tak sependapat.
+prompt|en|Explain how clear appeal channels protect trust amid disagreement.
+prompt|es|Explica cómo el recurso claro mantiene la fe pública.
+prompt|fr|Explique comment un recours net garde la confiance.
+prompt|de|Erkläre den Nutzen sichtbarer Einspruchswege.
+prompt|pt|Explique como recurso claro sustenta a confiança.
+say|La confiance résiste au désaccord quand chacun voit des règles stables et un recours net.
+accept|la confiance résiste au désaccord quand chacun voit des règles stables et un recours net
+tip|id|Jaga intonasi tenang di akhir pada kata singkat ’net’.
+tip|en|End cleanly on crisp final ’net’ (sounding the ’t’).
+tip|es|Pronuncia la ’t’ final de ’net’.
+tip|fr|Fais entendre le « t » final de « net ».
+tip|de|Sprich das „t“ in „net“ hörbar.
+tip|pt|Pronuncie o ’t’ final de ’net’.
+
+@ fr-spk-lang-5
+banner|both
+mode|respond
+title|id|Media anak untuk merawat bahasa daerah
+title|en|Children’s media to keep tongues alive
+title|es|Medios infantiles para lenguas locales
+title|fr|Médias jeunesse et langues vivantes
+title|de|Kindermedien für Regionalsprachen
+title|pt|Mídia infantil e línguas locais
+prompt|id|Tekankan dongeng dan siaran hidup melebihi plakat jalanan semata.
+prompt|en|Argue bedtime audio beats street signs alone.
+prompt|es|Sostén que los cuentos superan las placas.
+prompt|fr|Affirme que les contes priment sur les plaques.
+prompt|de|Erkläre, warum Geschichten Schilder übertreffen.
+prompt|pt|Defenda histórias vivas acima de placas.
+say|Une langue demeure vivante lorsqu’elle accompagne les contes du soir plutôt que de simples plaques.
+accept|une langue demeure vivante lorsqu’elle accompagne les contes du soir plutôt que de simples plaques
+tip|id|Korelat ’plutôt que de’ menuntut preposisi ’de’ sebelum nomina.
+tip|en|Notice ’plutôt que de’ before noun contrast.
+tip|es|Repara en ’plutôt que de’ antes del nombre.
+tip|fr|N’oublie pas « de » dans « plutôt que de ».
+tip|de|Denke an „plutôt que de“ vor Nomen.
+tip|pt|Note o ’de’ em ’plutôt que de’.
+
+
+@ fr-spk-ethique-v2-5
+banner|both
+mode|read_aloud
+title|id|Etika otomasi publik
+title|en|Ethics of automation
+title|es|Ética pública
+title|fr|Éthique de l’automatisation
+title|de|Ethik der Automatisierung
+title|pt|Ética pública
+prompt|id|Bacakan pernyataan hak banding manusia.
+prompt|en|Read a policy statement on human appeal.
+prompt|es|Lee la postura de apelación.
+prompt|fr|Lis la déclaration sur le recours humain.
+prompt|de|Lies die Stellungnahme vor.
+prompt|pt|Leia a declaração.
+say|Lorsqu’un système automatisé décide d’une aide publique, chaque citoyen doit garder un droit transparent au recours humain.
+accept|lorsqu un systeme automatise decide d une aide publique chaque citoyen doit garder un droit transparent au recours humain
+tip|id|Tekankan ’recours humain’ di akhir.
+tip|en|Stress ’recours humain’.
+tip|es|Resalta ’recours humain’.
+tip|fr|Appuie sur « recours humain ».
+tip|de|Betone „recours humain“.
+tip|pt|Destaque ’recours humain’.
+
+@ fr-spk-ecologie-v2-5
+banner|both
+mode|respond
+title|id|Pertumbuhan dan alam
+title|en|Growth and ecology
+title|es|Crecimiento y naturaleza
+title|fr|Croissance et écologie
+title|de|Wachstum und Natur
+title|pt|Crescimento e ecologia
+prompt|id|Jelaskan biaya jangka panjang eksploitasi.
+prompt|en|Explain long-term ecological cost.
+prompt|es|Explica el costo ecológico.
+prompt|fr|Explique le coût écologique.
+prompt|de|Erkläre die ökologischen Kosten.
+prompt|pt|Explique o custo ecológico.
+say|L’exploitation à court terme gonfle les gains immédiats, mais érode le capital naturel dont dépendent les générations futures.
+accept|l exploitation a court terme gonfle les gains immediats mais erode le capital naturel dont dependent les generations futures
+tip|id|Beri jeda kontras sebelum ’mais érode’.
+tip|en|Pause before ’mais érode’.
+tip|es|Pausa antes de ’mais érode’.
+tip|fr|Pause avant « mais érode ».
+tip|de|Pause vor „mais érode“.
+tip|pt|Pausa antes de ’mais érode’.

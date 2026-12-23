@@ -1,0 +1,93 @@
+# Guild read · pt · 5-duke
+
+@ pt-read-junior5-5
+banner|both
+title|id|Otomasi tugas pemula dan krisis kematangan
+title|en|Automation eroding starter apprenticeships
+title|es|Automatización y crisis formativa
+title|fr|Automatisation et perte d’apprentissage
+title|de|Automation gefährdet Einstiegslernen
+title|pt|Automação e lacuna na formação júnior
+passage|Quando programas redigem automaticamente rascunhos rotineiros, festeja-se o ganho de velocidade sem notar o esvaziamento da base profissional. O critério maduro sempre [amadurecia] na revisão paciente de erros iniciais; cortar essa [escola] prática arrisca deixar futuros diretores incapazes de notar falhas [sutis].
+gloss|amadurecia|id=matang terasah|en=matured|es=maduraba|fr=mûrissait|de=reifte|pt=amadurecia
+gloss|escola|id=sekolah praktik / tempaan|en=training ground|es=escuela práctica|fr=école pratique|de=Lehrzeit|pt=escola prática
+gloss|sutis|id=halus tersembunyi|en=subtle|es=sutiles|fr=subtiles|de=subtile|pt=sutis
+q|id|Bahaya jangka panjang apa yang sering luput dari perayaan efisiensi?|en|What long-term risk gets missed amid praise for speed?|es|¿Qué riesgo oculta el elogio rápido?|fr|Quel risque cache la vitesse ?|de|Welches Risiko wird übersehen?|pt|Que risco de longo prazo é ignorado?|Futuros diretores sem critério diante de falhas sutis.|Escassez de papel branco.,Cadeiras desconfortáveis.,Elevadores muito lentos.
+q|id|Dari mana keahlian senior dulunya tumbuh?|en|How did senior mastery traditionally grow?|es|¿Cómo maduraba la maestría?|fr|Comment mûrissait l’expertise ?|de|Woraus wuchs früher Urteilskraft?|pt|Como crescia a maestria sênior?|Da revisão paciente de erros iniciais.|De folhetos decorados.,De títulos rápidos.,De reuniões curtas.
+
+@ pt-read-conf5-5
+banner|both
+title|id|Kejelasan prosedur melampaui janji lisan
+title|en|Procedural predictability sustaining public trust
+title|es|Claridad procesal y fe pública
+title|fr|Clarté des règles et confiance publique
+title|de|Klare Verfahren sichern Vertrauen
+title|pt|Clareza de rito e confiança pública
+passage|O cinismo social raramente brota apenas de um resultado desagradável; a fé pública rompe quando regras mudam [opacamente] no meio do jogo. Normas claras não garantem aplauso unânime, porém um [recurso] visível convence o cético de que vale o princípio e não o [improviso].
+gloss|opacamente|id=secara tertutup buram|en=opaquely|es=opacamente|fr=opacément|de=undurchsichtig|pt=opacamente
+gloss|recurso|id=jalur keberatan sah|en=appeal / recourse|es=recurso|fr=recours|de=Rechtsmittel|pt=recurso
+gloss|improviso|id=improvisasi sewenang-wenang|en=improvisation|es=improvisación|fr=improvisation|de=Willkür|pt=improviso
+q|id|Apa penyebab paling sering runtuhnya kepercayaan publik?|en|What triggers collapse of civic trust here?|es|¿Qué quiebra sobre todo la fe pública?|fr|Qu’est-ce qui brise la confiance ?|de|Was zerstört Vertrauen besonders?|pt|O que rompe a confiança pública?|Regras que mudam opacamente no meio do jogo.|Arquivos bem organizados.,Bibliotecas cheias no sábado.,Mapas urbanos impressos.
+q|id|Mengapa jalur banding terbuka tetap meyakinkan pengkritik?|en|Why does clear recourse reassure skeptics?|es|¿Por qué convence un recurso visible?|fr|Que prouve un recours visible ?|de|Was zeigt ein offener Rechtsweg?|pt|O que o recurso visível garante?|Prova que vale um princípio estável e não o improviso.|Impede qualquer desacordo.,Apaga documentos antigos.,Zera impostos municipais.
+
+@ pt-read-aves5-5
+banner|both
+title|id|Langit gelap bagi kawanan burung malam
+title|en|Dark sky corridors for nocturnal birds
+title|es|Cielos apagados para aves migratorias
+title|fr|Corridors nocturnes pour oiseaux
+title|de|Dunkle Zugkorridore für Nachtvögel
+title|pt|Céus escuros para aves migratórias
+passage|Aves canoras noturnas atravessam continentes guiadas por estrelas e campos magnéticos, mas torres iluminadas [desorientam] bandos cansados contra vidros fechados até a exaustão. Apagar andares altos nas semanas de passagem reduziu mortes abruptamente sem nunca [comprometer] a [segurança] das calçadas.
+gloss|desorientam|id=membingungkan arah|en=disorient|es=desorientan|fr=désorientent|de=verwirren|pt=desorientam
+gloss|comprometer|id=mengorbankan|en=compromise|es=comprometer|fr=compromettre|de=gefährden|pt=comprometer
+gloss|segurança|id=keamanan jalan|en=safety|es=seguridad|fr=sécurité|de=Sicherheit|pt=segurança
+q|id|Apakah memadamkan lampu lantai atas mengancam pejalan kaki?|en|Did dimming upper tower lights reduce sidewalk safety?|es|¿Perjudicó apagar torres a los peatones?|fr|Éteindre le haut des tours a-t-il nui à la rue ?|de|Schadete das Abschalten den Gehwegen?|pt|Apagar andares altos prejudicou as ruas?|Não, a segurança das calçadas permaneceu intacta.|Sim, todas as ruas fecharam.,Sim, os ônibus pararam.,Sim, os rios congelaram.
+q|id|Mengapa burung menabrak dinding kaca gedung?|en|Why do flocks strike lit glass towers?|es|¿Por qué chocan contra los cristales?|fr|Pourquoi heurtent-elles les façades ?|de|Warum prallen Vögel gegen Glas?|pt|Por que aves batem nos edifícios?|O brilho intenso desorienta a navegação estelar.|Os telhados esquentam o mar.,As árvores perdem raízes.,As calçadas ficam estreitas.
+
+@ pt-read-fala5-5
+banner|both
+title|id|Keseragaman ejaan sekolah vs keragaman tutur daerah
+title|en|Print standards vs regional spoken idioms
+title|es|Norma impresa frente al habla regional
+title|fr|Langue écrite et parlers locaux
+title|de|Schriftsprache und Mundartverlust
+title|pt|Escrita padrão vs falares regionais
+passage|A imprensa escolar consolidou debates públicos entre estados distantes, mas manuais únicos rotularam expressões regionais como erros grosseiros. Arquivistas prezam hoje velhas cartas paroquiais como [testemunhas] autênticas da cadência falada antes que cartilhas oficiais [nivelassem] a [variedade] viva.
+gloss|testemunhas|id=saksi otentik|en=witnesses|es=testigos|fr=témoins|de=Zeugen|pt=testemunhas
+gloss|nivelassem|id=meratakan seragam|en=leveled|es=allanaran|fr=nivelèrent|de=einebneten|pt=nivelassem
+gloss|variedade|id=keragaman tutur|en=variety|es=variedad|fr=variété|de=Vielfalt|pt=variedade
+q|id|Dampak ganda apa yang dibawa standar cetak seragam?|en|What dual legacy did uniform print bring?|es|¿Qué doble efecto trajo la norma única?|fr|Quel double effet eut l’écrit unifié ?|de|Welche Doppelwirkung hatte die Norm?|pt|Que efeito duplo trouxe a escrita única?|Debate nacional comum ao lado da perda de giros regionais.|Menos tinta azul e papel mais grosso.,Portos menores e trens lentos.,Invernos curtos e menos chuva.
+q|id|Mengapa surat lama warga begitu dihargai pengarsip?|en|Why do archivists treasure parish letters?|es|¿Por qué atesoran cartas antiguas?|fr|Pourquoi chérir ces lettres locales ?|de|Warum schätzen Archivare alte Briefe?|pt|Por que arquivistas prezam cartas locais?|Guardam a cadência falada anterior.|Contêm moedas raras.,Listam tabelas de frete.,Têm capas douradas.
+
+
+@ pt-read-metrics-v2-5
+banner|both
+title|id|Hukum Goodhart dalam metrik
+title|en|Goodhart's law in institutions
+title|es|La ley de Goodhart
+title|fr|La loi de Goodhart
+title|de|Goodharts Gesetz
+title|pt|A lei de Goodhart
+passage|Quando um único [indicador] numérico vira a única meta de verba, instituições otimizam a nota em vez de sua [missão]. Boa governança combina números com [auditorias] qualitativas.
+gloss|indicador|id=ukuran wakil|en=proxy|es=indicador|fr=indicateur|de=Kennzahl|pt=indicador
+gloss|missão|id=misi inti|en=mission|es=misión|fr=mission|de=Auftrag|pt=missão
+gloss|auditorias|id=audit mendalam|en=audits|es=auditorías|fr=audits|de=Prüfungen|pt=auditorias
+q|id|O que ocorre quando uma cifra é a única meta?|en|O que ocorre quando uma cifra é a única meta?|es|O que ocorre quando uma cifra é a única meta?|fr|O que ocorre quando uma cifra é a única meta?|de|O que ocorre quando uma cifra é a única meta?|pt|O que ocorre quando uma cifra é a única meta?|Otimiza-se a nota em vez da missão.|A verba dobra.,Para-se de medir.,A qualidade sobe sozinha.
+q|id|Como a boa governança evita essa distorção?|en|Como a boa governança evita essa distorção?|es|Como a boa governança evita essa distorção?|fr|Como a boa governança evita essa distorção?|de|Como a boa governança evita essa distorção?|pt|Como a boa governança evita essa distorção?|Combinando números e auditorias qualitativas.|Escondendo dados.,Cortando verbas.,Reduzindo relatórios.
+
+
+@ pt-read-architecture-v2-5
+banner|both
+title|id|Arsitektur adaptif iklim
+title|en|Passive climate architecture
+title|es|Arquitectura climática pasiva
+title|fr|Architecture climatique passive
+title|de|Passive Klimaarchitektur
+title|pt|Arquitetura climática passiva
+passage|Casas tradicionais com pátio alcançavam [conforto] térmico por ventilação cruzada, paredes espessas e [venezianas]. Arquitetos retomam esses [princípios] para cortar o uso de ar-condicionado.
+gloss|conforto|id=kenyamanan|en=comfort|es=confort|fr=confort|de=Komfort|pt=conforto
+gloss|venezianas|id=daun jendela|en=shutters|es=contraventanas|fr=volets|de=Läden|pt=venezianas
+gloss|princípios|id=prinsip|en=principles|es=principios|fr=principes|de=Prinzipien|pt=princípios
+q|id|Como essas casas ficavam frescas?|en|Como essas casas ficavam frescas?|es|Como essas casas ficavam frescas?|fr|Como essas casas ficavam frescas?|de|Como essas casas ficavam frescas?|pt|Como essas casas ficavam frescas?|Ventilação cruzada, paredes espessas e venezianas.|Geradores.,Torres de vidro.,Elevadores.
+q|id|Por que arquitetos retomam esses princípios?|en|Por que arquitetos retomam esses princípios?|es|Por que arquitetos retomam esses princípios?|fr|Por que arquitetos retomam esses princípios?|de|Por que arquitetos retomam esses princípios?|pt|Por que arquitetos retomam esses princípios?|Para cortar o resfriamento mecânico.|Para tirar janelas.,Para banir pedra.,Para erguer torres.

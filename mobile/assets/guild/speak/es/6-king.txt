@@ -1,0 +1,146 @@
+# Guild speak · es · 6-king
+
+@ es-spk-dic-6
+banner|both
+mode|read_aloud
+title|id|Membaca tesis filsafat bahasa tentang kamus
+title|en|Reading a C2 statement on dictionaries
+title|es|Leer tesis C2 sobre los diccionarios
+title|fr|Lire une thèse C2 sur les dictionnaires
+title|de|Sprachphilosophische These vorlesen
+title|pt|Ler tese C2 sobre dicionários
+prompt|id|Seimbangkan nada kedua bagian kalimat sebelum dan sesudah 'aunque'.
+prompt|en|Balance both clauses around 'aunque'.
+prompt|es|Equilibra ambas mitades en torno a 'aunque'.
+prompt|fr|Équilibre les deux volets autour de « aunque ».
+prompt|de|Sprich beide Satzteile ausgewogen.
+prompt|pt|Equilibre ambas as metades em torno de 'aunque'.
+say|Los diccionarios registran el uso vivo en lugar de legislarlo, aunque cuidar la precisión sigue siendo deber común.
+accept|los diccionarios registran el uso vivo en lugar de legislarlo aunque cuidar la precisión sigue siendo deber común
+tip|id|Infinitif nominal 'cuidar la precisión' menampilkan kendali sintaksis C2.
+tip|en|Subject infinitive 'cuidar la precisión' suits C2 prose.
+tip|es|El sujeto en infinitivo eleva el registro.
+tip|fr|L’infinitif sujet hausse le registre.
+tip|de|Das Infinitivsubjekt zeigt C2-Reife.
+tip|pt|O sujeito no infinitivo eleva o estilo.
+
+@ es-spk-cifra-6
+banner|both
+mode|respond
+title|id|Mengkritik kepastian semu angka perkiraan
+title|en|Critiquing illusion of decimal certainty
+title|es|Criticar la falsa certeza estadística
+title|fr|Critiquer la fausse précision chiffrée
+title|de|Scheingenauigkeit bei Zahlen entlarven
+title|pt|Criticar ilusão de exatidão numérica
+prompt|id|Jelaskan bagaimana desimal berlebihan menyembunyikan asumsi yang rapuh.
+prompt|en|Show how false decimals hide fragile underlying models.
+prompt|es|Muestra cómo tantos decimales ocultan supuestos débiles.
+prompt|fr|Montre comment les décimales cachent la fragilité.
+prompt|de|Zeige, wie Dezimalen unsichere Annahmen tarnen.
+prompt|pt|Mostre como decimais escondem modelos frágeis.
+say|Mostrar decimales minuciosos suele adormecer la cautela cuando las hipótesis iniciales permanecen frágiles.
+accept|mostrar decimales minuciosos suele adormecer la cautela cuando las hipótesis iniciales permanecen frágiles
+tip|id|Metafora 'adormecer la cautela' menggambarkan bias pembacaan data dengan tepat.
+tip|en|'Adormecer la cautela' hits the exact C2 nuance.
+tip|es|'Adormecer la cautela' capta el matiz exacto.
+tip|fr|« Adormecer la cautela » rend la nuance juste.
+tip|de|„Adormecer la cautela“ trifft die Nuance genau.
+tip|pt|'Adormecer la cautela' capta a nuance exata.
+
+@ es-spk-clas-6
+banner|both
+mode|respond
+title|id|Alasan karya klasik terus diterjemahkan ulang
+title|en|Why each generation retranslates classics
+title|es|Por qué cada época retraduce los clásicos
+title|fr|Pourquoi chaque époque retraduit les classiques
+title|de|Warum Klassiker neu übersetzt werden
+title|pt|Por que clássicos são retraduzidos
+prompt|id|Terangkan bahwa pembaca baru memerlukan dialog hidup dengan zaman mereka.
+prompt|en|Explain why living readers need fresh encounters with old voices.
+prompt|es|Explica por qué los lectores necesitan voces renovadas.
+prompt|fr|Explique pourquoi le lecteur attend un écho neuf.
+prompt|de|Erkläre, warum heutige Leser neue Töne brauchen.
+prompt|pt|Explique por que leitores pedem vozes renovadas.
+say|Retraducir a un clásico no enmienda torpezas pasadas sino abre un diálogo vivo con el oído actual.
+accept|retraducir a un clásico no enmienda torpezas pasadas sino abre un diálogo vivo con el oído actual
+tip|id|Gunakan 'no..., sino...' untuk menajamkan definisi.
+tip|en|'No..., sino...' sharply contrasts misconception vs truth.
+tip|es|'No..., sino...' contrasta mito y sentido.
+tip|fr|« No…, sino… » oppose l’erreur au sens réel.
+tip|de|„No…, sino…“ schärft den Kernpunkt.
+tip|pt|'No..., sino...' aguça a definição.
+
+@ es-spk-civi-6
+banner|both
+mode|respond
+title|id|Membela perawatan senyap infrastruktur kota
+title|en|Defending quiet long-term stewardship
+title|es|Defender el cuidado silencioso de la ciudad
+title|fr|Défendre l’entretien discret de la cité
+title|de|Stille Pflege gegen Prunkbauten verteidigen
+title|pt|Defender manutenção pública silenciosa
+prompt|id|Rumuskan mengapa perawatan pipa dan arsip lebih mulia daripada peresmian sesaat.
+prompt|en|Contrast fleeting ribbon-cuttings with steady generational care.
+prompt|es|Contrasta inauguraciones vistosas con cuidado continuo.
+prompt|fr|Oppose faste éphémère et soin durable.
+prompt|de|Stelle Prunk gegen jahrzehntelange Pflege.
+prompt|pt|Contraste vitrines momentâneas com cuidado contínuo.
+say|La madurez cívica se prueba menos en inauguraciones brillantes que en el mantenimiento constante de sus cimientos.
+accept|la madurez cívica se prueba menos en inauguraciones brillantes que en el mantenimiento constante de sus cimientos
+tip|id|Konstruksi 'menos en..., que en...' sangat anggun untuk penutup debat C2.
+tip|en|'Menos en..., que en...' gives statesmanlike cadence.
+tip|es|'Menos en..., que en...' da elegancia C2.
+tip|fr|« Menos en…, que en… » donne de l’allure.
+tip|de|„Menos en…, que en…“ rundet C2 souverän ab.
+tip|pt|'Menos en..., que en...' fecha o C2 com nobreza.
+
+
+@ es-spk-juris-v2-6
+banner|both
+mode|read_aloud
+title|id|Yurisprudensi dan keadilan
+title|en|Jurisprudence and justice
+title|es|Jurisprudencia y justicia
+title|fr|Jurisprudence et justice
+title|de|Rechtsprechung
+title|pt|Jurisprudência e justiça
+prompt|id|Sampaikan pernyataan hukum tingkat C2.
+prompt|en|Deliver a poised C2 legal statement.
+prompt|es|Pronuncia esta declaración C2.
+prompt|fr|Prononce cette déclaration C2.
+prompt|de|Sprich diese C2-Aussage ruhig.
+prompt|pt|Faça a declaração C2.
+say|Una jurisprudencia duradera concilia la fidelidad al precedente con la valentía moral de revisar normas que ya no sirven a la justicia.
+accept|una jurisprudencia duradera concilia la fidelidad al precedente con la valentia moral de revisar normas que ya no sirven a la justicia
+tip|id|Jaga wibawa tempo di seluruh kalimat.
+tip|en|Maintain poised tempo throughout.
+tip|es|Mantén ritmo sereno en toda la frase.
+tip|fr|Garde un rythme posé.
+tip|de|Halte ruhiges Tempo.
+tip|pt|Mantenha ritmo sereno.
+
+@ es-spk-traduccion-v2-6
+banner|both
+mode|respond
+title|id|Kritik terjemahan sastra
+title|en|Literary translation
+title|es|Traducción literaria
+title|fr|Traduction littéraire
+title|de|Übersetzungskritik
+title|pt|Tradução literária
+prompt|id|Uraikan hakikat terjemahan yang bermutu.
+prompt|en|Articulate what defines a distinguished translation.
+prompt|es|Explica qué hace grande una traducción.
+prompt|fr|Explique la qualité d’une traduction.
+prompt|de|Erkläre gelungene Übersetzung.
+prompt|pt|Explique boa tradução.
+say|Una traducción sobresaliente rara vez calca cada sintaxis palabra por palabra; más bien recrea la sobria cadencia de la voz original.
+accept|una traduccion sobresaliente rara vez calca cada sintaxis palabra por palabra mas bien recrea la sobria cadencia de la voz original
+tip|id|Beri jeda halus sebelum 'más bien'.
+tip|en|Pause smoothly before 'más bien'.
+tip|es|Pausa suave antes de 'más bien'.
+tip|fr|Pause douce avant « más bien ».
+tip|de|Pause vor „más bien“.
+tip|pt|Pausa leve antes de 'más bien'.

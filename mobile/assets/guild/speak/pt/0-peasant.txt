@@ -1,0 +1,146 @@
+# Guild speak · pt · 0-peasant
+
+@ pt-spk-greet-0
+banner|both
+mode|read_aloud
+title|id|Salam pagi di toko roti
+title|en|Morning greeting at a Brazilian bakery
+title|es|Saludo en la panadería brasileña
+title|fr|Salutation à la boulangerie
+title|de|Morgengruß in der Bäckerei
+title|pt|Saudação matinal na padaria
+prompt|id|Baca keras dengan lafal bunyi sengau 'ã' dan sapaan ramah.
+prompt|en|Read aloud clearly hitting the nasal vowel in 'pães'.
+prompt|es|Lee en voz alta cuidando la nasalización de 'pães'.
+prompt|fr|Lis à haute voix en soignant la nasale « pães ».
+prompt|de|Lies laut vor und betone den Nasal in „pães“.
+prompt|pt|Leia em voz alta articulando bem o som nasal de 'pães'.
+say|Bom dia, eu quero dois pães quentes por favor.
+accept|bom dia eu quero dois pães quentes por favor|bom dia queria dois pães
+tip|id|Bunyi sengau 'ãe' pada 'pães' mengalir lembut melalui hidung.
+tip|en|Let 'ãe' resonate softly through the nose.
+tip|es|Deja resonar con suavidad 'ãe' en 'pães'.
+tip|fr|Fais résonner doucement la nasale « ãe ».
+tip|de|Lass das „ãe“ in „pães“ weich nasaliert klingen.
+tip|pt|Deixe o som nasal de 'pães' soar naturalmente.
+
+@ pt-spk-name-0
+banner|both
+mode|respond
+title|id|Memperkenalkan nama dan asal kota
+title|en|Saying name and home town
+title|es|Presentar nombre y origen
+title|fr|Présenter son nom et sa ville
+title|de|Name und Herkunft nennen
+title|pt|Dizer nome e cidade
+prompt|id|Sebutkan namamu dan dari kota mana kamu berasal.
+prompt|en|Answer someone asking your name and hometown.
+prompt|es|Di tu nombre y tu ciudad de origen.
+prompt|fr|Donne ton prénom et ta ville d’origine.
+prompt|de|Nenne deinen Namen und deinen Ort.
+prompt|pt|Diga seu nome e de onde você vem.
+say|Olá, meu nome é Camila e eu sou do Recife.
+accept|olá meu nome é camila e eu sou do recife|oi me chamo camila e moro no recife
+tip|id|Dalam bahasa Portugis Brasil, ucapkan 'e' dengan nada lembut terbuka.
+tip|en|Pronounce 'é' open and crisp cleanly.
+tip|es|Mantén abierta la 'é' tónica.
+tip|fr|Prononce bien le « é » ouvert.
+tip|de|Sprich das betonte „é“ offen.
+tip|pt|Abra claramente o som de 'é'.
+
+@ pt-spk-metro-0
+banner|both
+mode|respond
+title|id|Menanyakan jalur stasiun pusat
+title|en|Asking metro route downtown
+title|es|Preguntar camino al metro
+title|fr|Demander la direction du centre
+title|de|Nach der U-Bahn zum Zentrum fragen
+title|pt|Perguntar pela linha do metrô
+prompt|id|Tanyakan dengan sopan apakah kereta ini menuju ke pusat kota.
+prompt|en|Ask politely if this train stops at the central square.
+prompt|es|Pregunta si este tren va a la plaza central.
+prompt|fr|Demande poliment si ce train va au centre.
+prompt|de|Frage höflich, ob der Zug ins Zentrum fährt.
+prompt|pt|Pergunte com gentileza se este trem vai ao centro.
+say|Com licença, este metrô vai até a praça central?
+accept|com licença este metrô vai até a praça central|por favor esse trem vai ao centro
+tip|id|Frasa sopan 'Com licença' adalah pembuka standar di Brasil.
+tip|en|'Com licença' is the polite starter when interrupting.
+tip|es|'Com licença' equivale a 'disculpe'.
+tip|fr|« Com licença » est la formule polie d’excuse.
+tip|de|„Com licença“ heißt höflich „Entschuldigung“.
+tip|pt|'Com licença' abre a fala com educação.
+
+@ pt-spk-cafe-0
+banner|both
+mode|read_aloud
+title|id|Memesan kopi susu hangat
+title|en|Ordering coffee with milk
+title|es|Pedir café con leche
+title|fr|Commander un café au lait
+title|de|Milchkaffee bestellen
+title|pt|Pedir café com leite
+prompt|id|Ucapkan pesanan sarapan secara santun dan tenang.
+prompt|en|Order smoothly with relaxed Brazilian rhythm.
+prompt|es|Haz el pedido con ritmo tranquilo.
+prompt|fr|Commande avec un rythme détendu.
+prompt|de|Bestelle ruhig im brasilianischen Ton.
+prompt|pt|Peça com ritmo calmo e natural.
+say|Para mim, um café com leite quente e um copo de água.
+accept|para mim um café com leite quente e um copo de água
+tip|id|Akhiran 'e' pada 'leite' dan 'quente' sering berbunyi lembut seperti '-chi'.
+tip|en|In many Brazilian accents final '-te' sounds like '-chi'.
+tip|es|En Brasil la '-te' final suele sonar suave.
+tip|fr|Au Brésil le « -te » final s’adoucit.
+tip|de|In Brasilien klingt auslautendes „-te“ weich.
+tip|pt|No Brasil, o '-te' final costuma soar suave.
+
+
+@ pt-spk-farmacia-v2-0
+banner|both
+mode|read_aloud
+title|id|Bertanya di apotek
+title|en|Asking at the pharmacy
+title|es|En la farmacia
+title|fr|À la pharmacie
+title|de|In der Apotheke
+title|pt|Perguntar na farmácia
+prompt|id|Baca dengan jelas untuk meminta madu.
+prompt|en|Read clearly to ask for honey or tea.
+prompt|es|Lee claro para pedir miel.
+prompt|fr|Lis clairement pour demander du miel.
+prompt|de|Lies klar, um Honig zu erbitten.
+prompt|pt|Leia claro para pedir chá ou mel.
+say|Com licença, você tem chá quente ou mel para dor de garganta?
+accept|com licenca voce tem cha quente ou mel para dor de garganta
+tip|id|Naikkan intonasi ramah di akhir pertanyaan.
+tip|en|Lift your intonation warmly at the end.
+tip|es|Eleva el tono al final.
+tip|fr|Monte la voix à la fin.
+tip|de|Hebe die Stimme am Ende.
+tip|pt|Eleve o tom ao fim da pergunta.
+
+@ pt-spk-tempo-v2-0
+banner|both
+mode|respond
+title|id|Menanyakan cuaca sore
+title|en|Afternoon weather
+title|es|Clima hoy
+title|fr|Météo du jour
+title|de|Wetter heute
+title|pt|Previsão do tempo
+prompt|id|Sarankan teman membawa payung.
+prompt|en|Advise a friend to bring an umbrella.
+prompt|es|Aconseja llevar paraguas.
+prompt|fr|Conseille de prendre un parapluie.
+prompt|de|Rate zu einem Regenschirm.
+prompt|pt|Aconselhe levar guarda-chuva.
+say|Sim, leve um guarda-chuva leve porque nuvens escuras estão chegando.
+accept|sim leve um guarda chuva leve porque nuvens escuras estao chegando
+tip|id|Jaga vokal sengau pada 'estão'.
+tip|en|Keep the nasal vowel clear on 'estão'.
+tip|es|Cuida la nasal en 'estão'.
+tip|fr|Soigne la nasale dans « estão ».
+tip|de|Achte auf den Nasallaut in „estão“.
+tip|pt|Articule bem 'estão'.

@@ -144,7 +144,7 @@ class HomeWidget {
     for (final a in ordered) {
       if ((a['epoch'] ?? '') != (root.data['widgetEpoch'] ?? '')) continue;
       final t = a['t'] as int;
-      final day = Engine.dayKey(t);
+      final day = Engine.studyDay(t);
       days[day] = ((days[day] as num?) ?? 0) + 1;
       if (a['k'] != realm) continue;
       final w = deck.byId[a['id']];
@@ -154,7 +154,7 @@ class HomeWidget {
       if (ok) xp += game.bonus(xpFor(w)).xp;
     }
     // Streaks can start yesterday and use seven prior days to determine a rest.
-    final keep = Engine.dayKey(engine.now() - (Engine.streakLimit + 8) * Engine.day);
+    final keep = Engine.studyDay(engine.now() - (Engine.streakLimit + 8) * Engine.day);
     days.removeWhere((k, _) => (k as String).compareTo(keep) < 0);
     root.touch();
     return xp;
@@ -197,7 +197,7 @@ class HomeWidget {
     final folder = Directory('$dir/widget');
     await folder.create(recursive: true);
     await drain(app, folder);
-    final day = Engine.dayKey(app.engine.now());
+    final day = Engine.studyDay(app.engine.now());
     final deck = deckFor(app.engine, app.deck, app.kingdom, day, british: app.british)
       ..['glass'] = app.glassForWidget
       ..['epoch'] = app.root.data['widgetEpoch'] ?? ''

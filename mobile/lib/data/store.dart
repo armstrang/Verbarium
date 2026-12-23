@@ -20,6 +20,8 @@
 ///   law    Hukum Negeri (engine/law_engine.dart): {decree id: memory as in mem, 'id#facet': the memory of one facet
 ///          (form, recognise, build, notice; missing in saves before them = the decree's own), '@' + tier: 1 once its
 ///          hearing is won}
+///   guild  Guild (engine/guild_engine.dart, optional): {'u': {unitId: memory as in mem}, '@': {wing:tier count},
+///          'ex': [exam records], 'doneDay': {yyyymmdd: count}}
 ///   realms {de, es, fr, pt: one kingdom of another language each, with the same keys again (mem, log, rank, ev,
 ///          game, …) but without set: the settings are shared}. English (Aldmere) keeps the top-level keys.
 library;
@@ -138,8 +140,8 @@ class Store {
       if (wrapped && (!backup || doc['verbarium'] != 1)) return null;
       final d = wrapped ? doc['store'] : doc;
       if (d is! Map<String, dynamic> || !validKingdom(d, schema)) return null;
-      if (backup && (!d.containsKey('v') || !['set', 'mem', 'realms'].any(d.containsKey))) return null;
-      if (!d.keys.any(const {'v', 'set', 'mem', 'rank', 'realms', 'game', 'log'}.contains)) return null;
+      if (backup && (!d.containsKey('v') || !['set', 'mem', 'realms', 'guild'].any(d.containsKey))) return null;
+      if (!d.keys.any(const {'v', 'set', 'mem', 'rank', 'realms', 'game', 'log', 'guild'}.contains)) return null;
       final realms = d['realms'];
       if (d.containsKey('realms')) {
         if (realms is! Map<String, dynamic>) return null;
@@ -228,6 +230,27 @@ class Store {
       if (realms is Map)
         for (final r in realms.values)
           if (r is Map && r['log'] is Map) r['log'] as Map,
+    ];
+  }
+
+  /// guild daily completion counts (`guild.doneDay`) across every kingdom, Aldmere's first
+  List<Map> allGuildDays() {
+    if (_parent != null) return _parent.allGuildDays();
+    final realms = data['realms'];
+    Map? doneOf(Object? node) {
+      if (node is! Map) return null;
+      final g = node['guild'];
+      if (g is! Map) return null;
+      final d = g['doneDay'];
+      return d is Map ? d : null;
+    }
+
+    final en = doneOf(data);
+    return [
+      if (en != null) en,
+      if (realms is Map)
+        for (final r in realms.values)
+          if (doneOf(r) case final d?) d,
     ];
   }
 

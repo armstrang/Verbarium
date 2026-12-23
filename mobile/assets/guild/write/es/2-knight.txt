@@ -1,0 +1,147 @@
+# Guild write · es · 2-knight
+
+@ es-wrt-carril-2
+banner|both
+kind|guided
+title|id|Mengapa jalur sepeda butuh pembatas fisik
+title|en|Why cycle lanes need physical curbs
+title|es|Por qué proteger los carriles bici
+title|fr|Pourquoi séparer les pistes cyclables
+title|de|Warum Radwege einen Bordstein brauchen
+title|pt|Por que ciclovias exigem proteção física
+prompt|id|Tulis 40–75 kata menjelaskan mengapa pemisah batu membuat warga berani meninggalkan mobil memakai 'seguridad' dan 'reducir'.
+prompt|en|Write 40–75 words explaining how physical barriers entice drivers onto bikes using 'seguridad' and 'reducir'.
+prompt|es|Escribe 40–75 palabras explicando cómo un bordillo reduce coches con 'seguridad' y 'reducir'.
+prompt|fr|Écris 40 à 75 mots sur les pistes séparées avec « seguridad » et « reducir ».
+prompt|de|Schreibe 40–75 Wörter über physische Radwegsicherheit mit „seguridad“ und „reducir“.
+prompt|pt|Escreva 40–75 palavras sobre ciclovias protegidas usando 'seguridad' e 'reducir'.
+must|min=36|max=85|kw=seguridad|kw=reducir,reduce
+model|Las líneas pintadas en el asfalto apenas inspiran confianza junto a furgonetas rápidas. Colocar un bordillo bajo entre coches y bicicletas da verdadera seguridad a jóvenes y familias, lo cual permite reducir los atascos matinales y devolver aire sereno al centro comercial.
+rubric|id|Membandingkan cat garis dengan pembatas nyata;Memakai 'seguridad' dan 'reducir';Menghubungkan rasa aman ke penurunan macet
+rubric|en|Contrasts paint with stone curb;Uses 'seguridad' and 'reducir';Links safety to easing jams
+rubric|es|Contrasta pintura y bordillo;Usa 'seguridad' y 'reducir';Relaciona seguridad y fluidez
+rubric|fr|Oppose peinture et bordure ;Utilise « seguridad » et « reducir » ;Relie sûreté et trafic
+rubric|de|Vergleicht Farbe mit Schutzrand;Nutzt „seguridad“ und „reducir“;Kausalität klar
+rubric|pt|Contrasta tinta e barreira;Usa 'seguridad' e 'reducir';Liga segurança a fluidez
+
+@ es-wrt-bib2-2
+banner|both
+kind|guided
+title|id|Usulan memperpanjang jam baca malam perpustakaan
+title|en|Extending evening library hours
+title|es|Ampliar horario de biblioteca
+title|fr|Prolonger l’horaire du soir
+title|de|Längere Abendöffnung der Bibliothek
+title|pt|Ampliar o horário da biblioteca
+prompt|id|Tulis 40–75 kata mengusulkan perpustakaan tetap buka hingga pukul 21:00 memakai 'silencio' dan 'ofrecer'.
+prompt|en|Write 40–75 words advocating 9 PM library hours using 'silencio' and 'ofrecer'.
+prompt|es|Escribe 40–75 palabras proponiendo abrir hasta las 21 h con 'silencio' y 'ofrecer'.
+prompt|fr|Écris 40 à 75 mots pour ouvrir jusqu’à 21 h avec « silencio » et « ofrecer ».
+prompt|de|Schreibe 40–75 Wörter für Abendöffnung mit „silencio“ und „ofrecer“.
+prompt|pt|Escreva 40–75 palavras propondo abrir à noite com 'silencio' e 'ofrecer'.
+must|min=36|max=85|kw=silencio|kw=ofrecer,ofrece
+model|Quienes trabajan por turnos o viven en pisos compartidos carecen de un rincón tranquilo al anochecer. Mantener la biblioteca abierta hasta las nueve podría ofrecer buena iluminación, mesas amplias y silencio estable para estudiar sin interrupciones antes de los exámenes de verano.
+rubric|id|Menyebutkan kelompok pengguna yang terbantu;Memakai 'silencio' dan 'ofrecer';Gaya usulan persuasif
+rubric|en|Names who benefits at night;Uses 'silencio' and 'ofrecer';Persuasive proposal tone
+rubric|es|Señala a los beneficiarios;Usa 'silencio' y 'ofrecer';Tono propositivo claro
+rubric|fr|Identifie le public ciblé ;Utilise « silencio » et « ofrecer » ;Ton convaincant
+rubric|de|Benennt betroffene Leser;Nutzt „silencio“ und „ofrecer“;Sachlicher Ton
+rubric|pt|Aponta os beneficiados;Usa 'silencio' e 'ofrecer';Tom persuasivo
+
+@ es-wrt-sombra-2
+banner|both
+kind|guided
+title|id|Pentingnya naungan pohon dan bangku di alun-alun
+title|en|Why plazas need shade trees and benches
+title|es|Plazas con árboles y bancos
+title|fr|Places avec arbres et bancs
+title|de|Schattenbäume und Bänke auf Plätzen
+title|pt|Praças com árvores e bancos
+prompt|id|Tulis 40–75 kata tentang perlunya pohon peneduh dan bangku bagi warga tua memakai 'sombra' dan 'mayores'.
+prompt|en|Write 40–75 words advocating trees and seating for seniors using 'sombra' and 'mayores'.
+prompt|es|Escribe 40–75 palabras pidiendo sombra y bancos con 'sombra' y 'mayores'.
+prompt|fr|Écris 40 à 75 mots pour l’ombre des places avec « sombra » et « mayores ».
+prompt|de|Schreibe 40–75 Wörter über Schattenplätze mit „sombra“ und „mayores“.
+prompt|pt|Escreva 40–75 palavras pedindo sombra e bancos com 'sombra' e 'mayores'.
+must|min=36|max=85|kw=sombra|kw=mayores
+model|Las explanadas de piedra lucen despejadas, pero el sol intenso obliga a los vecinos a encerrarse pronto en casa. Plantar copas frondosas junto a bancos firmes regala sombra fresca e invita a las personas mayores a conversar al aire libre, transformando una plaza vacía en lugar vivo.
+rubric|id|Menunjukkan dampak panas pada ruang batu terbuka;Memakai 'sombra' dan 'mayores';Gambaran penutup yang hangat
+rubric|en|Critiques bare stone glare;Uses 'sombra' and 'mayores';Strong social closing
+rubric|es|Critica la piedra expuesta;Usa 'sombra' y 'mayores';Cierre social vivo
+rubric|fr|Critique la place minérale ;Utilise « sombra » et « mayores » ;Lien social net
+rubric|de|Zeigt Hitze auf kahlen Plätzen;Nutzt „sombra“ und „mayores“;Lebendiges Bild
+rubric|pt|Critica praça sem árvores;Usa 'sombra' e 'mayores';Fechamento humano
+
+@ es-wrt-rep2-2
+banner|both
+kind|guided
+title|id|Memperbaiki perkakas rumah tangga di bengkel warga
+title|en|Community workshops to fix broken goods
+title|es|Reparar aparatos en talleres vecinos
+title|fr|Réparer ensemble au quartier
+title|de|Gemeinsam reparieren statt wegwerfen
+title|pt|Consertar aparelhos no bairro
+prompt|id|Tulis 40–75 kata mengenai manfaat bengkel perbaikan bersama memakai 'reparar' dan 'ahorrar'.
+prompt|en|Write 40–75 words explaining how local repair hubs save resources using 'reparar' and 'ahorrar'.
+prompt|es|Escribe 40–75 palabras sobre talleres de arreglo con 'reparar' y 'ahorrar'.
+prompt|fr|Écris 40 à 75 mots sur les ateliers de réparation avec « reparar » et « ahorrar ».
+prompt|de|Schreibe 40–75 Wörter über Reparaturcafés mit „reparar“ und „ahorrar“.
+prompt|pt|Escreva 40–75 palavras sobre oficinas comunitárias com 'reparar' e 'ahorrar'.
+must|min=36|max=85|kw=reparar|kw=ahorrar,ahorran
+model|Muchas tostadoras y lámparas acaban en la basura cuando basta soldar un cable suelto. Abrir mesas vecinales donde voluntarios enseñen a reparar aparatos permite ahorrar dinero a las familias, reducir residuos electrónicos y transmitir habilidades prácticas útiles a los jóvenes del distrito.
+rubric|id|Menyebut kerusakan ringan yang dapat diperbaiki;Memakai 'reparar' dan 'ahorrar';Menyebut transfer keterampilan antargenerasi
+rubric|en|Notes small fixable flaws;Uses 'reparar' and 'ahorrar';Includes skill sharing
+rubric|es|Señala averías simples;Usa 'reparar' y 'ahorrar';Suma transmisión práctica
+rubric|fr|Cite les pannes bénignes ;Utilise « reparar » et « ahorrar » ;Transmission valorisée
+rubric|de|Nennt einfache Defekte;Nutzt „reparar“ und „ahorrar“;Wissensaustausch
+rubric|pt|Cita defeitos simples;Usa 'reparar' e 'ahorrar';Destaca troca prática
+
+
+@ es-wrt-email-w-v2-2
+banner|both
+kind|guided
+title|id|Surel konfirmasi jadwal
+title|en|Confirming a project timeline
+title|es|Confirmar un calendario
+title|fr|Confirmer un calendrier
+title|de|Zeitplan bestätigen
+title|pt|Confirmar cronograma
+prompt|id|Escribe 30–75 palabras confirmando un calendario de proyecto con 'calendario' y 'confirmar'.
+prompt|en|Escribe 30–75 palabras confirmando un calendario de proyecto con 'calendario' y 'confirmar'.
+prompt|es|Escribe 30–75 palabras confirmando un calendario de proyecto con 'calendario' y 'confirmar'.
+prompt|fr|Escribe 30–75 palabras confirmando un calendario de proyecto con ’calendario’ y ’confirmar’.
+prompt|de|Escribe 30–75 palabras confirmando un calendario de proyecto con 'calendario' y 'confirmar'.
+prompt|pt|Escribe 30–75 palabras confirmando un calendario de proyecto con 'calendario' y 'confirmar'.
+must|min=28|max=85|kw=calendario|kw=confirmar,confirmo
+model|Muchas gracias por enviar ayer el calendario actualizado del proyecto. Escribo para confirmar que nuestro equipo entregará el borrador revisado el miércoles por la mañana, para que todos revisen los datos antes de la reunión del viernes.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ es-wrt-study-w-v2-2
+banner|both
+kind|guided
+title|id|Saran kebiasaan belajar konsisten
+title|en|Advice on steady study habits
+title|es|Consejo sobre hábitos de estudio
+title|fr|Conseil d’étude régulière
+title|de|Rat zu Lerngewohnheiten
+title|pt|Conselho de estudo constante
+prompt|id|Escribe 30–75 palabras explicando por qué estudiar a diario supera al atracón con 'diario' y 'memoria'.
+prompt|en|Escribe 30–75 palabras explicando por qué estudiar a diario supera al atracón con 'diario' y 'memoria'.
+prompt|es|Escribe 30–75 palabras explicando por qué estudiar a diario supera al atracón con 'diario' y 'memoria'.
+prompt|fr|Escribe 30–75 palabras explicando por qué estudiar a diario supera al atracón con ’diario’ y ’memoria’.
+prompt|de|Escribe 30–75 palabras explicando por qué estudiar a diario supera al atracón con 'diario' y 'memoria'.
+prompt|pt|Escribe 30–75 palabras explicando por qué estudiar a diario supera al atracón con 'diario' y 'memoria'.
+must|min=28|max=85|kw=diario|kw=memoria
+model|Estudiar veinte minutos concentrados a diario construye una memoria mucho más firme que leer cuatro horas agotadoras antes de un examen. Los intervalos regulares permiten repasar palabras difíciles con calma y usarlas en contextos reales.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

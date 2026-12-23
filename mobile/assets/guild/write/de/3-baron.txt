@@ -1,0 +1,147 @@
+# Guild write · de · 3-baron
+
+@ de-wrt-papier-3
+banner|both
+kind|guided
+title|id|Membaca naskah panjang di kertas vs layar
+title|en|Long-form reading on paper vs screen
+title|es|Lectura larga en papel vs pantalla
+title|fr|Lire longuement sur papier ou écran
+title|de|Langes Lesen auf Papier oder Bildschirm
+title|pt|Leitura longa no papel vs tela
+prompt|id|Tulis 40–90 kata mengulas keunggulan kertas cetak untuk pendalaman argumen memakai 'Konzentration' dan 'überblick'.
+prompt|en|Write 40–90 words on paper advantages for deep comprehension using 'Konzentration' and 'Überblick'.
+prompt|es|Escribe 40–90 palabras sobre la lectura en papel con 'Konzentration' y 'Überblick'.
+prompt|fr|Écris 40 à 90 mots sur l’atout du papier avec « Konzentration » et « Überblick ».
+prompt|de|Schreibe 40–90 Wörter über gedruckte Texte mit „Konzentration“ und „Überblick“.
+prompt|pt|Escreva 40–90 palavras sobre leitura impressa com 'Konzentration' e 'Überblick'.
+must|min=38|max=95|kw=konzentration|kw=überblick,ueberblick
+model|Für schnelle Suchanfragen sind digitale Dokumente zweifellos praktisch, doch beim endlos langen Scrollen verliert das Auge den räumlichen Überblick über Abschnitte. Gedruckte Seiten hingegen verankern Gedanken fest an Rändern und Ecken ohne blinkende Hinweise. Deswegen fällt ruhige Konzentration bei anspruchsvollen Texten vielen Lernenden auf Papier spürbar leichter.
+rubric|id|Menghargai sisi praktis digital lalu menyebut batasnya;Memakai 'Konzentration' dan 'Überblick';Penghubung kontras ('hingegen', 'deswegen') tepat
+rubric|en|Notes digital strength before spatial limit;Uses 'Konzentration' and 'Überblick';Uses 'hingegen' and 'deswegen'
+rubric|es|Reconoce la utilidad digital antes de criticarla;Usa 'Konzentration' y 'Überblick';Conectores firmes
+rubric|fr|Cite l’atout numérique puis sa limite ;Utilise « Konzentration » et « Überblick » ;Connecteurs nets
+rubric|de|Nennt Vorteil und Grenze sauber;Nutzt „Konzentration“ und „Überblick“;Konnektoren stark
+rubric|pt|Cita mérito digital antes do limite;Usa 'Konzentration' e 'Überblick';Conectivos claros
+
+@ de-wrt-ersatz-3
+banner|both
+kind|guided
+title|id|Kewajiban suku cadang bagi produsen elektronik
+title|en|Spare-part standards for electronics
+title|es|Repuestos obligatorios en electrónica
+title|fr|Pièces détachées obligatoires
+title|de|Pflicht zu Ersatzteilen bei Geräten
+title|pt|Peças de reposição obrigatórias
+prompt|id|Tulis 40–90 kata mendukung hak perbaikan agar baterai mudah diganti memakai 'Akku' dan 'Müll'.
+prompt|en|Write 40–90 words backing replaceable batteries and repair rules using 'Akku' and 'Müll'.
+prompt|es|Escribe 40–90 palabras sobre baterías reemplazables con 'Akku' y 'Müll'.
+prompt|fr|Écris 40 à 90 mots pour des batteries remplaçables avec « Akku » et « Müll ».
+prompt|de|Schreibe 40–90 Wörter über tauschbare Akkus mit „Akku“ und „Müll“.
+prompt|pt|Escreva 40–90 palavras defendendo baterias trocáveis com 'Akku' e 'Müll'.
+must|min=38|max=95|kw=akku,akkus|kw=müll,muell
+model|Verklebte Gehäuse verwandeln schon einen schwachen Akku in vermeidbaren Elektroschrott und treiben funktionierende Platinen verfrüht auf den Müll. Verpflichtende Standards für genormte Ersatzteile würden kleinen Werkstätten erlauben, Geräte binnen Minuten zu retten. So schrumpfen Folgekosten für Bürger, ohne dass Hersteller echte technische Neuerungen aufgeben müssten.
+rubric|id|Mengaitkan desain lem dengan pemborosan elektronik;Memakai 'Akku' dan 'Müll';Menjaga argumen bebas hambatan inovasi
+rubric|en|Links glued design to e-waste;Uses 'Akku' and 'Müll';Addresses innovation fear
+rubric|es|Asocia el pegado con basura electrónica;Usa 'Akku' y 'Müll';Responde al argumento innovador
+rubric|fr|Relie collage et déchets ;Utilise « Akku » et « Müll » ;Répond sur l’innovation
+rubric|de|Verknüpft Verklebung mit Schrott;Nutzt „Akku“ und „Müll“;Greift Innovationseinwand auf
+rubric|pt|Liga peças coladas ao lixo;Usa 'Akku' e 'Müll';Responde sobre inovação
+
+@ de-wrt-gap-3
+banner|both
+kind|guided
+title|id|Menilai tahun orientasi kerja sebelum kuliah
+title|en|Gap year before university
+title|es|Año de orientación antes de estudiar
+title|fr|Année de césure avant l’université
+title|de|Orientierungsjahr vor dem Studium
+title|pt|Ano prático antes da faculdade
+prompt|id|Tulis 40–90 kata membandingkan masuk kuliah langsung dengan bekerja atau menjadi relawan setahun memakai 'Erfahrung' dan 'Ziel'.
+prompt|en|Write 40–90 words weighing direct university entry vs a structured work year using 'Erfahrung' and 'Ziel'.
+prompt|es|Escribe 40–90 palabras sopesando un año previo laboral con 'Erfahrung' y 'Ziel'.
+prompt|fr|Écris 40 à 90 mots sur une césure avant la fac avec « Erfahrung » et « Ziel ».
+prompt|de|Schreibe 40–90 Wörter über ein Zwischenjahr vor dem Studium mit „Erfahrung“ und „Ziel“.
+prompt|pt|Escreva 40–90 palavras comparando entrada direta e ano prático com 'Erfahrung' e 'Ziel'.
+must|min=38|max=95|kw=erfahrung,erfahrungen|kw=ziel,ziele
+model|Wer nahtlos vom Gymnasium an die Universität wechselt, behält den gewohnten Lernrhythmus meist mühelos bei. Dennoch schenkt ein geplantes Praxisjahr wertvolle berufliche Erfahrung und schärft das eigene akademische Ziel spürbar. Entscheidend bleibt lediglich, diese Monate verbindlich zu strukturieren statt sie planlos verstreichen zu lassen.
+rubric|id|Menyeimbangkan kedua jalur secara objektif;Memakai 'Erfahrung' dan 'Ziel';Kesimpulan menyebut syarat perencanaan
+rubric|en|Presents both paths fairly;Uses 'Erfahrung' and 'Ziel';Adds clear structural condition
+rubric|es|Equilibra ambas vías;Usa 'Erfahrung' y 'Ziel';Añade condición clara
+rubric|fr|Pèse les deux voies ;Utilise « Erfahrung » et « Ziel » ;Pose une condition claire
+rubric|de|Wägt beide Wege fair ab;Nutzt „Erfahrung“ und „Ziel“;Nennt klare Bedingung
+rubric|pt|Equilibra os dois caminhos;Usa 'Erfahrung' e 'Ziel';Define condição clara
+
+@ de-wrt-laden-3
+banner|both
+kind|guided
+title|id|Peran toko buku dan kerajinan di pusat kota
+title|en|Independent shops in town centers
+title|es|Comercios propios en el centro urbano
+title|fr|Commerces indépendants au centre-ville
+title|de|Kleine Läden für lebendige Innenstädte
+title|pt|Lojas independentes nos centros
+prompt|id|Tulis 40–90 kata membahas nilai toko mandiri terhadap karakter jalan kota memakai 'Vielfalt' dan 'Miete'.
+prompt|en|Write 40–90 words on how small independent shops shape city character using 'Vielfalt' and 'Miete'.
+prompt|es|Escribe 40–90 palabras sobre comercio local con 'Vielfalt' y 'Miete'.
+prompt|fr|Écris 40 à 90 mots sur les boutiques locales avec « Vielfalt » et « Miete ».
+prompt|de|Schreibe 40–90 Wörter über inhabergeführte Läden mit „Vielfalt“ und „Miete“.
+prompt|pt|Escreva 40–90 palavras sobre lojas próprias no centro usando 'Vielfalt' e 'Miete'.
+must|min=38|max=95|kw=vielfalt|kw=miete,mieten
+model|Gleichförmige Filialketten garantieren zwar schnelle Verlässlichkeit, lassen Einkaufsstraßen zwischen verschiedenen Städten jedoch austauschbar wirken. Kleine Bäcker und Buchhandlungen hingegen bewahren lebendige Vielfalt und beraten persönlich vor Ort. Oft entscheidet erst eine bezahlbare Miete darüber, ob fachkundiges Handwerk sichtbar bleibt oder verdrängt wird.
+rubric|id|Membandingkan jaringan seragam dengan toko berkarakter;Memakai 'Vielfalt' dan 'Miete';Gaya Goethe B2 rapi
+rubric|en|Contrasts uniform chains with diversity;Uses 'Vielfalt' and 'Miete';Strong B2 tone
+rubric|es|Contrasta cadenas y diversidad;Usa 'Vielfalt' y 'Miete';Tono B2 limpio
+rubric|fr|Oppose chaînes et diversité ;Utilise « Vielfalt » et « Miete » ;Ton B2 juste
+rubric|de|Vergleicht Ketten mit Vielfalt;Nutzt „Vielfalt“ und „Miete“;Sauberer B2-Stil
+rubric|pt|Contrasta redes e variedade;Usa 'Vielfalt' e 'Miete';Tom B2 firme
+
+
+@ de-wrt-transit-w-v2-3
+banner|both
+kind|guided
+title|id|Opini transportasi umum gratis
+title|en|Opinion on low-fare transit
+title|es|Opinión sobre transporte público
+title|fr|Avis sur les transports publics
+title|de|Meinung zum Nahverkehr
+title|pt|Opinião sobre transporte público
+prompt|id|Schreibe 40–90 Wörter über günstigen Nahverkehr mit „jedoch“ und „Pendler“.
+prompt|en|Schreibe 40–90 Wörter über günstigen Nahverkehr mit „jedoch“ und „Pendler“.
+prompt|es|Schreibe 40–90 Wörter über günstigen Nahverkehr mit „jedoch“ und „Pendler“.
+prompt|fr|Schreibe 40–90 Wörter über günstigen Nahverkehr mit „jedoch“ und „Pendler“.
+prompt|de|Schreibe 40–90 Wörter über günstigen Nahverkehr mit „jedoch“ und „Pendler“.
+prompt|pt|Schreibe 40–90 Wörter über günstigen Nahverkehr mit „jedoch“ und „Pendler“.
+must|min=35|max=105|kw=jedoch|kw=pendler
+model|Günstige Stadtbusse helfen täglichen Pendlern beim Sparen und entlasten zugleich den Innenstadtverkehr deutlich. Niedrige Preise allein reichen jedoch nicht aus, wenn Städte nicht auch in pünktliche Linien und saubere Haltestellen investieren. Steigt die Verlässlichkeit, wechseln selbst überzeugte Autofahrer gern.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ de-wrt-library-w-v2-3
+banner|both
+kind|guided
+title|id|Peran perpustakaan umum modern
+title|en|Role of modern public libraries
+title|es|Papel de las bibliotecas públicas
+title|fr|Rôle des bibliothèques publiques
+title|de|Rolle öffentlicher Bibliotheken
+title|pt|Papel das bibliotecas públicas
+prompt|id|Schreibe 40–90 Wörter über Bibliotheken im digitalen Zeitalter mit „Gemeinschaft“ und „obwohl“.
+prompt|en|Schreibe 40–90 Wörter über Bibliotheken im digitalen Zeitalter mit „Gemeinschaft“ und „obwohl“.
+prompt|es|Schreibe 40–90 Wörter über Bibliotheken im digitalen Zeitalter mit „Gemeinschaft“ und „obwohl“.
+prompt|fr|Schreibe 40–90 Wörter über Bibliotheken im digitalen Zeitalter mit „Gemeinschaft“ und „obwohl“.
+prompt|de|Schreibe 40–90 Wörter über Bibliotheken im digitalen Zeitalter mit „Gemeinschaft“ und „obwohl“.
+prompt|pt|Schreibe 40–90 Wörter über Bibliotheken im digitalen Zeitalter mit „Gemeinschaft“ und „obwohl“.
+must|min=35|max=105|kw=gemeinschaft|kw=obwohl
+model|Obwohl digitale Texte heute rasch online verfügbar sind, bleiben öffentliche Bibliotheken unersetzliche Orte für jede Gemeinschaft. Sie bieten ruhige Arbeitsplätze, verlässliches Netz und offene Kurse ohne Eintrittsgebühr. Wer diese geteilten Räume pflegt, schützt echte Chancengleichheit für alle Generationen.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

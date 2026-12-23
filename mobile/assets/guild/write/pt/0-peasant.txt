@@ -1,0 +1,147 @@
+# Guild write · pt · 0-peasant
+
+@ pt-wrt-intro-0
+banner|both
+kind|structured
+title|id|Kartu perkenalan singkat
+title|en|Short intro card
+title|es|Tarjeta de presentación
+title|fr|Carte de présentation
+title|de|Kurze Vorstellung
+title|pt|Cartão de apresentação
+prompt|id|Tulis 18–45 kata bahasa Portugis memperkenalkan nama, kota, dan tujuan belajar memakai 'chamo' dan 'aprender'.
+prompt|en|Write 18–45 words introducing yourself using 'chamo' and 'aprender'.
+prompt|es|Escribe 18–45 palabras presentándote con 'chamo' y 'aprender'.
+prompt|fr|Écris 18 à 45 mots pour te présenter avec « chamo » et « aprender ».
+prompt|de|Schreibe 18–45 Wörter über dich mit „chamo“ und „aprender“.
+prompt|pt|Escreva 18–45 palavras se apresentando com 'chamo' e 'aprender'.
+must|min=16|max=55|kw=chamo|kw=aprender
+model|Olá, eu me chamo Tiago e moro em Manaus. Leio histórias curtas toda noite porque quero aprender português claro para viajar e conversar.
+rubric|id|Menyebut nama dan kota tinggal;Memakai 'chamo' dan 'aprender' dengan tepat;Menjelaskan alasan belajar secara rapi
+rubric|en|States name and hometown;Uses 'chamo' and 'aprender';Clear closing reason
+rubric|es|Dice nombre y ciudad;Usa 'chamo' y 'aprender';Motivo claro
+rubric|fr|Indique nom et ville ;Utilise « chamo » et « aprender » ;Motif net
+rubric|de|Nennt Name und Stadt;Nutzt „chamo“ und „aprender“;Klarer Grund
+rubric|pt|Cita nome e cidade;Usa 'chamo' e 'aprender';Motivo claro
+
+@ pt-wrt-manha-0
+banner|both
+kind|structured
+title|id|Catatan rutinitas pagi
+title|en|Morning routine note
+title|es|Nota matinal
+title|fr|Note sur la matinée
+title|de|Morgenroutine
+title|pt|Rotina da manhã
+prompt|id|Tulis 18–45 kata tentang kebiasaan pagimu memakai 'manhã' dan 'antes'.
+prompt|en|Write 18–45 words on morning habits using 'manhã' and 'antes'.
+prompt|es|Escribe 18–45 palabras sobre tu mañana con 'manhã' y 'antes'.
+prompt|fr|Écris 18 à 45 mots sur ton matin avec « manhã » et « antes ».
+prompt|de|Schreibe 18–45 Wörter über deinen Morgen mit „manhã“ und „antes“.
+prompt|pt|Escreva 18–45 palavras sobre sua manhã com 'manhã' e 'antes'.
+must|min=16|max=55|kw=manhã,manha|kw=antes
+model|Toda manhã eu acordo às seis e tomo um copo grande de água. Sempre releio meu caderno dez minutos antes de tomar café com pão.
+rubric|id|Urutan kegiatan pagi tersusun logis;Memakai 'manhã' dan 'antes';Kata kerja waktu kini konsisten
+rubric|en|Logical morning sequence;Uses 'manhã' and 'antes';Consistent present tense
+rubric|es|Secuencia matinal lógica;Usa 'manhã' y 'antes';Presente coherente
+rubric|fr|Suite logique du matin ;Utilise « manhã » et « antes » ;Présent régulier
+rubric|de|Logischer Morgenablauf;Nutzt „manhã“ und „antes“;Präsens schlüssig
+rubric|pt|Sequência lógica matinal;Usa 'manhã' e 'antes';Presente coerente
+
+@ pt-wrt-jantar-0
+banner|both
+kind|structured
+title|id|Masakan akhir pekan bersama keluarga
+title|en|Weekend meal with family
+title|es|Comida familiar del domingo
+title|fr|Repas du week-end en famille
+title|de|Wochenendessen in Familie
+title|pt|Refeição de fim de semana
+prompt|id|Tulis 18–45 kata tentang memasak akhir pekan bersama keluarga memakai 'cozinhar' dan 'juntos'.
+prompt|en|Write 18–45 words on weekend family cooking using 'cozinhar' and 'juntos'.
+prompt|es|Escribe 18–45 palabras sobre cocinar con 'cozinhar' y 'juntos'.
+prompt|fr|Écris 18 à 45 mots sur la cuisine avec « cozinhar » et « juntos ».
+prompt|de|Schreibe 18–45 Wörter übers Kochen mit „cozinhar“ und „juntos“.
+prompt|pt|Escreva 18–45 palavras sobre cozinhar em família com 'cozinhar' e 'juntos'.
+must|min=16|max=55|kw=cozinhar,cozinhamos|kw=juntos,juntas
+model|No domingo gostamos muito de cozinhar arroz com feijão fresco e legumes em casa. Arrumamos a mesa cedo e comemos juntos ouvindo música calma.
+rubric|id|Menyebut hidangan dan suasana kebersamaan;Memakai 'cozinhar' dan 'juntos';Kalimat utuh bersambung alami
+rubric|en|Mentions dish and company;Uses 'cozinhar' and 'juntos';Smooth complete sentences
+rubric|es|Nombra plato y ambiente;Usa 'cozinhar' y 'juntos';Frases completas
+rubric|fr|Cite plat et ambiance ;Utilise « cozinhar » et « juntos » ;Phrases complètes
+rubric|de|Nennt Gericht und Runde;Nutzt „cozinhar“ und „juntos“;Vollständige Sätze
+rubric|pt|Cita prato e companhia;Usa 'cozinhar' e 'juntos';Frases completas
+
+@ pt-wrt-aviso-0
+banner|both
+kind|structured
+title|id|Pesan singkat menunggu teman di taman
+title|en|Note waiting in the park
+title|es|Aviso rápido de espera en parque
+title|fr|Petit mot d’attente au parc
+title|de|Kurze Notiz im Park
+title|pt|Recado de espera no parque
+prompt|id|Tulis 18–45 kata memberi tahu teman kamu menunggu di taman memakai 'parque' dan 'espero'.
+prompt|en|Write 18–45 words letting a friend know where you wait using 'parque' and 'espero'.
+prompt|es|Escribe 18–45 palabras avisando dónde esperas con 'parque' y 'espero'.
+prompt|fr|Écris 18 à 45 mots pour dire où tu attends avec « parque » et « espero ».
+prompt|de|Schreibe 18–45 Wörter an einen Freund mit „parque“ und „espero“.
+prompt|pt|Escreva 18–45 palavras avisando onde espera com 'parque' e 'espero'.
+must|min=16|max=55|kw=parque|kw=espero
+model|Oi Rafael, já cheguei ao pequeno parque atrás da igreja antiga. Estou lendo sentado perto do lago tranquilo e te espero aqui sem pressa.
+rubric|id|Lokasi pertemuan dijelaskan jelas;Memakai 'parque' dan 'espero';Sapaan dan penutup akrab alami
+rubric|en|Clear location and mood;Uses 'parque' and 'espero';Natural Brazilian phrasing
+rubric|es|Indica lugar y tono cercano;Usa 'parque' y 'espero';Expresión natural
+rubric|fr|Donne le lieu exact ;Utilise « parque » et « espero » ;Ton naturel
+rubric|de|Nennt Treffpunkt klar;Nutzt „parque“ und „espero“;Natürlicher Ton
+rubric|pt|Informa o ponto exato;Usa 'parque' e 'espero';Tom natural
+
+
+@ pt-wrt-friend-v2-0
+banner|both
+kind|structured
+title|id|Surat singkat untuk sahabat
+title|en|Short note to a friend
+title|es|Nota breve a un amigo
+title|fr|Petit mot à un ami
+title|de|Kurze Nachricht an einen Freund
+title|pt|Bilhete curto a um amigo
+prompt|id|Escreva 18–45 palavras convidando um amigo para tomar chá com 'chá' e 'domingo'.
+prompt|en|Escreva 18–45 palavras convidando um amigo para tomar chá com 'chá' e 'domingo'.
+prompt|es|Escreva 18–45 palavras convidando um amigo para tomar chá com 'chá' e 'domingo'.
+prompt|fr|Escreva 18–45 palavras convidando um amigo para tomar chá com ’chá’ e ’domingo’.
+prompt|de|Escreva 18–45 palavras convidando um amigo para tomar chá com 'chá' e 'domingo'.
+prompt|pt|Escreva 18–45 palavras convidando um amigo para tomar chá com 'chá' e 'domingo'.
+must|min=16|max=55|kw=cha,chá|kw=domingo
+model|Olá Marina, você gostaria de tomar um chá quente comigo neste domingo à tarde? Podemos sentar no jardim tranquilo e conversar sobre nossos livros preferidos.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ pt-wrt-market-w-v2-0
+banner|both
+kind|structured
+title|id|Daftar belanja pasar
+title|en|Market shopping note
+title|es|Nota de compras en el mercado
+title|fr|Liste du marché
+title|de|Einkaufsnotiz für den Markt
+title|pt|Nota de compras na feira
+prompt|id|Escreva 18–45 palavras sobre compras na feira usando 'fresco' e 'cesto'.
+prompt|en|Escreva 18–45 palavras sobre compras na feira usando 'fresco' e 'cesto'.
+prompt|es|Escreva 18–45 palavras sobre compras na feira usando 'fresco' e 'cesto'.
+prompt|fr|Escreva 18–45 palavras sobre compras na feira usando ’fresco’ e ’cesto’.
+prompt|de|Escreva 18–45 palavras sobre compras na feira usando 'fresco' e 'cesto'.
+prompt|pt|Escreva 18–45 palavras sobre compras na feira usando 'fresco' e 'cesto'.
+must|min=16|max=55|kw=fresco,fresca,frescos,frescas|kw=cesto
+model|Todo sábado levo um pequeno cesto até a feira do bairro. Compro maçãs frescas, pão quente e ervas verdes para preparar o jantar em família.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

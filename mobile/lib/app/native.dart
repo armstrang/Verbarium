@@ -80,5 +80,41 @@ class Native {
 
   /// says [text] aloud with the phone's own voice for [lang] (a BCP-47 tag such as en-GB): 'ok', 'starting' (the
   /// engine wakes up and speaks a moment later), 'nolang' (no voice for it installed), null outside Android
-  static Future<String?> speak(String text, String lang) => _call<String>('speak', {'text': text, 'lang': lang});
+  static Future<String?> speak(String text, String lang, {double rate = 1.0}) =>
+      _call<String>('speak', {'text': text, 'lang': lang, 'rate': rate});
+  static Future<void> speakStop() => _call<void>('speakStop');
+
+  static void Function(Map<String, dynamic> event)? _sttListener;
+  static bool _handlerRegistered = false;
+
+  static void setSttListener(void Function(Map<String, dynamic> event)? listener) {
+    _sttListener = listener;
+    if (off || kIsWeb || !Platform.isAndroid || _handlerRegistered) return;
+    _handlerRegistered = true;
+    _ch.setMethodCallHandler((call) async {
+      if (call.method == 'sttEvent' && call.arguments is Map) {
+        final raw = call.arguments as Map;
+        final ev = <String, dynamic>{
+          for (final e in raw.entries) '${e.key}': e.value,
+        };
+        _sttListener?.call(ev);
+      }
+    });
+  }
+
+  /// 'ondevice' | 'offline_legacy' | 'shadow_only'
+  static Future<String> sttCapability(String lang) async =>
+      await _call<String>('sttCapability', {'lang': lang}) ?? 'shadow_only';
+
+  /// 'ok' | 'denied' | 'unavailable'
+  static Future<String> sttStart(String lang) async =>
+      await _call<String>('sttStart', {'lang': lang}) ?? 'unavailable';
+
+  static Future<void> sttStop() => _call<void>('sttStop');
+
+  /// Offline shadowing fallback (temp file in cacheDir, wiped on exit)
+  static Future<bool> recStart() async => await _call<bool>('recStart') ?? false;
+  static Future<bool> recStop() async => await _call<bool>('recStop') ?? false;
+  static Future<bool> recPlay() async => await _call<bool>('recPlay') ?? false;
+  static Future<void> recClear() => _call<void>('recClear');
 }

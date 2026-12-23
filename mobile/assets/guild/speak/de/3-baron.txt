@@ -1,0 +1,146 @@
+# Guild speak · de · 3-baron
+
+@ de-spk-transit-3
+banner|both
+mode|respond
+title|id|Mengusulkan tiket transportasi seragam
+title|en|Proposing unified regional transit passes
+title|es|Proponer abono regional único
+title|fr|Proposer un tarif unique régional
+title|de|Einheitliches Nahverkehrsticket vorschlagen
+title|pt|Propor passe único regional
+prompt|id|Jelaskan bahwa tarif tunggal mempermudah komuter berpindah kereta dan bus.
+prompt|en|Explain why a single ticket encourages daily switching from cars.
+prompt|es|Explica por qué un abono único atrae a viajeros.
+prompt|fr|Explique pourquoi un billet unique attire les usagers.
+prompt|de|Erkläre den Nutzen eines einfachen Verbundtickets.
+prompt|pt|Explique como um bilhete único atrai passageiros.
+say|Ein einfaches Ticket für Bus und Bahn senkt Hürden im Alltag spürbar.
+accept|ein einfaches ticket für bus und bahn senkt hürden im alltag spürbar
+tip|id|Tekankan kata kerja inti 'senkt' sebelum 'Hürden'.
+tip|en|Stress the main verb 'senkt'.
+tip|es|Acentúa el verbo principal 'senkt'.
+tip|fr|Accentue le verbe « senkt ».
+tip|de|Betone das Verb „senkt“ deutlich.
+tip|pt|Acentue o verbo principal 'senkt'.
+
+@ de-spk-paper-3
+banner|both
+mode|read_aloud
+title|id|Membaca laporan penghematan energi gedung
+title|en|Reading building insulation findings
+title|es|Leer informe sobre aislamiento térmico
+title|fr|Lire un rapport d’isolation
+title|de|Dämmungsbericht vorlesen
+title|pt|Ler relatório de isolamento térmico
+prompt|id|Bacakan kalimat informasi B2 dengan ritme berita radio.
+prompt|en|Deliver this B2 report in a calm radio announcer pace.
+prompt|es|Lee este dato B2 con ritmo de radio.
+prompt|fr|Lis cet extrait B2 au rythme d’un journal radio.
+prompt|de|Lies den Satz im ruhigen Nachrichtenton.
+prompt|pt|Leia o trecho B2 em ritmo de noticiário.
+say|Gut gedämmte Altbauten verbrauchen im Winter fast ein Drittel weniger Wärme.
+accept|gut gedämmte altbauten verbrauchen im winter fast ein drittel weniger wärme
+tip|id|Jangan memotong gugus bunyi '-au-' di Altbauten.
+tip|en|Pronounce both parts of the compound 'Altbauten'.
+tip|es|Separa con claridad los elementos de 'Altbauten'.
+tip|fr|Articule clairement « Altbauten ».
+tip|de|Sprich „Altbauten“ klangvoll aus.
+tip|pt|Articule claramente 'Altbauten'.
+
+@ de-spk-media-3
+banner|both
+mode|respond
+title|id|Menilai aturan bebas ponsel di kelas
+title|en|Evaluating phone-free classrooms
+title|es|Debatir aulas sin móviles
+title|fr|Évaluer l’école sans smartphone
+title|de|Handyfreie Klassenräume bewerten
+title|pt|Avaliar salas sem celulares
+prompt|id|Akui manfaat kamus digital namun dukung kelas tanpa gangguan notifikasi.
+prompt|en|Balance digital lookups against uninterrupted focus in class.
+prompt|es|Equilibra consulta digital y atención continua.
+prompt|fr|Compare consultation utile et perte d’attention.
+prompt|de|Wäge Nachschlagen gegen ungestörte Konzentration ab.
+prompt|pt|Equilibre pesquisa digital e concentração sem alertas.
+say|Digitale Wörterbücher helfen kurzfristig, doch stille Klassen fördern echtes Zuhören.
+accept|digitale wörterbücher helfen kurzfristig doch stille klassen fördern echtes zuhören
+tip|id|Kata 'doch' menciptakan pergeseran gagasan yang jelas.
+tip|en|Use 'doch' to pivot cleanly to your main point.
+tip|es|'Doch' introduce con fuerza el contrapunto.
+tip|fr|« Doch » marque nettement le basculement.
+tip|de|„Doch“ leitet klar den Gegenpunkt ein.
+tip|pt|'Doch' introduz bem o contraponto.
+
+@ de-spk-arch-3
+banner|both
+mode|read_aloud
+title|id|Membahas pelestarian stasiun bersejarah
+title|en|Preserving old train halls
+title|es|Conservar estaciones históricas
+title|fr|Préserver les gares anciennes
+title|de|Erhalt alter Bahnhöfe
+title|pt|Preservar estações antigas
+prompt|id|Baca dengan intonasi naik sedikit sebelum koma.
+prompt|en|Lift slightly at the comma to keep the flow alive.
+prompt|es|Sube levemente antes de la coma.
+prompt|fr|Lève légèrement le ton avant la virgule.
+prompt|de|Halte vor dem Komma die Spannung leicht oben.
+prompt|pt|Suba levemente o tom antes da vírgula.
+say|Statt alte Bahnsteige abzureißen, verwandelt die Stadt sie in lebendige Markthallen.
+accept|statt alte bahnsteige abzureißen verwandelt die stadt sie in lebendige markthallen
+tip|id|Perhatikan posisi kata kerja 'verwandelt' langsung sesudah frasa infinitif.
+tip|en|Notice 'verwandelt' comes immediately after the comma.
+tip|es|Observa 'verwandelt' justo tras la coma.
+tip|fr|Repère « verwandelt » juste après la virgule.
+tip|de|Beachte das Verb „verwandelt“ direkt nach dem Komma.
+tip|pt|Observe 'verwandelt' logo após a vírgula.
+
+
+@ de-spk-radweg-v2-3
+banner|both
+mode|read_aloud
+title|id|Jalur sepeda yang aman
+title|en|Safe urban bike lanes
+title|es|Carriles bici seguros
+title|fr|Pistes cyclables sûres
+title|de|Sichere Radwege
+title|pt|Ciclovias seguras
+prompt|id|Bacakan argumen transportasi berkelanjutan.
+prompt|en|Read an argument for sustainable transit.
+prompt|es|Lee un argumento de movilidad.
+prompt|fr|Lis un argument de mobilité.
+prompt|de|Lies das Mobilitätsargument vor.
+prompt|pt|Leia argumento de mobilidade.
+say|Geschützte Radwege entlasten den Verkehr und machen den täglichen Arbeitsweg für Familien deutlich sicherer.
+accept|geschutzte radwege entlasten den verkehr und machen den taglichen arbeitsweg fur familien deutlich sicherer
+tip|id|Tekankan 'entlasten' dan 'deutlich sicherer'.
+tip|en|Stress 'entlasten' and 'deutlich sicherer'.
+tip|es|Enfatiza 'entlasten'.
+tip|fr|Accentue « entlasten ».
+tip|de|Betone „entlasten“ klar.
+tip|pt|Enfatize 'entlasten'.
+
+@ de-spk-hybrid-v2-3
+banner|both
+mode|respond
+title|id|Kerja hibrida di tim
+title|en|Hybrid teamwork
+title|es|Trabajo híbrido
+title|fr|Travail hybride
+title|de|Hybrides Arbeiten
+title|pt|Trabalho híbrido
+prompt|id|Jelaskan syarat keberhasilan kerja hibrida.
+prompt|en|Explain the condition for effective hybrid work.
+prompt|es|Explica la condición del trabajo híbrido.
+prompt|fr|Explique la condition du travail hybride.
+prompt|de|Erkläre die Bedingung für hybride Arbeit.
+prompt|pt|Explique a condição do trabalho híbrido.
+say|Hybride Modelle fördern konzentriertes Arbeiten, sofern Teams zwei feste Tage für gemeinsame Planung einplanen.
+accept|hybride modelle fordern konzentriertes arbeiten sofern teams zwei feste tage fur gemeinsame planung einplanen
+tip|id|Beri jeda tipis sebelum 'sofern'.
+tip|en|Pause briefly before 'sofern'.
+tip|es|Pausa breve antes de 'sofern'.
+tip|fr|Pause courte avant « sofern ».
+tip|de|Kurze Pause vor „sofern“.
+tip|pt|Pausa leve antes de 'sofern'.

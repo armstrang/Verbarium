@@ -1,0 +1,146 @@
+# Guild speak · pt · 3-baron
+
+@ pt-spk-verde-3
+banner|both
+mode|respond
+title|id|Membela penanaman pohon teduh di jalan kota
+title|en|Advocating shaded avenues downtown
+title|es|Defender avenidas arboladas
+title|fr|Défendre les avenues arborées
+title|de|Begrünte Straßen verteidigen
+title|pt|Defender avenidas arborizadas
+prompt|id|Jelaskan dampak pepohonan jalanan terhadap suhu panas dan pertemuan warga.
+prompt|en|Explain how shaded trees reduce summer heat and revive sidewalks.
+prompt|es|Explica cómo el arbolado alivia el calor.
+prompt|fr|Explique comment l’ombre rafraîchit la rue.
+prompt|de|Erkläre, wie Stadtbäume Hitze mindern.
+prompt|pt|Explique como árvores reduzem o calor.
+say|Plantar árvores em cada avenida reduz o calor intenso e aproxima os moradores.
+accept|plantar árvores em cada avenida reduz o calor intenso e aproxima os moradores
+tip|id|Subjek infinitif 'Plantar...' membangun gaya argumen Celpe-Bras B2.
+tip|en|Starting with infinitive 'Plantar...' creates authoritative tone.
+tip|es|Abrir con infinitivo da solidez B2.
+tip|fr|L’infinitif sujet affermit le propos B2.
+tip|de|Der Infinitiv am Beginn trägt B2-Kraft.
+tip|pt|Iniciar com infinitivo dá firmeza B2.
+
+@ pt-spk-solar-3
+banner|both
+mode|read_aloud
+title|id|Membaca ringkasan laporan energi surya
+title|en|Reading solar investment report
+title|es|Leer informe sobre energía solar
+title|fr|Lire un bilan sur l’énergie solaire
+title|de|Solarbericht vorlesen
+title|pt|Ler relatório sobre energia solar
+prompt|id|Jaga penghubung 'Embora' bersama subjungtif 'exijam'.
+prompt|en|Deliver 'Embora ... exijam' cleanly past the comma.
+prompt|es|Mantén el subjuntivo 'exijam' tras 'Embora'.
+prompt|fr|Enchaîne « Embora » suivi du subjonctif.
+prompt|de|Sprich „Embora“ sauber mit „exijam“.
+prompt|pt|Leia 'Embora' com subjuntivo natural.
+say|Embora painéis solares exijam gasto inicial, as casas recuperam o valor rapidamente.
+accept|embora painéis solares exijam gasto inicial as casas recuperam o valor rapidamente
+tip|id|Bunyi sengau akhir '-am' pada 'exijam' tak bertekanan (tekanan pada '-xi-').
+tip|en|Keep stress on '-xi-' in 'exijam', not the ending.
+tip|es|Mantén el acento prosódico en '-xi-' de 'exijam'.
+tip|fr|Place l’accent sur « -xi- » dans « exijam ».
+tip|de|Betone „-xi-“ in „exijam“.
+tip|pt|Acentue a sílaba '-xi-' em 'exijam'.
+
+@ pt-spk-celular-3
+banner|both
+mode|respond
+title|id|Menimbang aturan bebas ponsel di ruang kuliah
+title|en|Weighing phone rules in classrooms
+title|es|Debatir móviles en clase
+title|fr|Débattre du portable en cours
+title|de|Handyregeln im Hörsaal abwägen
+title|pt|Avaliar celulares em sala de aula
+prompt|id|Akui manfaat kamus cepat tetapi utamakan suasana menyimak tanpa notifikasi.
+prompt|en|Credit fast lookups while defending uninterrupted listening.
+prompt|es|Reconoce el diccionario antes de priorizar la escucha.
+prompt|fr|Reconnais l’aide ponctuelle puis défends l’écoute.
+prompt|de|Nenne erst Nachschlagen, dann ruhige Aufmerksamkeit.
+prompt|pt|Reconheça a consulta antes de defender a escuta.
+say|Consultar dúvidas ajuda às vezes, porém uma sala sem alertas protege a atenção.
+accept|consultar dúvidas ajuda às vezes porém uma sala sem alertas protege a atenção
+tip|id|Kata hubung formal 'porém' sangat efektif dalam presentasi.
+tip|en|'Porém' adds polished B2 transition.
+tip|es|'Porém' aporta transición cuidada.
+tip|fr|« Porém » assure une transition soignée.
+tip|de|„Porém“ setzt eine klare B2-Wende.
+tip|pt|'Porém' garante transição elegante.
+
+@ pt-spk-estacao-3
+banner|both
+mode|read_aloud
+title|id|Pelestarian stasiun lama menjadi pasar warga
+title|en|Converting historic platforms into market halls
+title|es|Transformar andenes en mercado
+title|fr|Réhabiliter d’anciens quais en halle
+title|de|Alte Bahnsteige als Markthalle nutzen
+title|pt|Transformar antigas estações
+prompt|id|Ucapkan ungkapan 'Em vez de' menyatu sebelum 'demolir'.
+prompt|en|Link 'Em vez de' smoothly into 'demolir'.
+prompt|es|Enlaza 'Em vez de' con 'demolir'.
+prompt|fr|Ligue « Em vez de » avec « demolir ».
+prompt|de|Verbinde „Em vez de“ weich.
+prompt|pt|Ligue suavemente 'Em vez de demolir'.
+say|Em vez de demolir as plataformas antigas, o bairro transformou tudo em mercado coberto.
+accept|em vez de demolir as plataformas antigas o bairro transformou tudo em mercado coberto
+tip|id|Bunyi 'r' akhir di 'demolir' bergeser ringan.
+tip|en|Finish infinitive 'demolir' cleanly.
+tip|es|Articula la 'r' final de 'demolir'.
+tip|fr|Fais entendre le « r » final de « demolir ».
+tip|de|Sprich das „r“ in „demolir“ sauber.
+tip|pt|Articule o 'r' final em 'demolir'.
+
+
+@ pt-spk-ciclovia-v2-3
+banner|both
+mode|read_aloud
+title|id|Jalur sepeda kota
+title|en|Urban bike lanes
+title|es|Carriles bici
+title|fr|Pistes cyclables
+title|de|Radwege
+title|pt|Ciclovias protegidas
+prompt|id|Bacakan argumen transportasi aman.
+prompt|en|Read an argument for safe transit.
+prompt|es|Lee el argumento de movilidad.
+prompt|fr|Lis l’argument de mobilité.
+prompt|de|Lies das Argument vor.
+prompt|pt|Leia o argumento.
+say|Ampliar ciclovias protegidas reduz o trânsito e torna o trajeto diário mais seguro para as famílias.
+accept|ampliar ciclovias protegidas reduz o transito e torna o trajeto diario mais seguro para as familias
+tip|id|Jaga ritme rata pada 'trajeto diário'.
+tip|en|Keep steady rhythm on 'trajeto diário'.
+tip|es|Ritmo firme en 'trajeto diário'.
+tip|fr|Rythme stable sur « trajeto diário ».
+tip|de|Ruhiger Takt bei „trajeto diário“.
+tip|pt|Ritmo firme em 'trajeto diário'.
+
+@ pt-spk-hibrido-v2-3
+banner|both
+mode|respond
+title|id|Kebijakan kerja hibrida
+title|en|Hybrid work
+title|es|Trabajo híbrido
+title|fr|Travail hybride
+title|de|Hybride Arbeit
+title|pt|Trabalho híbrido
+prompt|id|Seimbangkan fokus dan kolaborasi.
+prompt|en|Balance focus with team collaboration.
+prompt|es|Equilibra enfoque y equipo.
+prompt|fr|Équilibre concentration et équipe.
+prompt|de|Bringe Fokus und Team zusammen.
+prompt|pt|Equilibre foco e equipe.
+say|Rotinas híbridas favorecem o foco em casa, desde que a equipe reserve dois dias para planejamento conjunto.
+accept|rotinas hibridas favorecem o foco em casa desde que a equipe reserve dois dias para planejamento conjunto
+tip|id|Tekankan syarat 'desde que'.
+tip|en|Highlight 'desde que'.
+tip|es|Marca 'desde que'.
+tip|fr|Appuie sur « desde que ».
+tip|de|Betone „desde que“.
+tip|pt|Destaque 'desde que'.

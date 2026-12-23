@@ -1,0 +1,117 @@
+# Guild listen · es · 6-king
+
+@ es-lis-archivo-6
+banner|both
+rate|0.85|1.0
+title|id|Arsip resmi pajak versus nyanyian populer
+title|en|Tax ledgers vs folk ballads as history
+title|es|Registros oficiales frente a coplas orales
+title|fr|Registres fiscaux et chants populaires
+title|de|Steuerlisten vs mündliche Lieder
+title|pt|Registros fiscais vs cantos populares
+audio|Los libros fiscales preservan cuentas exactas mientras borran el descontento; las coplas populares en cambio guardan la textura emotiva aunque difuminen fechas concretas.
+ex|fill|Los libros fiscales suelen borrar el [descontento].|protesta
+ex|choose|¿Qué límite presentan las coplas populares?|Difuminan fechas concretas.|Ocultan sentimientos humanos.,Mienten sobre las cosechas.,Se escriben solo en latín.
+note|id|Ungkapan 'en cambio' mengimbangi kekuatan dan keterbatasan tiap jenis arsip.
+note|en|'En cambio' highlights C2 historical trade-offs.
+note|es|'En cambio' contrapone virtud y límite.
+note|fr|« En cambio » oppose atouts et biais.
+note|de|„En cambio“ stellt Stärken und Lücken gegenüber.
+note|pt|'En cambio' contrapõe méritos e limites.
+
+@ es-lis-dec-6
+banner|both
+rate|0.85|1.0
+title|id|Ilusi presisi angka perkiraan probabilistik
+title|en|False certainty in ultra-precise numbers
+title|es|Ilusión de exactitud en pronósticos
+title|fr|Fausse précision des prévisions
+title|de|Scheingenauigkeit durch Dezimalen
+title|pt|Falsa exatidão em previsões
+audio|Anunciar una estimación incierta como setenta y dos coma cuatro por ciento induce a olvidar que los supuestos base siguen siendo frágiles.
+ex|fill|Los decimales inducen a olvidar supuestos [frágiles].|débiles
+ex|choose|¿Qué efecto provocan los decimales excesivos?|Crean falsa confianza en un dato incierto.|Aceleran la impresión de gráficos.,Eliminan sesgos del muestreo.,Acortan las reuniones médicas.
+note|id|Perhatikan perbedaan penulisan desimal Eropa ('coma cuatro') pada wacana Spanyol.
+note|en|'Coma' marks the decimal separator in Spanish speech.
+note|es|'Coma' separa decimales en español.
+note|fr|« Coma » marque la virgule décimale.
+note|de|„Coma“ trennt Nachkommastellen im Spanischen.
+note|pt|'Coma' marca o separador decimal.
+
+@ es-lis-jev-6
+banner|both
+rate|0.85|1.0
+title|id|Paradoks kenaikan konsumsi saat mesin kian hemat
+title|en|Energy rebound paradox in industry
+title|es|La paradoja del rebote energético
+title|fr|Le paradoxe du rebond énergétique
+title|de|Rebound-Paradoxon im Energieverbrauch
+title|pt|Paradoxo do rebote energético
+audio|Cada vez que un motor consume mucho menos por kilómetro, la demanda agregada suele repuntar salvo que tarifas claras regulen la capacidad ahorrada.
+ex|fill|La demanda agregada suele [repuntar] sin regulación.|subir
+ex|choose|¿Qué frena ese repunte del consumo?|Tarifas claras sobre la capacidad ahorrada.|Pintar fábricas de blanco.,Reducir mapas escolares.,Cerrar estaciones de tren.
+note|id|'Salvo que' diikuti subjungtif ('regulen') menandai syarat kebijakan C2.
+note|en|'Salvo que' triggers subjunctive 'regulen'.
+note|es|'Salvo que' exige subjuntivo ('regulen').
+note|fr|« Salvo que » appelle le subjonctif.
+note|de|„Salvo que“ fordert Konjunktiv.
+note|pt|'Salvo que' pede subjuntivo ('regulen').
+
+@ es-lis-plaza-6
+banner|both
+rate|0.85|1.0
+title|id|Monumen megah vs balai warga adaptif
+title|en|Showpiece monuments vs adaptable town halls
+title|es|Monumentos vistosos frente a centros vivos
+title|fr|Monuments d’apparat et salles locales
+title|de|Prunkbauten vs wandlungsfähige Bürgerhäuser
+title|pt|Monumentos vs centros comunitários vivos
+audio|Los monumentos grandiosos halagan a donantes el día del estreno, mientras las sencillas casas vecinales conquistan afecto tras décadas de adaptación cotidiana.
+ex|fill|Las casas vecinales ganan afecto por su [adaptación] cotidiana.|uso
+ex|choose|¿A quién satisfacen ante todo los monumentos grandiosos?|A donantes el día del estreno.|A mecánicos nocturnos.,A carteros de montaña.,A jardineros voluntarios.
+note|id|Verba halus 'halagan' menyiratkan kritik lembut terhadap gengsi sesaat.
+note|en|'Halagan' carries gentle C2 rhetorical irony.
+note|es|'Halagan' encierra una sutil ironía culta.
+note|fr|« Halagan » porte une critique feutrée.
+note|de|„Halagan“ (= schmeicheln) trägt feine Kritik.
+note|pt|'Halagan' traz crítica sutil de nível C2.
+
+
+@ es-lis-rhetoric-v2-6
+banner|both
+rate|0.85|1.0
+title|id|Retorika kebijakan publik
+title|en|Rhetoric of public policy
+title|es|Retórica de políticas públicas
+title|fr|Rhétorique publique
+title|de|Rhetorik öffentlicher Debatten
+title|pt|Retórica de políticas públicas
+audio|Cuando el debate público reduce dilemas complejos a consignas, la ciudadanía pierde el vocabulario necesario para exigir resultados medibles.
+ex|fill|Las consignas restan vocabulario para exigir resultados [medibles].|matiz
+ex|choose|¿Qué riesgo conllevan las consignas?|Impiden evaluar resultados medibles.|Alargan los discursos.,Reducen gráficos.,Adelantan sesiones.
+note|id|Capta la relación entre lenguaje y rendición de cuentas.
+note|en|Capta la relación entre lenguaje y rendición de cuentas.
+note|es|Capta la relación entre lenguaje y rendición de cuentas.
+note|fr|Capta la relación entre lenguaje y rendición de cuentas.
+note|de|Capta la relación entre lenguaje y rendición de cuentas.
+note|pt|Capta la relación entre lenguaje y rendición de cuentas.
+
+
+@ es-lis-historiography-v2-6
+banner|both
+rate|0.85|1.0
+title|id|Bias sumber sejarah primer
+title|en|Primary source historiography
+title|es|Historiografía de fuentes
+title|fr|Critique des sources historiques
+title|de|Quellenkritik in der Geschichte
+title|pt|Crítica de fontes históricas
+audio|Los historiadores rigurosos leen crónicas reales junto a libros de impuestos, pues lo que un relato oficial omite revela tanto como lo que celebra.
+ex|fill|Se leen crónicas junto a libros de [impuestos].|fuente
+ex|choose|¿Por qué cruzar crónicas con registros fiscales?|Las omisiones revelan tanto como los elogios.|Tienen tinta viva.,Las crónicas se pierden.,Son más breves.
+note|id|Capta la antítesis entre omitir y celebrar.
+note|en|Capta la antítesis entre omitir y celebrar.
+note|es|Capta la antítesis entre omitir y celebrar.
+note|fr|Capta la antítesis entre omitir y celebrar.
+note|de|Capta la antítesis entre omitir y celebrar.
+note|pt|Capta la antítesis entre omitir y celebrar.

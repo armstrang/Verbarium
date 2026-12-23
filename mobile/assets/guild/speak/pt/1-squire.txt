@@ -1,0 +1,146 @@
+# Guild speak · pt · 1-squire
+
+@ pt-spk-consulta-1
+banner|both
+mode|respond
+title|id|Membuat janji temu klinik
+title|en|Scheduling a doctor visit
+title|es|Pedir cita médica
+title|fr|Prendre rendez-vous médical
+title|de|Arzttermin vereinbaren
+title|pt|Marcar consulta médica
+prompt|id|Minta jadwal kosong pada Kamis pagi.
+prompt|en|Ask for an open slot on Thursday morning.
+prompt|es|Pide hora libre para el jueves por la mañana.
+prompt|fr|Demande un créneau libre jeudi matin.
+prompt|de|Frage nach einem freien Termin am Donnerstag.
+prompt|pt|Peça horário na quinta de manhã.
+say|O senhor tem algum horário livre na quinta de manhã?
+accept|o senhor tem algum horário livre na quinta de manhã|você tem horário na quinta de manhã
+tip|id|Sapaan 'O senhor / A senhora' dipakai saat menjaga hormat kepada petugas.
+tip|en|'O senhor' keeps clinic requests respectful.
+tip|es|'O senhor' aporta respeto formal.
+tip|fr|« O senhor » maintient une déférence naturelle.
+tip|de|„O senhor“ klingt höflich respektvoll.
+tip|pt|'O senhor' mantém trato respeitoso.
+
+@ pt-spk-erro-1
+banner|both
+mode|respond
+title|id|Meluruskan pesanan teh yang tertukar
+title|en|Politely correcting a drink order
+title|es|Corregir una bebida equivocada
+title|fr|Corriger une boisson inversée
+title|de|Falsche Bestellung klären
+title|pt|Corrigir pedido trocado
+prompt|id|Sampaikan dengan ramah bahwa kamu memesan teh dingin.
+prompt|en|Remind the server gently that you ordered iced tea.
+prompt|es|Aclara amablemente que pediste té helado.
+prompt|fr|Rappelle aimablement que tu as demandé un thé glacé.
+prompt|de|Erinnere freundlich an den bestellten Eistee.
+prompt|pt|Lembre com gentileza que pediu chá gelado.
+say|Desculpe incomodar, mas eu tinha pedido chá gelado com limão.
+accept|desculpe incomodar mas eu tinha pedido chá gelado com limão|com licença eu pedi chá gelado
+tip|id|Bentuk 'tinha pedido' terdengar sangat halus dan tidak menyalahkan.
+tip|en|'Tinha pedido' sounds mild and courteous.
+tip|es|'Tinha pedido' suaviza el reclamo.
+tip|fr|« Tinha pedido » adoucit le rappel.
+tip|de|„Tinha pedido“ klingt freundlich zurückhaltend.
+tip|pt|'Tinha pedido' soa leve e educado.
+
+@ pt-spk-trem-1
+banner|both
+mode|read_aloud
+title|id|Membaca pengumuman pindah peron
+title|en|Reading platform change announcement
+title|es|Leer cambio de andén en portugués
+title|fr|Lire un changement de quai
+title|de|Gleisdurchsage vorlesen
+title|pt|Ler troca de plataforma
+prompt|id|Bacakan jadwal dan nomor peron dengan artikulasi terang.
+prompt|en|Read the destination, platform, and time clearly.
+prompt|es|Lee con claridad destino, andén y hora.
+prompt|fr|Articule clairement destination, voie et heure.
+prompt|de|Sprich Ziel, Gleis und Zeit sauber aus.
+prompt|pt|Articule destino, plataforma e hora.
+say|O trem expresso para Campinas parte hoje da plataforma quatro ao meio-dia.
+accept|o trem expresso para campinas parte hoje da plataforma quatro ao meio dia
+tip|id|Perhatikan bunyi sengau akhir '-m' di kata 'trem'.
+tip|en|Finish 'trem' with a gentle nasal glide, not hard 'm'.
+tip|es|Suaviza la '-m' nasal final en 'trem'.
+tip|fr|Adoucis le « -m » final nasal dans « trem ».
+tip|de|Sprich „trem“ weich nasaliert am Ende.
+tip|pt|Finalize 'trem' com som nasal suave.
+
+@ pt-spk-bib-1
+banner|both
+mode|respond
+title|id|Menanyakan rak kamus di perpustakaan
+title|en|Asking library staff for dictionaries
+title|es|Pedir ayuda en la biblioteca
+title|fr|Demander les dictionnaires à la bibliothèque
+title|de|In der Bibliothek fragen
+title|pt|Perguntar pelos dicionários
+prompt|id|Tanya petugas di bagian mana buku kamus sejarah disimpan.
+prompt|en|Ask staff politely where historical dictionaries are placed.
+prompt|es|Pregunta dónde están los diccionarios.
+prompt|fr|Demande où se trouvent les dictionnaires.
+prompt|de|Frage nach den historischen Wörterbüchern.
+prompt|pt|Pergunte onde ficam os dicionários.
+say|Poderia me informar em qual estante ficam os dicionários de história?
+accept|poderia me informar em qual estante ficam os dicionários de história|onde ficam os dicionários
+tip|id|Kondisional 'Poderia me informar...?' selalu diterima baik.
+tip|en|'Poderia me informar' is polite and concise.
+tip|es|'Poderia me informar' suena muy cortés.
+tip|fr|« Poderia me informar » est très poli.
+tip|de|„Poderia me informar“ wirkt stets höflich.
+tip|pt|'Poderia me informar' traz polidez segura.
+
+
+@ pt-spk-trem-v2-1
+banner|both
+mode|read_aloud
+title|id|Memesan tiket kereta
+title|en|Booking a train ticket
+title|es|Billete de tren
+title|fr|Billet de train
+title|de|Zugticket buchen
+title|pt|Comprar passagem de trem
+prompt|id|Pesan tiket pulang-pergi dengan sopan.
+prompt|en|Request a return ticket politely.
+prompt|es|Pide ida y vuelta.
+prompt|fr|Demande un aller-retour.
+prompt|de|Bitte um eine Rückfahrkarte.
+prompt|pt|Peça ida e volta com cortesia.
+say|Eu gostaria de uma passagem de ida e volta para Campinas no trem das nove, por favor.
+accept|eu gostaria de uma passagem de ida e volta para campinas no trem das nove por favor
+tip|id|Gunakan nada sopan pada 'gostaria'.
+tip|en|Use a warm polite tone on 'gostaria'.
+tip|es|Tono amable en 'gostaria'.
+tip|fr|Ton aimable sur « gostaria ».
+tip|de|Höflicher Ton bei „gostaria“.
+tip|pt|Tom cortês em 'gostaria'.
+
+@ pt-spk-sabado-v2-1
+banner|both
+mode|respond
+title|id|Rencana akhir pekan
+title|en|Weekend plans
+title|es|Planes del sábado
+title|fr|Projets du samedi
+title|de|Samstagspläne
+title|pt|Planos de sábado
+prompt|id|Ceritakan rencana belajar dan jalan di taman.
+prompt|en|Share your study and park walk plan.
+prompt|es|Cuenta tu plan de sábado.
+prompt|fr|Raconte ton plan du samedi.
+prompt|de|Erzähle von deinem Samstag.
+prompt|pt|Conte seu plano de sábado.
+say|No sábado de manhã pretendo estudar na biblioteca e depois caminhar pelo parque.
+accept|no sabado de manha pretendo estudar na biblioteca e depois caminhar pelo parque
+tip|id|Jaga kejelasan 'manhã' dan 'biblioteca'.
+tip|en|Keep 'manhã' and 'biblioteca' clear.
+tip|es|Articula bien 'manhã'.
+tip|fr|Articule bien « manhã ».
+tip|de|Sprich „manhã“ sauber.
+tip|pt|Articule bem 'manhã'.

@@ -1,0 +1,117 @@
+# Guild listen · fr · 3-baron
+
+@ fr-lis-sommeil-3
+banner|both
+rate|0.85|1.0
+title|id|Peran tidur lelap dalam memantapkan ingatan
+title|en|Deep sleep stabilizing daytime memories
+title|es|Sueño profundo y memoria duradera
+title|fr|Sommeil profond et mémoire durable
+title|de|Tiefschlaf und Gedächtnisfestigung
+title|pt|Sono profundo e memória estável
+audio|Pendant le sommeil profond, nos circuits rejouent les événements vécus et transfèrent les traces fragiles vers une mémoire durable.
+ex|fill|Les traces fragiles gagnent une mémoire [durable].|qualité
+ex|choose|Que font les circuits pendant le sommeil profond ?|Ils rejouent les événements vécus.|Ils effacent tous les noms propres.,Ils accélèrent la lecture matinale.,Ils réduisent la vue nocturne.
+note|id|Kata kerja ’rejouent’ menggambarkan pengulangan memori di dalam otak.
+note|en|’Rejouent’ pictures nighttime memory replay.
+note|es|’Rejouent’ ilustra el repaso nocturno.
+note|fr|« Rejouent » décrit le tri nocturne.
+note|de|„Rejouent“ veranschaulicht die Wiederholung.
+note|pt|’Rejouent’ descreve o reprocessamento noturno.
+
+@ fr-lis-sol-3
+banner|both
+rate|0.85|1.0
+title|id|Pertanian tanpa bajak dan ketahanan kelembapan
+title|en|No-till farming conserving soil water
+title|es|Agricultura sin arado y humedad
+title|fr|Non-labour et réserve d’eau
+title|de|Pflugloser Anbau hält Wasser
+title|pt|Plantio direto e água no solo
+audio|Laisser les tiges séchées sur la parcelle protège la terre fertile contre le vent sec et retient l’humidité utile durant tout l’été.
+ex|fill|Les tiges retiennent l’[humidité] utile l’été.|eau
+ex|choose|Contre quoi la paille protège-t-elle la terre ?|Contre le vent sec.|Contre la neige épaisse.,Contre l’eau salée.,Contre les engins agricoles.
+note|id|Subjek infinitif ’Laisser les tiges...’ meringkas praktik agronomis secara jernih.
+note|en|’Laisser les tiges’ anchors the cause cleanly.
+note|es|’Laisser...’ actúa como sujeto limpio.
+note|fr|« Laisser… » pose directement l’action clé.
+note|de|„Laisser…“ fasst die Maßnahme knapp zusammen.
+note|pt|’Laisser...’ resume a prática com clareza.
+
+@ fr-lis-mousse-3
+banner|both
+rate|0.85|1.0
+title|id|Lumut tembok sebagai penunjuk debu perkotaan
+title|en|Moss sensing urban dust levels
+title|es|Musgo como indicador urbano
+title|fr|La mousse urbaine révèle l’air
+title|de|Moos als Anzeiger von Staub
+title|pt|Musgo urbano e poeira no ar
+audio|Contrairement aux grands arbres enracinés, la mousse puise ses nutriments dans l’eau de pluie et révèle aussitôt les poussières urbaines.
+ex|fill|La mousse puise ses nutriments dans la [pluie].|source
+ex|choose|Qu’indique rapidement la mousse aux chercheurs ?|Les niveaux de poussières urbaines.|La vitesse des rivières.,L’âge des ponts anciens.,Le poids des nuages.
+note|id|’Contrairement à...’ membuka kontras ilmiah tingkat B2 dengan tepat.
+note|en|’Contrairement à’ marks crisp B2 contrast.
+note|es|’Contrairement à’ marca contraste técnico.
+note|fr|« Contrairement à » pose un contraste B2 net.
+note|de|„Contrairement à“ setzt einen klaren Gegensatz.
+note|pt|’Contrairement à’ abre contraste B2 nítido.
+
+@ fr-lis-cloches-3
+banner|both
+rate|0.85|1.0
+title|id|Arsip rekaman bunyi lonceng untuk penelitian bahasa
+title|en|Nostalgic town tapes aiding linguists
+title|es|Cintas vecinales útiles a lingüistas
+title|fr|Archives sonores et parlers disparus
+title|de|Klangarchiv hilft Sprachforschern
+title|pt|Acervo sonoro para linguistas
+audio|Autrefois des habitants enregistraient les cloches par nostalgie, mais les chercheurs étudient aujourd’hui ces bandes pour retrouver des accents oubliés.
+ex|fill|Les chercheurs retrouvent grâce aux bandes des [accents] oubliés.|voix
+ex|choose|Quelle était l’intention première des habitants ?|La nostalgie locale.|La vente commerciale.,La mesure du trafic.,La météo régionale.
+note|id|Pergeseran ’Autrefois..., mais aujourd’hui...’ menunjukkan nilai baru arsip warga.
+note|en|Note the shift from past nostalgia to research value.
+note|es|Observa el paso de nostalgia a ciencia.
+note|fr|Repère le passage de l’élan affectif au savoir.
+note|de|Beachte den Wandel von Nostalgie zu Forschung.
+note|pt|Note a mudança da nostalgia à pesquisa.
+
+
+@ fr-lis-solar-v2-3
+banner|both
+rate|0.85|1.0
+title|id|Laporan panel surya sekolah
+title|en|School solar panel report
+title|es|Informe solar escolar
+title|fr|Bilan solaire scolaire
+title|de|Solarbericht der Schule
+title|pt|Relatório solar escolar
+audio|Durant sa première année complète, le toit solaire a réduit la facture électrique de trente-huit pour cent tout en alimentant tous les laboratoires.
+ex|fill|La facture a baissé de [trente-huit] pour cent.|chiffre
+ex|choose|Qu’est-ce que les panneaux ont aussi alimenté ?|Tous les laboratoires.|Le stade municipal.,La gare.,Les fermes voisines.
+note|id|Retiens le pourcentage et le bénéfice associé.
+note|en|Retiens le pourcentage et le bénéfice associé.
+note|es|Retiens le pourcentage et le bénéfice associé.
+note|fr|Retiens le pourcentage et le bénéfice associé.
+note|de|Retiens le pourcentage et le bénéfice associé.
+note|pt|Retiens le pourcentage et le bénéfice associé.
+
+
+@ fr-lis-archive-v2-3
+banner|both
+rate|0.85|1.0
+title|id|Digitalisasi arsip sejarah
+title|en|Digitizing historical archives
+title|es|Digitalización de archivos
+title|fr|Numérisation d’archives
+title|de|Archivdigitalisierung
+title|pt|Digitalização de arquivos
+audio|Les archivistes photographient les lettres fragiles sous des lampes LED froides afin que les étudiants les consultent sans toucher l’encre.
+ex|fill|Les lettres sont saisies sous lampes [LED] froides.|méthode
+ex|choose|Pourquoi numérise-t-on ces lettres ?|Pour les consulter sans toucher l’encre.|Pour les vendre.,Pour vider la salle.,Pour repeindre les reliures.
+note|id|Repère le but introduit par afin que.
+note|en|Repère le but introduit par afin que.
+note|es|Repère le but introduit par afin que.
+note|fr|Repère le but introduit par afin que.
+note|de|Repère le but introduit par afin que.
+note|pt|Repère le but introduit par afin que.

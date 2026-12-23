@@ -10,18 +10,21 @@ import '../app/lang.dart';
 
 class Pal {
   final bool dark;
-  final Color bg, deep, field, line, ink, muted, onAccent, gold, good, bad;
+  final Color bg, deep, field, elevated, line, borderStrong, ink, muted, onAccent, gold, goldInk, good, bad;
   final List<Color> tinctures;
   const Pal({
     required this.dark,
     required this.bg,
     required this.deep,
     required this.field,
+    required this.elevated,
     required this.line,
+    required this.borderStrong,
     required this.ink,
     required this.muted,
     required this.onAccent,
     required this.gold,
+    required this.goldInk,
     required this.good,
     required this.bad,
     required this.tinctures,
@@ -33,11 +36,14 @@ class Pal {
     bg: Color(0xFFF5F2EA),
     deep: Color(0xFFEADFC6),
     field: Color(0xFFFFFBF0),
+    elevated: Color(0xFFFFFDF6),
     line: Color(0xFFCCB994),
+    borderStrong: Color(0xFF8A7650),
     ink: Color(0xFF1C1B19),
     muted: Color(0xFF625543),
     onAccent: Color(0xFFFFFBF0),
     gold: Color(0xFF98672E),
+    goldInk: Color(0xFF7A5222),
     good: Color(0xFF2F5D3A),
     bad: Color(0xFF8E1B16),
     // tanah, vert, gules, azure, murrey, purpure, sable
@@ -58,11 +64,14 @@ class Pal {
     bg: Color(0xFF0C201F),
     deep: Color(0xFF112B29),
     field: Color(0xFF17332F),
+    elevated: Color(0xFF1D3C37),
     line: Color(0xFF486158),
+    borderStrong: Color(0xFF7D9488),
     ink: Color(0xFFFFF3D8),
     muted: Color(0xFFC4C3AE),
     onAccent: Color(0xFF0C201F),
     gold: Color(0xFFF0CA80),
+    goldInk: Color(0xFFF0CA80),
     good: Color(0xFF8FBF96),
     bad: Color(0xFFE39A91),
     tinctures: [
@@ -144,6 +153,7 @@ class LookHost extends StatelessWidget {
 
 class T {
   static const fell = 'Fell';
+  static const sc = 'FellSC';
   static const sans = 'Alegreya';
 
   static TextStyle display(double size, Color c, {bool italic = false, double height = 1.15}) => TextStyle(
@@ -157,6 +167,19 @@ class T {
   static TextStyle body(double size, Color c, {FontWeight w = FontWeight.w400, double height = 1.35}) =>
       TextStyle(fontFamily: sans, fontSize: size, height: height, color: c, fontWeight: w);
 
+  static TextStyle smallCaps(double size, Color c, {double tracking = 1.4, FontWeight w = FontWeight.w600}) =>
+      TextStyle(fontFamily: sans, fontSize: size, height: 1.2, letterSpacing: tracking, color: c, fontWeight: w);
+
+  static TextStyle numeric(double size, Color c, {bool serif = false, FontWeight w = FontWeight.w600, double height = 1.15}) =>
+      TextStyle(
+        fontFamily: serif ? fell : sans,
+        fontSize: size,
+        height: height,
+        color: c,
+        fontWeight: w,
+        fontFeatures: const [FontFeature.tabularFigures()],
+      );
+
   static TextStyle label(Color c) => TextStyle(
     fontFamily: sans,
     fontSize: 13.5,
@@ -165,6 +188,25 @@ class T {
     color: c,
     fontWeight: FontWeight.w500,
   );
+}
+
+class Space {
+  static const double xxs = 4;
+  static const double xs = 8;
+  static const double sm = 12;
+  static const double md = 16;
+  static const double lg = 20;
+  static const double xl = 24;
+  static const double xxl = 32;
+  static const double xxxl = 48;
+}
+
+class Rad {
+  static const double bar = 1.5;
+  static const double sharp = 2.0;
+  static const double folio = 4.0;
+  static const double frame = 6.0;
+  static const double pill = 999.0;
 }
 
 /// Every timing of the app lives here (motion_test refuses a Duration written anywhere else in lib/ui/).
@@ -231,6 +273,7 @@ class Dur {
   static const sky = Duration(milliseconds: 12000); // the coronation sky
   static const life = Duration(milliseconds: 30000); // fog and life on a road
   static const clouds = Duration(milliseconds: 40000);
+  static const micPulse = Duration(milliseconds: 900);
 
   /// a movement, or nothing when motion is calmed
   static Duration of(Duration d, bool calm) => calm ? Duration.zero : d;

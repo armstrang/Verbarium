@@ -1,0 +1,147 @@
+# Guild write · en · 4-count
+
+@ en-wrt-met-4
+banner|both
+kind|guided
+title|id|Batas pengukuran metrik kuantitatif di sekolah
+title|en|When test metrics distort learning
+title|es|Cuando los indicadores distorsionan
+title|fr|Quand les chiffres déforment l’école
+title|de|Wenn Kennzahlen Lernen verzerren
+title|pt|Quando métricas distorcem o ensino
+prompt|id|Tulis 45–105 kata menganalisis risiko menjadikan satu angka ujian sebagai satu-satunya tolok ukur kualitas sekolah memakai 'incentive' dan 'narrow'.
+prompt|en|Write 45–105 words analyzing why judging schools by a single score distorts teaching using 'incentive' and 'narrow'.
+prompt|es|Escribe 45–105 palabras analizando la distorsión de un indicador único con 'incentive' y 'narrow'.
+prompt|fr|Écris 45 à 105 mots sur la dérive d’un indicateur unique avec « incentive » et « narrow ».
+prompt|de|Schreibe 45–105 Wörter über die Verzerrung durch Einzelnoten mit „incentive“ und „narrow“.
+prompt|pt|Escreva 45–105 palavras analisando distorções de métrica única usando 'incentive' e 'narrow'.
+must|min=40|max=110|kw=incentive,incentives|kw=narrow,narrows
+model|Public benchmarks help districts spot neglected classrooms, yet tying funding to one annual test alters teacher incentive almost overnight. Rather than cultivating curiosity or laboratory patience, schools narrow instruction toward drilled templates that inflate short-term pass rates while leaving deeper reasoning brittle. Balanced evaluation must pair comparable scores with classroom portfolios.
+rubric|id|Menunjukkan tujuan baik awal tolok ukur sebelum efek sampingnya;Memakai 'incentive' dan 'narrow';Mengajukan perbaikan sistem evaluasi
+rubric|en|Starts from valid intent before critique;Uses 'incentive' and 'narrow';Proposes portfolio balance
+rubric|es|Reconoce el fin inicial antes de criticar;Usa 'incentive' y 'narrow';Propone evaluación mixta
+rubric|fr|Part de l’intention saine puis critique ;Utilise « incentive » et « narrow » ;Propose un équilibre
+rubric|de|Nennt Nutzen vor Kritik;Nutzt „incentive“ und „narrow“;Schlägt Portfolios vor
+rubric|pt|Parte do mérito antes da crítica;Usa 'incentive' e 'narrow';Sugere avaliação mista
+
+@ en-wrt-lang-4
+banner|both
+kind|guided
+title|id|Melestarikan bahasa daerah melalui media harian
+title|en|Sustaining regional languages via daily media
+title|es|Preservar lenguas locales en los medios
+title|fr|Préserver les langues régionales par les médias
+title|de|Regionalsprachen durch Alltagsmedien schützen
+title|pt|Preservar línguas locais na mídia
+prompt|id|Tulis 45–105 kata menjelaskan mengapa siaran radio dan buku anak lebih efektif daripada plakat seremonial memakai 'living' dan 'fluent'.
+prompt|en|Write 45–105 words explaining why children's radio and books preserve minority languages better than monuments using 'living' and 'fluent'.
+prompt|es|Escribe 45–105 palabras explicando por qué libros y radio superan a placas simbólicas con 'living' y 'fluent'.
+prompt|fr|Écris 45 à 105 mots sur le rôle des médias vivants avec « living » et « fluent ».
+prompt|de|Schreibe 45–105 Wörter über Alltagsmedien für Sprachen mit „living“ und „fluent“.
+prompt|pt|Escreva 45–105 palavras sobre livros e rádio para idiomas usando 'living' e 'fluent'.
+must|min=40|max=110|kw=living|kw=fluent,fluency
+model|Carving street signs in an endangered tongue preserves ornament while daily speech silently vanishes indoors. Language endures only as a living habit woven into songs, bedtime stories, and playful broadcasts that raise fluent young speakers. Investing in engaging audio drama normalizes hearing complex idioms at the breakfast table.
+rubric|id|Membedakan simbol mati vs kebiasaan lisan hidup;Memakai 'living' dan 'fluent';Contoh konkret media anak/rumah tangga
+rubric|en|Distinguishes ornament from spoken habit;Uses 'living' and 'fluent';Gives concrete media examples
+rubric|es|Distingue símbolo y uso vivo;Usa 'living' y 'fluent';Da ejemplos concretos
+rubric|fr|Distingue décor et usage vivant ;Utilise « living » et « fluent » ;Exemples concrets
+rubric|de|Trennt Symbolik von Alltagssprache;Nutzt „living“ und „fluent“;Konkrete Medienbeispiele
+rubric|pt|Distingue ornamento e fala viva;Usa 'living' e 'fluent';Traz exemplos concretos
+
+@ en-wrt-ai4-4
+banner|toefl
+kind|guided
+title|id|Respons akademik terhadap ringkasan otomatis
+title|en|Academic response to auto-summaries
+title|es|Respuesta académica a resúmenes automáticos
+title|fr|L’université face aux résumés automatiques
+title|de|Hochschule und automatische Zusammenfassungen
+title|pt|Resposta acadêmica a resumos automáticos
+prompt|id|Tulis 45–105 kata mengevaluasi dampak mahasiswa terlalu mengandalkan ringkasan instan memakai 'synthesis' dan 'verify'.
+prompt|en|Write 45–105 words evaluating over-reliance on automated paper summaries using 'synthesis' and 'verify'.
+prompt|es|Escribe 45–105 palabras evaluando el uso excesivo de resúmenes con 'synthesis' y 'verify'.
+prompt|fr|Écris 45 à 105 mots sur l’abus de résumés automatisés avec « synthesis » et « verify ».
+prompt|de|Schreibe 45–105 Wörter über Risiken fertiger Zusammenfassungen mit „synthesis“ und „verify“.
+prompt|pt|Escreva 45–105 palavras avaliando dependência de resumos usando 'synthesis' e 'verify'.
+must|min=40|max=110|kw=synthesis|kw=verify,verifying
+model|Automated digests save researchers hours when filtering vast literature lists before choosing relevant monographs. Nevertheless, relying solely on second-hand bullets strips away statistical nuance and prevents scholars from learning how to verify primary methods. True scholarly synthesis grows by wrestling directly with messy experimental caveats.
+rubric|id|Menjelaskan kegunaan penyaringan awal vs kerugian membaca sumber primer;Memakai 'synthesis' dan 'verify';Gaya akademik TOEFL C1 terkendali
+rubric|en|Separates initial screening from close reading;Uses 'synthesis' and 'verify';Maintains formal C1 register
+rubric|es|Distingue cribado inicial y lectura directa;Usa 'synthesis' y 'verify';Registro C1 firme
+rubric|fr|Sépare tri initial et lecture directe ;Utilise « synthesis » et « verify » ;Registre C1
+rubric|de|Trennt Vorauswahl von Quellenarbeit;Nutzt „synthesis“ und „verify“;C1-Stil sicher
+rubric|pt|Separa triagem e leitura primária;Usa 'synthesis' e 'verify';Registro C1 firme
+
+@ en-wrt-hous-4
+banner|ielts
+kind|guided
+title|id|Prioritas transportasi massal sebelum tol baru
+title|en|Rail links before new motorways
+title|es|Transporte público antes de nuevas autopistas
+title|fr|Priorité au rail avant l’autoroute
+title|de|Schienenausbau vor neuen Autobahnen
+title|pt|Ferrovias antes de novas rodovias
+prompt|id|Tulis 45–105 kata berargumen mengapa pelebaran jalan tol kerap kembali macet memakai 'capacity' dan 'shift'.
+prompt|en|Write 45–105 words explaining why highway widening fills back up using 'capacity' and 'shift'.
+prompt|es|Escribe 45–105 palabras explicando la demanda inducida en autopistas con 'capacity' y 'shift'.
+prompt|fr|Écris 45 à 105 mots sur l’élargissement routier avec « capacity » et « shift ».
+prompt|de|Schreibe 45–105 Wörter über induzierten Verkehr mit „capacity“ und „shift“.
+prompt|pt|Escreva 45–105 palavras explicando demanda induzida usando 'capacity' e 'shift'.
+must|min=40|max=110|kw=capacity|kw=shift
+model|Expanding suburban motorways briefly eases bottlenecks, yet extra capacity invites more distant housing and solo commuting until lanes clog once more. By contrast, frequent regional rail and linked village buses trigger a lasting modal shift that moves far greater passenger numbers across the same land corridor sustainably.
+rubric|id|Menjelaskan mekanisme permintaan terinduksi secara jelas;Memakai 'capacity' dan 'shift';Struktur band 7.5+ dengan kontras tajam
+rubric|en|Explains induced demand cleanly;Uses 'capacity' and 'shift';Contrasts road vs rail capacity
+rubric|es|Explica la demanda inducida;Usa 'capacity' y 'shift';Contrasta carretera y tren
+rubric|fr|Explique la demande induite ;Utilise « capacity » et « shift » ;Contraste rail et route
+rubric|de|Erklärt induzierten Verkehr klar;Nutzt „capacity“ und „shift“;Stellt Schiene vor Straße
+rubric|pt|Explica demanda induzida;Usa 'capacity' e 'shift';Contrasta ferrovia e rodovia
+
+
+@ en-wrt-energy-w-v2-4
+banner|both
+kind|guided
+title|id|Transisi energi daerah
+title|en|Regional clean energy transition
+title|es|Transición energética regional
+title|fr|Transition énergétique régionale
+title|de|Regionale Energiewende
+title|pt|Transição energética regional
+prompt|id|Write 45–105 words analyzing how regions should phase in clean power using 'storage' and 'therefore'.
+prompt|en|Write 45–105 words analyzing how regions should phase in clean power using 'storage' and 'therefore'.
+prompt|es|Write 45–105 words analyzing how regions should phase in clean power using 'storage' and 'therefore'.
+prompt|fr|Write 45–105 words analyzing how regions should phase in clean power using ’storage’ and ’therefore’.
+prompt|de|Write 45–105 words analyzing how regions should phase in clean power using 'storage' and 'therefore'.
+prompt|pt|Write 45–105 words analyzing how regions should phase in clean power using 'storage' and 'therefore'.
+must|min=36|max=120|kw=storage|kw=therefore
+model|Expanding wind and solar farms lowers carbon emissions steadily, yet weather shifts still create sharp swings in daily supply. Therefore, regional planners must invest in grid storage and flexible transmission lines alongside new generation. Pairing clean power with dependable reserves ensures factories and hospitals keep stable electricity year-round.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ en-wrt-mentoring-w-v2-4
+banner|ielts
+kind|guided
+title|id|Magang vokasi dan kesiapan kerja
+title|en|Apprenticeships and career readiness
+title|es|Aprendizaje práctico y empleo
+title|fr|Apprentissage et insertion
+title|de|Ausbildung und Berufseinstieg
+title|pt|Aprendizagem e emprego
+prompt|id|Write 45–105 words evaluating vocational apprenticeships using 'practical' and 'whereas'.
+prompt|en|Write 45–105 words evaluating vocational apprenticeships using 'practical' and 'whereas'.
+prompt|es|Write 45–105 words evaluating vocational apprenticeships using 'practical' and 'whereas'.
+prompt|fr|Write 45–105 words evaluating vocational apprenticeships using ’practical’ and ’whereas’.
+prompt|de|Write 45–105 words evaluating vocational apprenticeships using 'practical' and 'whereas'.
+prompt|pt|Write 45–105 words evaluating vocational apprenticeships using 'practical' and 'whereas'.
+must|min=36|max=120|kw=practical|kw=whereas
+model|Structured apprenticeships bridge classroom theory and workplace standards by letting young learners solve real technical problems under experienced guides. Whereas purely theoretical programs sometimes leave graduates unsure of daily routines, practical placements cultivate both competence and judgment. Expanding paid apprenticeships strengthens local industries and student confidence alike.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

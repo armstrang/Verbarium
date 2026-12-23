@@ -1,0 +1,93 @@
+# Guild read · de · 4-count
+
+@ de-read-karte-4
+banner|both
+title|id|Pilihan tersembunyi di balik setiap peta dunia
+title|en|Hidden choices in world maps
+title|es|Decisiones ocultas en los mapas
+title|fr|Choix cachés des cartes du monde
+title|de|Verborgene Wahl in jeder Weltkarte
+title|pt|Escolhas ocultas nos mapas
+passage|Jede flache Weltkarte [verkörpert] eine stille Entscheidung, weil die Übertragung einer runden Erdkugel unvermeidlich Regionen dehnt oder staucht. Sobald ein vertrautes Schulbild den [Blick] ganzer Generationen prägt, erben selbst nüchterne politische Debatten oft diese ungeprüften geometrischen [Annahmen].
+gloss|verkörpert|id=mewujudkan|en=embodies|es=encarna|fr=incarne|de=verkörpert|pt=incorpora
+gloss|Blick|id=cara pandang|en=gaze / view|es=mirada|fr=regard|de=Blick|pt=olhar
+gloss|Annahmen|id=asumsi dasar|en=assumptions|es=supuestos|fr=hypothèses|de=Annahmen|pt=premissas
+q|id|Mengapa tidak ada peta datar yang sepenuhnya bebas distorsi?|en|Why is no flat map free of distortion?|es|¿Por qué ningún mapa plano es neutro?|fr|Pourquoi aucune carte plane n’est-elle neutre ?|de|Warum verzerrt jede flache Karte?|pt|Por que nenhum mapa plano é neutro?|Eine runde Erdkugel lässt sich nicht ohne Dehnung abflachen.|Papier schrumpft im Drucker.,Meere ändern täglich ihre Größe.,Kompasse zeigen nach Süden.
+q|id|Apa akibat jangka panjang dari peta kelas yang seragam?|en|What lingering effect comes from fixed school atlases?|es|¿Qué efecto dejan los atlas fijos?|fr|Quel effet laissent les atlas scolaires ?|de|Welche Nachwirkung haben feste Schulatlanten?|pt|Que efeito deixam atlas escolares fixos?|Spätere Debatten übernehmen ungeprüfte geometrische Annahmen.|Schüler vergessen alle Inseln.,Schiffe fahren langsamer.,Grenzen verschwinden im Herbst.
+
+@ de-read-gletscher-4
+banner|both
+title|id|Arsip iklim di dalam inti es pegunungan tinggi
+title|en|Climate archives in mountain ice
+title|es|Archivos climáticos en hielo alpino
+title|fr|Archives du climat dans la glace
+title|de|Klimaarchive im Alpeneis
+title|pt|Arquivos do clima no gelo alpino
+passage|Hochgebirgsgletscher [konservieren] jährliche Schneeschichten zu dichten Eisbändern, in denen feine Vulkanasche und Blütenpollen lagern. Durch millimetergenaue Proben in die Tiefe rekonstruieren Forscher frühe Dürren mit einer [Präzision], die verstreute schriftliche [Chroniken] niemals erreichen könnten.
+gloss|konservieren|id=mengawetkan|en=preserve|es=conservan|fr=préservent|de=konservieren|pt=preservam
+gloss|Präzision|id=ketelitian|en=precision|es=precisión|fr=précision|de=Präzision|pt=precisão
+gloss|Chroniken|id=babad / catatan waktu|en=chronicles|es=crónicas|fr=chroniques|de=Chroniken|pt=crônicas
+q|id|Partikel apa saja yang tersimpan di dalam lapisan es?|en|What traces stay trapped in mountain ice?|es|¿Qué partículas atrapa el hielo?|fr|Quelles traces garde la glace ?|de|Was lagert in den Eisbändern?|pt|Que rastros ficam no gelo?|Vulkanasche und Blütenpollen.|Eisenschiffe und Münzen.,Salzfische aus der Tiefe.,Frische Brotkrumen.
+q|id|Bagaimana peneliti membaca rekaman sejarah es?|en|How do researchers analyze glacial records?|es|¿Cómo analizan el hielo los expertos?|fr|Comment lit-on ces archives ?|de|Wie werten Forscher Gletscher aus?|pt|Como pesquisadores leem o gelo?|Durch millimetergenaue Proben in die Tiefe.|Durch Raten anhand alter Lieder.,Durch Schmelzen ganzer Berge.,Durch Messung von Flusswellen.
+
+@ de-read-museum-4
+banner|both
+title|id|Kemitraan kurasi dan peminjaman jangka panjang
+title|en|Shared stewardship of contested objects
+title|es|Custodia compartida de objetos
+title|fr|Conservation partagée des artefacts
+title|de|Geteilte Verantwortung bei Kulturgut
+title|pt|Curadoria compartilhada de acervos
+passage|Debatten über die Rückgabe historischer Objekte überwinden allmählich die starre Wahl zwischen leeren Vitrinen oder verschlossenen Depots. Neue Partnerschaften [verleihen] Originale im Wechsel neben digitalen Modellen, sodass Herkunftsgemeinschaften die Konservierung [führen] und zugleich weltweite Forschung [lebendig] bleibt.
+gloss|verleihen|id=meminjamkan|en=loan|es=prestan|fr=prêtent|de=verleihen|pt=emprestam
+gloss|führen|id=memimpin|en=lead|es=lideran|fr=dirigent|de=führen|pt=lideram
+gloss|lebendig|id=tetap hidup|en=alive|es=viva|fr=vivante|de=lebendig|pt=viva
+q|id|Siapa yang memegang kendali pelestarian dalam skema baru?|en|Who leads conservation under the new partnerships?|es|¿Quién dirige aquí la conservación?|fr|Qui conduit la conservation ici ?|de|Wer übernimmt die Konservierungsführung?|pt|Quem lidera a conservação neste modelo?|Die Herkunftsgemeinschaften selbst.|Private Reisebüros.,Steuerprüfer der Bahn.,Versicherungskonzerne.
+q|id|Jalan tengah apa yang menggantikan kebuntuan lama?|en|What middle ground replaces the old stalemate?|es|¿Qué salida supera el bloqueo?|fr|Quelle issue dépasse l’impasse ?|de|Welcher Ausweg löst die Blockade?|pt|Que saída supera o impasse?|Wechselausstellungen mit digitalen Kopien und lokaler Leitung.|Geheime Lagerung unter Schlössern.,Verkauf an den Höchstbietenden.,Schließung aller Museen.
+
+@ de-read-tier-4
+banner|both
+title|id|Mengganti antibiotik rutin dengan kebersihan kandang
+title|en|Replacing routine antibiotics with hygiene
+title|es|Higiene frente a antibióticos de rutina
+title|fr|Hygiène plutôt qu’antibiotiques systématiques
+title|de|Stallhygiene statt Dauer-Antibiotika
+title|pt|Higiene no lugar de antibióticos rotineiros
+passage|Vorsorgliche Antibiotika im Stall galten lange als bequeme Absicherung gegen Verluste, bis resistente Keime in Krankenhäuser gelangten. Betriebe mit strenger Verschreibung und besserer Luftführung zeigten jedoch, dass [Erträge] stabil bleiben, sobald konsequente Hygiene chemische Abkürzungen [ersetzt] und den Tierbestand dauerhaft [schützt].
+gloss|Erträge|id=hasil produksi|en=yields|es=rendimientos|fr=rendements|de=Erträge|pt=rendimentos
+gloss|ersetzt|id=menggantikan|en=replaces|es=reemplaza|fr=remplace|de=ersetzt|pt=substitui
+gloss|schützt|id=melindungi|en=protects|es=protege|fr=protège|de=schützt|pt=protege
+q|id|Masalah apa yang memicu penghentian dosis pencegahan?|en|What health crisis prompted stricter rules?|es|¿Qué crisis impulsó el cambio?|fr|Quelle crise a motivé les règles ?|de|Welches Problem erzwang das Umdenken?|pt|Que crise motivou a mudança?|Resistente Keime erreichten Krankenhäuser.|Ställe wurden im Mai zu kalt.,Milch gefror in Holzeimern.,Futter wuchs plötzlich doppelt schnell.
+q|id|Apa bukti nyata dari peternakan yang mengubah tata kelola?|en|What did cleaner-barn farms demonstrate?|es|¿Qué demostraron las granjas limpias?|fr|Qu’ont prouvé les étables assainies ?|de|Was bewiesen Betriebe mit besserer Hygiene?|pt|O que mostraram granjas mais limpas?|Die Erträge blieben trotzdem stabil.|Alle Höfe schlossen sofort.,Tiere brauchten zehnmal mehr Wasser.,Dächer brauchten weniger Ziegel.
+
+
+@ de-read-aquifer-v2-4
+banner|both
+title|id|Pengisian ulang akuifer bawah tanah
+title|en|Recharging underground aquifers
+title|es|Recarga de acuíferos
+title|fr|Recharge des nappes phréatiques
+title|de|Grundwasser-Anreicherung
+title|pt|Recarga de aquíferos
+passage|Statt Winterregen direkt in Betonkanäle zu leiten, führen trockene Regionen Abfluss heute in durchlässige [Becken]. Durch Kies gefiltert füllt das Wasser [Grundwasserleiter] für sommerliche [Dürren] auf.
+gloss|Becken|id=cekungan resapan|en=basins|es=cuencas|fr=bassins|de=Becken|pt=bacias
+gloss|Grundwasserleiter|id=akuifer|en=aquifers|es=acuíferos|fr=nappes|de=Grundwasserleiter|pt=aquíferos
+gloss|Dürren|id=kekeringan|en=droughts|es=sequías|fr=sécheresses|de=Dürren|pt=secas
+q|id|Wie wird Winterregen heute genutzt?|en|Wie wird Winterregen heute genutzt?|es|Wie wird Winterregen heute genutzt?|fr|Wie wird Winterregen heute genutzt?|de|Wie wird Winterregen heute genutzt?|pt|Wie wird Winterregen heute genutzt?|In durchlässige Becken geleitet.|Im Meer entsorgt.,In Tanks gekocht.,Eingefroren.
+q|id|Wann hilft das gespeicherte Wasser?|en|Wann hilft das gespeicherte Wasser?|es|Wann hilft das gespeicherte Wasser?|fr|Wann hilft das gespeicherte Wasser?|de|Wann hilft das gespeicherte Wasser?|pt|Wann hilft das gespeicherte Wasser?|Bei sommerlichen Dürren.|Bei Winterfluten.,Bei Stürmen.,Bei Frost.
+
+
+@ de-read-bilingual-v2-4
+banner|both
+title|id|Fleksibilitas kognitif dwibahasa
+title|en|Cognitive flexibility in bilinguals
+title|es|Flexibilidad cognitiva bilingüe
+title|fr|Souplesse cognitive bilingue
+title|de|Kognitive Flexibilität
+title|pt|Flexibilidade cognitiva bilíngue
+passage|Der Umgang mit zwei Sprachsystemen schult das Gehirn darin, unwichtige [Reize] auszublenden und sauber zu wechseln. Forscher betonen, dass aktiver [Abruf] statt bloßem Zuhören diese [Flexibilität] prägt.
+gloss|Reize|id=isyarat|en=cues|es=señales|fr=indices|de=Reize|pt=sinais
+gloss|Abruf|id=penarikan memori|en=retrieval|es=recuperación|fr=rappel|de=Abruf|pt=recuperação
+gloss|Flexibilität|id=kelincahan|en=agility|es=agilidad|fr=agilité|de=Flexibilität|pt=agilidade
+q|id|Was prägt diese Flexibilität am stärksten?|en|Was prägt diese Flexibilität am stärksten?|es|Was prägt diese Flexibilität am stärksten?|fr|Was prägt diese Flexibilität am stärksten?|de|Was prägt diese Flexibilität am stärksten?|pt|Was prägt diese Flexibilität am stärksten?|Aktiver sprachlicher Abruf.|Passives Radiohören.,Seitenzahlen merken.,Grammatik meiden.
+q|id|Was trainiert Zweisprachigkeit?|en|Was trainiert Zweisprachigkeit?|es|Was trainiert Zweisprachigkeit?|fr|Was trainiert Zweisprachigkeit?|de|Was trainiert Zweisprachigkeit?|pt|Was trainiert Zweisprachigkeit?|Unwichtige Reize ausblenden.|Schneller laufen.,Lauter sprechen.,Weniger schlafen.

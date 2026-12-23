@@ -1,0 +1,146 @@
+# Guild speak · es · 3-baron
+
+@ es-spk-parque-3
+banner|both
+mode|respond
+title|id|Membela perluasan jalur hijau lingkungan
+title|en|Advocating neighborhood green corridors
+title|es|Defender corredores verdes urbanos
+title|fr|Défendre des couloirs verts urbains
+title|de|Grünzüge im Viertel verteidigen
+title|pt|Defender corredores verdes urbanos
+prompt|id|Terangkan manfaat pohon jalanan untuk suhu musim panas dan warga.
+prompt|en|Explain how street shade lowers summer heat for walkers.
+prompt|es|Explica cómo los árboles refrescan el verano.
+prompt|fr|Explique comment les arbres rafraîchissent l’été.
+prompt|de|Erkläre, wie Stadtgrün die Sommerhitze senkt.
+prompt|pt|Explique como árvores reduzem o calor urbano.
+say|Plantar árboles en cada avenida reduce el calor estival y anima la vida vecinal.
+accept|plantar árboles en cada avenida reduce el calor estival y anima la vida vecinal
+tip|id|Infinitif subjek 'Plantar...' membangun gaya argumen DELE B2 yang kuat.
+tip|en|Opening with infinitive 'Plantar...' sounds crisp.
+tip|es|Abrir con infinitivo da firmeza B2.
+tip|fr|L’infinitif sujet donne du relief B2.
+tip|de|Der Infinitiv am Anfang wirkt prägnant.
+tip|pt|Abrir com infinitivo dá clareza B2.
+
+@ es-spk-solar-3
+banner|both
+mode|read_aloud
+title|id|Membaca laporan transisi energi surya
+title|en|Reading a clean energy transition report
+title|es|Leer informe sobre transición solar
+title|fr|Lire un bilan d’énergie solaire
+title|de|Solarbericht vorlesen
+title|pt|Ler relatório de transição solar
+prompt|id|Baca dengan intonasi profesional menjaga pemisahan koma di 'inicial,'.
+prompt|en|Keep calm newsroom flow around 'inicial,'.
+prompt|es|Mantén ritmo periodístico tras 'inicial,'.
+prompt|fr|Garde un ton journalistique après « inicial, ».
+prompt|de|Lies im ruhigen Nachrichtenton.
+prompt|pt|Leia com calma jornalística após 'inicial,'.
+say|Aunque las placas solares exigen inversión inicial, los hogares recuperan el gasto pronto.
+accept|aunque las placas solares exigen inversión inicial los hogares recuperan el gasto pronto
+tip|id|Tahan nada sedikit naik pada 'inicial' sebelum klausa kedua.
+tip|en|Hold pitch steady on 'inicial' to signal continuation.
+tip|es|Mantén el tono suspendido en 'inicial'.
+tip|fr|Laisse le ton en suspens sur « inicial ».
+tip|de|Halte den Ton bei „inicial“ leicht offen.
+tip|pt|Mantenha tom suspenso em 'inicial'.
+
+@ es-spk-movil-3
+banner|both
+mode|respond
+title|id|Menilai aturan kelas tanpa ponsel
+title|en|Weighing phone-free seminar rules
+title|es|Evaluar clases sin teléfonos
+title|fr|Évaluer la salle sans téléphone
+title|de|Handyverbot im Seminar bewerten
+title|pt|Avaliar salas sem telefone
+prompt|id|Sebutkan manfaat kamus digital lalu jelaskan mengapa fokus tetap utama.
+prompt|en|Acknowledge dictionary lookups yet favor distraction-free rooms.
+prompt|es|Reconoce el diccionario antes de defender el enfoque.
+prompt|fr|Concède l’usage du lexique puis défends l’écoute.
+prompt|de|Nenne erst Nachschlagen, dann ruhige Konzentration.
+prompt|pt|Reconheça a consulta rápida antes de defender o foco.
+say|Consultar dudas al instante ayuda, pero un aula sin avisos protege la escucha atenta.
+accept|consultar dudas al instante ayuda pero un aula sin avisos protege la escucha atenta
+tip|id|Kata 'pero' mengimbangi kedua argumen tanpa terdengar kaku.
+tip|en|'Pero' pivots cleanly without sounding abrupt.
+tip|es|'Pero' equilibra sin brusquedad.
+tip|fr|« Pero » articule l’argument en douceur.
+tip|de|„Pero“ verbindet Pro und Contra flüssig.
+tip|pt|'Pero' equilibra sem soar rígido.
+
+@ es-spk-estacion-3
+banner|both
+mode|read_aloud
+title|id|Merangkum proyek konservasi stasiun tua
+title|en|Summarizing old station preservation
+title|es|Resumir conservación de estaciones
+title|fr|Résumer la réhabilitation des gares
+title|de|Umnutzung alter Bahnhöfe vorlesen
+title|pt|Resumir preservação de estações
+prompt|id|Ucapkan frasa 'En lugar de' secara menyatu sebelum verba.
+prompt|en|Link 'En lugar de' smoothly into 'derribar'.
+prompt|es|Enlaza con suavidad 'En lugar de derribar'.
+prompt|fr|Enchaîne « En lugar de derribar ».
+prompt|de|Verbinde „En lugar de derribar“ flüssig.
+prompt|pt|Ligue suavemente 'En lugar de derribar'.
+say|En lugar de derribar los andenes antiguos, el barrio los convirtió en mercado cubierto.
+accept|en lugar de derribar los andenes antiguos el barrio los convirtió en mercado cubierto
+tip|id|Preposisi 'En lugar de + infinitivo' umum dalam soal ringkasan DELE B2.
+tip|en|'En lugar de + infinitive' anchors B2 contrasts.
+tip|es|'En lugar de + infinitivo' es clave en B2.
+tip|fr|« En lugar de + infinitif » structure le B2.
+tip|de|„En lugar de + Infinitiv“ prägt B2-Kontraste.
+tip|pt|'En lugar de + infinitivo' marca o nível B2.
+
+
+@ es-spk-bici-v2-3
+banner|both
+mode|read_aloud
+title|id|Jalur sepeda kota
+title|en|Urban bike lanes
+title|es|Carriles bici urbanos
+title|fr|Pistes cyclables
+title|de|Städtische Radwege
+title|pt|Ciclovias urbanas
+prompt|id|Bacakan argumen transportasi aman.
+prompt|en|Read an argument for safe commuting.
+prompt|es|Lee el argumento de movilidad.
+prompt|fr|Lis l’argument de mobilité.
+prompt|de|Lies das Argument vor.
+prompt|pt|Leia o argumento.
+say|Ampliar los carriles bici protegidos reduce el tráfico y hace más seguro el trayecto diario de las familias.
+accept|ampliar los carriles bici protegidos reduce el trafico y hace mas seguro el trayecto diario de las familias
+tip|id|Jaga ritme stabil pada 'trayecto diario'.
+tip|en|Keep steady rhythm on 'trayecto diario'.
+tip|es|Ritmo firme en 'trayecto diario'.
+tip|fr|Rythme stable sur « trayecto diario ».
+tip|de|Ruhiger Takt bei „trayecto diario“.
+tip|pt|Ritmo firme em 'trayecto diario'.
+
+@ es-spk-hibrido-v2-3
+banner|both
+mode|respond
+title|id|Kebijakan kerja hibrida
+title|en|Hybrid work policy
+title|es|Trabajo híbrido
+title|fr|Travail hybride
+title|de|Hybride Arbeit
+title|pt|Trabalho híbrido
+prompt|id|Seimbangkan fokus dan kolaborasi.
+prompt|en|Balance focus with team collaboration.
+prompt|es|Equilibra enfoque y equipo.
+prompt|fr|Équilibre concentration et équipe.
+prompt|de|Bringe Fokus und Team zusammen.
+prompt|pt|Equilibre foco e equipe.
+say|Los horarios híbridos favorecen la concentración en casa, siempre que el equipo reserve dos días para planificar juntos.
+accept|los horarios hibridos favorecen la concentracion en casa siempre que el equipo reserve dos dias para planificar juntos
+tip|id|Tekankan syarat 'siempre que'.
+tip|en|Stress the condition 'siempre que'.
+tip|es|Marca la condición 'siempre que'.
+tip|fr|Appuie sur « siempre que ».
+tip|de|Betone „siempre que“.
+tip|pt|Destaque 'siempre que'.

@@ -1,0 +1,147 @@
+# Guild write · en · 2-knight
+
+@ en-wrt-transit-2
+banner|both
+kind|guided
+title|id|Mengapa jalur sepeda dilindungi pembatas
+title|en|Why protected bike lanes matter
+title|es|Por qué importan los carriles protegidos
+title|fr|Pourquoi protéger les pistes cyclables
+title|de|Warum geschützte Radwege zählen
+title|pt|Por que ciclovias protegidas importam
+prompt|id|Tulis 40–75 kata menjelaskan mengapa pemisah fisik di jalur sepeda mendorong pekerja beralih dari mobil, memakai kata 'barrier' dan 'reduce'.
+prompt|en|Write 40–75 words explaining how physical bike barriers encourage commuters to leave cars at home, using 'barrier' and 'reduce'.
+prompt|es|Escribe 40–75 palabras explicando cómo las barreras ciclistas animan a dejar el coche, usando 'barrier' y 'reduce'.
+prompt|fr|Écris 40 à 75 mots expliquant pourquoi une bordure incite à prendre le vélo, avec « barrier » et « reduce ».
+prompt|de|Schreibe 40–75 Wörter darüber, wie physische Trennung zum Radfahren motiviert, mit „barrier“ und „reduce“.
+prompt|pt|Escreva 40–75 palavras explicando como barreiras incentivam a bicicleta, usando 'barrier' e 'reduce'.
+must|min=36|max=85|kw=barrier,barriers|kw=reduce,reduces,reducing
+model|Painted lines rarely make nervous riders feel safe next to fast trucks. Adding a low stone barrier between bikes and cars gives families real confidence, which helps reduce morning street congestion and brings quieter air to crowded commercial avenues.
+rubric|id|Membandingkan cat garis dengan pembatas fisik nyata;Memakai 'barrier' dan bentuk 'reduce';Menghubungkan dampak aman ke berkurangnya macet
+rubric|en|Contrasts paint with physical separation;Uses 'barrier' and 'reduce';Links safety to lower congestion
+rubric|es|Contrasta pintura y barrera física;Usa 'barrier' y 'reduce';Conecta seguridad con menos tráfico
+rubric|fr|Oppose peinture et bordure réelle ;Utilise « barrier » et « reduce » ;Relie sécurité et fluidité
+rubric|de|Vergleicht Markierung mit fester Trennung;Nutzt „barrier“ und „reduce“;Verbindet Schutz mit weniger Stau
+rubric|pt|Contrasta faixa pintada e barreira física;Usa 'barrier' e 'reduce';Liga segurança a menos tráfego
+
+@ en-wrt-lib-2
+banner|both
+kind|guided
+title|id|Usulan memperpanjang jam baca perpustakaan
+title|en|Extending evening library hours
+title|es|Ampliar el horario nocturno bibliotecario
+title|fr|Prolonger l’horaire de bibliothèque
+title|de|Abendöffnung der Bibliothek
+title|pt|Estender o horário da biblioteca
+prompt|id|Tulis 40–75 kata mengusulkan agar perpustakaan kota buka hingga pukul sembilan malam memakai 'quiet' dan 'provide'.
+prompt|en|Write 40–75 words proposing the local library remain open until 9 PM using 'quiet' and 'provide'.
+prompt|es|Escribe 40–75 palabras proponiendo ampliar el horario hasta las 21 h con 'quiet' y 'provide'.
+prompt|fr|Écris 40 à 75 mots proposant d’ouvrir jusqu’à 21 h avec « quiet » et « provide ».
+prompt|de|Schreibe 40–75 Wörter für längere Öffnungszeiten mit „quiet“ und „provide“.
+prompt|pt|Escreva 40–75 palavras propondo abrir até 21h usando 'quiet' e 'provide'.
+must|min=36|max=85|kw=quiet|kw=provide,provides,providing
+model|Many shift workers and high school students cannot study at home during crowded evenings. Keeping the central library open two extra hours would provide reliable warmth, bright desks, and a quiet corner where everyone prepares calmly for exams.
+rubric|id|Menjelaskan kelompok warga yang diuntungkan;Memakai 'quiet' dan 'provide';Nada usulan konstruktif dan runtut
+rubric|en|Identifies who benefits most;Uses 'quiet' and 'provide';Builds a persuasive practical case
+rubric|es|Identifica a los beneficiarios;Usa 'quiet' y 'provide';Propuesta clara y persuasiva
+rubric|fr|Cible les bénéficiaires ;Utilise « quiet » et « provide » ;Argumentaire clair et posé
+rubric|de|Benennt betroffene Gruppen;Nutzt „quiet“ und „provide“;Sachlicher Vorschlag
+rubric|pt|Aponta quem se beneficia;Usa 'quiet' e 'provide';Proposta clara e educada
+
+@ en-wrt-dorm-2
+banner|toefl
+kind|guided
+title|id|Menanggapi aturan musik tenang di asrama
+title|en|Responding to dorm quiet hours
+title|es|Opinar sobre normas de silencio
+title|fr|Répondre aux heures calmes en résidence
+title|de|Zu Ruhezeiten im Wohnheim Stellung nehmen
+title|pt|Comentar horário de silêncio estudantil
+prompt|id|Tulis 40–75 kata mendukung jam tenang malam setelah pukul sepuluh memakai 'study' dan 'respect'.
+prompt|en|Write 40–75 words supporting quiet dorm hours after 10 PM using 'study' and 'respect'.
+prompt|es|Escribe 40–75 palabras apoyando el silencio nocturno con 'study' y 'respect'.
+prompt|fr|Écris 40 à 75 mots en faveur du calme après 22 h avec « study » et « respect ».
+prompt|de|Schreibe 40–75 Wörter für Nachtruhe ab 22 Uhr mit „study“ und „respect“.
+prompt|pt|Escreva 40–75 palavras apoiando silêncio após 22h com 'study' e 'respect'.
+must|min=36|max=85|kw=study|kw=respect
+model|Setting quiet hours after ten o'clock protects both early sleepers and students finishing difficult study assignments. Headphones easily let music fans relax late without disturbing neighbors, showing shared respect across every floor during demanding exam months.
+rubric|id|Mengakui kebutuhan pendengar musik lewat alternatif solusi;Memakai 'study' dan 'respect';Argumen tertata jelas dalam 2–3 kalimat
+rubric|en|Addresses music lovers with a practical fix;Uses 'study' and 'respect';Clear cohesive flow
+rubric|es|Aporta solución práctica para la música;Usa 'study' y 'respect';Estructura ordenada
+rubric|fr|Propose une solution pratique ;Utilise « study » et « respect » ;Texte structuré
+rubric|de|Nennt Kopfhörer als Kompromiss;Nutzt „study“ und „respect“;Klare Gliederung
+rubric|pt|Oferece alternativa prática;Usa 'study' e 'respect';Fluxo claro e coeso
+
+@ en-wrt-park-2
+banner|ielts
+kind|guided
+title|id|Mengapa taman butuh bangku teduh, bukan hanya rumput
+title|en|Why parks need shade benches
+title|es|Por qué los parques necesitan sombra
+title|fr|Pourquoi planter des arbres d’ombre
+title|de|Warum Parks Schattenbänke brauchen
+title|pt|Por que parques precisam de bancos com sombra
+prompt|id|Tulis 40–75 kata menguraikan manfaat pepohonan dan bangku bagi lansia di taman memakai 'shade' dan 'elderly'.
+prompt|en|Write 40–75 words explaining how trees and benches serve elderly visitors using 'shade' and 'elderly'.
+prompt|es|Escribe 40–75 palabras sobre árboles y bancos para mayores con 'shade' y 'elderly'.
+prompt|fr|Écris 40 à 75 mots sur l’ombre et les bancs pour les aînés avec « shade » et « elderly ».
+prompt|de|Schreibe 40–75 Wörter über Schattenbänke für Ältere mit „shade“ und „elderly“.
+prompt|pt|Escreva 40–75 palavras sobre sombra e bancos para idosos usando 'shade' e 'elderly'.
+must|min=36|max=85|kw=shade,shaded|kw=elderly
+model|Open lawns look tidy from afar, yet intense sun pushes people indoors by midday. Planting broad maples beside sturdy benches offers cool shade and invites elderly neighbors to linger outdoors, turning silent lawns into lively meeting places.
+rubric|id|Menghubungkan desain fisik taman dengan kunjungan lansia;Memakai 'shade' dan 'elderly';Kesimpulan merangkum transformasi ruang
+rubric|en|Connects physical layout to social use;Uses 'shade' and 'elderly';Strong concluding image
+rubric|es|Une diseño físico y uso social;Usa 'shade' y 'elderly';Cierre claro
+rubric|fr|Relie aménagement et lien social ;Utilise « shade » et « elderly » ;Conclusion marquante
+rubric|de|Verknüpft Gestaltung mit Begegnung;Nutzt „shade“ und „elderly“;Starkes Schlussbild
+rubric|pt|Conecta desenho físico ao convívio;Usa 'shade' e 'elderly';Fechamento expressivo
+
+
+@ en-wrt-email-w-v2-2
+banner|both
+kind|guided
+title|id|Surel konfirmasi jadwal
+title|en|Confirming a project timeline
+title|es|Confirmar un calendario
+title|fr|Confirmer un calendrier
+title|de|Zeitplan bestätigen
+title|pt|Confirmar cronograma
+prompt|id|Write 30–75 words confirming a project schedule politely using 'schedule' and 'confirm'.
+prompt|en|Write 30–75 words confirming a project schedule politely using 'schedule' and 'confirm'.
+prompt|es|Write 30–75 words confirming a project schedule politely using 'schedule' and 'confirm'.
+prompt|fr|Write 30–75 words confirming a project schedule politely using ’schedule’ and ’confirm’.
+prompt|de|Write 30–75 words confirming a project schedule politely using 'schedule' and 'confirm'.
+prompt|pt|Write 30–75 words confirming a project schedule politely using 'schedule' and 'confirm'.
+must|min=28|max=85|kw=schedule|kw=confirm
+model|Thank you for sending the updated project schedule yesterday. I am writing to confirm that our design team will deliver the revised draft on Wednesday morning, so everyone has ample time to review the figures before Friday's meeting.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas
+
+
+@ en-wrt-study-w-v2-2
+banner|ielts
+kind|guided
+title|id|Saran kebiasaan belajar konsisten
+title|en|Advice on steady study habits
+title|es|Consejo sobre hábitos de estudio
+title|fr|Conseil d’étude régulière
+title|de|Rat zu Lerngewohnheiten
+title|pt|Conselho de estudo constante
+prompt|id|Write 30–75 words explaining why short daily study beats cramming using 'daily' and 'memory'.
+prompt|en|Write 30–75 words explaining why short daily study beats cramming using 'daily' and 'memory'.
+prompt|es|Write 30–75 words explaining why short daily study beats cramming using 'daily' and 'memory'.
+prompt|fr|Write 30–75 words explaining why short daily study beats cramming using ’daily’ and ’memory’.
+prompt|de|Write 30–75 words explaining why short daily study beats cramming using 'daily' and 'memory'.
+prompt|pt|Write 30–75 words explaining why short daily study beats cramming using 'daily' and 'memory'.
+must|min=28|max=85|kw=daily|kw=memory
+model|Studying for twenty focused minutes daily builds far stronger memory than reading for four exhausted hours before a test. Regular intervals allow the mind to revisit difficult words calmly and connect them to real sentences.
+rubric|id|Menjawab topik dengan jelas dan runtut;Memakai semua kata kunci sasaran secara tepat;Ejaan, tanda baca, dan alur kalimat rapi
+rubric|en|Addresses the prompt clearly and logically;Uses every target keyword accurately;Maintains clean mechanics and smooth flow
+rubric|es|Responde al tema con claridad y orden;Usa con precisión todas las palabras clave;Cuida ortografía, puntuación y fluidez
+rubric|fr|Répond au sujet avec clarté et cohérence ;Emploie chaque mot-clé avec justesse ;Soigne l’orthographe, la ponctuation et le rythme
+rubric|de|Beantwortet das Thema klar und logisch;Verwendet alle Zielwörter treffend;Achtet auf Rechtschreibung und flüssigen Satzbau
+rubric|pt|Responde ao tema com clareza e coerência;Usa todas as palavras-chave com precisão;Mantém ortografia, pontuação e fluidez limpas

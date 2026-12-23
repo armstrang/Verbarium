@@ -1,0 +1,117 @@
+# Guild listen · pt · 2-knight
+
+@ pt-lis-sala-2
+banner|both
+rate|0.85|1.0
+title|id|Jam baca diperpanjang menjelang ujian
+title|en|Exam-month study hall hours
+title|es|Horario extendido en exámenes
+title|fr|Horaires prolongés en examens
+title|de|Längere Öffnung im Prüfungsmonat
+title|pt|Horário estendido em provas
+audio|Durante o mês de provas em junho, a sala silenciosa ficará aberta até a meia-noite, embora lanches quentes não sejam permitidos.
+ex|fill|A sala fica aberta até a [meia-noite].|hora
+ex|choose|O que não é permitido levar dentro?|Lanches quentes.|Cadernos grandes.,Canetas azuis.,Casacos de chuva.
+note|id|Kata 'embora' diikuti subjungtif 'sejam' menandakan batas aturan yang perlu dicatat.
+note|en|'Embora' signals the rule limit cleanly.
+note|es|'Embora' señala la prohibición clave.
+note|fr|« Embora » introduit la restriction importante.
+note|de|„Embora“ markiert die Ausnahme.
+note|pt|'Embora' destaca a restrição da sala.
+
+@ pt-lis-erva-2
+banner|both
+rate|0.85|1.0
+title|id|Cara menyiram tanaman herba di musim panas
+title|en|Morning care for balcony herbs
+title|es|Riego matinal de hierbas
+title|fr|Arrosage des herbes le matin
+title|de|Kräuter im Sommer gießen
+title|pt|Rega matinal das ervas
+audio|Regue o manjericão bem cedo antes que o sol esquente, para que a terra fresca conduza a água até as raízes fundas.
+ex|fill|Regue antes que o sol [esquente].|calor
+ex|choose|Por que regar quando a terra está fresca?|A água chega às raízes fundas.|As folhas ficam azuis.,O vento apaga o sol.,Os vasos crescem rápido.
+note|id|'Para que' memicu subjungtif 'conduza' (membawa ke dalam).
+note|en|'Para que' triggers subjunctive 'conduza'.
+note|es|'Para que' rige subjuntivo ('conduza').
+note|fr|« Para que » impose le subjonctif « conduza ».
+note|de|Nach „para que“ steht Konjunktiv „conduza“.
+note|pt|'Para que' pede subjuntivo ('conduza').
+
+@ pt-lis-caixa-2
+banner|both
+rate|0.85|1.0
+title|id|Tip mengepak buku berat saat pindahan
+title|en|Packing books safely for narrow stairs
+title|es|Consejo para empacar libros
+title|fr|Emballer des livres sans casse
+title|de|Bücher sicher verpacken
+title|pt|Embalar livros pesados com segurança
+audio|Guarde livros grandes em caixas pequenas, senão o papelão cede fácil no meio da escada estreita de madeira.
+ex|fill|Use caixas [pequenas] para livros pesados.|tamanho
+ex|choose|O que acontece se a caixa ficar pesada demais?|O papelão cede na escada.|O elevador quebra logo.,Os livros mudam de cor.,A porta tranca sozinha.
+note|id|Kata penghubung 'senão' berfungsi ringkas seperti 'kalau tidak maka...'.
+note|en|'Senão' states the warning crisply.
+note|es|'Senão' equivale a 'si no'.
+note|fr|« Senão » signifie « sinon ».
+note|de|„Senão“ heißt „andernfalls“.
+note|pt|'Senão' indica consequência negativa.
+
+@ pt-lis-ofic-2
+banner|both
+rate|0.85|1.0
+title|id|Bengkel perbaikan sukarela pusat warga
+title|en|Volunteer repair cafe at civic hall
+title|es|Taller comunitario de reparación
+title|fr|Atelier citoyen de réparation
+title|de|Freiwillige Nachbarschaftswerkstatt
+title|pt|Oficina comunitária de consertos
+audio|Todo primeiro sábado, técnicos aposentados consertam luminárias e ventiladores no centro comunitário sem cobrar nada, pedindo apenas calma.
+ex|fill|Eles consertam aparelhos no centro [comunitário].|local
+ex|choose|Qual é a única coisa que pedem aos moradores?|Apenas calma.|Dinheiro adiantado.,Peças importadas.,Roupas novas.
+note|id|'Sem cobrar nada' menegaskan layanan komunitas bebas biaya.
+note|en|'Sem cobrar nada' clarifies it is free.
+note|es|'Sem cobrar nada' confirma gratuidad.
+note|fr|« Sem cobrar nada » confirme la gratuité.
+note|de|„Sem cobrar nada“ heißt völlig kostenlos.
+note|pt|'Sem cobrar nada' confirma gratuidade.
+
+
+@ pt-lis-workshop-v2-2
+banner|both
+rate|0.85|1.0
+title|id|Ringkasan jadwal lokakarya
+title|en|Workshop schedule update
+title|es|Cambio de taller
+title|fr|Programme de l’atelier
+title|de|Workshop-Programm
+title|pt|Mudança na oficina
+audio|Como o projetor da sala B está em reparo, a oficina de design passará ao estúdio de vidro após o almoço.
+ex|fill|A oficina passa ao estúdio de [vidro].|sala
+ex|choose|Por que a sala mudou?|O projetor está em reparo.|O teto vaza.,O palestrante atrasou.,A porta trancou.
+note|id|Observe a causa logo no início.
+note|en|Observe a causa logo no início.
+note|es|Observe a causa logo no início.
+note|fr|Observe a causa logo no início.
+note|de|Observe a causa logo no início.
+note|pt|Observe a causa logo no início.
+
+
+@ pt-lis-volunteer-v2-2
+banner|both
+rate|0.85|1.0
+title|id|Koordinasi relawan taman
+title|en|Park volunteer briefing
+title|es|Reunión de voluntarios
+title|fr|Briefing des bénévoles
+title|de|Freiwilligen-Briefing
+title|pt|Orientação de voluntários
+audio|Voluntários que plantarem carvalhos devem pegar luvas perto do galpão antes de formar equipes de quatro.
+ex|fill|Devem pegar [luvas] perto do galpão.|equipamento
+ex|choose|Quantas pessoas formam cada equipe?|Quatro pessoas.|Duas pessoas.,Oito pessoas.,Dez pessoas.
+note|id|Acompanhe a ordem marcada por antes de.
+note|en|Acompanhe a ordem marcada por antes de.
+note|es|Acompanhe a ordem marcada por antes de.
+note|fr|Acompanhe a ordem marcada por antes de.
+note|de|Acompanhe a ordem marcada por antes de.
+note|pt|Acompanhe a ordem marcada por antes de.
