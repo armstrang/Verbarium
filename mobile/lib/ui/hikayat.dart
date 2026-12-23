@@ -9,7 +9,6 @@ import 'package:flutter/services.dart';
 import '../app/app.dart';
 import '../app/lang.dart';
 import '../data/deck.dart';
-import 'icons.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -107,11 +106,7 @@ class _HikayatPageState extends State<HikayatPage> {
               Press(
                 onTap: () => tale == null ? Navigator.of(context).pop() : setState(() => _open = null),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(
-                  width: 48,
-                  height: 48,
-                  child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
-                ),
+                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
               ),
               Expanded(child: Text(tale?.title ?? 'Hikayat $realmTitle', style: T.display(25, pal.ink))),
             ],
@@ -155,7 +150,7 @@ class _HikayatPageState extends State<HikayatPage> {
                                     ],
                                   ),
                                 ),
-                                if (_tales[i].rank > rank) CodexIcon(Glyph.padlock, color: pal.muted, size: 20),
+                                if (_tales[i].rank > rank) Icon(Icons.lock_outline, color: pal.muted, size: 20),
                               ],
                             ),
                           ),

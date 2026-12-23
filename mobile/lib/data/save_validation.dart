@@ -37,8 +37,8 @@ bool _event(Object? e) =>
     e is _Data &&
     e['k'] is String &&
     _time(e['t']) &&
-    _fields(e, 'r a b vs l', _number) &&
-    _fields(e, 'j w f fam', _string);
+    _fields(e, 'r a b vs l s', _number) &&
+    _fields(e, 'j w f fam m', _string);
 
 bool _quest(Object? q) => q is _Data && q['id'] is String && _number(q['g']) && _number(q['x']) && _number(q['p']);
 
@@ -46,9 +46,9 @@ bool _pairs(Object? v) => _values(v, (p) => _numbers(p, 2));
 
 bool _game(Object? g) =>
     g is _Data &&
-    _fields(g, 'n ms bc cr fq rx', _number) &&
+    _fields(g, 'n ms bc cr fq rx gn', _number) &&
     _fields(g, 'xp', (v) => v is num && v >= 0 && v <= 9007199254740991) &&
-    _fields(g, 'rd', _day) &&
+    _fields(g, 'rd gd', _day) &&
     _fields(g, 'title', _string) &&
     _fields(g, 'hv nmx gear jobs feats seen', (v) => v is List && v.every(_string)) &&
     _fields(g, 'eq hid', (v) => _values(v, _string)) &&
@@ -66,6 +66,21 @@ bool _game(Object? g) =>
     ) &&
     _fields(g, 'dq wq', (q) => q is _Data && q['q'] is List && (q['q'] as List).every(_quest));
 
+bool _guildExam(Object? e) =>
+    e is _Data &&
+    _time(e['t']) &&
+    _string(e['mode']) &&
+    _number(e['tier']) &&
+    _number(e['score']) &&
+    _fields(e, 'skills', (s) => _values(s, _number));
+
+bool _guild(Object? g) =>
+    g is _Data &&
+    _fields(g, 'u', (v) => _values(v, _memory)) &&
+    _fields(g, '@', (v) => _values(v, _number)) &&
+    _fields(g, 'doneDay', (v) => _values(v, _number)) &&
+    _fields(g, 'ex', (v) => v is List && v.every(_guildExam));
+
 bool validKingdom(Object? d, int schema) =>
     d is _Data &&
     _fields(d, 'v', (v) => v is int && v >= 1 && v <= schema) &&
@@ -73,6 +88,7 @@ bool validKingdom(Object? d, int schema) =>
     _fields(d, 'stage shaky cool subcool ease placed', _number) &&
     _fields(d, 'set', _settings) &&
     _fields(d, 'game', _game) &&
+    _fields(d, 'guild', _guild) &&
     _fields(d, 'mem', (v) => _values(v, _memory)) &&
     _fields(
       d,

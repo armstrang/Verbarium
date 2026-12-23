@@ -426,7 +426,7 @@ class _GuildExamPageState extends State<GuildExamPage> {
             Press(
               onTap: () => Navigator.of(context).pop(),
               label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-              child: SizedBox(width: 48, height: 48, child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink))),
+              child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
             ),
             const SizedBox(width: Space.xxs),
             Expanded(
@@ -527,7 +527,7 @@ class _GuildExamPageState extends State<GuildExamPage> {
               Press(
                 onTap: () => _confirmAbort(context),
                 label: tr('Keluar', 'Exit', 'Salir', 'Quitter', 'Beenden', 'Sair'),
-                child: SizedBox(width: 48, height: 48, child: Center(child: CodexIcon(Glyph.crossMark, size: 20, color: pal.ink))),
+                child: SizedBox(width: 48, height: 48, child: Icon(Icons.close, color: pal.ink)),
               ),
               Expanded(child: Text('${item.sectionLabel} · ${_idx + 1}/${_items.length}', style: T.smallCaps(12.5, pal.muted))),
               Text('$mm:$ss', style: T.numeric(16, _secondsLeft < 60 ? pal.bad : pal.ink, w: FontWeight.w700)),

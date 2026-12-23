@@ -19,6 +19,7 @@ import 'realm.dart' show SourcesPage;
 import 'root.dart';
 import 'run.dart' show runRoute, stageName, RunScreen, RunKind;
 import 'motion.dart';
+import 'guild.dart' show GuildCard;
 import 'law.dart' show LawCard;
 import 'art.dart';
 import 'theme.dart';
@@ -530,7 +531,7 @@ class KingdomName extends StatelessWidget {
     }
     return Press(
       label: '${k.name}, ${k.language}',
-      onTap: () => Shell.tab.value = 2,
+      onTap: () => Shell.tab.value = 1,
       onLongPress: () => pickKingdom(context),
       child: ConstrainedBox(
         constraints: const BoxConstraints(minHeight: 48),
@@ -811,6 +812,8 @@ class KingdomScreen extends StatelessWidget {
                   Rise(delay: Dur.step * i, child: _PlaceRow(i, rank, places[i])),
                 const SizedBox(height: 16),
                 const FightCard(),
+                const SizedBox(height: 12),
+                const GuildCard(),
                 const SizedBox(height: 12),
                 // the kingdom's laws: its grammar, Decree by Decree
                 const LawCard(),

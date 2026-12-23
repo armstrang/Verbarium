@@ -298,7 +298,7 @@ class _CoronationState extends State<_Crowning> with TickerProviderStateMixin {
                               padding: const EdgeInsets.fromLTRB(16, 14, 12, 14),
                               decoration: BoxDecoration(
                                 border: Border.all(color: pal.line),
-                                borderRadius: BorderRadius.circular(Rad.frame),
+                                borderRadius: BorderRadius.circular(12),
                                 color: pal.field.withValues(alpha: 0.6),
                               ),
                               child: Row(

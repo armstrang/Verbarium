@@ -282,7 +282,7 @@ class _GuildListenPageState extends State<GuildListenPage> {
             Press(
               onTap: () => Navigator.of(context).pop(),
               label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-              child: SizedBox(width: 48, height: 48, child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink))),
+              child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
             ),
             const SizedBox(width: Space.xxs),
             Expanded(
@@ -422,7 +422,7 @@ class _GuildListenPageState extends State<GuildListenPage> {
               Press(
                 onTap: _exitDesk,
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(width: 48, height: 48, child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink))),
+                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
               ),
               Expanded(child: Text(u.title, style: T.display(22, pal.ink), maxLines: 1, overflow: TextOverflow.ellipsis)),
               Text('${_idx + 1}/${u.exs.length}', style: T.numeric(14, pal.muted)),

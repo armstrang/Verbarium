@@ -150,14 +150,12 @@ class ChronicleTab extends StatelessWidget {
         ),
         const SizedBox(height: 10),
         const VocabSize(),
-        if (App.I.realm == 'en') ...[
-          const SizedBox(height: 10),
-          InkButton(
-            'Hikayat Aldmere',
-            outline: true,
-            onTap: () => Navigator.of(context).push(pageTurnRoute<void>(context, const HikayatPage())),
-          ),
-        ],
+        const SizedBox(height: 10),
+        InkButton(
+          'Hikayat ${App.I.kingdom.name}',
+          outline: true,
+          onTap: () => Navigator.of(context).push(pageTurnRoute<void>(context, const HikayatPage())),
+        ),
         const SizedBox(height: 18),
         ChapterLabel(
           tr(
@@ -246,7 +244,7 @@ class _Figure extends StatelessWidget {
             decoration: BoxDecoration(
               color: pal.field,
               border: Border.all(color: pal.line),
-              borderRadius: BorderRadius.circular(Rad.folio),
+              borderRadius: BorderRadius.circular(10),
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -258,7 +256,7 @@ class _Figure extends StatelessWidget {
                   builder: (context, v, _) => FittedBox(
                     fit: BoxFit.scaleDown,
                     alignment: Alignment.centerLeft,
-                    child: Text('${v.round()}', style: T.numeric(30, pal.ink, serif: true, height: 1.1)),
+                    child: Text('${v.round()}', style: T.display(30, pal.ink, height: 1.1)),
                   ),
                 ),
                 Text(what, style: T.body(13, pal.muted), maxLines: 2),
@@ -364,7 +362,7 @@ class VocabSize extends StatelessWidget {
       decoration: BoxDecoration(
         color: pal.field,
         border: Border.all(color: pal.line),
-        borderRadius: BorderRadius.circular(Rad.folio),
+        borderRadius: BorderRadius.circular(12),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -627,7 +625,7 @@ class _Calendar extends StatelessWidget {
             child: Container(
               decoration: BoxDecoration(
                 color: counts[i] == 0 ? pal.deep : Color.lerp(pal.field, look.accent, 0.25 + 0.75 * counts[i] / top),
-                borderRadius: BorderRadius.circular(Rad.sharp),
+                borderRadius: BorderRadius.circular(5),
                 border: i == counts.length - 1 ? Border.all(color: pal.ink, width: 2) : null,
               ),
             ),

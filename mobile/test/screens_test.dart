@@ -1280,7 +1280,7 @@ void main() {
     await tester.tap(find.byType(BannerPill));
     await beat(tester, 600);
     expect(find.text('UJIAN YANG BISA JADI TUJUAN'), findsOneWidget);
-    expect(find.textContaining('Goethe-Zertifikat'), findsOneWidget);
+    expect(find.descendant(of: find.byType(Dialog), matching: find.textContaining('Goethe-Zertifikat')), findsOneWidget);
     await shot(tester, '84-panji-grauwacht');
     await tester.tap(find.text('Tutup'));
     await beat(tester, 600);
@@ -1294,7 +1294,7 @@ void main() {
     await beat(tester, 2500);
     expect(app.clash, isTrue);
     expect(find.text('LOS SIGNIFICADOS SE MUESTRAN EN'), findsOneWidget);
-    expect(find.textContaining('DELE'), findsOneWidget);
+    expect(find.descendant(of: find.byType(Dialog), matching: find.textContaining('DELE')), findsOneWidget);
     for (var i = 0; i < 10; i++) {
       await tester.pump(const Duration(milliseconds: 300));
     }

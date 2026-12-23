@@ -246,7 +246,7 @@ class _GuildReadPageState extends State<GuildReadPage> {
             Press(
               onTap: () => Navigator.of(context).pop(),
               label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-              child: SizedBox(width: 48, height: 48, child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink))),
+              child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
             ),
             const SizedBox(width: Space.xxs),
             Expanded(
@@ -378,7 +378,7 @@ class _GuildReadPageState extends State<GuildReadPage> {
                   _selectedGloss = null;
                 }),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(width: 48, height: 48, child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink))),
+                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
               ),
               Expanded(child: Text(u.title, style: T.display(22, pal.ink), maxLines: 1, overflow: TextOverflow.ellipsis)),
               Text('${_qIdx + 1}/${u.questions.length}', style: T.numeric(14, pal.muted)),
@@ -425,7 +425,7 @@ class _GuildReadPageState extends State<GuildReadPage> {
                   Press(
                     onTap: () => setState(() => _selectedGloss = null),
                     label: tr('Tutup', 'Close', 'Cerrar', 'Fermer', 'Schließen', 'Fechar'),
-                    child: SizedBox(width: 48, height: 48, child: Center(child: CodexIcon(Glyph.crossMark, size: 18, color: pal.muted))),
+                    child: SizedBox(width: 48, height: 48, child: Icon(Icons.close, size: 20, color: pal.muted)),
                   ),
                 ],
               ),

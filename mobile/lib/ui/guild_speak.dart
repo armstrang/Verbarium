@@ -863,7 +863,7 @@ class _HeaderBar extends StatelessWidget {
         Press(
           onTap: onBack,
           label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-          child: SizedBox(width: 48, height: 48, child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink))),
+          child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
         ),
         const SizedBox(width: Space.xxs),
         Expanded(

@@ -25,7 +25,7 @@ import 'settings.dart';
 import 'motion.dart';
 import 'fx.dart';
 import 'art.dart';
-import 'guild.dart' show GuildHub, GuildDue;
+import 'guild.dart' show GuildCard, GuildDue;
 import 'avatar_picker.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -177,6 +177,7 @@ class _RootState extends State<Root> with WidgetsBindingObserver {
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.paused || state == AppLifecycleState.inactive) App.I.store.flush();
+    if (state == AppLifecycleState.paused) PaintingBinding.instance.imageCache.clear();
     if (state == AppLifecycleState.resumed && App.I.engine.checkDemotion()) App.I.changed();
     // the home-screen widget: what it answered comes in, the latest questions go out
     if (state == AppLifecycleState.resumed || state == AppLifecycleState.paused) App.I.syncWidget();
@@ -1112,35 +1113,16 @@ class _ShellState extends State<Shell> {
 
   void _moved() => setState(() {});
 
-  String _guildKey = '';
-
-  String _modeKey() {
-    final app = App.I;
-    return '${app.realm}:${app.banner}:${app.langCode}:${app.via}';
-  }
-
-  void _checkMode() {
-    final k = _modeKey();
-    if (k != _guildKey) {
-      _guildKey = k;
-      GuildDue.refresh();
-    }
-  }
-
   @override
   void initState() {
     super.initState();
     Shell.tab.value = 0; // a new shell (a new start) opens on Today
     Shell.tab.addListener(_moved);
-    _guildKey = _modeKey();
-    App.I.addListener(_checkMode);
-    WidgetsBinding.instance.addPostFrameCallback((_) => GuildDue.refresh());
   }
 
   @override
   void dispose() {
     Shell.tab.removeListener(_moved);
-    App.I.removeListener(_checkMode);
     super.dispose();
   }
 
@@ -1149,7 +1131,6 @@ class _ShellState extends State<Shell> {
     final look = Look.of(context);
     final names = [
       tr('Hari ini', 'Today', 'Hoy', 'Aujourd’hui', 'Heute', 'Hoje'),
-      tr('Guild', 'Guild', 'Gremio', 'Guilde', 'Gilde', 'Guilda'),
       tr('Negeri', 'Realm', 'Reino', 'Royaume', 'Reich', 'Reino'),
       tr('Karakter', 'Character', 'Personaje', 'Personnage', 'Figur', 'Personagem'),
       tr('Kronik', 'Chronicle', 'Crónica', 'Chronique', 'Chronik', 'Crônica'),
@@ -1157,34 +1138,11 @@ class _ShellState extends State<Shell> {
     final arena = tr('Arena', 'Arena', 'Arena', 'Arène', 'Arena', 'Arena');
     final icons = [
       KingdomArms(App.I.realm, height: 30),
-      ValueListenableBuilder<int>(
-        valueListenable: GuildDue.count,
-        builder: (_, due, _) => Stack(
-          clipBehavior: Clip.none,
-          children: [
-            const Art('books', size: 34),
-            if (due > 0)
-              Positioned(
-                right: -3,
-                top: -1,
-                child: Container(
-                  width: 9,
-                  height: 9,
-                  decoration: BoxDecoration(
-                    shape: BoxShape.circle,
-                    color: Gilt.amber,
-                    border: Border.all(color: Gilt.evergreen, width: 1.5),
-                  ),
-                ),
-              ),
-          ],
-        ),
-      ),
       const Art('compass', size: 34),
       PortraitCoin(App.I.game.job.id, size: 31),
       const Art('journal', size: 36),
     ];
-    const pages = [Today(), GuildHub(), RealmWorld(), HeroTab(), ChronicleTab()];
+    const pages = [Today(), RealmWorld(), HeroTab(), ChronicleTab()];
     return Material(
       type: MaterialType.transparency,
       child: Paper(
@@ -1221,7 +1179,7 @@ class _ShellState extends State<Shell> {
                 child: Row(
                   children: [
                     for (var i = 0; i < names.length; i++) ...[
-                      if (i == 3)
+                      if (i == 2)
                         _DockItem(
                           title: arena,
                           icon: const Art('swords', size: 48),
@@ -1974,7 +1932,7 @@ class _TodayState extends State<Today> {
                     child: FractionallySizedBox(
                       widthFactor: wideText ? .5 : .6,
                       child: Press(
-                        onTap: () => Shell.tab.value = 3,
+                        onTap: () => Shell.tab.value = 2,
                         label: g.job.name,
                         child: Stack(
                           alignment: Alignment.bottomCenter,
@@ -2229,6 +2187,7 @@ class _TodayState extends State<Today> {
           ),
         ],
         if (g.ledger != null) LedgerCard(g.ledger!),
+        const Padding(padding: EdgeInsets.only(top: 12), child: GuildCard()),
         const Padding(padding: EdgeInsets.only(top: 12), child: LawCard()),
         if (advice.isNotEmpty) ...[
           const SizedBox(height: 16),

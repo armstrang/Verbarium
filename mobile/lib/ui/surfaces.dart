@@ -34,13 +34,13 @@ class FolioCard extends StatelessWidget {
     final look = Look.of(context);
     final pal = look.pal;
     final bg = elevated ? pal.elevated : pal.field;
-    final borderColor = goldRim ? pal.gold : (strong ? pal.ink : pal.line);
+    final borderColor = (goldRim || strong) ? pal.gold : pal.line;
     final inner = AnimatedContainer(
       duration: Dur.of(Dur.out, look.calm),
       curve: Ease.ink,
       decoration: BoxDecoration(
         color: bg,
-        borderRadius: BorderRadius.circular(Rad.folio),
+        borderRadius: BorderRadius.circular(12),
         border: Border.all(color: borderColor, width: (strong || goldRim) ? 1.5 : 1),
         boxShadow: pal.dark
             ? [
@@ -58,7 +58,7 @@ class FolioCard extends StatelessWidget {
               ],
       ),
       child: ClipRRect(
-        borderRadius: BorderRadius.circular(Rad.folio - 1),
+        borderRadius: BorderRadius.circular(11),
         child: DecoratedBox(
           decoration: BoxDecoration(
             border: Border(
@@ -98,11 +98,11 @@ class VellumBanner extends StatelessWidget {
     return Container(
       decoration: BoxDecoration(
         color: edge.withValues(alpha: pal.dark ? 0.14 : 0.08),
-        borderRadius: BorderRadius.circular(Rad.folio),
+        borderRadius: BorderRadius.circular(12),
         border: Border.all(color: pal.line),
       ),
       child: ClipRRect(
-        borderRadius: BorderRadius.circular(Rad.folio - 1),
+        borderRadius: BorderRadius.circular(11),
         child: DecoratedBox(
           decoration: BoxDecoration(
             border: Border(left: BorderSide(color: edge, width: 3)),
@@ -166,7 +166,7 @@ class StatusRibbon extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: Space.sm, vertical: 6),
       decoration: BoxDecoration(
         color: color.withValues(alpha: pal.dark ? 0.16 : 0.1),
-        borderRadius: BorderRadius.circular(Rad.folio),
+        borderRadius: BorderRadius.circular(10),
         border: Border.all(color: color.withValues(alpha: 0.55)),
       ),
       child: LayoutBuilder(
@@ -213,7 +213,7 @@ class CodexSegmentedBar<V> extends StatelessWidget {
       padding: const EdgeInsets.all(4),
       decoration: BoxDecoration(
         color: pal.deep,
-        borderRadius: BorderRadius.circular(Rad.folio),
+        borderRadius: BorderRadius.circular(12),
         border: Border.all(color: pal.line),
       ),
       child: Stack(
@@ -227,9 +227,9 @@ class CodexSegmentedBar<V> extends StatelessWidget {
               heightFactor: 1,
               child: DecoratedBox(
                 decoration: BoxDecoration(
-                  color: pal.elevated,
-                  borderRadius: BorderRadius.circular(Rad.sharp),
-                  border: Border.all(color: pal.borderStrong),
+                  color: pal.field,
+                  borderRadius: BorderRadius.circular(9),
+                  border: Border.all(color: pal.gold, width: 1.4),
                   boxShadow: pal.dark
                       ? null
                       : const [BoxShadow(color: Color(0x141B1917), offset: Offset(0, 1), blurRadius: 3)],
@@ -299,7 +299,7 @@ class TierPickerPill extends StatelessWidget {
       context: context,
       backgroundColor: pal.elevated,
       shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(Rad.frame)),
+        borderRadius: BorderRadius.vertical(top: Radius.circular(16)),
       ),
       builder: (ctx) => SafeArea(
         child: Padding(
@@ -324,7 +324,7 @@ class TierPickerPill extends StatelessWidget {
                       padding: const EdgeInsets.symmetric(horizontal: Space.md),
                       decoration: BoxDecoration(
                         color: t == tier ? pal.deep : pal.field,
-                        borderRadius: BorderRadius.circular(Rad.folio),
+                        borderRadius: BorderRadius.circular(10),
                         border: Border.all(color: t == tier ? look.accent : pal.line, width: t == tier ? 1.5 : 1),
                       ),
                       child: Row(
@@ -337,7 +337,7 @@ class TierPickerPill extends StatelessWidget {
                               style: T.body(15.5, pal.ink, w: t == tier ? FontWeight.w700 : FontWeight.w500),
                             ),
                           ),
-                          if (t == tier) CodexIcon(Glyph.waxCheck, size: 16, color: look.accent),
+                          if (t == tier) Icon(Icons.check, size: 18, color: look.accent),
                         ],
                       ),
                     ),
@@ -363,8 +363,8 @@ class TierPickerPill extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: Space.sm),
         decoration: BoxDecoration(
           color: pal.field,
-          borderRadius: BorderRadius.circular(Rad.folio),
-          border: Border.all(color: pal.borderStrong),
+          borderRadius: BorderRadius.circular(10),
+          border: Border.all(color: pal.line),
         ),
         child: Row(
           mainAxisSize: MainAxisSize.min,
@@ -374,7 +374,7 @@ class TierPickerPill extends StatelessWidget {
             Text(rankNames[current], style: T.body(13.5, pal.ink, w: FontWeight.w600)),
             if (multi) ...[
               const SizedBox(width: 4),
-              CodexIcon(Glyph.chevronDown, size: 14, color: pal.muted),
+              Icon(Icons.keyboard_arrow_down, size: 18, color: pal.muted),
             ],
           ],
         ),

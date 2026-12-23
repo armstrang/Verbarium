@@ -50,7 +50,6 @@ class MemoryBackend implements Backend {
 
 class FileBackend implements Backend {
   final Directory dir;
-  bool lastSaveOk = true;
   FileBackend(this.dir);
   File get _file => File('${dir.path}/state.json');
 

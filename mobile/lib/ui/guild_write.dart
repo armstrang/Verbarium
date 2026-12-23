@@ -160,7 +160,7 @@ class _GuildWritePageState extends State<GuildWritePage> {
             Press(
               onTap: () => Navigator.of(context).pop(),
               label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-              child: SizedBox(width: 48, height: 48, child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink))),
+              child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
             ),
             const SizedBox(width: Space.xxs),
             Expanded(
@@ -293,7 +293,7 @@ class _GuildWritePageState extends State<GuildWritePage> {
               Press(
                 onTap: () => setState(() => _active = null),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(width: 48, height: 48, child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink))),
+                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
               ),
               Expanded(child: Text(u.title, style: T.display(22, pal.ink), maxLines: 1, overflow: TextOverflow.ellipsis)),
             ],

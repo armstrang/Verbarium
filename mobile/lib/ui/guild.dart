@@ -11,6 +11,7 @@ import '../data/guild.dart';
 import '../data/law.dart';
 import '../engine/guild_engine.dart';
 import '../engine/law_engine.dart';
+import 'art.dart';
 import 'crest.dart';
 import 'guild_exam.dart';
 import 'guild_listen.dart';
@@ -20,11 +21,26 @@ import 'guild_write.dart';
 import 'icons.dart';
 import 'law.dart';
 import 'motion.dart';
-import 'root.dart' show TabBody;
+import 'pixel.dart' show garbTint;
 import 'run.dart';
 import 'surfaces.dart';
 import 'theme.dart';
 import 'widgets.dart';
+
+String _guildExamLabel(App app) => switch (app.realm) {
+  'en' => app.banner == 'ielts' ? 'IELTS Academic' : 'TOEFL iBT',
+  'de' => 'Goethe-Zertifikat',
+  'es' => 'DELE & SIELE',
+  'fr' => 'DELF & DALF',
+  _ => 'Celpe-Bras & CAPLE',
+};
+
+String _guildName() =>
+    tr('Balai Serikat', 'Training Guild', 'Gremio', 'Guilde', 'Gilde', 'Guilda');
+
+/// Opens the full Training Guild hub for the kingdom being played.
+Future<void> openGuildHub(BuildContext context) =>
+    Navigator.of(context).push(pageTurnRoute<void>(context, const GuildHub()));
 
 class GuildDue {
   static final ValueNotifier<int> count = ValueNotifier<int>(0);
@@ -41,6 +57,106 @@ class GuildDue {
     } catch (_) {
       // ignore if manifest unavailable in unit harnesses
     }
+  }
+}
+
+/// Entry card into the Training Guild on Today and inside KingdomScreen, modelled after LawCard.
+class GuildCard extends StatefulWidget {
+  const GuildCard({super.key});
+
+  @override
+  State<GuildCard> createState() => _GuildCardState();
+}
+
+class _GuildCardState extends State<GuildCard> {
+  String _modeKey = '';
+  Future<(GuildBook, LawBook)>? _books;
+
+  void _ensureLoaded(App app) {
+    final nextKey = '${app.realm}:${app.banner}:${app.langCode}:${app.via}';
+    if (nextKey == _modeKey && _books != null) return;
+    _modeKey = nextKey;
+    final realm = app.realm;
+    _books = Future.wait([GuildLoader.load(realm), LawBook.load(realm)])
+        .then((res) => (res[0] as GuildBook, res[1] as LawBook));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final app = App.I;
+    final look = Look.of(context);
+    final pal = look.pal;
+    _ensureLoaded(app);
+    return FutureBuilder<(GuildBook, LawBook)>(
+      future: _books,
+      builder: (context, snap) {
+        final pair = snap.data;
+        final examLabel = _guildExamLabel(app);
+        var due = 0;
+        if (pair != null) {
+          final (gb, lb) = pair;
+          final lawDue = LawEngine(app.store, lb, clock: app.engine.now).due().length;
+          due = GuildEngine(app.store, gb, clock: app.engine.now)
+              .dueTotal(app.engine.rank, banner: app.banner, lawDue: lawDue);
+        }
+        final line = due > 0
+            ? tr(
+                '$examLabel · $due latihan menunggu',
+                '$examLabel · $due items waiting',
+                '$examLabel · $due ejercicios pendientes',
+                '$examLabel · $due exercices à revoir',
+                '$examLabel · $due Übungen fällig',
+                '$examLabel · $due exercícios pendentes',
+              )
+            : '$examLabel · ${tr(
+                'Tutur · Dengar · Baca · Tulis · Ujian',
+                'Speak · Listen · Read · Write · Exam',
+                'Hablar · Escuchar · Leer · Escribir · Examen',
+                'Oral · Écoute · Lecture · Écriture · Examen',
+                'Sprechen · Hören · Lesen · Schreiben · Prüfung',
+                'Fala · Escuta · Leitura · Escrita · Exame',
+              )}';
+        return Press(
+          label: '${_guildName()}. $line',
+          onTap: () => openGuildHub(context).then((_) => GuildDue.refresh()),
+          child: Container(
+            padding: const EdgeInsets.fromLTRB(12, 12, 14, 12),
+            decoration: BoxDecoration(
+              color: pal.field,
+              border: Border.all(color: due > 0 ? look.accent : pal.line, width: due > 0 ? 1.6 : 1),
+              borderRadius: BorderRadius.circular(12),
+            ),
+            child: Row(
+              children: [
+                const Art('books', size: 42),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(_guildName(), style: T.display(21, pal.ink)),
+                      Text(line, style: T.body(14.5, pal.muted)),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 8),
+                if (due > 0)
+                  Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 3),
+                    decoration: BoxDecoration(
+                      color: look.accent,
+                      borderRadius: BorderRadius.circular(8),
+                    ),
+                    child: Text('$due', style: T.numeric(13, pal.onAccent, w: FontWeight.w700)),
+                  )
+                else
+                  Icon(Icons.chevron_right, color: pal.muted),
+              ],
+            ),
+          ),
+        );
+      },
+    );
   }
 }
 
@@ -214,13 +330,9 @@ class _GuildHubState extends State<GuildHub> {
             ? 0
             : [for (var t = 0; t <= app.engine.rank; t++) lawBook.tier(t).length].fold(0, (a, b) => a + b);
 
-        final examLabel = switch (app.realm) {
-          'en' => app.banner == 'ielts' ? 'IELTS Academic' : 'TOEFL iBT',
-          'de' => 'Goethe-Zertifikat',
-          'es' => 'DELE & SIELE',
-          'fr' => 'DELF & DALF',
-          _ => 'Celpe-Bras & CAPLE',
-        };
+        final examLabel = _guildExamLabel(app);
+        final solidTotal =
+            (spkStat?.solid ?? 0) + (lisStat?.solid ?? 0) + (readStat?.solid ?? 0) + (wrtStat?.solid ?? 0);
 
         final subtabView = switch (_subtab) {
           1 => _buildLawSubtab(context, app, look, lawBook, lawEngine, lawDueList, lawSealed, lawTotal),
@@ -228,183 +340,233 @@ class _GuildHubState extends State<GuildHub> {
           _ => _buildSkillsSubtab(context, look, guildBook, spkStat, lisStat, readStat, wrtStat),
         };
 
-        return TabBody(
-          children: [
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  tr('BALAI SERIKAT', 'THE TRAINING GUILD', 'EL GREMIO', 'LA GUILDE', 'DIE GILDE', 'A GUILDA'),
-                  style: T.smallCaps(13, pal.goldInk),
-                ),
-                Text(tr('Guild', 'Guild', 'Gremio', 'Guilde', 'Gilde', 'Guilda'), style: T.display(30, pal.ink)),
-              ],
-            ),
-            const SizedBox(height: Space.sm),
-
-            // Calm Non-Clickable Active Kingdom Status Strip (realm & TOEFL/IELTS switching lives only in Negeri)
-            Rise(
-              child: FolioCard(
-                accentEdge: Color(app.kingdom.tint),
-                padding: const EdgeInsets.symmetric(horizontal: Space.md, vertical: Space.sm),
-                child: Row(
+        return Leaf(
+          padding: EdgeInsets.zero,
+          child: ListView(
+            padding: EdgeInsets.zero,
+            children: [
+              StoryCover(
+                day: 'study',
+                night: 'study',
+                jewel: garbTint(app.game.job.garb),
+                child: Column(
                   children: [
-                    KingdomArms(app.realm, height: 32),
-                    const SizedBox(width: Space.sm),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(8, 8, 16, 14),
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.center,
                         children: [
-                          Text(
-                            '${app.kingdom.name} · ${app.kingdom.language}',
-                            style: T.body(16, pal.ink, w: FontWeight.w700),
+                          Press(
+                            onTap: () => Navigator.of(context).maybePop(),
+                            label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
+                            child: const SizedBox.square(
+                              dimension: 48,
+                              child: Icon(Icons.arrow_back, color: Gilt.paper),
+                            ),
                           ),
-                          Text(
-                            '${rankNames[app.engine.rank]} · $examLabel',
-                            style: T.body(13.5, pal.muted),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Label(_guildName(), color: Gilt.light),
+                                Text(
+                                  tr('Guild', 'Guild', 'Gremio', 'Guilde', 'Gilde', 'Guilda'),
+                                  style: T.display(30, Gilt.paper, height: 1.08),
+                                ),
+                                const SizedBox(height: 6),
+                                Row(
+                                  children: [
+                                    KingdomArms(app.realm, height: 20),
+                                    const SizedBox(width: 6),
+                                    Expanded(
+                                      child: Text(
+                                        '${app.kingdom.name} · ${app.kingdom.language} · ${rankNames[app.engine.rank]} · $examLabel',
+                                        style: T.body(13, Gilt.light, w: FontWeight.w500),
+                                        maxLines: 2,
+                                        overflow: TextOverflow.ellipsis,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ],
+                            ),
+                          ),
+                          const SizedBox(width: 8),
+                          const Art('books', size: 74),
+                        ],
+                      ),
+                    ),
+                    Container(
+                      decoration: const BoxDecoration(
+                        gradient: LinearGradient(colors: [Gilt.pine, Gilt.evergreen, Gilt.pine]),
+                        border: Border(top: BorderSide(color: Gilt.rule)),
+                      ),
+                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 10),
+                      child: Row(
+                        children: [
+                          _GuildSummaryTile(
+                            'books',
+                            '$totalDue',
+                            tr('menunggu', 'due', 'pendientes', 'à revoir', 'fällig', 'pendentes'),
+                          ),
+                          const SizedBox(width: 1, height: 28, child: ColoredBox(color: Color(0x668db0a1))),
+                          _GuildSummaryTile(
+                            'aegis',
+                            '$solidTotal',
+                            tr('kukuh', 'solid', 'firmes', 'ancrés', 'gefestigt', 'firmes'),
+                          ),
+                          const SizedBox(width: 1, height: 28, child: ColoredBox(color: Color(0x668db0a1))),
+                          _GuildSummaryTile(
+                            'crown',
+                            '$lawSealed/$lawTotal',
+                            tr('hukum', 'laws', 'leyes', 'lois', 'Gesetze', 'leis'),
                           ),
                         ],
                       ),
                     ),
-                    Shield(app.engine.rank, width: 22),
                   ],
                 ),
               ),
-            ),
-
-            if (app.clash) ...[
-              const SizedBox(height: Space.sm),
-              VellumBanner(
-                tint: pal.gold,
-                child: Row(
+              Padding(
+                padding: const EdgeInsets.fromLTRB(17, 18, 17, 28),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    Expanded(
-                      child: Text(
-                        tr(
-                          'Mode monolingual aktif · Glosa memakai bahasa: ${app.via.toUpperCase()}',
-                          'Monolingual mode active · Gloss language: ${app.via.toUpperCase()}',
-                          'Modo monolingüe activo · Glosas vía: ${app.via.toUpperCase()}',
-                          'Mode monolingue actif · Gloses via : ${app.via.toUpperCase()}',
-                          'Einsprachiger Modus · Erklärungen über: ${app.via.toUpperCase()}',
-                          'Modo monolíngue ativo · Sentidos via: ${app.via.toUpperCase()}',
+                    if (app.clash) ...[
+                      VellumBanner(
+                        tint: pal.gold,
+                        child: Row(
+                          children: [
+                            Expanded(
+                              child: Text(
+                                tr(
+                                  'Mode monolingual aktif · Glosa memakai bahasa: ${app.via.toUpperCase()}',
+                                  'Monolingual mode active · Gloss language: ${app.via.toUpperCase()}',
+                                  'Modo monolingüe activo · Glosas vía: ${app.via.toUpperCase()}',
+                                  'Mode monolingue actif · Gloses via : ${app.via.toUpperCase()}',
+                                  'Einsprachiger Modus · Erklärungen über: ${app.via.toUpperCase()}',
+                                  'Modo monolíngue ativo · Sentidos via: ${app.via.toUpperCase()}',
+                                ),
+                                style: T.body(13.5, pal.ink),
+                              ),
+                            ),
+                            const SizedBox(width: Space.xs),
+                            Press(
+                              onTap: () => _pickVia(context, app),
+                              label: tr('Ubah', 'Change', 'Cambiar', 'Changer', 'Ändern', 'Mudar'),
+                              child: Padding(
+                                padding: const EdgeInsets.all(10),
+                                child: Text(
+                                  tr('Ubah', 'Change', 'Cambiar', 'Changer', 'Ändern', 'Mudar'),
+                                  style: T.body(13.5, pal.goldInk, w: FontWeight.w700),
+                                ),
+                              ),
+                            ),
+                          ],
                         ),
-                        style: T.body(13.5, pal.ink),
+                      ),
+                      const SizedBox(height: Space.md),
+                    ],
+
+                    // 1 Primary Action Card at Top
+                    Rise(
+                      delay: Dur.step,
+                      child: FolioCard(
+                        strong: true,
+                        accentEdge: look.accent,
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            Row(
+                              children: [
+                                Expanded(
+                                  child: Text(
+                                    tr(
+                                      'ANTREAN FSRS-6',
+                                      'FSRS-6 QUEUE',
+                                      'COLA FSRS-6',
+                                      'FILE FSRS-6',
+                                      'FSRS-6-PLAN',
+                                      'FILA FSRS-6',
+                                    ),
+                                    style: T.smallCaps(12, pal.goldInk),
+                                  ),
+                                ),
+                                if (totalDue > 0)
+                                  Container(
+                                    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                                    decoration: BoxDecoration(
+                                      color: look.accent,
+                                      borderRadius: BorderRadius.circular(8),
+                                    ),
+                                    child: Text('$totalDue', style: T.numeric(12.5, pal.onAccent, w: FontWeight.w700)),
+                                  ),
+                              ],
+                            ),
+                            const SizedBox(height: 4),
+                            Text(
+                              totalDue > 0
+                                  ? tr(
+                                      '$totalDue latihan siap diulang di ${app.kingdom.name}',
+                                      '$totalDue Guild items ready for review',
+                                      '$totalDue ejercicios listos para repasar',
+                                      '$totalDue exercices prêts à réviser',
+                                      '$totalDue Einheiten zur Wiederholung fällig',
+                                      '$totalDue exercícios prontos para revisar',
+                                    )
+                                  : tr(
+                                      'Semua ulangan tuntas. Pilih balai di bawah.',
+                                      'All due reviews complete. Pick a wing below.',
+                                      'Repasos al día. Elige una sala abajo.',
+                                      'Toutes les révisions sont faites. Choisis une aile.',
+                                      'Alle Wiederholungen erledigt. Wähle einen Flügel.',
+                                      'Todas as revisões em dia. Escolha uma ala.',
+                                    ),
+                              style: T.body(15.5, pal.ink, w: FontWeight.w700),
+                            ),
+                            const SizedBox(height: Space.sm),
+                            InkButton(
+                              tr(
+                                'Mulai Latihan Berikutnya →',
+                                'Start Next Practice →',
+                                'Iniciar siguiente práctica →',
+                                'Commencer la suite →',
+                                'Nächste Übung starten →',
+                                'Iniciar próximo treino →',
+                              ),
+                              onTap: () => _launchPriority(context, app, lawDueList, guildEngine, guildBook),
+                            ),
+                          ],
+                        ),
                       ),
                     ),
-                    const SizedBox(width: Space.xs),
-                    Press(
-                      onTap: () => _pickVia(context, app),
-                      label: tr('Ubah', 'Change', 'Cambiar', 'Changer', 'Ändern', 'Mudar'),
-                      child: Padding(
-                        padding: const EdgeInsets.all(10),
-                        child: Text(
-                          tr('Ubah', 'Change', 'Cambiar', 'Changer', 'Ändern', 'Mudar'),
-                          style: T.body(13.5, pal.goldInk, w: FontWeight.w700),
-                        ),
-                      ),
+
+                    const SizedBox(height: Space.md),
+
+                    // 3 Compact Sub-Tabs with Magnetic Sliding Pill
+                    CodexSegmentedBar<int>(
+                      items: [
+                        (0, tr('Latihan', 'Practice', 'Práctica', 'Pratique', 'Übung', 'Treino')),
+                        (1, tr('Hukum', 'Laws', 'Leyes', 'Lois', 'Gesetze', 'Leis')),
+                        (2, tr('Ujian', 'Exam', 'Examen', 'Examen', 'Prüfung', 'Exame')),
+                      ],
+                      value: _subtab,
+                      onChanged: (next) => setState(() {
+                        _subtab = next;
+                      }),
+                    ),
+
+                    const SizedBox(height: Space.md),
+
+                    AnimatedSwitcher(
+                      duration: Dur.of(Dur.enter, look.calm),
+                      child: KeyedSubtree(key: ValueKey(_subtab), child: subtabView),
                     ),
                   ],
                 ),
               ),
             ],
-
-            const SizedBox(height: Space.md),
-
-            // 1 Primary Action Card at Top
-            Rise(
-              delay: Dur.step,
-              child: FolioCard(
-                strong: true,
-                accentEdge: look.accent,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    Row(
-                      children: [
-                        Expanded(
-                          child: Text(
-                            tr(
-                              'ANTREAN FSRS-6',
-                              'FSRS-6 QUEUE',
-                              'COLA FSRS-6',
-                              'FILE FSRS-6',
-                              'FSRS-6-PLAN',
-                              'FILA FSRS-6',
-                            ),
-                            style: T.smallCaps(12, pal.goldInk),
-                          ),
-                        ),
-                        if (totalDue > 0)
-                          Container(
-                            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                            decoration: BoxDecoration(
-                              color: look.accent,
-                              borderRadius: BorderRadius.circular(Rad.sharp),
-                            ),
-                            child: Text('$totalDue', style: T.numeric(12.5, pal.onAccent, w: FontWeight.w700)),
-                          ),
-                      ],
-                    ),
-                    const SizedBox(height: 4),
-                    Text(
-                      totalDue > 0
-                          ? tr(
-                              '$totalDue latihan siap diulang di ${app.kingdom.name}',
-                              '$totalDue Guild items ready for review',
-                              '$totalDue ejercicios listos para repasar',
-                              '$totalDue exercices prêts à réviser',
-                              '$totalDue Einheiten zur Wiederholung fällig',
-                              '$totalDue exercícios prontos para revisar',
-                            )
-                          : tr(
-                              'Semua ulangan tuntas. Pilih balai di bawah.',
-                              'All due reviews complete. Pick a wing below.',
-                              'Repasos al día. Elige una sala abajo.',
-                              'Toutes les révisions sont faites. Choisis une aile.',
-                              'Alle Wiederholungen erledigt. Wähle einen Flügel.',
-                              'Todas as revisões em dia. Escolha uma ala.',
-                            ),
-                      style: T.body(15.5, pal.ink, w: FontWeight.w700),
-                    ),
-                    const SizedBox(height: Space.sm),
-                    InkButton(
-                      tr(
-                        'Mulai Latihan Berikutnya →',
-                        'Start Next Practice →',
-                        'Iniciar siguiente práctica →',
-                        'Commencer la suite →',
-                        'Nächste Übung starten →',
-                        'Iniciar próximo treino →',
-                      ),
-                      onTap: () => _launchPriority(context, app, lawDueList, guildEngine, guildBook),
-                    ),
-                  ],
-                ),
-              ),
-            ),
-
-            const SizedBox(height: Space.md),
-
-            // 3 Compact Sub-Tabs with Magnetic Sliding Pill
-            CodexSegmentedBar<int>(
-              items: [
-                (0, tr('Latihan', 'Practice', 'Práctica', 'Pratique', 'Übung', 'Treino')),
-                (1, tr('Hukum', 'Laws', 'Leyes', 'Lois', 'Gesetze', 'Leis')),
-                (2, tr('Ujian', 'Exam', 'Examen', 'Examen', 'Prüfung', 'Exame')),
-              ],
-              value: _subtab,
-              onChanged: (next) => setState(() {
-                _subtab = next;
-              }),
-            ),
-
-            const SizedBox(height: Space.md),
-
-            AnimatedSwitcher(
-              duration: Dur.of(Dur.enter, look.calm),
-              child: KeyedSubtree(key: ValueKey(_subtab), child: subtabView),
-            ),
-          ],
+          ),
         );
       },
     );
@@ -638,7 +800,13 @@ class _GuildHubState extends State<GuildHub> {
                 style: T.smallCaps(12, pal.goldInk),
               ),
               const SizedBox(height: 4),
-              Text(examLabel, style: T.display(22, pal.ink)),
+              Row(
+                children: [
+                  const Art('journal', size: 30),
+                  const SizedBox(width: 8),
+                  Expanded(child: Text(examLabel, style: T.display(22, pal.ink))),
+                ],
+              ),
               const SizedBox(height: 4),
               Text(
                 tr(
@@ -685,7 +853,7 @@ class _GuildHubState extends State<GuildHub> {
           padding: const EdgeInsets.symmetric(horizontal: Space.md, vertical: Space.sm),
           child: Row(
             children: [
-              CodexIcon(Glyph.sparring, size: 20, color: pal.bad),
+              const Art('swords', size: 28),
               const SizedBox(width: Space.sm),
               Expanded(
                 child: Column(
@@ -726,11 +894,55 @@ class _GuildHubState extends State<GuildHub> {
                 ),
               ),
               const SizedBox(width: 6),
-              CodexIcon(Glyph.chevronRight, size: 18, color: pal.muted),
+              Icon(Icons.chevron_right, size: 20, color: pal.muted),
             ],
           ),
         ),
       ],
+    );
+  }
+}
+
+class _GuildSummaryTile extends StatelessWidget {
+  final String icon;
+  final String value;
+  final String label;
+  const _GuildSummaryTile(this.icon, this.value, this.label);
+
+  @override
+  Widget build(BuildContext context) {
+    return Expanded(
+      child: Semantics(
+        label: '$value $label',
+        child: ExcludeSemantics(
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              if (MediaQuery.textScalerOf(context).scale(14) < 17) ...[
+                Art(icon, size: 22),
+                const SizedBox(width: 6),
+              ],
+              Flexible(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    FittedBox(
+                      fit: BoxFit.scaleDown,
+                      child: Text(value, style: T.display(20, Gilt.paper, height: 1.05)),
+                    ),
+                    Text(
+                      label,
+                      style: T.body(11.5, Gilt.light, height: 1.15),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
     );
   }
 }
@@ -773,7 +985,7 @@ class _SkillTile extends StatelessWidget {
                   height: 38,
                   decoration: BoxDecoration(
                     color: pal.bg,
-                    borderRadius: BorderRadius.circular(Rad.folio),
+                    borderRadius: BorderRadius.circular(10),
                     border: Border.all(color: pal.line),
                   ),
                   child: Center(child: CodexIcon(icon, size: 20, color: due > 0 ? look.accent : pal.ink)),
@@ -783,7 +995,7 @@ class _SkillTile extends StatelessWidget {
                     padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
                     decoration: BoxDecoration(
                       color: look.accent.withValues(alpha: pal.dark ? 0.18 : 0.10),
-                      borderRadius: BorderRadius.circular(Rad.folio),
+                      borderRadius: BorderRadius.circular(8),
                       border: Border.all(color: look.accent),
                     ),
                     child: Text('$due', style: T.numeric(12.5, look.accent, w: FontWeight.w700)),
