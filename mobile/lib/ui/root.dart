@@ -1,4 +1,4 @@
-/// The app's frame: MaterialApp, the opening, the first-run choices, the five tabs and Today.
+/// The app's frame: MaterialApp, the opening, the first-run choices, the four tabs and arena and Today.
 library;
 
 import 'dart:math';
@@ -12,19 +12,21 @@ import '../app/native.dart';
 import '../engine/engine.dart';
 import '../data/deck.dart';
 import '../engine/game.dart';
+import '../engine/lore.dart';
 import 'banner.dart' show examOf;
 import 'chronicle.dart';
 import 'crest.dart' show KingdomArms;
-import 'guild.dart' show GuildHub, GuildDue;
 import 'hero.dart';
-import 'icons.dart';
+import 'law.dart' show LawCard;
 import 'world.dart';
 import 'pixel.dart';
 import 'run.dart';
 import 'settings.dart';
 import 'motion.dart';
 import 'fx.dart';
-import 'surfaces.dart';
+import 'art.dart';
+import 'guild.dart' show GuildHub, GuildDue;
+import 'avatar_picker.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -80,7 +82,59 @@ class VerbariumApp extends StatelessWidget {
                       statusBarIconBrightness: pal.dark ? Brightness.light : Brightness.dark,
                       systemNavigationBarIconBrightness: pal.dark ? Brightness.light : Brightness.dark,
                     ),
-                    child: ColoredBox(color: pal.bg, child: child!),
+                    child: ColoredBox(
+                      color: pal.bg,
+                      child: ValueListenableBuilder<bool>(
+                        valueListenable: App.I.root.saveFailed,
+                        child: child,
+                        builder: (context, failed, navigator) => Column(
+                          children: [
+                            Expanded(child: navigator!),
+                            if (failed)
+                              Material(
+                                color: pal.field,
+                                child: SafeArea(
+                                  top: false,
+                                  child: Padding(
+                                    padding: const EdgeInsets.symmetric(horizontal: 12),
+                                    child: Row(
+                                      children: [
+                                        Expanded(
+                                          child: Text(
+                                            tr(
+                                              'Kemajuan belum tersimpan.',
+                                              'Progress not saved.',
+                                              'Progreso sin guardar.',
+                                              'Progression non enregistrée.',
+                                              'Fortschritt nicht gespeichert.',
+                                              'Progresso não salvo.',
+                                            ),
+                                            style: T.body(14, pal.ink),
+                                          ),
+                                        ),
+                                        TextButton(
+                                          onPressed: App.I.root.flush,
+                                          child: Text(
+                                            tr(
+                                              'Coba lagi',
+                                              'Retry',
+                                              'Reintentar',
+                                              'Réessayer',
+                                              'Erneut versuchen',
+                                              'Tentar de novo',
+                                            ),
+                                            style: T.body(14, pal.ink),
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                ),
+                              ),
+                          ],
+                        ),
+                      ),
+                    ),
                   );
                 },
               ),
@@ -122,8 +176,7 @@ class _RootState extends State<Root> with WidgetsBindingObserver {
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.paused || state == AppLifecycleState.inactive) App.I.store.flush(ifDirty: true);
-    if (state == AppLifecycleState.paused) PaintingBinding.instance.imageCache.clear();
+    if (state == AppLifecycleState.paused || state == AppLifecycleState.inactive) App.I.store.flush();
     if (state == AppLifecycleState.resumed && App.I.engine.checkDemotion()) App.I.changed();
     // the home-screen widget: what it answered comes in, the latest questions go out
     if (state == AppLifecycleState.resumed || state == AppLifecycleState.paused) App.I.syncWidget();
@@ -141,7 +194,7 @@ class _RootState extends State<Root> with WidgetsBindingObserver {
             },
           )
         : (App.I.onboarded ? const Shell(key: ValueKey('shell')) : const Onboarding(key: ValueKey('onb')));
-    return AnimatedSwitcher(duration: calm ? Dur.out : Dur.slow, reverseDuration: Dur.out, child: page);
+    return AnimatedSwitcher(duration: Dur.of(Dur.slow, calm), reverseDuration: Dur.of(Dur.out, calm), child: page);
   }
 }
 
@@ -307,7 +360,6 @@ class _OnboardingState extends State<Onboarding> {
 
   @override
   Widget build(BuildContext context) {
-    final pal = Look.of(context).pal;
     final app = App.I;
     final Kingdom k = Kingdom.of(_k);
     final (Widget content, String button, VoidCallback? onTap) = switch (_step) {
@@ -343,71 +395,108 @@ class _OnboardingState extends State<Onboarding> {
       ),
       _ => (_startStep(context), tr('Mulai', 'Start', 'Empezar', 'Commencer', 'Starten', 'Começar'), _start),
     };
+    final calm = Look.of(context).calm;
+    final compact = MediaQuery.sizeOf(context).height < 710;
     return Leaf(
+      padding: EdgeInsets.zero,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          SizedBox(
-            height: 48,
-            child: Row(
-              children: [
-                if (_step > 0)
-                  Press(
-                    onTap: () => setState(() => _step--),
-                    label: tr('Kembali', 'Back', 'Atrás', 'Retour', 'Zurück', 'Voltar'),
-                    child: SizedBox(
-                      width: 48,
-                      height: 48,
-                      child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
-                    ),
-                  )
-                else
-                  const Seal(size: 34),
-                const SizedBox(width: 10),
-                Text('VERBARIUM', style: T.label(pal.muted).copyWith(letterSpacing: 3)),
-                const Spacer(),
-                Semantics(
-                  label: tr(
-                    'Langkah ${_step + 1} dari 4',
-                    'Step ${_step + 1} of 4',
-                    'Paso ${_step + 1} de 4',
-                    'Étape ${_step + 1} sur 4',
-                    'Schritt ${_step + 1} von 4',
-                    'Passo ${_step + 1} de 4',
-                  ),
-                  child: ExcludeSemantics(
-                    child: Row(
-                      children: [
-                        for (var i = 0; i < 4; i++)
-                          AnimatedContainer(
-                            duration: Dur.enter,
-                            margin: const EdgeInsets.only(left: 6),
-                            width: i == _step ? 22 : 8,
-                            height: 8,
-                            decoration: BoxDecoration(
-                              color: i <= _step ? pal.ink : pal.line,
-                              borderRadius: BorderRadius.circular(Rad.folio),
-                            ),
-                          ),
-                      ],
-                    ),
-                  ),
+          StoryCover(
+            day: 'dawn',
+            night: 'dusk',
+            child: Container(
+              decoration: const BoxDecoration(
+                gradient: LinearGradient(
+                  colors: [Color(0xcd06251f), Color(0x240b2118), Color(0xb30a221e)],
+                  stops: [0, .63, 1],
                 ),
-              ],
+              ),
+              padding: EdgeInsets.fromLTRB(12, 4, 18, compact ? 6 : 34),
+              child: SizedBox(
+                height: 48,
+                child: Row(
+                  children: [
+                    if (_step > 0)
+                      Press(
+                        onTap: () => setState(() => _step--),
+                        label: tr('Kembali', 'Back', 'Atrás', 'Retour', 'Zurück', 'Voltar'),
+                        child: const SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: Gilt.paper)),
+                      )
+                    else
+                      const Seal(size: 34),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        alignment: Alignment.centerLeft,
+                        child: Text(
+                          'VERBARIUM',
+                          style: T.label(Gilt.paper).copyWith(letterSpacing: 3, fontWeight: FontWeight.w700),
+                        ),
+                      ),
+                    ),
+                    Semantics(
+                      label: tr(
+                        'Langkah ${_step + 1} dari 4',
+                        'Step ${_step + 1} of 4',
+                        'Paso ${_step + 1} de 4',
+                        'Étape ${_step + 1} sur 4',
+                        'Schritt ${_step + 1} von 4',
+                        'Passo ${_step + 1} de 4',
+                      ),
+                      child: ExcludeSemantics(
+                        child: Row(
+                          children: [
+                            for (var i = 0; i < 4; i++)
+                              Padding(
+                                padding: const EdgeInsets.symmetric(horizontal: 5),
+                                child: Transform.rotate(
+                                  angle: pi / 4,
+                                  child: AnimatedScale(
+                                    scale: i == _step ? 1.3 : .85,
+                                    duration: Dur.of(Dur.enter, calm),
+                                    curve: Ease.enter,
+                                    child: AnimatedContainer(
+                                      duration: Dur.of(Dur.enter, calm),
+                                      width: 10,
+                                      height: 10,
+                                      decoration: BoxDecoration(
+                                        color: i <= _step ? Gilt.amber : Gilt.pine,
+                                        border: Border.all(color: i == _step ? Gilt.paper : Gilt.amber),
+                                      ),
+                                    ),
+                                  ),
+                                ),
+                              ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
             ),
           ),
-          const SizedBox(height: 14),
           Expanded(
             child: AnimatedSwitcher(
-              duration: Dur.enter,
-              reverseDuration: Dur.out,
+              duration: Dur.of(Dur.enter, calm),
+              reverseDuration: Dur.of(Dur.out, calm),
+              switchInCurve: Ease.enter,
+              switchOutCurve: Ease.out,
               layoutBuilder: (current, previous) =>
                   Stack(alignment: Alignment.topCenter, children: [...previous, ?current]),
-              child: SingleChildScrollView(key: ValueKey('$_step$_k'), child: content),
+              child: SingleChildScrollView(
+                key: ValueKey('$_step$_k'),
+                padding: const EdgeInsets.fromLTRB(20, 22, 20, 0),
+                child: content,
+              ),
             ),
           ),
-          const SizedBox(height: 12),
-          InkButton(button, onTap: _busy ? null : onTap),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(20, 12, 20, 18),
+            child: InkButton(button, onTap: _busy ? null : onTap),
+          ),
         ],
       ),
     );
@@ -442,18 +531,18 @@ class _OnboardingState extends State<Onboarding> {
         child: Semantics(
           selected: on,
           child: AnimatedContainer(
-            duration: Dur.out,
+            duration: Dur.of(Dur.out, Look.of(context).calm),
             constraints: const BoxConstraints(minHeight: 56),
             padding: EdgeInsets.symmetric(horizontal: on ? 13 : 14, vertical: on ? 9 : 10),
             decoration: BoxDecoration(
-              color: pal.field,
-              border: Border.all(color: on ? pal.ink : pal.line, width: on ? 2 : 1),
-              borderRadius: BorderRadius.circular(Rad.folio),
+              color: on ? Color.lerp(pal.field, pal.good, .095) : pal.field,
+              border: Border.all(color: on ? pal.good : pal.line, width: on ? 2 : 1),
+              borderRadius: BorderRadius.circular(12),
             ),
             child: Row(
               children: [
                 Expanded(child: child),
-                if (on) CodexIcon(Glyph.waxCheck, size: 22, color: pal.ink),
+                if (on) Icon(Icons.check_circle, size: 24, color: pal.good),
               ],
             ),
           ),
@@ -662,7 +751,7 @@ class _OnboardingState extends State<Onboarding> {
       decoration: BoxDecoration(
         color: pal.field,
         border: Border.all(color: pal.line),
-        borderRadius: BorderRadius.circular(Rad.folio),
+        borderRadius: BorderRadius.circular(12),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -736,7 +825,7 @@ class _OnboardingState extends State<Onboarding> {
                           decoration: BoxDecoration(
                             color: _via == code ? pal.ink : Colors.transparent,
                             border: Border.all(color: pal.ink, width: 1.5),
-                            borderRadius: BorderRadius.circular(Rad.pill),
+                            borderRadius: BorderRadius.circular(999),
                           ),
                           child: Text(name, style: T.body(15, _via == code ? pal.bg : pal.ink, w: FontWeight.w700)),
                         ),
@@ -819,8 +908,11 @@ class _OnboardingState extends State<Onboarding> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _title(
-          context,
+        Text(AvatarPicker.title, textAlign: TextAlign.center, style: T.display(32, pal.ink)),
+        const SizedBox(height: 14),
+        const AvatarPicker(job: 'peasant'),
+        const SizedBox(height: 22),
+        Text(
           tr(
             'Dari mana kamu mulai?',
             'Where do you start?',
@@ -829,70 +921,25 @@ class _OnboardingState extends State<Onboarding> {
             'Wo fängst du an?',
             'Por onde você começa?',
           ),
+
+          style: T.display(25, pal.ink),
+        ),
+        const SizedBox(height: 6),
+        Text(
           tr(
-            'Semua orang mulai sebagai Peasant. Kalau kosakatamu sudah jauh, ujian penempatan bisa mengangkatmu langsung, paling tinggi sampai Baron.',
-            'Everyone starts as a Peasant. If your vocabulary is already far along, the placement test can raise you at once, as high as Baron.',
-            'Todos empiezan como Peasant. Si tu vocabulario ya va avanzado, la prueba de nivel puede subirte enseguida, hasta Baron.',
-            'Tout le monde commence en Peasant. Si ton vocabulaire est déjà avancé, le test de niveau peut te faire monter tout de suite, jusqu’à Baron.',
-            'Alle beginnen als Peasant. Ist dein Wortschatz schon weit, kann dich der Einstufungstest sofort aufsteigen lassen, bis zum Baron.',
-            'Todos começam como Peasant. Se seu vocabulário já vai longe, o teste de nivelamento pode subir você na hora, até Baron.',
+            'Mulai dari dasar atau ikuti ujian untuk langsung naik hingga Baron.',
+            'Start from the basics or take the placement test to begin as high as Baron.',
+            'Empieza desde cero o haz la prueba para empezar hasta como Baron.',
+            'Pars de zéro ou passe le test pour commencer au rang de Baron au maximum.',
+            'Beginne mit den Grundlagen oder starte nach dem Test bis zum Rang Baron.',
+            'Comece do básico ou faça o teste para começar até como Baron.',
           ),
+          style: T.body(16, pal.muted),
         ),
-        FolioCard(
-          strong: true,
-          accentEdge: Color(k.tint),
-          padding: const EdgeInsets.all(14),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Row(
-                children: [
-                  const Seal(size: 22),
-                  const SizedBox(width: 8),
-                  Expanded(
-                    child: Text(
-                      tr('JALANMU', 'YOUR ROAD', 'TU CAMINO', 'TA ROUTE', 'DEIN WEG', 'SEU CAMINHO'),
-                      style: T.smallCaps(12.5, pal.muted, w: FontWeight.w700),
-                    ),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 10),
-              Row(
-                children: [
-                  KingdomArms(k.code, height: 44),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          '${k.name} · ${k.language}${k.code == 'en' && app.banner.isNotEmpty ? ' · ${bannerName(app.banner)}' : ''}',
-                          style: T.body(16, pal.ink, w: FontWeight.w700),
-                        ),
-                        Text(
-                          tr(
-                            'Dijelaskan dalam ${_langName(explained)}',
-                            'Explained in ${_langName(explained)}',
-                            'Explicado en ${_langName(explained)}',
-                            'Expliqué en ${_langName(explained)}',
-                            'Erklärt auf ${_langName(explained)}',
-                            'Explicado em ${_langName(explained)}',
-                          ),
-                          style: T.body(14, pal.muted),
-                        ),
-                      ],
-                    ),
-                  ),
-                ],
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: 14),
+        const SizedBox(height: 12),
         option(
           false,
-          const Shield(0, width: 24),
+          const Art('books', size: 30),
           tr(
             'Mulai sebagai Peasant',
             'Start as a Peasant',
@@ -912,7 +959,7 @@ class _OnboardingState extends State<Onboarding> {
         ),
         option(
           true,
-          CodexIcon(Glyph.exam, color: pal.ink, size: 24),
+          const Art('compass', size: 30),
           tr(
             'Ikut ujian penempatan',
             'Take the placement test',
@@ -930,6 +977,38 @@ class _OnboardingState extends State<Onboarding> {
             'Até 24 palavras, uns cinco minutos',
           ),
         ),
+        const SizedBox(height: 12),
+        const Rule(),
+        const SizedBox(height: 12),
+        Row(
+          children: [
+            KingdomArms(k.code, height: 44),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    '${k.name} · ${k.language}${k.code == 'en' && app.banner.isNotEmpty ? ' · ${bannerName(app.banner)}' : ''}',
+                    style: T.body(16, pal.ink, w: FontWeight.w700),
+                  ),
+                  Text(
+                    tr(
+                      'Dijelaskan dalam ${_langName(explained)}',
+                      'Explained in ${_langName(explained)}',
+                      'Explicado en ${_langName(explained)}',
+                      'Expliqué en ${_langName(explained)}',
+                      'Erklärt auf ${_langName(explained)}',
+                      'Explicado em ${_langName(explained)}',
+                    ),
+                    style: T.body(14, pal.muted),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: 14),
       ],
     );
   }
@@ -958,22 +1037,32 @@ class _BannerCard extends StatelessWidget {
       child: Semantics(
         selected: chosen,
         child: AnimatedContainer(
-          duration: Dur.out,
-          padding: const EdgeInsets.fromLTRB(14, 0, 14, 16),
+          duration: Dur.of(Dur.out, Look.of(context).calm),
+          clipBehavior: Clip.antiAlias,
+          padding: const EdgeInsets.fromLTRB(12, 0, 12, 16),
           decoration: BoxDecoration(
-            color: chosen ? pal.field : Colors.transparent,
-            border: Border.all(color: chosen ? pal.ink : pal.line, width: chosen ? 2 : 1.5),
-            borderRadius: BorderRadius.circular(Rad.folio),
+            color: chosen ? Color.lerp(pal.field, tint, .10) : pal.field,
+            border: Border.all(color: chosen ? tint : pal.line, width: chosen ? 2 : 1.5),
+            borderRadius: BorderRadius.circular(14),
           ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              CustomPaint(size: const Size(44, 72), painter: _PennantPainter(tint)),
+              Stack(
+                alignment: Alignment.centerLeft,
+                children: [
+                  CustomPaint(size: const Size(58, 88), painter: _PennantPainter(tint)),
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(8, 0, 0, 14),
+                    child: Art(id == 'toefl' ? 'books' : 'compass', size: 42),
+                  ),
+                ],
+              ),
               const SizedBox(height: 12),
               Row(
                 children: [
                   Expanded(child: Text(title, style: T.display(28, pal.ink))),
-                  if (chosen) CodexIcon(Glyph.waxCheck, size: 20, color: pal.ink),
+                  if (chosen) Icon(Icons.check, size: 22, color: pal.ink),
                 ],
               ),
               const SizedBox(height: 4),
@@ -1011,7 +1100,7 @@ class _PennantPainter extends CustomPainter {
 class Shell extends StatefulWidget {
   const Shell({super.key});
 
-  /// the tab shown; anything may move it (the kingdom's name on Today opens Negeri, tab 2)
+  /// the tab shown; anything may move it (the kingdom's name on Today opens Negeri)
   static final tab = ValueNotifier<int>(0);
 
   @override
@@ -1020,15 +1109,10 @@ class Shell extends StatefulWidget {
 
 class _ShellState extends State<Shell> {
   int get _tab => Shell.tab.value;
-  int _prevTab = 0;
-  String _guildKey = '';
 
-  void _moved() {
-    setState(() {});
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      _prevTab = _tab;
-    });
-  }
+  void _moved() => setState(() {});
+
+  String _guildKey = '';
 
   String _modeKey() {
     final app = App.I;
@@ -1047,7 +1131,6 @@ class _ShellState extends State<Shell> {
   void initState() {
     super.initState();
     Shell.tab.value = 0; // a new shell (a new start) opens on Today
-    _prevTab = 0;
     Shell.tab.addListener(_moved);
     _guildKey = _modeKey();
     App.I.addListener(_checkMode);
@@ -1064,7 +1147,6 @@ class _ShellState extends State<Shell> {
   @override
   Widget build(BuildContext context) {
     final look = Look.of(context);
-    final pal = look.pal;
     final names = [
       tr('Hari ini', 'Today', 'Hoy', 'Aujourd’hui', 'Heute', 'Hoje'),
       tr('Guild', 'Guild', 'Gremio', 'Guilde', 'Gilde', 'Guilda'),
@@ -1072,151 +1154,296 @@ class _ShellState extends State<Shell> {
       tr('Karakter', 'Character', 'Personaje', 'Personnage', 'Figur', 'Personagem'),
       tr('Kronik', 'Chronicle', 'Crónica', 'Chronique', 'Chronik', 'Crônica'),
     ];
-    const glyphs = [Glyph.quill, Glyph.guild, Glyph.compass, Glyph.helm, Glyph.tome];
-    final pages = [
-      const Today(),
-      const GuildHub(),
-      const RealmWorld(),
-      const HeroTab(),
-      const ChronicleTab(),
+    final arena = tr('Arena', 'Arena', 'Arena', 'Arène', 'Arena', 'Arena');
+    final icons = [
+      KingdomArms(App.I.realm, height: 30),
+      ValueListenableBuilder<int>(
+        valueListenable: GuildDue.count,
+        builder: (_, due, _) => Stack(
+          clipBehavior: Clip.none,
+          children: [
+            const Art('books', size: 34),
+            if (due > 0)
+              Positioned(
+                right: -3,
+                top: -1,
+                child: Container(
+                  width: 9,
+                  height: 9,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Gilt.amber,
+                    border: Border.all(color: Gilt.evergreen, width: 1.5),
+                  ),
+                ),
+              ),
+          ],
+        ),
+      ),
+      const Art('compass', size: 34),
+      PortraitCoin(App.I.game.job.id, size: 31),
+      const Art('journal', size: 36),
     ];
-    final alignX = -1.0 + (2.0 * _tab / (names.length - 1));
+    const pages = [Today(), GuildHub(), RealmWorld(), HeroTab(), ChronicleTab()];
     return Material(
       type: MaterialType.transparency,
       child: Paper(
         child: Column(
           children: [
             Expanded(
-              child: TabSlideTransition(
-                index: _tab,
-                previousIndex: _prevTab,
-                child: pages[_tab],
+              child: AnimatedSwitcher(
+                duration: Dur.of(Dur.enter, look.calm),
+                reverseDuration: Dur.of(Dur.out, look.calm),
+                switchInCurve: Ease.enter,
+                switchOutCurve: Ease.out,
+                transitionBuilder: (child, animation) => FadeTransition(
+                  opacity: animation,
+                  child: SlideTransition(
+                    position: Tween(begin: const Offset(0, .026), end: Offset.zero).animate(animation),
+                    child: child,
+                  ),
+                ),
+                child: KeyedSubtree(key: ValueKey(_tab), child: pages[_tab]),
               ),
             ),
-            Container(
-              decoration: BoxDecoration(
-                color: pal.deep,
-                border: Border(top: BorderSide(color: pal.ink, width: 1.5)),
+            DecoratedBox(
+              decoration: const BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                  colors: [Color(0xff204b42), Color(0xff0b2825)],
+                ),
+                border: Border(top: BorderSide(color: Gilt.amber, width: 2)),
+                boxShadow: [BoxShadow(blurRadius: 12, color: Color(0x42081210))],
               ),
               child: SafeArea(
                 top: false,
-                child: SizedBox(
-                  height: 64,
-                  child: Stack(
-                    children: [
-                      // Magnetic sliding ink ribbon along the top edge of the navigation bar
-                      Positioned(
-                        left: 0,
-                        right: 0,
-                        top: 0,
-                        child: AnimatedAlign(
-                          duration: Dur.of(Dur.enter, look.calm),
-                          curve: Ease.ink,
-                          alignment: Alignment(alignX, 0),
-                          child: FractionallySizedBox(
-                            widthFactor: 1 / names.length,
-                            child: Center(
-                              child: Container(
-                                height: 3,
-                                width: 38,
-                                decoration: BoxDecoration(
-                                  color: look.accent,
-                                  borderRadius: const BorderRadius.vertical(bottom: Radius.circular(Rad.sharp)),
-                                ),
-                              ),
-                            ),
-                          ),
+                child: Row(
+                  children: [
+                    for (var i = 0; i < names.length; i++) ...[
+                      if (i == 3)
+                        _DockItem(
+                          title: arena,
+                          icon: const Art('swords', size: 48),
+                          raised: true,
+                          onTap: () => Navigator.of(context).push(paperRoute<void>(context, const _ArenaGate())),
                         ),
-                      ),
-                      Row(
-                        children: [
-                          for (var i = 0; i < names.length; i++)
-                            Expanded(
-                              child: Press(
-                                onTap: () {
-                                  if (_tab != i) {
-                                    _prevTab = _tab;
-                                    App.I.sfx('page', 0.5);
-                                    Shell.tab.value = i;
-                                  }
-                                },
-                                sound: false,
-                                label: names[i],
-                                child: Semantics(
-                                  selected: _tab == i,
-                                  child: Center(
-                                    child: Column(
-                                      mainAxisSize: MainAxisSize.min,
-                                      children: [
-                                        if (i == 1)
-                                          ValueListenableBuilder<int>(
-                                            valueListenable: GuildDue.count,
-                                            builder: (context, due, icon) => Stack(
-                                              clipBehavior: Clip.none,
-                                              children: [
-                                                icon!,
-                                                if (due > 0)
-                                                  Positioned(
-                                                    right: -4,
-                                                    top: -2,
-                                                    child: Container(
-                                                      width: 6,
-                                                      height: 6,
-                                                      decoration: BoxDecoration(
-                                                        color: look.accent,
-                                                        shape: BoxShape.circle,
-                                                      ),
-                                                    ),
-                                                  ),
-                                              ],
-                                            ),
-                                            child: CodexIcon(
-                                              glyphs[i],
-                                              size: 22,
-                                              color: _tab == i ? pal.ink : pal.muted,
-                                              active: _tab == i,
-                                            ),
-                                          )
-                                        else
-                                          CodexIcon(
-                                            glyphs[i],
-                                            size: 22,
-                                            color: _tab == i ? pal.ink : pal.muted,
-                                            active: _tab == i,
-                                          ),
-                                        const SizedBox(height: 3),
-                                        ExcludeSemantics(
-                                          child: Padding(
-                                            padding: const EdgeInsets.symmetric(horizontal: 2),
-                                            child: FittedBox(
-                                              fit: BoxFit.scaleDown,
-                                              child: Text(
-                                                names[i],
-                                                maxLines: 1,
-                                                style: T.body(
-                                                  13.5,
-                                                  _tab == i ? pal.ink : pal.muted,
-                                                  w: _tab == i ? FontWeight.w700 : FontWeight.w500,
-                                                ),
-                                              ),
-                                            ),
-                                          ),
-                                        ),
-                                      ],
-                                    ),
-                                  ),
-                                ),
-                              ),
-                            ),
-                        ],
+                      _DockItem(
+                        title: names[i],
+                        icon: icons[i],
+                        selected: i == _tab,
+                        onTap: () {
+                          if (_tab == i) return;
+                          App.I.sfx('page', .5);
+                          Shell.tab.value = i;
+                        },
                       ),
                     ],
-                  ),
+                  ],
                 ),
               ),
             ),
           ],
         ),
+      ),
+    );
+  }
+}
+
+class _DockItem extends StatelessWidget {
+  final String title;
+  final Widget icon;
+  final bool selected, raised;
+  final VoidCallback onTap;
+  const _DockItem({
+    required this.title,
+    required this.icon,
+    required this.onTap,
+    this.selected = false,
+    this.raised = false,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final duration = Dur.of(Dur.enter, Look.of(context).calm);
+    return Expanded(
+      child: Press(
+        label: title,
+        onTap: onTap,
+        sound: false,
+        child: Semantics(
+          selected: selected,
+          child: ExcludeSemantics(
+            child: SizedBox(
+              height: 68,
+              child: Stack(
+                alignment: Alignment.center,
+                clipBehavior: Clip.none,
+                children: [
+                  AnimatedContainer(
+                    duration: duration,
+                    decoration: BoxDecoration(
+                      border: Border(top: BorderSide(color: selected ? Gilt.amber : Colors.transparent, width: 3)),
+                      gradient: LinearGradient(
+                        begin: Alignment.topCenter,
+                        end: Alignment.bottomCenter,
+                        colors: [selected ? const Color(0x45ffd67f) : Colors.transparent, Colors.transparent],
+                      ),
+                    ),
+                  ),
+                  Positioned(
+                    top: raised ? -11 : 8,
+                    child: AnimatedScale(
+                      duration: duration,
+                      curve: Ease.seal,
+                      scale: selected ? 1.1 : 1,
+                      child: raised
+                          ? Container(
+                              width: 57,
+                              height: 57,
+                              padding: const EdgeInsets.all(3),
+                              decoration: BoxDecoration(
+                                shape: BoxShape.circle,
+                                color: Gilt.evergreen,
+                                border: Border.all(color: Gilt.amber, width: 2),
+                                boxShadow: const [BoxShadow(color: Gilt.rule, spreadRadius: 1)],
+                              ),
+                              child: icon,
+                            )
+                          : icon,
+                    ),
+                  ),
+                  Positioned(
+                    left: 3,
+                    right: 3,
+                    bottom: 5,
+                    child: FittedBox(
+                      fit: BoxFit.scaleDown,
+                      child: Text(
+                        title,
+                        style: T.body(
+                          14,
+                          selected ? Gilt.amber : Gilt.paper,
+                          w: selected ? FontWeight.w700 : FontWeight.w500,
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _ArenaGate extends StatelessWidget {
+  const _ArenaGate();
+  @override
+  Widget build(BuildContext context) {
+    final g = App.I.game;
+    final foe = g.enemy;
+    final arena = tr('Arena', 'Arena', 'Arena', 'Arène', 'Arena', 'Arena');
+    return Leaf(
+      padding: EdgeInsets.zero,
+      child: ListView(
+        children: [
+          StoryCover(
+            day: 'court',
+            night: 'hall',
+            jewel: garbTint(g.job.garb),
+            child: Column(
+              children: [
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(8, 8, 8, 0),
+                  child: Row(
+                    children: [
+                      Press(
+                        onTap: () => Navigator.of(context).pop(),
+                        label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
+                        child: const SizedBox.square(dimension: 48, child: Icon(Icons.arrow_back, color: Gilt.paper)),
+                      ),
+                      Expanded(
+                        child: Text(arena, textAlign: TextAlign.center, style: T.display(30, Gilt.paper)),
+                      ),
+                      const SizedBox.square(dimension: 48),
+                    ],
+                  ),
+                ),
+                AspectRatio(
+                  aspectRatio: 1.68,
+                  child: LayoutBuilder(
+                    builder: (context, box) => Stack(
+                      alignment: Alignment.bottomCenter,
+                      children: [
+                        Align(
+                          alignment: foe == null ? Alignment.bottomCenter : const Alignment(-.94, 1),
+                          child: Rise(
+                            child: HeroSprite(
+                              jobId: g.job.id,
+                              garb: g.job.garb,
+                              tier: g.job.tier,
+                              livery: App.I.livery,
+                              weapon: g.tone('weapon'),
+                              shield: g.tone('shield'),
+                              cloak: g.tone('cloak'),
+                              size: box.maxWidth * .46,
+                              battle: foe == null ? null : kAlwaysDismissedAnimation,
+                            ),
+                          ),
+                        ),
+                        if (foe != null)
+                          Align(
+                            alignment: const Alignment(.97, 1),
+                            child: Rise(
+                              delay: Dur.beat,
+                              child: EnemySprite(sprite: foe.sprite, tone: foe.tone, size: box.maxWidth * .48),
+                            ),
+                          ),
+                      ],
+                    ),
+                  ),
+                ),
+                const SizedBox(height: 12),
+                Container(
+                  decoration: const BoxDecoration(
+                    gradient: LinearGradient(colors: [Gilt.evergreen, Gilt.pine, Color(0xff512426)]),
+                    border: Border(top: BorderSide(color: Gilt.rule)),
+                  ),
+                  padding: const EdgeInsets.fromLTRB(12, 8, 12, 14),
+                  child: Row(
+                    children: [
+                      Expanded(
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Text(g.job.name, textAlign: TextAlign.center, style: T.display(21, Gilt.paper)),
+                            SpellAffinities(CombatArt.of(g.job.id), color: Gilt.paper),
+                            if (foe != null)
+                              Text(
+                                '“${LoreBook.job(g.job.id).quote}”',
+                                textAlign: TextAlign.center,
+                                style: T.display(15, Gilt.paper, italic: true),
+                              ),
+                          ],
+                        ),
+                      ),
+                      if (foe != null) ...[
+                        const Art('swords', size: 46),
+                        Expanded(
+                          child: Text(foe.name, textAlign: TextAlign.center, style: T.display(21, Gilt.paper)),
+                        ),
+                      ],
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const Padding(padding: EdgeInsets.fromLTRB(18, 26, 18, 20), child: FightCard(inArena: true)),
+        ],
       ),
     );
   }
@@ -1228,7 +1455,8 @@ class TabBody extends StatelessWidget {
 
   /// candlelight wavering over the page at night (Today)
   final bool candle;
-  const TabBody({super.key, required this.children, this.candle = false});
+  final Widget? cover;
+  const TabBody({super.key, this.cover, required this.children, this.candle = false});
 
   @override
   Widget build(BuildContext context) {
@@ -1237,7 +1465,13 @@ class TabBody extends StatelessWidget {
       child: Center(
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 560),
-          child: ListView(padding: const EdgeInsets.fromLTRB(24, 18, 24, 24), children: children),
+          child: ListView(
+            padding: EdgeInsets.only(top: cover == null ? 18 : 0, bottom: 24),
+            children: [
+              ?cover,
+              for (final child in children) Padding(padding: const EdgeInsets.symmetric(horizontal: 17), child: child),
+            ],
+          ),
         ),
       ),
     );
@@ -1259,7 +1493,8 @@ Future<void> runFrom(BuildContext context, RunScreen screen) async {
 
 /// the fight that stands next, as a card with the enemy on it; shown on Today and under the map
 class FightCard extends StatelessWidget {
-  const FightCard({super.key});
+  final bool inArena;
+  const FightCard({super.key, this.inArena = false});
 
   @override
   Widget build(BuildContext context) {
@@ -1328,8 +1563,8 @@ class FightCard extends StatelessWidget {
         padding: const EdgeInsets.all(14),
         decoration: BoxDecoration(
           color: pal.field,
-          border: Border.all(color: pal.ink, width: 1.5),
-          borderRadius: BorderRadius.circular(Rad.folio),
+          border: Border.all(color: pal.gold),
+          borderRadius: BorderRadius.circular(14),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -1337,8 +1572,10 @@ class FightCard extends StatelessWidget {
             Row(
               crossAxisAlignment: CrossAxisAlignment.end,
               children: [
-                FoeStage(sprite: en.sprite, tone: en.tone, boss: en.boss, width: en.boss ? 118 : 100),
-                const SizedBox(width: 12),
+                if (!inArena) ...[
+                  FoeStage(sprite: en.sprite, tone: en.tone, boss: en.boss, width: en.boss ? 118 : 100),
+                  const SizedBox(width: 12),
+                ],
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -1363,10 +1600,10 @@ class FightCard extends StatelessWidget {
                               ),
                       ),
                       const SizedBox(height: 2),
-                      Text(en.name, style: T.display(25, pal.ink)),
+                      if (!inArena) Text(en.name, style: T.display(25, pal.ink)),
                       if (en.threat.isNotEmpty) ...[
                         const SizedBox(height: 2),
-                        Text(en.threat, style: T.display(15.5, pal.bad, italic: true)),
+                        Text(en.threat, style: T.display(inArena ? 23 : 15.5, pal.bad, italic: true)),
                       ],
                     ],
                   ),
@@ -1386,12 +1623,12 @@ class FightCard extends StatelessWidget {
                         '${Engine.trialSize} palavras, ${Engine.trialSeconds} segundos cada, sem dicas. Ele cai com ${Engine.trialPass} golpes; você perde no quinto golpe errado. Quando perde metade da vida, fica furioso: ${Engine.rageCut} segundos a menos por palavra.',
                       )
                     : tr(
-                        '${Engine.subSize} kata, ${Engine.trialSeconds + g.perk('subTime')} detik tiap kata. Tumbang pada ${Engine.subPass} pukulan; kamu punya ${Engine.subSize - Engine.subPass + 1 + g.perk('subHp')} nyawa.',
-                        '${Engine.subSize} words, ${Engine.trialSeconds + g.perk('subTime')} seconds each. It falls at ${Engine.subPass} blows; you have ${Engine.subSize - Engine.subPass + 1 + g.perk('subHp')} lives.',
-                        '${Engine.subSize} palabras, ${Engine.trialSeconds + g.perk('subTime')} segundos cada una. Cae con ${Engine.subPass} golpes; tienes ${Engine.subSize - Engine.subPass + 1 + g.perk('subHp')} vidas.',
-                        '${Engine.subSize} mots, ${Engine.trialSeconds + g.perk('subTime')} secondes chacun. Il tombe après ${Engine.subPass} coups ; tu as ${Engine.subSize - Engine.subPass + 1 + g.perk('subHp')} vies.',
-                        '${Engine.subSize} Wörter, je ${Engine.trialSeconds + g.perk('subTime')} Sekunden. Er fällt nach ${Engine.subPass} Hieben; du hast ${Engine.subSize - Engine.subPass + 1 + g.perk('subHp')} Leben.',
-                        '${Engine.subSize} palavras, ${Engine.trialSeconds + g.perk('subTime')} segundos cada. Ele cai com ${Engine.subPass} golpes; você tem ${Engine.subSize - Engine.subPass + 1 + g.perk('subHp')} vidas.',
+                        '${g.subCards} kata, ${Engine.trialSeconds + g.perk('subTime')} detik tiap kata. Tumbang pada ${Engine.subPass} pukulan; kamu punya ${g.subCards - Engine.subPass + 1} nyawa.',
+                        '${g.subCards} words, ${Engine.trialSeconds + g.perk('subTime')} seconds each. It falls at ${Engine.subPass} blows; you have ${g.subCards - Engine.subPass + 1} lives.',
+                        '${g.subCards} palabras, ${Engine.trialSeconds + g.perk('subTime')} segundos cada una. Cae con ${Engine.subPass} golpes; tienes ${g.subCards - Engine.subPass + 1} vidas.',
+                        '${g.subCards} mots, ${Engine.trialSeconds + g.perk('subTime')} secondes chacun. Il tombe après ${Engine.subPass} coups ; tu as ${g.subCards - Engine.subPass + 1} vies.',
+                        '${g.subCards} Wörter, je ${Engine.trialSeconds + g.perk('subTime')} Sekunden. Er fällt nach ${Engine.subPass} Hieben; du hast ${g.subCards - Engine.subPass + 1} Leben.',
+                        '${g.subCards} palavras, ${Engine.trialSeconds + g.perk('subTime')} segundos cada. Ele cai com ${Engine.subPass} golpes; você tem ${g.subCards - Engine.subPass + 1} vidas.',
                       ),
                 style: T.body(15.5, pal.muted, height: 1.4),
               ),
@@ -1405,7 +1642,7 @@ class FightCard extends StatelessWidget {
                   'Gegen ${en.name} kämpfen',
                   'Lutar contra ${en.name}',
                 ),
-                outline: true,
+                outline: !inArena,
                 onTap: () => runFrom(context, RunScreen(kind: en.boss ? RunKind.trial : RunKind.sub, tier: next)),
               ),
             ] else ...[
@@ -1536,7 +1773,7 @@ class TodayStatus extends StatelessWidget {
           'Weltboss: deine Prüfung ist in $days Tagen. Keine Wiederholung liegt nach diesem Tag.',
           'Chefão mundial: sua prova é em $days dias. Nenhuma revisão passa desse dia.',
         ),
-      if (e.restedYesterday && e.dayLog(Engine.studyDay(e.now())).every((v) => v == 0))
+      if (e.restedYesterday && e.dayLog(Engine.dayKey(e.now())).every((v) => v == 0))
         tr(
           'Kemarin kamu istirahat. Lilin cadanganmu terpakai, apimu tetap menyala.',
           'You rested yesterday. Your spare candle was used; your flame is still lit.',
@@ -1555,7 +1792,9 @@ class TodayStatus extends StatelessWidget {
           'Bem-vindo de volta. Os próximos ${g.rested} XP contam em dobro.',
         ),
     ];
-    if (lines.isEmpty) return const SizedBox.shrink();
+    // the training ground opens from the Squire on, or as soon as an exam is set
+    final train = days != null || (e.rank >= 1 && g.nemeses.isNotEmpty);
+    if (lines.isEmpty && !train) return const SizedBox.shrink();
     return Padding(
       padding: const EdgeInsets.only(top: 12),
       child: Column(
@@ -1566,14 +1805,61 @@ class TodayStatus extends StatelessWidget {
               padding: const EdgeInsets.only(bottom: 6),
               child: Text(l, style: T.body(15, pal.ink, height: 1.4)),
             ),
+          if (train)
+            Align(
+              alignment: Alignment.centerLeft,
+              child: Press(
+                onTap: () => runFrom(context, const RunScreen(kind: RunKind.learn, practice: true)),
+                label: tr(
+                  'Lapangan Latihan',
+                  'Training ground',
+                  'Campo de entrenamiento',
+                  'Terrain d’entraînement',
+                  'Übungsplatz',
+                  'Campo de treino',
+                ),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 10),
+                  child: Text(
+                    tr(
+                      'Lapangan Latihan: ulang kata lemah tanpa mengubah jadwal →',
+                      'Training ground: go over weak words without touching the schedule →',
+                      'Campo de entrenamiento: repasa palabras débiles sin tocar el calendario →',
+                      'Terrain d’entraînement : repasse les mots fragiles sans toucher au calendrier →',
+                      'Übungsplatz: schwache Wörter üben, ohne den Plan zu ändern →',
+                      'Campo de treino: revise palavras fracas sem mexer no cronograma →',
+                    ),
+                    style: T.body(15, pal.ink, w: FontWeight.w600),
+                  ),
+                ),
+              ),
+            ),
         ],
       ),
     );
   }
 }
 
-class Today extends StatelessWidget {
+class Today extends StatefulWidget {
   const Today({super.key});
+  @override
+  State<Today> createState() => _TodayState();
+}
+
+class _TodayState extends State<Today> {
+  final _meter = GlobalKey();
+  (Offset, Offset)? _reward;
+
+  void _flyToMeter(BuildContext source) {
+    final meter = _meter.currentContext?.findRenderObject() as RenderBox?;
+    final row = source.findRenderObject() as RenderBox?;
+    final bounds = context.findRenderObject() as RenderBox?;
+    if (meter == null || row == null || bounds == null || !meter.attached || !meter.hasSize) return;
+    final dest = meter.localToGlobal(meter.size.center(Offset.zero), ancestor: bounds);
+    if (dest.dy < 0) return;
+    final start = row.localToGlobal(Offset(32, row.size.height / 2), ancestor: bounds);
+    setState(() => _reward = (start, dest));
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -1589,248 +1875,318 @@ class Today extends StatelessWidget {
 
     final next = min(rank + 1, Engine.maxRank);
     final road = e.stat(next);
-    final realmTag = app.realm == 'en'
-        ? '${app.kingdom.name} · ${bannerName(app.banner)}'
-        : '${app.kingdom.name} · ${app.kingdom.language}';
-    return TabBody(
-      candle: true,
-      children: [
-        Row(
-          children: [
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    tr('Hari ini', 'Today', 'Hoy', 'Aujourd’hui', 'Heute', 'Hoje'),
-                    style: T.display(30, pal.ink),
-                  ),
-                  Text(realmTag, style: T.body(13.5, pal.muted, w: FontWeight.w500)),
-                ],
-              ),
-            ),
-            if (e.streak > 0)
-              Padding(
-                padding: const EdgeInsets.only(right: 6),
-                child: Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-                  decoration: BoxDecoration(
-                    color: pal.field,
-                    borderRadius: BorderRadius.circular(Rad.pill),
-                    border: Border.all(color: pal.line),
-                  ),
-                  child: Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      CodexIcon(Glyph.candle, size: 15, color: pal.goldInk),
-                      const SizedBox(width: 4),
-                      Text(
-                        tr(
-                          '${e.streak} hari',
-                          '${e.streak}d',
-                          '${e.streak} d',
-                          '${e.streak} j',
-                          '${e.streak} T',
-                          '${e.streak} d',
-                        ),
-                        style: T.numeric(13.5, pal.goldInk, w: FontWeight.w700),
-                      ),
-                    ],
-                  ),
+    final wideText = MediaQuery.textScalerOf(context).scale(14) > 17;
+    final safeHeight = MediaQuery.sizeOf(context).height - MediaQuery.paddingOf(context).vertical;
+    final short = safeHeight < (wideText ? 740 : 625);
+    final actions = <Widget>[
+      if (!plan.empty)
+        InkButton(
+          plan.doneToday > 0
+              ? tr(
+                  'Lanjut belajar',
+                  'Continue learning',
+                  'Seguir aprendiendo',
+                  'Continuer d’apprendre',
+                  'Weiterlernen',
+                  'Continuar aprendendo',
+                )
+              : tr(
+                  'Mulai belajar',
+                  'Start learning',
+                  'Empezar a aprender',
+                  'Commencer à apprendre',
+                  'Lernen beginnen',
+                  'Começar a aprender',
                 ),
-              ),
-            Press(
-              onTap: () => Navigator.of(context).push(paperRoute<void>(context, const SettingsPage())),
-              label: tr('Pengaturan', 'Settings', 'Ajustes', 'Réglages', 'Einstellungen', 'Configurações'),
-              child: SizedBox(
-                width: 48,
-                height: 48,
-                child: Center(child: CodexIcon(Glyph.astrolabe, size: 22, color: pal.ink)),
-              ),
-            ),
-          ],
+          onTap: () => runFrom(context, const RunScreen(kind: RunKind.learn)),
+        )
+      else ...[
+        Text(
+          plan.doneToday > 0
+              ? tr(
+                  'Tercatat. Tugas hari ini selesai.',
+                  'Noted. Today\'s tasks are done.',
+                  'Anotado. Las tareas de hoy están hechas.',
+                  'Noté. Les tâches du jour sont faites.',
+                  'Verzeichnet. Die Aufgaben für heute sind erledigt.',
+                  'Registrado. As tarefas de hoje estão feitas.',
+                )
+              : tr(
+                  'Belum ada yang perlu diulang hari ini.',
+                  'Nothing needs review today.',
+                  'Hoy no hay nada que repasar.',
+                  'Rien à réviser aujourd’hui.',
+                  'Heute ist nichts zu wiederholen.',
+                  'Nada precisa de revisão hoje.',
+                ),
+          style: T.display(22, pal.ink, italic: true),
         ),
-        const SizedBox(height: 10),
-        Rise(
-          child: FolioCard(
-            padding: const EdgeInsets.fromLTRB(12, 10, 14, 10),
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.end,
+        const SizedBox(height: 12),
+        if (moreFresh > 0 && e.gateReason.isEmpty)
+          InkButton(
+            tr(
+              'Tambah $moreFresh kata baru',
+              'Add $moreFresh new words',
+              'Añadir $moreFresh palabras nuevas',
+              'Ajouter $moreFresh nouveaux mots',
+              '$moreFresh neue Wörter hinzufügen',
+              'Adicionar $moreFresh palavras novas',
+            ),
+            outline: true,
+            onTap: () => runFrom(context, const RunScreen(kind: RunKind.learn, extraFresh: 10)),
+          ),
+      ],
+    ];
+    final dye = garbTint(g.job.garb);
+    final streak = tr(
+      'Rentetan ${e.streak} hari',
+      '${e.streak}-day streak',
+      'Racha de ${e.streak} días',
+      'Série de ${e.streak} jours',
+      '${e.streak} Tage in Folge',
+      '${e.streak} dias seguidos',
+    );
+    final body = TabBody(
+      candle: true,
+      cover: StoryCover(
+        day: 'dawn',
+        night: 'dusk',
+        alignment: const Alignment(.54, 0),
+        jewel: dye,
+        child: Column(
+          children: [
+            Stack(
               children: [
-                HeroSprite(
-                  garb: g.job.garb,
-                  tier: g.job.tier,
-                  weapon: g.tone('weapon'),
-                  shield: g.tone('shield'),
-                  cloak: g.tone('cloak'),
-                  livery: App.I.livery,
-                  // the day's work done: nothing waiting, no new word left for today
-                  pose: e.dueCount == 0 && e.plan().fresh == 0 ? HeroPose.read : HeroPose.idle,
-                  size: 58,
+                const Positioned.fill(
+                  child: DecoratedBox(
+                    decoration: BoxDecoration(
+                      gradient: LinearGradient(
+                        colors: [Color(0xef061f1b), Color(0xc1082720), Color(0x000d2422)],
+                        stops: [0, .38, .78],
+                      ),
+                    ),
+                  ),
                 ),
-                const SizedBox(width: 12),
-                Expanded(
+                Positioned.fill(
+                  top: 63,
+                  child: Align(
+                    alignment: const Alignment(1.18, 1),
+                    child: FractionallySizedBox(
+                      widthFactor: wideText ? .5 : .6,
+                      child: Press(
+                        onTap: () => Shell.tab.value = 3,
+                        label: g.job.name,
+                        child: Stack(
+                          alignment: Alignment.bottomCenter,
+                          fit: StackFit.expand,
+                          children: [
+                            Align(
+                              alignment: Alignment.center,
+                              child: SunDial(min(MediaQuery.sizeOf(context).width * .54, 228.0)),
+                            ),
+                            Portrait(g.job.id),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(18, 6, 8, 18),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Row(
                         children: [
-                          Shield(rank, width: 18),
-                          const SizedBox(width: 8),
-                          Expanded(
-                            child: FittedBox(
-                              fit: BoxFit.scaleDown,
-                              alignment: Alignment.centerLeft,
-                              child: Text('${rankNames[rank]} · ${g.job.name}', style: T.display(22, pal.ink)),
+                          const Expanded(child: KingdomName(overArt: true)),
+                          if (e.streak > 0)
+                            Semantics(
+                              label: streak,
+                              excludeSemantics: true,
+                              child: Tooltip(
+                                message: streak,
+                                child: Container(
+                                  padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 5),
+                                  decoration: BoxDecoration(
+                                    color: Gilt.pine,
+                                    borderRadius: BorderRadius.circular(22),
+                                    border: Border.all(color: Gilt.rule),
+                                  ),
+                                  child: Row(
+                                    mainAxisSize: MainAxisSize.min,
+                                    children: [
+                                      const Icon(Icons.local_fire_department_rounded, color: Gilt.amber, size: 18),
+                                      const SizedBox(width: 3),
+                                      Text('${e.streak}', style: T.body(15, Gilt.paper, w: FontWeight.w700)),
+                                    ],
+                                  ),
+                                ),
+                              ),
+                            ),
+                          const _Medallion(child: DonateButton(color: Gilt.light)),
+                          _Medallion(
+                            child: Press(
+                              onTap: () => Navigator.of(context).push(paperRoute<void>(context, const SettingsPage())),
+                              label: tr(
+                                'Pengaturan',
+                                'Settings',
+                                'Ajustes',
+                                'Réglages',
+                                'Einstellungen',
+                                'Configurações',
+                              ),
+                              child: const SizedBox.square(
+                                dimension: 48,
+                                child: Icon(Icons.tune, color: Gilt.paper, size: 22),
+                              ),
                             ),
                           ),
                         ],
                       ),
-                      const SizedBox(height: 2),
-                      Text(
-                        '${App.I.realm == 'en' ? '' : '${App.I.kingdom.name} · '}${rank < Engine.maxRank ? '${tr('tingkat', 'stage', 'etapa', 'étape', 'Stufe', 'etapa')} ${stageName(e.stage)} · ' : ''}Level ${g.level}${g.title.isEmpty ? '' : ' · ${g.title}'}',
-                        style: T.body(14, pal.ink, w: FontWeight.w500),
-                      ),
-                      Text(
-                        tr(
-                          'Kosakata setara ${scoreLine(rank, app.realm == 'en' ? app.banner : '')}',
-                          'Vocabulary on a par with ${scoreLine(rank, app.realm == 'en' ? app.banner : '')}',
-                          'Vocabulario equivalente a ${scoreLine(rank, app.realm == 'en' ? app.banner : '')}',
-                          'Vocabulaire équivalent à ${scoreLine(rank, app.realm == 'en' ? app.banner : '')}',
-                          'Wortschatz auf dem Niveau von ${scoreLine(rank, app.realm == 'en' ? app.banner : '')}',
-                          'Vocabulário no nível de ${scoreLine(rank, app.realm == 'en' ? app.banner : '')}',
+                      SizedBox(height: short ? 12 : 48),
+                      FractionallySizedBox(
+                        widthFactor: wideText ? .56 : .50,
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            if (g.job.name != rankNames[rank]) ...[
+                              Row(
+                                children: [
+                                  Art(g.gearOf(g.equipped('weapon'))?.id ?? 'w0', size: 22),
+                                  const SizedBox(width: 5),
+                                  Flexible(
+                                    child: Text(
+                                      rankNames[rank],
+                                      style: T.body(17, Gilt.light, w: FontWeight.w700).copyWith(letterSpacing: 1.25),
+                                    ),
+                                  ),
+                                ],
+                              ),
+                              const SizedBox(height: 3),
+                            ],
+                            FittedBox(
+                              fit: BoxFit.scaleDown,
+                              alignment: Alignment.centerLeft,
+                              child: Text(
+                                g.job.name,
+                                style: T
+                                    .display(43, Gilt.paper, height: 1.08)
+                                    .copyWith(
+                                      shadows: const [Shadow(offset: Offset(0, 2), blurRadius: 6, color: Colors.black)],
+                                    ),
+                              ),
+                            ),
+                            const SizedBox(height: 5),
+                            Text(
+                              '${rank < Engine.maxRank ? '${tr('tingkat', 'stage', 'etapa', 'étape', 'Stufe', 'etapa')} ${stageName(e.stage)} · ' : ''}Level ${g.level}${g.title.isEmpty ? '' : ' · ${g.title}'}',
+                              style: T.body(15, Gilt.paper, w: FontWeight.w500),
+                            ),
+                            SizedBox(height: short ? 10 : 18),
+                            FractionallySizedBox(
+                              widthFactor: .91,
+                              child: Bar(
+                                g.levelShare,
+                                key: _meter,
+                                height: 7,
+                                color: Gilt.amber,
+                                track: const Color(0x997b8566),
+                              ),
+                            ),
+                            const SizedBox(height: 6),
+                            Text(
+                              tr(
+                                '${g.toNext} XP lagi ke level ${g.level + 1}',
+                                '${g.toNext} XP to level ${g.level + 1}',
+                                '${g.toNext} XP para el nivel ${g.level + 1}',
+                                '${g.toNext} XP avant le niveau ${g.level + 1}',
+                                '${g.toNext} XP bis Stufe ${g.level + 1}',
+                                '${g.toNext} XP até o nível ${g.level + 1}',
+                              ),
+                              style: T.body(14, Gilt.light, w: FontWeight.w500),
+                            ),
+                          ],
                         ),
-                        style: T.body(13.5, pal.muted),
-                      ),
-                      const SizedBox(height: 6),
-                      Semantics(
-                        label: tr(
-                          '${g.toNext} XP lagi ke level ${g.level + 1}',
-                          '${g.toNext} XP to level ${g.level + 1}',
-                          '${g.toNext} XP para el nivel ${g.level + 1}',
-                          '${g.toNext} XP avant le niveau ${g.level + 1}',
-                          '${g.toNext} XP bis Stufe ${g.level + 1}',
-                          '${g.toNext} XP até o nível ${g.level + 1}',
-                        ),
-                        child: Bar(g.levelShare, height: 6),
-                      ),
-                      const SizedBox(height: 3),
-                      Text(
-                        tr(
-                          '${g.toNext} XP lagi ke level ${g.level + 1}',
-                          '${g.toNext} XP to level ${g.level + 1}',
-                          '${g.toNext} XP para el nivel ${g.level + 1}',
-                          '${g.toNext} XP avant le niveau ${g.level + 1}',
-                          '${g.toNext} XP bis Stufe ${g.level + 1}',
-                          '${g.toNext} XP até o nível ${g.level + 1}',
-                        ),
-                        style: T.body(12.5, pal.muted),
                       ),
                     ],
                   ),
                 ),
               ],
             ),
-          ),
-        ),
-        const SizedBox(height: 12),
-        Rise(
-          delay: Dur.step,
-          child: FolioCard(
-            strong: true,
-            accentEdge: Color(app.kingdom.tint),
-            padding: const EdgeInsets.fromLTRB(14, 12, 14, 14),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Text(rankGreeting(rank), style: T.display(17.5, pal.muted, italic: true)),
-                const SizedBox(height: 10),
-                Row(
-                  children: [
-                    _Tile(
-                      plan.reviews,
-                      tr('ulang', 'to review', 'por repasar', 'à réviser', 'zu wiederholen', 'para revisar'),
-                    ),
-                    const SizedBox(width: 8),
-                    _Tile(
-                      plan.fresh,
-                      tr('kata baru', 'new words', 'palabras nuevas', 'nouveaux mots', 'neue Wörter', 'palavras novas'),
-                    ),
-                    const SizedBox(width: 8),
-                    _Tile(e.solidTotal, tr('kukuh', 'solid', 'firmes', 'ancrés', 'gefestigt', 'firmes')),
-                  ],
-                ),
-                const SizedBox(height: 12),
-                if (!plan.empty)
-                  InkButton(
-                    plan.doneToday > 0
-                        ? tr(
-                            'Lanjut belajar',
-                            'Continue learning',
-                            'Seguir aprendiendo',
-                            'Continuer d’apprendre',
-                            'Weiterlernen',
-                            'Continuar aprendendo',
-                          )
-                        : tr(
-                            'Mulai belajar',
-                            'Start learning',
-                            'Empezar a aprender',
-                            'Commencer à apprendre',
-                            'Lernen beginnen',
-                            'Começar a aprender',
-                          ),
-                    onTap: () => runFrom(context, const RunScreen(kind: RunKind.learn)),
-                  )
-                else ...[
-                  Text(
-                    plan.doneToday > 0
-                        ? tr(
-                            'Tercatat. Tugas hari ini selesai.',
-                            'Noted. Today\'s tasks are done.',
-                            'Anotado. Las tareas de hoy están hechas.',
-                            'Noté. Les tâches du jour sont faites.',
-                            'Verzeichnet. Die Aufgaben für heute sind erledigt.',
-                            'Registrado. As tarefas de hoje estão feitas.',
-                          )
-                        : tr(
-                            'Belum ada yang perlu diulang hari ini.',
-                            'Nothing needs review today.',
-                            'Hoy no hay nada que repasar.',
-                            'Rien à réviser aujourd’hui.',
-                            'Heute ist nichts zu wiederholen.',
-                            'Nada precisa de revisão hoje.',
-                          ),
-                    style: T.display(20, pal.ink, italic: true),
+            Container(
+              decoration: const BoxDecoration(
+                gradient: LinearGradient(colors: [Gilt.pine, Gilt.evergreen, Gilt.pine]),
+                border: Border(top: BorderSide(color: Gilt.rule)),
+              ),
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 12),
+              child: Row(
+                children: [
+                  _Tile(
+                    'books',
+                    plan.reviews,
+                    tr('ulang', 'to review', 'por repasar', 'à réviser', 'zu wiederholen', 'para revisar'),
                   ),
-                  if (moreFresh > 0 && e.gateReason.isEmpty) ...[
-                    const SizedBox(height: 10),
-                    InkButton(
-                      tr(
-                        'Tambah $moreFresh kata baru',
-                        'Add $moreFresh new words',
-                        'Añadir $moreFresh palabras nuevas',
-                        'Ajouter $moreFresh nouveaux mots',
-                        '$moreFresh neue Wörter hinzufügen',
-                        'Adicionar $moreFresh palavras novas',
-                      ),
-                      outline: true,
-                      onTap: () => runFrom(context, const RunScreen(kind: RunKind.learn, extraFresh: 10)),
-                    ),
-                  ],
+                  const SizedBox(width: 1, height: 32, child: ColoredBox(color: Color(0x668db0a1))),
+                  _Tile(
+                    'letter',
+                    plan.fresh,
+                    tr('kata baru', 'new words', 'palabras nuevas', 'nouveaux mots', 'neue Wörter', 'palavras novas'),
+                  ),
+                  const SizedBox(width: 1, height: 32, child: ColoredBox(color: Color(0x668db0a1))),
+                  _Tile('aegis', e.solidTotal, tr('kukuh', 'solid', 'firmes', 'ancrés', 'gefestigt', 'firmes')),
                 ],
-              ],
+              ),
             ),
+          ],
+        ),
+      ),
+      children: [
+        const SizedBox(height: 21),
+        if (short) ...[...actions, const SizedBox(height: 13)],
+        Text(rankGreeting(rank), textAlign: TextAlign.center, style: T.display(18.5, pal.muted, italic: true)),
+        if (!short) ...[const SizedBox(height: 13), ...actions],
+        const TodayStatus(),
+        const SizedBox(height: 20),
+        ChapterLabel(
+          tr(
+            'Quest hari ini',
+            'Today\'s quests',
+            'Misiones de hoy',
+            'Quêtes du jour',
+            'Aufgaben für heute',
+            'Missões de hoje',
           ),
         ),
-        if (g.ledger != null) LedgerCard(g.ledger!),
-        const TodayStatus(),
+        const SizedBox(height: 4),
+        for (final (i, q) in quests.indexed)
+          Rise(
+            delay: Dur.beat + Dur.step * (i + 1),
+            child: QuestRow(q, onClaim: look.calm ? null : _flyToMeter),
+          ),
+        const SizedBox(height: 14),
+        const FightCard(),
+        const SizedBox(height: 12),
+        Text(
+          tr(
+            'Kosakata setara ${scoreLine(rank, app.realm == 'en' ? app.banner : '')}',
+            'Vocabulary on a par with ${scoreLine(rank, app.realm == 'en' ? app.banner : '')}',
+            'Vocabulario equivalente a ${scoreLine(rank, app.realm == 'en' ? app.banner : '')}',
+            'Vocabulaire équivalent à ${scoreLine(rank, app.realm == 'en' ? app.banner : '')}',
+            'Wortschatz auf dem Niveau von ${scoreLine(rank, app.realm == 'en' ? app.banner : '')}',
+            'Vocabulário no nível de ${scoreLine(rank, app.realm == 'en' ? app.banner : '')}',
+          ),
+          style: T.body(14, pal.muted),
+        ),
         if (rank < Engine.maxRank) ...[
           const SizedBox(height: 14),
           Rise(
             delay: Dur.beat,
-            child: FolioCard(
+            child: Container(
               padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
+              decoration: BoxDecoration(
+                color: pal.field,
+                border: Border.all(color: pal.line),
+                borderRadius: BorderRadius.circular(12),
+              ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
@@ -1872,34 +2228,17 @@ class Today extends StatelessWidget {
             ),
           ),
         ],
-        const SizedBox(height: 18),
-        const FightCard(),
-        const SizedBox(height: 20),
-        Label(
-          tr(
-            'Quest hari ini',
-            'Today\'s quests',
-            'Misiones de hoy',
-            'Quêtes du jour',
-            'Aufgaben für heute',
-            'Missões de hoje',
-          ),
-        ),
-        const SizedBox(height: 4),
-        for (final (i, q) in quests.indexed) Rise(delay: Dur.beat + Dur.step * (i + 1), child: QuestRow(q)),
+        if (g.ledger != null) LedgerCard(g.ledger!),
+        const Padding(padding: EdgeInsets.only(top: 12), child: LawCard()),
         if (advice.isNotEmpty) ...[
           const SizedBox(height: 16),
           Container(
             padding: const EdgeInsets.fromLTRB(12, 12, 14, 12),
-            decoration: BoxDecoration(
-              color: pal.deep,
-              borderRadius: BorderRadius.circular(Rad.folio),
-              border: Border.all(color: pal.line),
-            ),
+            decoration: BoxDecoration(color: pal.deep, borderRadius: BorderRadius.circular(12)),
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                CodexIcon(Glyph.lantern, size: 20, color: pal.goldInk),
+                Icon(Icons.lightbulb_outline, size: 20, color: pal.ink),
                 const SizedBox(width: 10),
                 Expanded(
                   child: Column(
@@ -1930,6 +2269,24 @@ class Today extends StatelessWidget {
         ],
       ],
     );
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        body,
+        if (_reward case (final start, final end))
+          IgnorePointer(
+            child: RepaintBoundary(
+              child: TweenAnimationBuilder<double>(
+                key: ValueKey(start),
+                tween: Tween(begin: 0, end: 1),
+                duration: Dur.of(Dur.float, look.calm),
+                onEnd: () => setState(() => _reward = null),
+                builder: (_, t, _) => CustomPaint(painter: RewardFlight(start, end, t)),
+              ),
+            ),
+          ),
+      ],
+    );
   }
 }
 
@@ -1958,42 +2315,60 @@ class _RoadBar extends StatelessWidget {
 }
 
 /// a number in a box that counts up when it first shows
+/// A 34dp coin with a full 48dp target.
+class _Medallion extends StatelessWidget {
+  final Widget child;
+  const _Medallion({required this.child});
+  @override
+  Widget build(BuildContext context) => Stack(
+    alignment: Alignment.center,
+    children: [
+      Container(
+        width: 35,
+        height: 35,
+        decoration: BoxDecoration(
+          shape: BoxShape.circle,
+          color: Gilt.pine,
+          border: Border.all(color: Gilt.rule),
+        ),
+      ),
+      child,
+    ],
+  );
+}
+
 class _Tile extends StatelessWidget {
   final int n;
   final String what;
-  const _Tile(this.n, this.what);
+  final String icon;
+  const _Tile(this.icon, this.n, this.what);
 
   @override
   Widget build(BuildContext context) {
-    final look = Look.of(context);
-    final pal = look.pal;
     return Expanded(
       child: Semantics(
         label: '$n $what',
         child: ExcludeSemantics(
-          child: Container(
-            padding: const EdgeInsets.fromLTRB(12, 9, 10, 9),
-            decoration: BoxDecoration(
-              color: pal.field,
-              border: Border.all(color: pal.line),
-              borderRadius: BorderRadius.circular(Rad.folio),
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(what, style: T.body(13, pal.muted), maxLines: 1, overflow: TextOverflow.ellipsis),
-                TweenAnimationBuilder<double>(
-                  tween: Tween(begin: 0, end: n.toDouble()),
-                  duration: Dur.of(Dur.settle, look.calm),
-                  curve: Curves.easeOutCubic,
-                  builder: (context, v, _) => FittedBox(
-                    fit: BoxFit.scaleDown,
-                    alignment: Alignment.centerLeft,
-                    child: Text(_grouped(v.round()), style: T.numeric(30, pal.ink, serif: true, height: 1.1)),
-                  ),
-                ),
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              if (MediaQuery.textScalerOf(context).scale(14) < 17) ...[
+                Art(icon, size: MediaQuery.sizeOf(context).width < 360 ? 27 : 36),
+                const SizedBox(width: 6),
               ],
-            ),
+              Flexible(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    FittedBox(
+                      fit: BoxFit.scaleDown,
+                      child: Odometer(n, from: 0, format: _grouped, style: T.display(25, Gilt.paper, height: 1.05)),
+                    ),
+                    Text(what, style: T.body(14, Gilt.light)),
+                  ],
+                ),
+              ),
+            ],
           ),
         ),
       ),
@@ -2013,18 +2388,49 @@ class _Tile extends StatelessWidget {
 
 class QuestRow extends StatelessWidget {
   final Quest q;
-  const QuestRow(this.q, {super.key});
+  final ValueChanged<BuildContext>? onClaim;
+  const QuestRow(this.q, {super.key, this.onClaim});
 
   @override
   Widget build(BuildContext context) {
-    final pal = Look.of(context).pal;
+    final look = Look.of(context);
+    final pal = look.pal;
+    final calm = look.calm;
+    final ready = q.done && !q.claimed;
+    final illustration = switch (q.id) {
+      'rev' => 'journal',
+      'new' => 'books',
+      'weak' || 'clean' => 'aegis',
+      'combo' || 'ans150' => 'swords',
+      'fast' => 'compass',
+      _ => 'letter',
+    };
+    final icon = q.claimed
+        ? 'reward'
+        : ready
+        ? 'coffer'
+        : illustration;
     return Container(
-      padding: const EdgeInsets.symmetric(vertical: 10),
+      margin: const EdgeInsets.symmetric(vertical: 4),
+      padding: const EdgeInsets.fromLTRB(10, 11, 10, 11),
       decoration: BoxDecoration(
-        border: Border(bottom: BorderSide(color: pal.line)),
+        color: ready ? Color.lerp(pal.field, pal.gold, .11) : pal.field,
+        border: Border.all(color: ready ? pal.gold : pal.line),
+        borderRadius: BorderRadius.circular(13),
       ),
       child: Row(
         children: [
+          if (MediaQuery.textScalerOf(context).scale(14) < 17) ...[
+            AnimatedSwitcher(
+              duration: Dur.of(Dur.write, calm),
+              transitionBuilder: (child, animation) => ScaleTransition(
+                scale: animation.drive(CurveTween(curve: Ease.seal)),
+                child: child,
+              ),
+              child: Art(icon, key: ValueKey(icon), size: 41),
+            ),
+            const SizedBox(width: 10),
+          ],
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -2032,13 +2438,13 @@ class QuestRow extends StatelessWidget {
                 Text(
                   q.text,
                   style: T
-                      .body(16.5, q.claimed ? pal.muted : pal.ink)
+                      .body(16.5, q.claimed ? pal.muted : pal.ink, w: FontWeight.w500)
                       .copyWith(decoration: q.claimed ? TextDecoration.lineThrough : null),
                 ),
                 const SizedBox(height: 6),
                 Row(
                   children: [
-                    Expanded(child: Bar(q.goal == 0 ? 0 : q.prog / q.goal, height: 4)),
+                    Expanded(child: Bar(q.goal == 0 ? 0 : q.prog / q.goal, height: 5)),
                     const SizedBox(width: 10),
                     Text('${min(q.prog, q.goal)}/${q.goal}', style: T.body(14, pal.muted)),
                   ],
@@ -2047,40 +2453,46 @@ class QuestRow extends StatelessWidget {
             ),
           ),
           const SizedBox(width: 12),
-          if (q.done && !q.claimed)
-            Press(
-              onTap: () {
-                final news = App.I.game.claim(q);
-                App.I.sfx(news.isEmpty ? 'rise' : 'levelup', 0.8);
-                App.I.changed();
-              },
-              child: Container(
-                height: 44,
-                padding: const EdgeInsets.symmetric(horizontal: 12),
-                alignment: Alignment.center,
-                decoration: BoxDecoration(color: Look.of(context).accent, borderRadius: BorderRadius.circular(Rad.folio)),
-                child: Text(
-                  tr(
-                    'Ambil +${App.I.game.questXp(q)}',
-                    'Take +${App.I.game.questXp(q)}',
-                    'Cobrar +${App.I.game.questXp(q)}',
-                    'Prendre +${App.I.game.questXp(q)}',
-                    '+${App.I.game.questXp(q)} nehmen',
-                    'Pegar +${App.I.game.questXp(q)}',
+          if (ready)
+            ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 102),
+              child: Press(
+                onTap: () {
+                  if (q.claimed) return;
+                  final news = App.I.game.claim(q);
+                  onClaim?.call(context);
+                  App.I.sfx(news.isEmpty ? 'rise' : 'levelup', 0.8);
+                  App.I.changed();
+                },
+                child: Container(
+                  constraints: const BoxConstraints(minHeight: 48),
+                  padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 5),
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(color: Look.of(context).accent, borderRadius: BorderRadius.circular(9)),
+                  child: Text(
+                    tr(
+                      'Ambil +${App.I.game.questXp(q)}',
+                      'Take +${App.I.game.questXp(q)}',
+                      'Cobrar +${App.I.game.questXp(q)}',
+                      'Prendre +${App.I.game.questXp(q)}',
+                      '+${App.I.game.questXp(q)} nehmen',
+                      'Pegar +${App.I.game.questXp(q)}',
+                    ),
+                    textAlign: TextAlign.center,
+                    style: T.body(15.5, pal.onAccent, w: FontWeight.w700),
                   ),
-                  style: T.body(15.5, pal.onAccent, w: FontWeight.w700),
                 ),
               ),
             )
           else
             SizedBox(
-              width: 74,
+              width: 64,
               child: Text(
                 q.claimed
                     ? tr('Diambil', 'Taken', 'Cobrado', 'Pris', 'Genommen', 'Pego')
                     : '+${App.I.game.questXp(q)} XP',
                 textAlign: TextAlign.right,
-                style: T.body(14.5, pal.muted),
+                style: T.body(15, q.claimed ? pal.muted : look.accent, w: FontWeight.w700),
               ),
             ),
         ],
@@ -2106,14 +2518,14 @@ class Notice extends StatelessWidget {
         decoration: BoxDecoration(
           color: pal.field,
           border: Border.all(color: strong ? pal.bad : pal.ink, width: 1.5),
-          borderRadius: BorderRadius.circular(Rad.folio),
+          borderRadius: BorderRadius.circular(3),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Row(
               children: [
-                if (strong) ...[CodexIcon(Glyph.warning, color: pal.bad, size: 22), const SizedBox(width: 8)],
+                if (strong) ...[Icon(Icons.warning_amber_rounded, color: pal.bad, size: 22), const SizedBox(width: 8)],
                 Expanded(child: Text(title, style: T.display(23, pal.ink))),
               ],
             ),
@@ -2169,7 +2581,7 @@ class LedgerCard extends StatelessWidget {
         decoration: BoxDecoration(
           color: pal.field,
           border: Border.all(color: pal.gold, width: 1.2),
-          borderRadius: BorderRadius.circular(Rad.folio),
+          borderRadius: BorderRadius.circular(12),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,

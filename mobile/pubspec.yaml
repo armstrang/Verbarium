@@ -19,6 +19,7 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
+    - assets/illustrated/
     - assets/deck/
     - assets/deck/en/
     - assets/deck/more/

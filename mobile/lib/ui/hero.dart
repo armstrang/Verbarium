@@ -10,13 +10,13 @@ import '../engine/engine.dart';
 import '../engine/game.dart';
 import '../engine/jobs.dart';
 import 'codex.dart';
-import 'icons.dart';
 import 'pixel.dart';
 import 'root.dart';
 import 'lore.dart';
 import 'run.dart' show runRoute, stageName;
 import 'motion.dart';
-import 'surfaces.dart';
+import 'art.dart';
+import 'avatar_picker.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -33,113 +33,150 @@ class HeroTab extends StatelessWidget {
     final earned = g.earned;
     final titled = Game.feats.where((f) => f.title != null && earned.contains(f.id)).toList();
     final perks = [for (final j in g.path.skip(1)) j];
+    final dye = garbTint(job.garb);
+    final short = MediaQuery.sizeOf(context).height < 700;
+    // Leave a separate lane on either side for gear and the story button.
+    final size = (MediaQuery.sizeOf(context).width - 146).clamp(148.0, short ? 188.0 : 215.0);
     return TabBody(
-      children: [
-        Label(tr('Karakter', 'Character', 'Personaje', 'Personnage', 'Figur', 'Personagem')),
-        const SizedBox(height: 10),
-        Rise(
-          child: Press(
-            // the hero tapped: the story of who they are
-            onTap: () => Navigator.of(context).push(runRoute(LorePage(job: job, rank: rank))),
-            label: tr(
-              'Kisah ${job.name}',
-              'Story of the ${job.name}',
-              'Historia de ${job.name}',
-              'Histoire de ${job.name}',
-              'Geschichte des ${job.name}',
-              'História de ${job.name}',
-            ),
-            child: Container(
-              decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(Rad.frame),
-                border: Border.all(color: pal.borderStrong),
+      cover: StoryCover(
+        day: 'court',
+        night: 'hall',
+        jewel: dye,
+        child: Column(
+          children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(17, 6, 14, 0),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: Label(
+                      tr('Karakter', 'Character', 'Personaje', 'Personnage', 'Figur', 'Personagem'),
+                      color: Gilt.paper,
+                    ),
+                  ),
+                  const Flexible(
+                    flex: 2,
+                    child: Align(alignment: Alignment.centerRight, child: ChangeAvatar()),
+                  ),
+                ],
               ),
-              child: ClipRRect(
-                borderRadius: BorderRadius.circular(Rad.frame - 1),
-                child: SizedBox(
-                  height: 236,
-                  child: Stack(
-                    alignment: Alignment.bottomCenter,
-                    children: [
-                      Positioned.fill(child: CustomPaint(painter: _Land(App.I.realm, pal.dark))),
-                      Positioned(
-                        bottom: 22,
-                        child: Container(
-                          width: 110,
-                          height: 12,
-                          decoration: BoxDecoration(
-                            color: const Color(0x33000000),
-                            borderRadius: BorderRadius.all(Radius.elliptical(55, 6)),
-                          ),
+            ),
+            Press(
+              onTap: () => Navigator.of(context).push(runRoute(LorePage(job: job, rank: rank))),
+              label: tr(
+                'Kisah ${job.name}',
+                'Story of the ${job.name}',
+                'Historia de ${job.name}',
+                'Histoire de ${job.name}',
+                'Geschichte des ${job.name}',
+                'História de ${job.name}',
+              ),
+              child: SizedBox(
+                width: double.infinity,
+                height: size * 1.125 + 20,
+                child: Stack(
+                  alignment: Alignment.bottomCenter,
+                  children: [
+                    Positioned(bottom: 12, child: SunDial(size * 1.13)),
+                    Positioned(
+                      bottom: 6,
+                      child: Container(
+                        width: size * .72,
+                        height: 18,
+                        decoration: const BoxDecoration(
+                          color: Color(0x55071915),
+                          borderRadius: BorderRadius.all(Radius.elliptical(80, 9)),
+                          boxShadow: [BoxShadow(color: Color(0x44071915), blurRadius: 7)],
                         ),
                       ),
-                      Padding(
-                        padding: const EdgeInsets.only(bottom: 26),
+                    ),
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 14),
+                      child: Rise(
                         child: HeroSprite(
+                          jobId: job.id,
                           garb: job.garb,
                           tier: job.tier,
                           weapon: g.tone('weapon'),
                           shield: g.tone('shield'),
                           cloak: g.tone('cloak'),
                           livery: App.I.livery,
-                          size: 150,
+                          pose: e.dueCount == 0 && e.plan().fresh == 0 ? HeroPose.read : HeroPose.idle,
+                          size: size,
                         ),
                       ),
-                      Positioned(
-                        right: 10,
-                        top: 10,
-                        child: Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                          decoration: BoxDecoration(
-                            color: pal.elevated,
-                            border: Border.all(color: pal.borderStrong),
-                            borderRadius: BorderRadius.circular(Rad.pill),
-                          ),
-                          child: Text(
-                            tr(
-                              'Ketuk sosok untuk kisahnya',
-                              'Tap the figure for its story',
-                              'Toca la figura para su historia',
-                              'Touche le personnage pour son histoire',
-                              'Tippe auf die Figur für ihre Geschichte',
-                              'Toque na figura para ver sua história',
+                    ),
+                    Positioned(
+                      left: 14,
+                      top: 0,
+                      bottom: 8,
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          for (final slot in const ['weapon', 'shield', 'cloak'])
+                            Padding(
+                              padding: const EdgeInsets.symmetric(vertical: 5),
+                              child: _Slot(slot, preview: true),
                             ),
-                            style: T.body(13, pal.ink),
-                          ),
+                        ],
+                      ),
+                    ),
+                    Positioned(
+                      right: 14,
+                      bottom: 18,
+                      child: Container(
+                        constraints: const BoxConstraints(minWidth: 54, maxWidth: 80),
+                        padding: const EdgeInsets.fromLTRB(7, 5, 7, 6),
+                        decoration: BoxDecoration(
+                          color: Gilt.pine,
+                          borderRadius: BorderRadius.circular(12),
+                          border: Border.all(color: Gilt.rule),
+                        ),
+                        child: Column(
+                          children: [
+                            const Art('journal', size: 34),
+                            Text(
+                              tr('Kisah', 'Story', 'Historia', 'Récit', 'Story', 'História'),
+                              textAlign: TextAlign.center,
+                              style: T.body(13, Gilt.light, w: FontWeight.w700),
+                            ),
+                          ],
                         ),
                       ),
-                    ],
-                  ),
+                    ),
+                  ],
                 ),
               ),
             ),
-          ),
-        ),
-        const SizedBox(height: 14),
-        Row(
-          crossAxisAlignment: CrossAxisAlignment.baseline,
-          textBaseline: TextBaseline.alphabetic,
-          children: [
-            Expanded(
-              child: FittedBox(
-                fit: BoxFit.scaleDown,
-                alignment: Alignment.centerLeft,
-                child: Text(job.name, style: T.display(32, pal.ink)),
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.fromLTRB(14, 9, 14, 16),
+              decoration: BoxDecoration(
+                border: const Border(top: BorderSide(color: Gilt.rule)),
+                gradient: LinearGradient(colors: [Gilt.pine, Color.lerp(Gilt.pine, dye, .28)!, Gilt.pine]),
               ),
-            ),
-            Text(
-              '${rankNames[rank]}${rank < Engine.maxRank ? ' ${stageName(e.stage)}' : ''} · Level ${g.level}',
-              style: T.body(15, pal.muted),
+              child: Column(
+                children: [
+                  Text(job.name, textAlign: TextAlign.center, style: T.display(34, Gilt.paper)),
+                  Text(
+                    '${rankNames[rank]}${rank < Engine.maxRank ? ' ${stageName(e.stage)}' : ''} · Level ${g.level}',
+                    textAlign: TextAlign.center,
+                    style: T.body(16, Gilt.light, w: FontWeight.w500),
+                  ),
+                ],
+              ),
             ),
           ],
         ),
-        // every fifth level adds to the rule under the name: a line, a double line, a lozenge, its ends, a row of dots
-        if (g.level >= 5) Padding(padding: const EdgeInsets.only(top: 2, bottom: 4), child: LevelOrnament(g.level)),
-        Text(job.hint, style: T.display(16.5, pal.ink, italic: true)),
-        if (g.title.isNotEmpty) Text(g.title, style: T.display(16, pal.muted, italic: true)),
-        const SizedBox(height: 8),
-        Bar(g.levelShare, height: 6),
-        const SizedBox(height: 4),
+      ),
+      children: [
+        const SizedBox(height: 20),
+        if (g.title.isNotEmpty) Text(g.title, textAlign: TextAlign.center, style: T.display(21, pal.ink)),
+        if (g.level >= 5) LevelOrnament(g.level),
+        Text(job.hint, textAlign: TextAlign.center, style: T.display(17, pal.muted, italic: true)),
+        const SizedBox(height: 12),
+        Bar(g.levelShare, height: 7),
+        const SizedBox(height: 5),
         Text(
           tr(
             '${g.toNext} XP lagi ke level ${g.level + 1}',
@@ -149,10 +186,11 @@ class HeroTab extends StatelessWidget {
             '${g.toNext} XP bis Stufe ${g.level + 1}',
             '${g.toNext} XP até o nível ${g.level + 1}',
           ),
-          style: T.body(13.5, pal.muted),
+          textAlign: TextAlign.center,
+          style: T.body(14, pal.muted),
         ),
         const SizedBox(height: 18),
-        Label(
+        ChapterLabel(
           tr(
             'Jalan job',
             'The path of jobs',
@@ -170,14 +208,29 @@ class HeroTab extends StatelessWidget {
           children: [
             for (final (i, j) in g.path.indexed) ...[
               if (i > 0) Text('›', style: T.body(16, pal.muted)),
-              Container(
-                padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 5),
-                decoration: BoxDecoration(
-                  color: j == job ? look.accent : pal.field,
-                  border: Border.all(color: j == job ? look.accent : pal.line),
-                  borderRadius: BorderRadius.circular(Rad.pill),
+              Press(
+                onTap: () => Navigator.of(context).push(paperRoute<void>(context, LorePage(job: j, rank: i))),
+                child: Container(
+                  constraints: const BoxConstraints(minHeight: 48),
+                  padding: const EdgeInsets.fromLTRB(4, 3, 11, 3),
+                  decoration: BoxDecoration(
+                    color: j == job ? look.accent : pal.field,
+                    border: Border.all(color: j == job ? pal.gold : pal.line),
+                    borderRadius: BorderRadius.circular(24),
+                  ),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      ClipOval(
+                        child: ColoredBox(color: Gilt.evergreen, child: Portrait(j.id, size: 38)),
+                      ),
+                      const SizedBox(width: 6),
+                      Flexible(
+                        child: Text(j.name, style: T.body(14.5, j == job ? pal.onAccent : pal.ink, w: FontWeight.w700)),
+                      ),
+                    ],
+                  ),
                 ),
-                child: Text(j.name, style: T.body(14.5, j == job ? pal.onAccent : pal.ink, w: FontWeight.w500)),
               ),
             ],
             if (rank < Engine.maxRank) ...[
@@ -186,7 +239,7 @@ class HeroTab extends StatelessWidget {
                 padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 5),
                 decoration: BoxDecoration(
                   border: Border.all(color: pal.muted),
-                  borderRadius: BorderRadius.circular(Rad.pill),
+                  borderRadius: BorderRadius.circular(999),
                 ),
                 child: Text('?', style: T.body(14.5, pal.muted)),
               ),
@@ -194,8 +247,13 @@ class HeroTab extends StatelessWidget {
           ],
         ),
         const SizedBox(height: 12),
-        FolioCard(
+        Container(
           padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
+          decoration: BoxDecoration(
+            color: pal.field,
+            border: Border.all(color: pal.line),
+            borderRadius: BorderRadius.circular(12),
+          ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -248,7 +306,7 @@ class HeroTab extends StatelessWidget {
           onTap: () => Navigator.of(context).push(pageTurnRoute<void>(context, const CodexPage())),
         ),
         const SizedBox(height: 22),
-        Label(tr('Kemampuan', 'Figures', 'Cifras', 'Chiffres', 'Kennzahlen', 'Números')),
+        ChapterLabel(tr('Kemampuan', 'Figures', 'Cifras', 'Chiffres', 'Kennzahlen', 'Números')),
         const SizedBox(height: 6),
         _Figure(
           tr('Ingatan', 'Memory', 'Memoria', 'Mémoire', 'Gedächtnis', 'Memória'),
@@ -299,7 +357,7 @@ class HeroTab extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 22),
-        Label(tr('Perlengkapan', 'Gear', 'Equipo', 'Équipement', 'Ausrüstung', 'Equipamento')),
+        ChapterLabel(tr('Perlengkapan', 'Gear', 'Equipo', 'Équipement', 'Ausrüstung', 'Equipamento')),
         const SizedBox(height: 6),
         for (final slot in const ['weapon', 'shield', 'cloak']) _Slot(slot),
         const SizedBox(height: 22),
@@ -341,12 +399,12 @@ class HeroTab extends StatelessWidget {
                   child: Semantics(
                     selected: g.titleFeat?.id == f?.id,
                     child: Container(
-                      constraints: const BoxConstraints(minHeight: 48),
+                      constraints: const BoxConstraints(minHeight: 44),
                       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
                       decoration: BoxDecoration(
                         color: g.titleFeat?.id == f?.id ? pal.ink : Colors.transparent,
                         border: Border.all(color: pal.ink, width: 1.5),
-                        borderRadius: BorderRadius.circular(Rad.folio),
+                        borderRadius: BorderRadius.circular(3),
                       ),
                       child: Text(
                         f == null
@@ -380,9 +438,9 @@ class HeroTab extends StatelessWidget {
             ),
             child: Row(
               children: [
-                CodexIcon(
-                  earned.contains(f.id) ? Glyph.waxCheck : Glyph.ringOpen,
-                  size: 20,
+                Icon(
+                  earned.contains(f.id) ? Icons.check_circle_outline : Icons.circle_outlined,
+                  size: 22,
                   color: earned.contains(f.id) ? pal.good : pal.muted,
                 ),
                 const SizedBox(width: 12),
@@ -709,11 +767,13 @@ class _PathRow extends StatelessWidget {
       decoration: BoxDecoration(
         color: pointed ? pal.field : Colors.transparent,
         border: Border.all(color: pointed ? pal.ink : pal.line, width: 1.5),
-        borderRadius: BorderRadius.circular(Rad.folio),
+        borderRadius: BorderRadius.circular(3),
       ),
       child: Row(
         children: [
-          HeroSprite(garb: job.garb, tier: job.tier, shadow: !known, size: 40),
+          known
+              ? Portrait(job.id, size: 44)
+              : HeroSprite(jobId: job.id, garb: job.garb, tier: job.tier, shadow: true, size: 40),
           const SizedBox(width: 12),
           Expanded(
             child: Column(
@@ -767,11 +827,7 @@ class JobMapPage extends StatelessWidget {
               Press(
                 onTap: () => Navigator.of(context).pop(),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(
-                  width: 48,
-                  height: 48,
-                  child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
-                ),
+                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
               ),
               Expanded(
                 child: Text(
@@ -828,7 +884,9 @@ class JobMapPage extends StatelessWidget {
                     ),
                     child: Row(
                       children: [
-                        HeroSprite(garb: j.garb, tier: j.tier, shadow: !known.contains(j.id), size: 36),
+                        known.contains(j.id)
+                            ? Portrait(j.id, size: 40)
+                            : HeroSprite(jobId: j.id, garb: j.garb, tier: j.tier, shadow: true, size: 36),
                         const SizedBox(width: 12),
                         Expanded(
                           child: Column(
@@ -883,11 +941,13 @@ class _JobTile extends StatelessWidget {
           decoration: BoxDecoration(
             color: mine ? pal.field : Colors.transparent,
             border: Border.all(color: mine ? pal.ink : pal.line, width: 1.5),
-            borderRadius: BorderRadius.circular(Rad.folio),
+            borderRadius: BorderRadius.circular(3),
           ),
           child: Column(
             children: [
-              HeroSprite(garb: job.garb, tier: job.tier, shadow: !known, size: 44),
+              known
+                  ? Portrait(job.id, size: 48)
+                  : HeroSprite(jobId: job.id, garb: job.garb, tier: job.tier, shadow: true, size: 44),
               const SizedBox(height: 6),
               FittedBox(
                 fit: BoxFit.scaleDown,
@@ -949,7 +1009,8 @@ class _Figure extends StatelessWidget {
 
 class _Slot extends StatelessWidget {
   final String slot;
-  const _Slot(this.slot);
+  final bool preview;
+  const _Slot(this.slot, {this.preview = false});
 
   @override
   Widget build(BuildContext context) {
@@ -962,6 +1023,43 @@ class _Slot extends StatelessWidget {
     }[slot]!;
     final mine = Game.gear.where((x) => x.slot == slot && g.owned.contains(x.id)).toList();
     final worn = g.gearOf(g.equipped(slot));
+    void change() {
+      final i = mine.indexWhere((x) => x.id == worn?.id);
+      g.equip(slot, mine[(i + 1) % mine.length].id);
+      App.I.changed();
+    }
+
+    final changeLabel = tr(
+      'Ganti $name',
+      'Change $name',
+      'Cambiar $name',
+      'Changer $name',
+      '$name wechseln',
+      'Trocar $name',
+    );
+    if (preview) {
+      if (worn == null) return const SizedBox.shrink();
+      final badge = Container(
+        width: 49,
+        height: 49,
+        alignment: Alignment.center,
+        decoration: BoxDecoration(
+          shape: BoxShape.circle,
+          gradient: const RadialGradient(colors: [Gilt.jade, Gilt.pine]),
+          border: Border.all(color: Gilt.amber, width: 1.5),
+          boxShadow: const [
+            BoxShadow(color: Gilt.bronze, spreadRadius: 1),
+            BoxShadow(color: Color(0x45000000), blurRadius: 6),
+          ],
+        ),
+        child: AnimatedSwitcher(
+          duration: Dur.of(Dur.pop, Look.of(context).calm),
+          child: Art(worn.id, key: ValueKey(worn.id), size: 38),
+        ),
+      );
+      if (mine.length < 2) return Semantics(label: worn.name, child: badge);
+      return Press(onTap: change, label: '$changeLabel, ${worn.name}', child: badge);
+    }
     final all = Game.gear.where((x) => x.slot == slot).length;
     return Container(
       padding: const EdgeInsets.symmetric(vertical: 10),
@@ -970,6 +1068,13 @@ class _Slot extends StatelessWidget {
       ),
       child: Row(
         children: [
+          if (worn != null) ...[
+            AnimatedSwitcher(
+              duration: Dur.of(Dur.pop, Look.of(context).calm),
+              child: Art(worn.id, key: ValueKey(worn.id), size: 43),
+            ),
+            const SizedBox(width: 10),
+          ],
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -995,26 +1100,15 @@ class _Slot extends StatelessWidget {
           ),
           if (mine.length > 1)
             Press(
-              onTap: () {
-                final i = mine.indexWhere((x) => x.id == worn?.id);
-                g.equip(slot, mine[(i + 1) % mine.length].id);
-                App.I.changed();
-              },
-              label: tr(
-                'Ganti $name',
-                'Change $name',
-                'Cambiar $name',
-                'Changer $name',
-                '$name wechseln',
-                'Trocar $name',
-              ),
+              onTap: change,
+              label: changeLabel,
               child: Container(
-                height: 44,
+                height: 48,
                 padding: const EdgeInsets.symmetric(horizontal: 12),
                 alignment: Alignment.center,
                 decoration: BoxDecoration(
                   border: Border.all(color: pal.ink, width: 1.5),
-                  borderRadius: BorderRadius.circular(Rad.folio),
+                  borderRadius: BorderRadius.circular(3),
                 ),
                 child: Text(
                   tr('Ganti', 'Change', 'Cambiar', 'Changer', 'Wechseln', 'Trocar'),
@@ -1028,55 +1122,6 @@ class _Slot extends StatelessWidget {
   }
 }
 
-/// the country behind the figure: the kingdom being played, by day or by candlelight
-class _Land extends CustomPainter {
-  final String code;
-  final bool night;
-  _Land(this.code, this.night);
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final w = size.width, h = size.height;
-    final (sky, far, near, ground, tree) = switch (code) {
-      'de' => (0xFFE2E3E6, 0xFF9A9488, 0xFFC9C6BC, 0xFFE6E4DE, 0xFF4E5A4A),
-      'es' => (0xFFF3E7CC, 0xFFE0C79A, 0xFFEADCB8, 0xFFF0E4C6, 0xFF6E7F4E),
-      'fr' => (0xFFE9E4EC, 0xFFC9BFD3, 0xFFDCD6CF, 0xFFE6E1DA, 0xFF5A2A6B),
-      'pt' => (0xFFD2DEDB, 0xFFA9C1BD, 0xFFDAD7C9, 0xFFE7E3D6, 0xFF4E6B5A),
-      _ => (0xFFE4E8EE, 0xFFB9C2B0, 0xFFD6D3C3, 0xFFE9E6DA, 0xFF7C8A63),
-    };
-    canvas.drawRect(Offset.zero & size, Paint()..color = Color(sky));
-    Path hill(double y0, double y1, double y2) => Path()
-      ..moveTo(0, h * y0)
-      ..cubicTo(w * .3, h * y1, w * .6, h * y2, w, h * y1)
-      ..lineTo(w, h)
-      ..lineTo(0, h)
-      ..close();
-    if (code == 'de') {
-      final m = Path()..moveTo(0, h * .62);
-      for (final (x, y) in const [(.12, .3), (.24, .52), (.4, .18), (.56, .46), (.7, .24), (.86, .5), (1.0, .36)]) {
-        m.lineTo(w * x, h * y);
-      }
-      m
-        ..lineTo(w, h)
-        ..lineTo(0, h)
-        ..close();
-      canvas.drawPath(m, Paint()..color = Color(far));
-    } else {
-      canvas.drawPath(hill(.62, .5, .58), Paint()..color = Color(far));
-    }
-    canvas.drawPath(hill(.72, .66, .74), Paint()..color = Color(near));
-    canvas.drawPath(hill(.86, .84, .88), Paint()..color = Color(ground));
-    for (final (x, y, r) in const [(.1, .7, 9.0), (.16, .73, 6.0), (.88, .66, 9.0), (.93, .7, 6.0)]) {
-      canvas.drawCircle(Offset(w * x, h * y), r, Paint()..color = Color(tree));
-    }
-    if (night) canvas.drawRect(Offset.zero & size, Paint()..color = const Color(0x40101820));
-  }
-
-  @override
-  bool shouldRepaint(_Land old) => old.code != code || old.night != night;
-}
-
-/// The rule under the hero's name, richer every five levels. Drawn by code, in the gold of the page.
 class LevelOrnament extends StatelessWidget {
   final int level;
   const LevelOrnament(this.level, {super.key});
@@ -1104,7 +1149,8 @@ class _OrnamentPainter extends CustomPainter {
     final p = Paint()
       ..color = gold
       ..strokeWidth = 1.2;
-    final y = size.height / 2, w = size.width * 0.62, x0 = 0.0, x1 = w;
+    final y = size.height / 2, w = size.width * .48, x0 = 0.0, x1 = w;
+    canvas.translate((size.width - w) / 2, 0);
     canvas.drawLine(Offset(x0, y), Offset(x1, y), p);
     if (tier >= 2) canvas.drawLine(Offset(x0 + 6, y + 3), Offset(x1 - 6, y + 3), p..strokeWidth = 0.7);
     void lozenge(double cx, double r) {

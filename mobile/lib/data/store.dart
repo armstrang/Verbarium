@@ -4,7 +4,7 @@
 ///
 /// Keys (never rename one: learners' progress depends on them):
 ///   v      schema version (2: seven titles; a version 1 file is moved up once when it is opened, see [Store.migrate])
-///   set    settings {banner, lang, perDay, music, musicVol, sfx, theme, calm, onb, exam (yyyymmdd), …}
+///   set    settings {banner, lang, perDay, music, musicVol, sfx, theme, avatar, calm, onb, exam (yyyymmdd), …}
 ///   mem    {word id: [stability days, due ms, reps, lapses, last ms, last answer clean 0/1, difficulty 1–10]}
 ///          (FSRS since v0.7; a list without the difficulty is read from its lapses, see Mem.from)
 ///   log    {yyyymmdd: [new words, reviews, right, wrong]}
@@ -30,6 +30,10 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:flutter/foundation.dart';
+
+import 'save_validation.dart';
+
 abstract class Backend {
   String? load();
   void save(String text);
@@ -50,28 +54,53 @@ class FileBackend implements Backend {
   FileBackend(this.dir);
   File get _file => File('${dir.path}/state.json');
 
-  @override
-  String? load() {
+  File get _backup => File('${_file.path}.bak');
+
+  String? _read(File file) {
+    if (!file.existsSync()) return null;
     try {
-      if (_file.existsSync()) return _file.readAsStringSync();
-      final bak = File('${dir.path}/state.json.bak');
-      if (bak.existsSync()) return bak.readAsStringSync();
-    } catch (_) {}
+      final text = utf8.decode(file.readAsBytesSync());
+      if (Store._decode(text) != null) return text;
+    } on FormatException {
+      // Invalid UTF-8, handled like a truncated JSON document.
+    }
+    file.renameSync('${file.path}.invalid-${DateTime.now().microsecondsSinceEpoch}');
     return null;
   }
 
   @override
-  void save(String text) {
+  String? load() {
     try {
-      if (!dir.existsSync()) dir.createSync(recursive: true);
-      final tmp = File('${dir.path}/state.json.tmp');
-      tmp.writeAsStringSync(text, flush: true);
-      if (_file.existsSync()) _file.copySync('${dir.path}/state.json.bak');
-      tmp.renameSync(_file.path);
-      lastSaveOk = true;
-    } catch (_) {
-      lastSaveOk = false;
+      return _read(_file) ?? _read(_backup);
+    } on FileSystemException {
+      // A transient read failure must not silently start a new game.
+      final fallback = _read(_backup);
+      if (fallback == null) rethrow;
+      return fallback;
     }
+  }
+
+  @override
+  void save(String text, {bool erase = false}) {
+    dir.createSync(recursive: true);
+    final tmp = File('${_file.path}.tmp')..writeAsStringSync(text, flush: true);
+    // Rotate only a verified primary. If startup recovered from .bak it stays intact.
+    final previous = _read(_file);
+    // If only .bak survived, first restore the old primary so a failed reset
+    // cannot replace the sole durable copy of the original progress.
+    if (erase && previous == null) {
+      final fallback = _read(_backup);
+      if (fallback != null) {
+        final recovery = File('${_file.path}.recover')..writeAsStringSync(fallback, flush: true);
+        recovery.renameSync(_file.path);
+      }
+    }
+    if (previous != null || erase) {
+      final copy = File('${_backup.path}.tmp');
+      copy.writeAsStringSync(erase ? text : previous!, flush: true);
+      copy.renameSync(_backup.path);
+    }
+    tmp.renameSync(_file.path);
   }
 }
 
@@ -80,14 +109,7 @@ class Store {
   final Backend backend;
   Map<String, dynamic> data = {};
   Timer? _timer;
-  bool _dirty = false;
-
-  /// Whether the most recent disk write succeeded (always true for in-memory backends).
-  bool get lastSaveOk {
-    if (_parent != null) return _parent.lastSaveOk;
-    final b = backend;
-    return b is FileBackend ? b.lastSaveOk : true;
-  }
+  final saveFailed = ValueNotifier(false);
 
   /// set for the store of one kingdom: its keys live inside the parent's `realms`, and it saves through the parent
   final Store? _parent;
@@ -108,14 +130,32 @@ class Store {
 
   Store(this.backend) : _parent = null {
     final text = backend.load();
-    if (text != null) {
-      try {
-        final d = json.decode(text);
-        if (d is Map<String, dynamic>) data = d;
-      } catch (_) {}
+    data = (text == null ? null : _decode(text)) ?? {'v': schema};
+  }
+
+  static Map<String, dynamic>? _decode(String text, {bool backup = false}) {
+    try {
+      final doc = json.decode(text);
+      if (doc is! Map<String, dynamic>) return null;
+      final wrapped = doc.containsKey('verbarium');
+      if (wrapped && (!backup || doc['verbarium'] != 1)) return null;
+      final d = wrapped ? doc['store'] : doc;
+      if (d is! Map<String, dynamic> || !validKingdom(d, schema)) return null;
+      if (backup && (!d.containsKey('v') || !['set', 'mem', 'realms', 'guild'].any(d.containsKey))) return null;
+      if (!d.keys.any(const {'v', 'set', 'mem', 'rank', 'realms', 'game', 'log', 'guild'}.contains)) return null;
+      final realms = d['realms'];
+      if (d.containsKey('realms')) {
+        if (realms is! Map<String, dynamic>) return null;
+        for (final r in realms.values) {
+          if (r is! Map<String, dynamic> || !validKingdom(r, schema) || r.containsKey('realms')) return null;
+          if (r.containsKey('v')) migrate(r);
+        }
+      }
+      migrate(d);
+      return d;
+    } on FormatException {
+      return null;
     }
-    if (text == null || data.isEmpty) data['v'] = schema;
-    migrate(data);
   }
 
   /// Version 1 had six titles (Peasant … King, Squire = B1). Version 2 has seven, one per CEFR level, with the Count
@@ -225,7 +265,6 @@ class Store {
   /// write soon (changes of one moment go out together)
   void touch() {
     if (_parent != null) return _parent.touch();
-    _dirty = true;
     _timer?.cancel();
     _timer = Timer(const Duration(milliseconds: 400), flush);
   }
@@ -236,36 +275,41 @@ class Store {
 
   /// a save read back from a backup (or a bare state.json); null when the text is not one, or comes from a newer
   /// Verbarium than this one
-  static Map<String, dynamic>? fromBackup(String text) {
-    try {
-      final d = json.decode(text);
-      if (d is! Map<String, dynamic>) return null;
-      final s = d['verbarium'] == 1 ? d['store'] : d;
-      if (s is! Map<String, dynamic>) return null;
-      final v = s['v'];
-      if (v is! num || v > schema) return null;
-      if (s['set'] is! Map && s['mem'] is! Map && s['realms'] is! Map && s['guild'] is! Map) return null;
-      migrate(s);
-      return s;
-    } catch (_) {
-      return null;
-    }
-  }
+  static Map<String, dynamic>? fromBackup(String text) => _decode(text, backup: true);
 
-  /// puts a whole save in place of this one (the root store only), and writes it at once
-  void replace(Map<String, dynamic> d) {
+  /// Commit before changing the active save. Failed imports leave pending edits intact.
+  bool replace(Map<String, dynamic> d, {bool erase = false}) {
     assert(_parent == null);
-    data = d;
-    _dirty = true;
-    flush();
-  }
-
-  void flush({bool ifDirty = false}) {
-    if (_parent != null) return _parent.flush(ifDirty: ifDirty);
-    if (ifDirty && !_dirty) return;
+    try {
+      final text = json.encode(d);
+      if (_decode(text) == null) return false;
+      final b = backend;
+      if (erase && b is FileBackend) {
+        b.save(text, erase: true);
+      } else {
+        b.save(text);
+      }
+    } catch (_) {
+      return false;
+    }
     _timer?.cancel();
     _timer = null;
-    _dirty = false;
-    backend.save(json.encode(data));
+    data = d;
+    saveFailed.value = false;
+    return true;
+  }
+
+  bool flush() {
+    if (_parent != null) return _parent.flush();
+    _timer?.cancel();
+    _timer = null;
+    try {
+      backend.save(json.encode(data));
+      saveFailed.value = false;
+      return true;
+    } catch (_) {
+      saveFailed.value = true;
+      return false;
+    }
   }
 }

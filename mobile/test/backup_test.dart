@@ -10,12 +10,17 @@ void main() {
     'v': 2,
     'set': {'lang': 'id', 'realm': 'de', 'onb': 1},
     'rank': 2,
-    'mem': {'apple': {}, 'river': {}},
+    'mem': {
+      'apple': [1, 0, 1, 0, 0, 1, 5],
+      'river': [1, 0, 1, 0, 0, 1, 5],
+    },
     'realms': {
       'de': {
         'v': 2,
         'rank': 1,
-        'mem': {'haus': {}},
+        'mem': {
+          'haus': [1, 0, 1, 0, 0, 1, 5],
+        },
       },
     },
   };

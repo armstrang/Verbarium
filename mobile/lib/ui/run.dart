@@ -16,11 +16,11 @@ import '../engine/game.dart';
 import '../engine/jobs.dart';
 import 'coronation.dart';
 import 'fx.dart';
-import 'icons.dart';
 import 'law.dart' show SlipLaw;
 import '../engine/law_engine.dart' show LawEngine;
 import 'pixel.dart';
 import 'root.dart';
+import 'art.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'world.dart' show KingdomName;
@@ -31,8 +31,9 @@ Route<void> runRoute(Widget page) => PageRouteBuilder<void>(
   pageBuilder: (_, _, _) => page,
   transitionDuration: Dur.enter,
   reverseTransitionDuration: Dur.out,
-  transitionsBuilder: (_, a, _, child) {
-    final c = CurvedAnimation(parent: a, curve: Curves.easeOutCubic);
+  transitionsBuilder: (context, a, _, child) {
+    if (Look.of(context).calm) return child;
+    final c = CurvedAnimation(parent: a, curve: Ease.enter, reverseCurve: Ease.out);
     return FadeTransition(
       opacity: c,
       child: AnimatedBuilder(
@@ -65,7 +66,14 @@ class RunScreen extends StatelessWidget {
     final look = Look.of(context);
     // a coronation is fought by night, whatever the page is by day
     if (kind != RunKind.trial || look.pal.dark) return _Run(this);
-    return Look(pal: Pal.night, rank: look.rank, calm: look.calm, stamp: look.stamp, child: _Run(this));
+    return Look(
+      pal: Pal.night,
+      rank: look.rank,
+      calm: look.calm,
+      avatar: look.avatar,
+      stamp: look.stamp,
+      child: _Run(this),
+    );
   }
 }
 
@@ -134,7 +142,8 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
   );
 
   /// the air of the arena (embers, the boss's fire) and the flash of a blow
-  late final AnimationController _air = AnimationController(vsync: this, duration: Dur.air);
+
+  late final AnimationController _swing = AnimationController(vsync: this);
   late final AnimationController _flash = AnimationController(vsync: this, duration: Dur.flash);
   bool _flashBad = false;
 
@@ -167,6 +176,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
   int _firstKey = 0, _edits = 0, _lastLen = 0;
   bool _honest = false;
   bool _finished = false;
+  bool _closing = false;
   bool _passed = false;
   Timer? _pause;
   Timer? _blowT;
@@ -189,10 +199,11 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
   HeroPose _pose = HeroPose.idle;
   bool _struck = false;
   String _float = '';
+  bool _floatOnEnemy = false;
   int _floatN = 0;
 
-  /// counters that start a movement each: a leap or a recoil, a landing (dust), a blow landing (sparks)
-  int _moveN = 0, _landN = 0, _hitN = 0;
+  /// Each landing kicks up fresh dust and each hit throws fresh sparks.
+  int _landN = 0, _hitN = 0;
   bool _hitCrit = false;
 
   /// between the answer and the blow landing: the foe is not shown beaten before it is struck
@@ -255,8 +266,9 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         _q.addAll([for (final w in _e.trialWords(widget.s.tier, Engine.trialSize)) _Item(w, Quiz.cloze, false)]);
         _startFight(Engine.trialPass, Engine.trialSize - Engine.trialPass + 1);
       case RunKind.sub:
-        _q.addAll([for (final w in _e.subWords()) _Item(w, Quiz.cloze, false)]);
-        _startFight(Engine.subPass, Engine.subSize - Engine.subPass + 1 + _g.perk('subHp'));
+        final bonus = _g.perk('subHp');
+        _q.addAll([for (final w in _e.subWords(extraLives: bonus)) _Item(w, Quiz.cloze, false)]);
+        _startFight(Engine.subPass, Engine.subSize - Engine.subPass + 1 + bonus);
         _clock.duration = Duration(seconds: _seconds); // a clock, not motion
       case RunKind.defence:
         _q.addAll([for (final w in _e.trialWords(widget.s.tier, Engine.defenceSize)) _Item(w, Quiz.cloze, false)]);
@@ -273,7 +285,6 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     _enemyHp = _enemyMax = enemyHp;
     _heroHp = _heroMax = heroHp;
     App.I.setBattle(true);
-    _air.repeat();
   }
 
   /// prepares the card at [_i]: options or chips, the clock, the stopwatch
@@ -308,7 +319,10 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     _watch
       ..reset()
       ..start();
-    if (_timed) _clock.forward(from: 0);
+    if (_timed) {
+      _clock.reset();
+      if (!_closing) _clock.forward();
+    }
   }
 
   static String _plain(String t) => t.toLowerCase().replaceAll(RegExp(r'[^a-z\-]'), '');
@@ -323,7 +337,8 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     _shake.dispose();
     _write.dispose();
     _clock.dispose();
-    _air.dispose();
+
+    _swing.dispose();
     _flash.dispose();
     _jolt.dispose();
     super.dispose();
@@ -640,16 +655,16 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
       return;
     }
     _charging = true;
+    _struck = false;
+    _swing.duration = Dur.swing;
+    _swing.forward(from: 0);
     _pose = HeroPose.windup;
     _blowT = Timer(Dur.windup, () {
       if (!mounted) return;
-      setState(() {
-        _pose = HeroPose.strike;
-        _moveN++;
-      });
+      setState(() => _pose = HeroPose.strike);
       _blowT = Timer(Dur.out, () {
         if (!mounted) return;
-        setState(() => _landN++);
+        if (!FightingStyle.of(_g.job.garb).ranged && !CombatArt.of(_g.job.id).planted) setState(() => _landN++);
         _blowT = Timer(Dur.hold, () {
           if (mounted) setState(land);
         });
@@ -664,7 +679,10 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     void land() {
       _foeWind = false;
       _flash.forward(from: 0);
-      _moveN++;
+      if (!calm) {
+        _swing.duration = Dur.slow;
+        _swing.forward(from: 0);
+      }
       _blow(HeroPose.hurt, '−1', false);
       App.I.sfx('hurt');
       if (heavy) {
@@ -676,6 +694,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
 
     _blowT?.cancel();
     _charging = false;
+    _struck = false;
     if (!heavy) {
       land();
       return;
@@ -690,12 +709,13 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     _pose = pose;
     _struck = onEnemy;
     _float = text;
+    _floatOnEnemy = onEnemy;
     _floatN++;
     // one blow at a time: a second blow inside the first one's time starts the pose afresh (a stray timer would end it early)
     _blowT?.cancel();
     _blowT = Timer(Dur.slow, () {
       if (!mounted) return;
-      // three right in a row: the hero raises the weapon for a moment before standing easy again
+      // Three right in a row trigger the job’s challenge. The next answer can interrupt it.
       final run = _marks.length >= 3 && _marks.sublist(_marks.length - 3).every((m) => m);
       setState(() {
         _pose = pose == HeroPose.strike && run ? HeroPose.cheer : HeroPose.idle;
@@ -711,7 +731,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
 
   void _advance() {
     _pause?.cancel();
-    if (!mounted) return;
+    if (!mounted || _finished) return;
     _done++;
     if (_fight && (_enemyHp <= 0 || _heroHp <= 0)) {
       _finish();
@@ -763,6 +783,9 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
   }
 
   void _finish() {
+    if (_finished) return;
+    _finished = true;
+    _pause?.cancel();
     _clock.stop();
     final total = max(_done, 1);
     switch (_kind) {
@@ -784,7 +807,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
           _news.insertAll(0, lines);
         }
       case RunKind.sub:
-        _passed = _e.finishSub(_enemyHp <= 0 ? Engine.subPass : min(_right, Engine.subPass - 1), Engine.subSize);
+        _passed = _e.finishSub(_enemyHp <= 0 ? Engine.subPass : min(_right, Engine.subPass - 1), _q.length);
         if (_passed) _news.insertAll(0, _g.onVictory(_rankBefore, _stageBefore, false, _wrongN == 0));
         App.I.sfx(_passed ? 'victory' : 'defeat');
       case RunKind.defence:
@@ -802,10 +825,13 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     }
     if (_kind == RunKind.trial) App.I.sfx('defeat');
     _focus.unfocus();
-    setState(() => _finished = true);
+    setState(() {});
   }
 
   Future<void> _close() async {
+    if (_closing) return;
+    // The deciding blow has landed, but its animation is still playing.
+    if (!_finished && _fight && (_enemyHp <= 0 || _heroHp <= 0)) return;
     if (_finished || !_test) {
       if (!_finished && _kind == RunKind.learn && !widget.s.practice) {
         _g.onSitting(_done, _q.length);
@@ -814,6 +840,10 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
       Navigator.of(context).pop();
       return;
     }
+    _closing = true;
+    final resumeClock = _clock.isAnimating;
+    final card = _i;
+    _clock.stop();
     final leave = await confirm(
       context,
       title: _fight
@@ -888,11 +918,20 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
               'Seguir com o teste',
             ),
     );
-    if (!leave || !mounted) return;
+    if (!mounted) return;
+    _closing = false;
+    if (_finished) return;
+    if (!leave) {
+      if (resumeClock || (_timed && card != _i)) _clock.forward();
+      return;
+    }
+    _finished = true;
+    _pause?.cancel();
+    _clock.stop();
     if (_kind == RunKind.trial && _done >= 5) {
       _e.finishTrial(widget.s.tier, min(_right, Engine.trialPass - 1), Engine.trialSize);
     }
-    if (_kind == RunKind.sub && _done >= 5) _e.finishSub(min(_right, Engine.subPass - 1), Engine.subSize);
+    if (_kind == RunKind.sub && _done >= 5) _e.finishSub(min(_right, Engine.subPass - 1), _q.length);
     if (_kind == RunKind.placement) _e.finishPlacement(_tiersPassed, _right, max(_done, 1));
     App.I.store.flush();
     App.I.changed();
@@ -930,11 +969,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
             Press(
               onTap: _close,
               label: tr('Tutup', 'Close', 'Cerrar', 'Fermer', 'Schließen', 'Fechar'),
-              child: SizedBox(
-                width: 48,
-                height: 48,
-                child: Center(child: CodexIcon(Glyph.crossMark, color: pal.ink, size: 22)),
-              ),
+              child: SizedBox(width: 48, height: 48, child: Icon(Icons.close, color: pal.ink, size: 24)),
             ),
             Expanded(child: _fight ? _Tally(_marks, _q.length, _i) : Bar(_done / total, height: 3)),
             const SizedBox(width: 12),
@@ -962,7 +997,10 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         ),
         // which kingdom, which language: said quietly over the desk
         if (!_fight) const Padding(padding: EdgeInsets.only(left: 12), child: KingdomName(active: false)),
-        if (_fight) _arena(context),
+        if (_fight)
+          _arena(context)
+        else if (!_timed && MediaQuery.sizeOf(context).height >= 740 && MediaQuery.viewInsetsOf(context).bottom == 0)
+          const Padding(padding: EdgeInsets.fromLTRB(8, 12, 8, 0), child: Folio(height: 78)),
         if (_timed && !_fight)
           Padding(
             padding: const EdgeInsets.fromLTRB(8, 4, 8, 0),
@@ -1121,36 +1159,81 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
     final stage = LayoutBuilder(
       builder: (context, box) {
         final h = box.maxHeight;
-        final foe = big ? min(h - 6, 176.0) : min(h - 10, 104.0);
-        final foeRight = big ? 0.0 : 14.0;
-        final heroSize = min(h - 10, 86.0);
+        final foe = max(0.0, min(h - 7, box.maxWidth * (big ? .51 : .42)));
+        final foeRight = big ? 0.0 : 10.0;
+        final style = FightingStyle.of(g.job.garb);
+        final maxHeroSize = max(0.0, min((h - 10) / (1.125 * (1 + style.headroom)), box.maxWidth * .42));
+        const startX = 18.0;
+        final art = CombatArt.of(g.job.id);
+        final spacing = CombatSpacing(
+          art: art,
+          style: style,
+          sprite: look.avatar.sprite(g.job.id),
+          origin: Offset(startX, h - 6),
+          width: maxHeroSize,
+          enemy: Offset(box.maxWidth - foeRight - foe * .54, h - 4),
+          foeSize: foe,
+        );
+        final heroSize = spacing.width;
+        final target = spacing.target;
+        final leapX = startX + spacing.stride;
+        final hurt = _pose == HeroPose.hurt;
         return Stack(
           clipBehavior: Clip.none,
           children: [
+            const Positioned.fill(
+              child: ClipRRect(
+                borderRadius: BorderRadius.all(Radius.circular(9)),
+                child: Vista('court', night: 'hall', alignment: Alignment(0, .72)),
+              ),
+            ),
+            const Positioned.fill(child: Embers()),
             AnimatedPositioned(
-              duration: Dur.of(Dur.out, look.calm),
-              curve: Curves.easeOut,
-              left: _pose == HeroPose.strike || _pose == HeroPose.attack
-                  ? 64
-                  : (_pose == HeroPose.hurt ? 4 : (_pose == HeroPose.windup ? 12 : 18)),
+              // struck, the foe is knocked back a step and reels; striking, it lunges at the hero (a heavy foe slower,
+              // after drawing back)
+              duration: Dur.of(en.boss ? Dur.enter : Dur.out, look.calm),
+              curve: Ease.enter,
+              right: look.calm
+                  ? foeRight
+                  : hurt
+                  ? 40
+                  : foeRight - (_struck ? 8 : 0) - (_foeWind ? 6 : 0),
+              bottom: 4,
+              child: AnimatedBuilder(
+                animation: _swing,
+                builder: (context, child) {
+                  if (look.calm || hurt || spacing.approach == 0) return child!;
+                  final frame = BattleFrame(style, _swing.value, art: art);
+                  return Transform.translate(offset: spacing.foeOffset(frame), child: child);
+                },
+                child: AnimatedRotation(
+                  turns: _struck && !look.calm ? 0.012 : 0,
+                  duration: Dur.of(Dur.out, look.calm),
+                  alignment: Alignment.bottomCenter,
+                  child: EnemySprite(
+                    sprite: en.sprite,
+                    tone: en.tone,
+                    size: foe,
+                    struck: _struck,
+                    beaten: _enemyHp <= 0 && !_charging,
+                  ),
+                ),
+              ),
+            ),
+            Positioned(
+              left: startX,
               bottom: 6,
-              // a blow is a leap: the hero rises on the way in and lands on the foe; a hit throws the hero back, leaning
-              child: TweenAnimationBuilder<double>(
-                key: ValueKey('move$_moveN'),
-                tween: Tween(begin: 0, end: 1),
-                duration: Dur.of(Dur.pop, look.calm),
-                curve: Ease.enter,
-                builder: (context, t, child) {
-                  final arc = sin(pi * t);
-                  final leap = _pose == HeroPose.strike || _pose == HeroPose.attack;
-                  final lift = leap ? -10 * arc : 0.0;
-                  final lean = _pose == HeroPose.hurt ? -0.06 * arc : (leap ? 0.04 * arc : 0.0);
+              child: AnimatedBuilder(
+                animation: _swing,
+                builder: (context, child) {
+                  final frame = BattleFrame(style, _swing.value, hurt: hurt, art: art);
                   return Transform.translate(
-                    offset: Offset(0, lift),
-                    child: Transform.rotate(angle: lean, alignment: Alignment.bottomCenter, child: child),
+                    offset: look.calm ? Offset.zero : frame.offset(leapX - startX, heroSize),
+                    child: child,
                   );
                 },
                 child: HeroSprite(
+                  jobId: g.job.id,
                   garb: g.job.garb,
                   tier: g.job.tier,
                   weapon: g.tone('weapon'),
@@ -1158,34 +1241,38 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                   cloak: g.tone('cloak'),
                   livery: App.I.livery,
                   pose: _pose,
+                  battle: _swing,
+                  bowTarget: target - Offset(startX, h - 6 - heroSize * 1.125),
+                  stride: spacing.stride,
                   size: heroSize,
                 ),
               ),
             ),
-            AnimatedPositioned(
-              // struck, the foe is knocked back a step and reels; striking, it lunges at the hero (a heavy foe slower,
-              // after drawing back)
-              duration: Dur.of(en.boss ? Dur.enter : Dur.out, look.calm),
-              curve: Ease.enter,
-              right: _pose == HeroPose.hurt ? 40 : foeRight - (_struck ? 8 : 0) - (_foeWind ? 6 : 0),
-              bottom: 4,
-              child: AnimatedRotation(
-                turns: _struck ? 0.012 : 0,
-                duration: Dur.of(Dur.out, look.calm),
-                alignment: Alignment.bottomCenter,
-                child: EnemySprite(
-                  sprite: en.sprite,
-                  tone: en.tone,
-                  size: foe,
-                  struck: _struck,
-                  beaten: _enemyHp <= 0 && !_charging,
+            if (!look.calm && (_charging || _struck || hurt))
+              Positioned.fill(
+                child: IgnorePointer(
+                  child: RepaintBoundary(
+                    child: CustomPaint(
+                      painter: WeaponTrail(
+                        _swing,
+                        style,
+                        art: art,
+                        sprite: look.avatar.sprite(g.job.id),
+                        origin: style.ranged && !hurt
+                            ? Offset(startX + heroSize * .5, h - 6 - heroSize * 1.125)
+                            : Offset(startX + heroSize * .77, h - 6 - heroSize * .73),
+                        target: target,
+                        scale: heroSize,
+                        hurt: hurt,
+                      ),
+                    ),
+                  ),
                 ),
               ),
-            ),
             // dust under the hero's feet where the leap lands, and sparks where the blow lands
             if (!look.calm && _landN > 0)
               Positioned(
-                left: 64 + heroSize * 0.42 - 24,
+                left: leapX + heroSize * 0.42 - 24,
                 bottom: 0,
                 width: 48,
                 height: 20,
@@ -1198,10 +1285,25 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                   ),
                 ),
               ),
-            if (!look.calm && _hitN > 0)
+            if (!look.calm && _hitN > 0 && spellElements.containsKey(art)) ...[
+              if (_struck)
+                Positioned.fill(
+                  child: IgnorePointer(
+                    child: RepaintBoundary(
+                      child: TweenAnimationBuilder<double>(
+                        key: ValueKey('spell$_hitN'),
+                        tween: Tween(begin: 0, end: 1),
+                        duration: Dur.slow,
+                        builder: (context, t, _) =>
+                            CustomPaint(painter: SpellImpact(art, target, heroSize, t, critical: _hitCrit)),
+                      ),
+                    ),
+                  ),
+                ),
+            ] else if (!look.calm && _hitN > 0)
               Positioned(
-                right: foeRight - 8 + foe * 0.7 - 32,
-                bottom: 4 + foe * 0.45 - 32,
+                left: target.dx + 8 - 32,
+                top: target.dy - 32,
                 width: 64,
                 height: 64,
                 child: IgnorePointer(
@@ -1224,10 +1326,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                     duration: Dur.float,
                     // with calm motion the number stays where it appears and only fades
                     builder: (context, t, _) => Align(
-                      alignment: Alignment(
-                        _struck || _enemyHp <= 0 && _pose != HeroPose.hurt ? 0.5 : -0.6,
-                        look.calm ? -0.35 : 0.1 - t * 0.9,
-                      ),
+                      alignment: Alignment(_floatOnEnemy ? 0.5 : -0.6, look.calm ? -0.35 : 0.1 - t * 0.9),
                       child: Opacity(
                         opacity: (1 - t * t).clamp(0.0, 1.0),
                         child: Transform.scale(
@@ -1235,8 +1334,8 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                           child: Text(
                             _float,
                             style: _float.length > 3
-                                ? T.display(26, _pose == HeroPose.hurt ? pal.bad : pal.gold)
-                                : T.body(28, _pose == HeroPose.hurt ? pal.bad : pal.gold, w: FontWeight.w700),
+                                ? T.display(26, _floatOnEnemy ? pal.gold : pal.bad)
+                                : T.body(28, _floatOnEnemy ? pal.gold : pal.bad, w: FontWeight.w700),
                           ),
                         ),
                       ),
@@ -1263,11 +1362,11 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         height: height,
         margin: const EdgeInsets.only(top: 4),
         child: ClipRRect(
-          borderRadius: BorderRadius.circular(Rad.frame),
+          borderRadius: BorderRadius.circular(12),
           child: Stack(
             children: [
               Positioned.fill(
-                child: RepaintBoundary(child: CustomPaint(painter: _Sky(look.calm ? null : _air, pal, big, _rage))),
+                child: ColoredBox(color: _rage ? Color.alphaBlend(pal.bad.withValues(alpha: .12), pal.deep) : pal.deep),
               ),
               Padding(
                 padding: const EdgeInsets.fromLTRB(12, 10, 12, 8),
@@ -1542,11 +1641,11 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                     child: Row(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        CodexIcon(Glyph.lantern, size: 18, color: pal.goldInk),
+                        Icon(Icons.lightbulb_outline, size: 18, color: pal.gold),
                         const SizedBox(width: 4),
                         Text(
                           tr('Petunjuk', 'Hint', 'Pista', 'Indice', 'Hinweis', 'Dica'),
-                          style: T.body(15, pal.goldInk, w: FontWeight.w700),
+                          style: T.body(15, pal.gold, w: FontWeight.w700),
                         ),
                       ],
                     ),
@@ -1622,11 +1721,10 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                 children: [
                   Padding(
                     padding: const EdgeInsets.only(top: 2),
-                    child: CodexIcon(
+                    child: Icon(
                       _phase == _Phase.right
-                          ? Glyph.waxCheck
-                          : (_phase == _Phase.near ? Glyph.quill : Glyph.arrowQuill),
-                      flipX: _phase != _Phase.right && _phase != _Phase.near,
+                          ? Icons.check
+                          : (_phase == _Phase.near ? Icons.edit_outlined : Icons.arrow_forward),
                       size: 18,
                       color: c,
                     ),
@@ -1705,10 +1803,11 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
           Text(_posName(it.w!.pos), style: T.body(15, pal.muted)),
         ],
         const SizedBox(height: 18),
-        for (final o in _options)
+        for (final (i, o) in _options.indexed)
           Padding(
             padding: const EdgeInsets.only(bottom: 10),
             child: _Option(
+              index: i,
               text: o,
               state: _picked == null ? 0 : (o == correct ? 1 : (o == _picked ? 2 : 3)),
               onTap: _picked == null ? () => _pick(o) : null,
@@ -1778,7 +1877,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
           decoration: BoxDecoration(
             color: pal.field,
             border: Border.all(color: pal.ink, width: 1.5),
-            borderRadius: BorderRadius.circular(Rad.folio),
+            borderRadius: BorderRadius.circular(3),
           ),
           child: Wrap(
             spacing: 8,
@@ -1953,6 +2052,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
         final en = _enemy!;
         mark = _passed
             ? HeroSprite(
+                jobId: _g.job.id,
                 garb: _g.job.garb,
                 tier: _g.job.tier,
                 weapon: _g.tone('weapon'),
@@ -2076,7 +2176,7 @@ class _RunState extends State<_Run> with TickerProviderStateMixin {
                 decoration: BoxDecoration(
                   color: pal.field,
                   border: Border.all(color: pal.ink, width: 1.5),
-                  borderRadius: BorderRadius.circular(Rad.folio),
+                  borderRadius: BorderRadius.circular(3),
                 ),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -2247,30 +2347,48 @@ class _Option extends StatelessWidget {
   final String text;
   final int state; // 0 open, 1 the right one, 2 picked and wrong, 3 not picked
   final VoidCallback? onTap;
-  const _Option({required this.text, required this.state, required this.onTap});
+  final int index;
+  const _Option({required this.index, required this.text, required this.state, required this.onTap});
 
   @override
   Widget build(BuildContext context) {
     final pal = Look.of(context).pal;
-    final edge = state == 1 ? pal.good : (state == 2 ? pal.bad : (state == 3 ? pal.line : pal.ink));
+    final edge = state == 1 ? pal.good : (state == 2 ? pal.bad : (state == 3 ? pal.line : pal.gold));
     return Press(
       onTap: onTap,
       child: AnimatedContainer(
-        duration: Dur.out,
+        duration: Dur.of(Dur.out, Look.of(context).calm),
         constraints: const BoxConstraints(minHeight: 54),
         padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
         decoration: BoxDecoration(
-          color: state == 1 ? pal.field : Colors.transparent,
-          border: Border.all(color: edge, width: state == 1 || state == 2 ? 2.2 : 1.5),
-          borderRadius: BorderRadius.circular(Rad.folio),
+          color: state == 1 || state == 2 ? Color.alphaBlend(edge.withValues(alpha: .12), pal.field) : pal.field,
+          border: Border.all(color: edge, width: state == 1 || state == 2 ? 2.2 : 1),
+          borderRadius: BorderRadius.circular(12),
         ),
         child: Row(
           children: [
+            ExcludeSemantics(
+              child: Container(
+                width: 30,
+                height: 30,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: pal.deep,
+                  border: Border.all(color: edge),
+                ),
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text(String.fromCharCode(65 + index), style: T.display(18, pal.ink)),
+                ),
+              ),
+            ),
+            const SizedBox(width: 12),
             Expanded(
               child: Text(text, style: T.body(17.5, state == 3 ? pal.muted : pal.ink, w: FontWeight.w500)),
             ),
-            if (state == 1) CodexIcon(Glyph.waxCheck, color: pal.good, size: 20),
-            if (state == 2) CodexIcon(Glyph.crossMark, color: pal.bad, size: 20),
+            if (state == 1) Icon(Icons.check, color: pal.good, size: 22),
+            if (state == 2) Icon(Icons.close, color: pal.bad, size: 22),
           ],
         ),
       ),
@@ -2298,7 +2416,7 @@ class _Chip extends StatelessWidget {
             color: state == 2 ? pal.bad : (state == 1 ? pal.good : pal.ink),
             width: state == 0 ? 1.5 : 2.2,
           ),
-          borderRadius: BorderRadius.circular(Rad.folio),
+          borderRadius: BorderRadius.circular(3),
         ),
         child: Text(
           text,
@@ -2393,103 +2511,6 @@ class _RingPainter extends CustomPainter {
   bool shouldRepaint(_RingPainter old) => old.left != left || old.color != color || old.fill != fill;
 }
 
-/// the land behind a fight: a road under a pale sky, or for a boss a dark ridge, its fire and the embers rising
-class _Sky extends CustomPainter {
-  final Animation<double>? air;
-  final Pal pal;
-  final bool boss, rage;
-  _Sky(this.air, this.pal, this.boss, this.rage) : super(repaint: air);
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final w = size.width, h = size.height;
-    final t = air?.value ?? 0.35;
-    if (!boss) {
-      final sky = Color.lerp(pal.deep, const Color(0xFF9DB0B8), pal.dark ? 0.12 : 0.32)!;
-      final ground = Color.lerp(pal.deep, const Color(0xFFB9AE94), pal.dark ? 0.16 : 0.55)!;
-      canvas.drawRect(Offset.zero & size, Paint()..color = sky);
-      final trees = Paint()..color = pal.line.withValues(alpha: pal.dark ? 0.9 : 0.75);
-      for (final x in [0.04, 0.12, 0.84, 0.93]) {
-        final cx = x * w, base = h * 0.74;
-        canvas.drawPath(
-          Path()
-            ..moveTo(cx - 13, base)
-            ..lineTo(cx, base - 34 - (x * 37 % 1) * 12)
-            ..lineTo(cx + 13, base)
-            ..close(),
-          trees,
-        );
-      }
-      canvas.drawRect(Rect.fromLTWH(0, h * 0.74, w, h * 0.26), Paint()..color = ground);
-      final dash = Paint()
-        ..color = pal.muted.withValues(alpha: 0.35)
-        ..strokeWidth = 2;
-      for (var x = 6.0; x < w; x += 14) {
-        canvas.drawLine(Offset(x, h * 0.86), Offset(x + 6, h * 0.86), dash);
-      }
-      return;
-    }
-    // the boss's hall: night, a ridge of broken stone, and its own fire behind it
-    canvas.drawRect(
-      Offset.zero & size,
-      Paint()
-        ..shader = const LinearGradient(
-          begin: Alignment.topCenter,
-          end: Alignment.bottomCenter,
-          colors: [Color(0xFF100D0C), Color(0xFF1E1915)],
-        ).createShader(Offset.zero & size),
-    );
-    final pulse = 0.78 + 0.22 * sin(t * 2 * pi);
-    final fire = Offset(w * 0.72, h * 0.72);
-    canvas.drawCircle(
-      fire,
-      w * 0.62,
-      Paint()
-        ..shader = RadialGradient(
-          colors: [
-            const Color(0xFF8E1B16).withValues(alpha: (rage ? 0.9 : 0.62) * pulse),
-            const Color(0xFF8E1B16).withValues(alpha: 0),
-          ],
-        ).createShader(Rect.fromCircle(center: fire, radius: w * 0.62)),
-    );
-    final ridge = Path()..moveTo(0, h * 0.82);
-    const peaks = [0.62, 0.74, 0.52, 0.7, 0.46, 0.66, 0.5, 0.72, 0.58, 0.8];
-    for (var i = 0; i < peaks.length; i++) {
-      ridge.lineTo(w * (i + 0.5) / peaks.length, h * peaks[i]);
-      ridge.lineTo(w * (i + 1) / peaks.length, h * (peaks[i] + 0.12).clamp(0.0, 0.84));
-    }
-    ridge
-      ..lineTo(w, h)
-      ..lineTo(0, h)
-      ..close();
-    canvas.drawPath(ridge, Paint()..color = const Color(0xFF2A2420));
-    canvas.drawPath(
-      ridge,
-      Paint()
-        ..color = const Color(0xFF3F3B34)
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = 1,
-    );
-    canvas.drawRect(Rect.fromLTWH(0, h * 0.9, w, h * 0.1), Paint()..color = const Color(0xFF211C18));
-    // embers, each on its own clock
-    final n = rage ? 26 : 14;
-    final ember = Paint();
-    for (var i = 0; i < n; i++) {
-      final seed = (i * 0.6180339) % 1;
-      final p = (t + seed * 1.7) % 1;
-      final x = w * ((seed * 7.3) % 1) + sin((p + seed) * 2 * pi) * 8;
-      final y = h * 0.98 - p * h * 0.85;
-      final a = p < 0.15 ? p / 0.15 : 1 - (p - 0.15) / 0.85;
-      ember.color = const Color(0xFFE07A3A).withValues(alpha: a.clamp(0.0, 1.0));
-      canvas.drawCircle(Offset(x, y), 1.3 + seed * 1.1, ember);
-    }
-  }
-
-  @override
-  bool shouldRepaint(_Sky old) => old.rage != rage || old.pal != pal || old.boss != boss || old.air != air;
-}
-
-/// the boss's name, struck in like a title card
 class _BossCard extends StatelessWidget {
   final String label, name;
   final bool compact;
@@ -2509,7 +2530,7 @@ class _BossCard extends StatelessWidget {
       ),
       child: Column(
         children: [
-          if (!compact) Text(label.toUpperCase(), textAlign: TextAlign.center, style: T.label(pal.goldInk)),
+          if (!compact) Text(label.toUpperCase(), textAlign: TextAlign.center, style: T.label(pal.gold)),
           Text(
             name,
             textAlign: TextAlign.center,
@@ -2559,7 +2580,7 @@ class _BossBar extends StatelessWidget {
                         decoration: BoxDecoration(
                           color: pal.field,
                           border: Border.all(color: pal.muted),
-                          borderRadius: BorderRadius.circular(Rad.folio),
+                          borderRadius: BorderRadius.circular(3),
                         ),
                       ),
                     ),
@@ -2635,7 +2656,7 @@ class _Pips extends StatelessWidget {
                     decoration: BoxDecoration(
                       color: i < hp ? color : pal.field,
                       border: Border.all(color: i < hp ? color : pal.muted),
-                      borderRadius: BorderRadius.circular(Rad.sharp),
+                      borderRadius: BorderRadius.circular(2),
                     ),
                   ),
               ],

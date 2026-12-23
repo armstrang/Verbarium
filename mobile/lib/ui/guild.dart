@@ -57,7 +57,6 @@ class _GuildHubState extends State<GuildHub> {
   LawBook? _law;
   GuildBook? _guild;
   int _subtab = 0; // 0: Latihan, 1: Hukum, 2: Ujian
-  int _prevSubtab = 0;
 
   void _syncMode(App app) {
     final nextKey = '${app.realm}:${app.banner}:${app.langCode}:${app.via}';
@@ -395,17 +394,15 @@ class _GuildHubState extends State<GuildHub> {
               ],
               value: _subtab,
               onChanged: (next) => setState(() {
-                _prevSubtab = _subtab;
                 _subtab = next;
               }),
             ),
 
             const SizedBox(height: Space.md),
 
-            TabSlideTransition(
-              index: _subtab,
-              previousIndex: _prevSubtab,
-              child: subtabView,
+            AnimatedSwitcher(
+              duration: Dur.of(Dur.enter, look.calm),
+              child: KeyedSubtree(key: ValueKey(_subtab), child: subtabView),
             ),
           ],
         );

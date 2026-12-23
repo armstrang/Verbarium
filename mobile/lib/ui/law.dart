@@ -10,9 +10,8 @@ import '../app/lang.dart';
 import '../data/law.dart';
 import '../engine/engine.dart';
 import '../engine/law_engine.dart';
-import 'icons.dart';
 import 'motion.dart';
-import 'surfaces.dart';
+import 'art.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -81,11 +80,11 @@ class _LawCardState extends State<LawCard> {
             decoration: BoxDecoration(
               color: pal.field,
               border: Border.all(color: due > 0 ? Look.of(context).accent : pal.line, width: due > 0 ? 1.6 : 1),
-              borderRadius: BorderRadius.circular(Rad.folio),
+              borderRadius: BorderRadius.circular(12),
             ),
             child: Row(
               children: [
-                CodexIcon(Glyph.scales, color: pal.ink),
+                Icon(Icons.gavel, color: pal.ink),
                 const SizedBox(width: 12),
                 Expanded(
                   child: Column(
@@ -148,7 +147,7 @@ class _SlipLawState extends State<SlipLaw> {
               child: Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  CodexIcon(Glyph.scales, size: 18, color: pal.muted),
+                  Icon(Icons.gavel, size: 18, color: pal.muted),
                   const SizedBox(width: 6),
                   Text(
                     '${tr('Hukum', 'Law', 'Ley', 'Loi', 'Gesetz', 'Lei')}: ${d.name}',
@@ -177,11 +176,7 @@ class _Head extends StatelessWidget {
         Press(
           onTap: () => Navigator.of(context).maybePop(),
           label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-          child: SizedBox(
-            width: 48,
-            height: 48,
-            child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
-          ),
+          child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
         ),
         Expanded(
           child: Text(title, style: T.display(25, pal.ink), maxLines: 1, overflow: TextOverflow.ellipsis),
@@ -213,7 +208,7 @@ class DecreeSeal extends StatelessWidget {
         color: fill,
         border: Border.all(color: edge, width: 1.6),
       ),
-      child: state == LawState.sealed ? Center(child: CodexIcon(Glyph.waxCheck, size: 13, color: pal.onAccent)) : null,
+      child: state == LawState.sealed ? Icon(Icons.check, size: 14, color: pal.onAccent) : null,
     );
   }
 }
@@ -289,6 +284,8 @@ class _HallBody extends StatelessWidget {
     return ListView(
       padding: const EdgeInsets.fromLTRB(8, 6, 8, 28),
       children: [
+        const Folio(height: 84),
+        const SizedBox(height: 14),
         Text(
           tr(
             'Kosakata adalah kata-kata negeri ini; tata bahasa adalah hukumnya. Setiap Dekrit dipelajari sekali, lalu diulang sampai bersegel emas.',
@@ -301,181 +298,120 @@ class _HallBody extends StatelessWidget {
           style: T.display(16.5, pal.ink, italic: true),
         ),
         const SizedBox(height: 14),
-        if (due.isNotEmpty || next != null) ...[
-          FolioCard(
-            strong: due.isNotEmpty,
-            accentEdge: due.isNotEmpty ? Look.of(context).accent : null,
-            child: due.isNotEmpty
-                ? InkButton(
-                    tr(
-                      'Ulang ${due.length} hukum',
-                      'Review ${due.length} laws',
-                      'Repasar ${due.length} leyes',
-                      'Réviser ${due.length} lois',
-                      '${due.length} Gesetze wiederholen',
-                      'Revisar ${due.length} leis',
-                    ),
-                    onTap: () => Navigator.of(context)
-                        .push(paperRoute<void>(context, DecreeRun(book: book, decrees: due, learning: false))),
-                  )
-                : InkButton(
-                    '${tr('Pelajari', 'Learn', 'Aprender', 'Apprendre', 'Lernen', 'Aprender')}: ${next!.name}',
-                    onTap: () => Navigator.of(context)
-                        .push(paperRoute<void>(context, DecreeRun(book: book, decrees: [next], learning: true))),
-                  ),
-          ),
-          const SizedBox(height: 10),
-        ],
-        for (var t = 0; t <= Engine.maxRank; t++)
-          if (book.tier(t).isNotEmpty && law.tierOpen(t, rank)) _TierBlock(book: book, law: law, tier: t, rank: rank),
-        if (rank < Engine.maxRank) ...[
-          const SizedBox(height: Space.md),
-          Text(
-            tr(
-              'Bab berikutnya (Hukum ${rankNames[rank + 1]}) terbuka otomatis saat mencapai gelar ${rankNames[rank + 1]}.',
-              'The next chapter (Laws of the ${rankNames[rank + 1]}) unlocks automatically at ${rankNames[rank + 1]}.',
-              'El siguiente capítulo se desbloquea automáticamente al alcanzar ${rankNames[rank + 1]}.',
-              'Le chapitre suivant se débloque automatiquement au rang de ${rankNames[rank + 1]}.',
-              'Das nächste Kapitel wird automatisch mit dem Titel ${rankNames[rank + 1]} freigeschaltet.',
-              'O próximo capítulo é desbloqueado automaticamente ao alcançar ${rankNames[rank + 1]}.',
+        if (due.isNotEmpty)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 8),
+            child: InkButton(
+              tr(
+                'Ulang ${due.length} hukum',
+                'Review ${due.length} laws',
+                'Repasar ${due.length} leyes',
+                'Réviser ${due.length} lois',
+                '${due.length} Gesetze wiederholen',
+                'Revisar ${due.length} leis',
+              ),
+              onTap: () =>
+                  Navigator.of(context)
+                      .push(paperRoute<void>(context, DecreeRun(book: book, decrees: due, learning: false))),
             ),
-            textAlign: TextAlign.center,
-            style: T.body(13.5, pal.muted, height: 1.4),
           ),
-        ],
+        if (next != null)
+          InkButton(
+            '${tr('Pelajari', 'Learn', 'Aprender', 'Apprendre', 'Lernen', 'Aprender')}: ${next.name}',
+            outline: due.isNotEmpty,
+            onTap: () =>
+                Navigator.of(context)
+                    .push(paperRoute<void>(context, DecreeRun(book: book, decrees: [next], learning: true))),
+          ),
+        const SizedBox(height: 10),
+        for (var t = 0; t <= Engine.maxRank; t++)
+          if (book.tier(t).isNotEmpty) _TierBlock(book: book, law: law, tier: t, rank: rank),
       ],
     );
   }
 }
 
-class _TierBlock extends StatefulWidget {
+class _TierBlock extends StatelessWidget {
   final LawBook book;
   final LawEngine law;
   final int tier, rank;
   const _TierBlock({required this.book, required this.law, required this.tier, required this.rank});
 
   @override
-  State<_TierBlock> createState() => _TierBlockState();
-}
-
-class _TierBlockState extends State<_TierBlock> {
-  late bool _expanded = widget.tier == 0 || widget.tier == widget.rank;
-
-  @override
-  void didUpdateWidget(_TierBlock oldWidget) {
-    super.didUpdateWidget(oldWidget);
-    if (oldWidget.rank != widget.rank && widget.tier == widget.rank) {
-      _expanded = true;
-    }
-  }
-
-  @override
   Widget build(BuildContext context) {
-    final look = Look.of(context);
-    final pal = look.pal;
-    final list = widget.book.tier(widget.tier);
-    final open = widget.law.tierOpen(widget.tier, widget.rank);
-    final sealed = widget.law.sealedIn(widget.tier, widget.rank);
-    final learned = widget.law.learnedIn(widget.tier);
-    final title = '${tr('Hukum', 'Laws of the', 'Leyes del', 'Lois du', 'Gesetze des', 'Leis do')} ${rankNames[widget.tier]}';
-    final summary = tr(
-      '$learned dari ${list.length} · $sealed bersegel',
-      '$learned of ${list.length} · $sealed sealed',
-      '$learned de ${list.length} · $sealed selladas',
-      '$learned sur ${list.length} · $sealed scellées',
-      '$learned von ${list.length} · $sealed besiegelt',
-      '$learned de ${list.length} · $sealed seladas',
-    );
+    final pal = Look.of(context).pal;
+    final list = book.tier(tier);
+    final open = law.tierOpen(tier, rank);
+    final sealed = law.sealedIn(tier, rank);
+    final learned = law.learnedIn(tier);
     return Padding(
       padding: const EdgeInsets.only(top: 14),
       child: Container(
-        padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
+        padding: const EdgeInsets.fromLTRB(12, 10, 12, 8),
         decoration: BoxDecoration(
           color: pal.field,
-          border: Border.all(
-            color: widget.law.sealedTier(widget.tier) ? pal.gold : pal.line,
-            width: widget.law.sealedTier(widget.tier) ? 1.6 : 1,
-          ),
-          borderRadius: BorderRadius.circular(Rad.folio),
+          border: Border.all(color: law.sealedTier(tier) ? pal.gold : pal.line, width: law.sealedTier(tier) ? 1.6 : 1),
+          borderRadius: BorderRadius.circular(12),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Semantics(
-              expanded: _expanded,
-              label: '$title, $summary',
-              child: Press(
-                onTap: () => setState(() => _expanded = !_expanded),
-                label: title,
-                child: ConstrainedBox(
-                  constraints: const BoxConstraints(minHeight: 48),
-                  child: Row(
-                    children: [
-                      Shield(widget.tier, width: 20),
-                      const SizedBox(width: 8),
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(title, style: T.display(21, open ? pal.ink : pal.muted)),
-                            Text(summary, style: T.body(14, pal.muted)),
-                          ],
-                        ),
-                      ),
-                      const SizedBox(width: 8),
-                      CodexIcon(Glyph.chevronDown, size: 18, color: pal.muted, flipY: _expanded),
-                    ],
+            Row(
+              children: [
+                Shield(tier, width: 20),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    '${tr('Hukum', 'Laws of the', 'Leyes del', 'Lois du', 'Gesetze des', 'Leis do')} ${rankNames[tier]}',
+                    style: T.display(21, open ? pal.ink : pal.muted),
                   ),
                 ),
+              ],
+            ),
+            Text(
+              tr(
+                '$learned dari ${list.length} · $sealed bersegel',
+                '$learned of ${list.length} · $sealed sealed',
+                '$learned de ${list.length} · $sealed selladas',
+                '$learned sur ${list.length} · $sealed scellées',
+                '$learned von ${list.length} · $sealed besiegelt',
+                '$learned de ${list.length} · $sealed seladas',
               ),
+              style: T.body(14, pal.muted),
             ),
-            AnimatedSize(
-              duration: Dur.of(Dur.out, look.calm),
-              curve: Curves.easeOutCubic,
-              alignment: Alignment.topCenter,
-              child: _expanded
-                  ? Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        const SizedBox(height: 6),
-                        for (final d in list)
-                          _DecreeRow(book: widget.book, law: widget.law, d: d, rank: widget.rank),
-                        if (widget.law.sealedTier(widget.tier))
-                          Padding(
-                            padding: const EdgeInsets.only(top: 6),
-                            child: Text(
-                              tr(
-                                'Sidang dimenangkan. Hukum ini milikmu.',
-                                'Hearing won. These laws are yours.',
-                                'Audiencia ganada. Estas leyes son tuyas.',
-                                'Audience gagnée. Ces lois sont à toi.',
-                                'Anhörung gewonnen. Diese Gesetze gehören dir.',
-                                'Audiência vencida. Estas leis são suas.',
-                              ),
-                              style: T.body(14.5, pal.good, w: FontWeight.w600),
-                            ),
-                          )
-                        else if (widget.law.canHear(widget.tier))
-                          Padding(
-                            padding: const EdgeInsets.only(top: 8),
-                            child: InkButton(
-                              tr(
-                                'Hadapi Sidang',
-                                'Face the hearing',
-                                'Afrontar la audiencia',
-                                'Affronter l’audience',
-                                'Zur Anhörung',
-                                'Enfrentar a audiência',
-                              ),
-                              outline: true,
-                              onTap: () => Navigator.of(context)
-                                  .push(paperRoute<void>(context, Hearing(book: widget.book, tier: widget.tier))),
-                            ),
-                          ),
-                      ],
-                    )
-                  : const SizedBox.shrink(),
-            ),
+            const SizedBox(height: 6),
+            for (final d in list) _DecreeRow(book: book, law: law, d: d, rank: rank),
+            if (law.sealedTier(tier))
+              Padding(
+                padding: const EdgeInsets.only(top: 6),
+                child: Text(
+                  tr(
+                    'Sidang dimenangkan. Hukum ini milikmu.',
+                    'Hearing won. These laws are yours.',
+                    'Audiencia ganada. Estas leyes son tuyas.',
+                    'Audience gagnée. Ces lois sont à toi.',
+                    'Anhörung gewonnen. Diese Gesetze gehören dir.',
+                    'Audiência vencida. Estas leis são suas.',
+                  ),
+                  style: T.body(14.5, pal.good, w: FontWeight.w600),
+                ),
+              )
+            else if (law.canHear(tier))
+              Padding(
+                padding: const EdgeInsets.only(top: 8),
+                child: InkButton(
+                  tr(
+                    'Hadapi Sidang',
+                    'Face the hearing',
+                    'Afrontar la audiencia',
+                    'Affronter l’audience',
+                    'Zur Anhörung',
+                    'Enfrentar a audiência',
+                  ),
+                  outline: true,
+                  onTap: () => Navigator.of(context).push(paperRoute<void>(context, Hearing(book: book, tier: tier))),
+                ),
+              ),
           ],
         ),
       ),
@@ -550,7 +486,7 @@ class FacetMarks extends StatelessWidget {
               decoration: BoxDecoration(
                 color: law.facetSolid(d, f) ? look.accent : null,
                 border: Border.all(color: law.facetSolid(d, f) ? look.accent : look.pal.muted, width: 1.4),
-                borderRadius: BorderRadius.circular(Rad.sharp),
+                borderRadius: BorderRadius.circular(2),
               ),
             ),
         ],
@@ -733,7 +669,7 @@ class _RuleCard extends StatelessWidget {
           decoration: BoxDecoration(
             color: pal.field,
             border: Border.all(color: pal.gold, width: 1.2),
-            borderRadius: BorderRadius.circular(Rad.folio),
+            borderRadius: BorderRadius.circular(3),
           ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
@@ -1373,7 +1309,7 @@ class _ExerciseViewState extends State<ExerciseView> {
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  CodexIcon(_verdict! ? Glyph.waxCheck : Glyph.crossMark, size: 18, color: _verdict! ? pal.good : pal.bad),
+                  Icon(_verdict! ? Icons.check : Icons.close, color: _verdict! ? pal.good : pal.bad),
                   const SizedBox(width: 8),
                   Expanded(
                     child: Text(
@@ -1476,7 +1412,7 @@ class _ExerciseViewState extends State<ExerciseView> {
                   shape: BoxShape.circle,
                   border: Border.all(color: pal.ink, width: 1.5),
                 ),
-                child: Center(child: CodexIcon(Glyph.horn, size: 22, color: pal.ink)),
+                child: Icon(Icons.volume_up, color: pal.ink),
               ),
             ),
           ),
@@ -1522,7 +1458,7 @@ class _ExerciseViewState extends State<ExerciseView> {
                   color: _verdict == null ? pal.ink : (isRight(o) ? pal.good : (o == _picked ? pal.bad : pal.line)),
                   width: _verdict != null && (isRight(o) || o == _picked) ? 2.2 : 1.5,
                 ),
-                borderRadius: BorderRadius.circular(Rad.folio),
+                borderRadius: BorderRadius.circular(3),
               ),
               child: Text(o, style: T.body(17.5, pal.ink, w: FontWeight.w500)),
             ),
@@ -1558,7 +1494,7 @@ class _ExerciseViewState extends State<ExerciseView> {
         decoration: BoxDecoration(
           color: on ? pal.deep : pal.field,
           border: Border.all(color: edge ?? (on ? Look.of(context).accent : pal.line), width: on ? 2 : 1.2),
-          borderRadius: BorderRadius.circular(Rad.folio),
+          borderRadius: BorderRadius.circular(3),
         ),
         child: Text(text, style: T.body(17, pal.ink, w: FontWeight.w500)),
       ),
@@ -1742,7 +1678,7 @@ class _ExerciseViewState extends State<ExerciseView> {
                 padding: const EdgeInsets.all(10),
                 decoration: BoxDecoration(
                   border: Border.all(color: _pick != null ? Look.of(context).accent : pal.line, width: 1.5),
-                  borderRadius: BorderRadius.circular(Rad.frame),
+                  borderRadius: BorderRadius.circular(6),
                 ),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,

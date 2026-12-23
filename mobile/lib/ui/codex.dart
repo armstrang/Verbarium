@@ -11,7 +11,7 @@ import '../app/app.dart';
 import '../app/lang.dart';
 import '../data/deck.dart';
 import '../engine/engine.dart';
-import 'icons.dart';
+import 'art.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -155,11 +155,7 @@ class _CodexPageState extends State<CodexPage> {
               Press(
                 onTap: () => Navigator.of(context).pop(),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(
-                  width: 48,
-                  height: 48,
-                  child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
-                ),
+                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
               ),
               Expanded(
                 child: Text(
@@ -182,6 +178,8 @@ class _CodexPageState extends State<CodexPage> {
             child: ListView(
               padding: const EdgeInsets.fromLTRB(8, 12, 8, 24),
               children: [
+                const Folio(height: 94),
+                const SizedBox(height: 14),
                 Text(
                   tr(
                     'Tiap kata yang kamu temui tercatat di sini. Makin lama kata itu melekat, makin langka tingkatnya. Tintanya memudar saat kata mulai terlupa; mengulangnya menebalkan tinta lagi.',
@@ -214,8 +212,7 @@ class _CodexPageState extends State<CodexPage> {
                             ),
                           ),
                           Text('${n[r]}', style: T.body(17, pal.ink)),
-                          const SizedBox(width: 4),
-                          CodexIcon(Glyph.chevronDown, size: 18, color: pal.muted, flipY: _open == r),
+                          Icon(_open == r ? Icons.expand_less : Icons.expand_more, color: pal.muted),
                         ],
                       ),
                     ),
@@ -283,7 +280,7 @@ class _CodexPageState extends State<CodexPage> {
                     padding: const EdgeInsets.symmetric(vertical: 6),
                     child: Row(
                       children: [
-                        CodexIcon(Glyph.bountyTarget, size: 18, color: look.accent),
+                        Icon(Icons.gps_fixed, size: 18, color: look.accent),
                         const SizedBox(width: 10),
                         Expanded(
                           child: Text(w.answer(App.I.british), style: T.body(16, pal.ink, w: FontWeight.w600)),

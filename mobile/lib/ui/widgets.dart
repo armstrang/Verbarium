@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 
 import '../app/app.dart';
 import '../app/lang.dart';
+import 'art.dart';
 import 'theme.dart';
 
 /// The page everything sits on: paper with a faint grain, drawn once.
@@ -34,7 +35,18 @@ class _GrainPainter extends CustomPainter {
 
   @override
   void paint(Canvas canvas, Size size) {
-    canvas.drawRect(Offset.zero & size, Paint()..color = pal.bg);
+    final bounds = Offset.zero & size;
+    final centre = pal.dark ? pal.bg : Color.lerp(pal.bg, pal.deep, .20)!;
+    canvas.drawRect(
+      bounds,
+      Paint()
+        ..shader = RadialGradient(
+          center: const Alignment(0, -.24),
+          radius: 1.18,
+          colors: [centre, centre, Color.lerp(pal.bg, pal.deep, .78)!],
+          stops: const [0, .48, 1],
+        ).createShader(bounds),
+    );
     final r = Random(7);
     final speck = Paint()..color = pal.ink.withValues(alpha: pal.dark ? 0.05 : 0.035);
     for (var i = 0; i < 900; i++) {
@@ -122,17 +134,17 @@ class _PressState extends State<Press> {
               },
         child: AnimatedScale(
           scale: _down && !calm ? 0.97 : 1,
-          duration: Dur.tap,
+          duration: Dur.of(Dur.tap, calm),
           curve: Curves.easeOut,
-          child: AnimatedOpacity(opacity: _down ? 0.85 : 1, duration: Dur.tap, child: widget.child),
+          child: AnimatedOpacity(opacity: _down ? 0.85 : 1, duration: Dur.of(Dur.tap, calm), child: widget.child),
         ),
       ),
     );
   }
 }
 
-/// The main action of a screen: one per screen, in the rank's tincture, with a tactile letterpress impression.
-class InkButton extends StatefulWidget {
+/// The main action of a screen: one per screen, in the rank's tincture.
+class InkButton extends StatelessWidget {
   final String text;
   final VoidCallback? onTap;
   final bool outline;
@@ -140,65 +152,61 @@ class InkButton extends StatefulWidget {
   const InkButton(this.text, {super.key, required this.onTap, this.outline = false, this.sound = true});
 
   @override
-  State<InkButton> createState() => _InkButtonState();
-}
-
-class _InkButtonState extends State<InkButton> {
-  bool _down = false;
-
-  @override
   Widget build(BuildContext context) {
     final look = Look.of(context);
     final pal = look.pal;
-    final off = widget.onTap == null;
-    final fill = off ? pal.deep : (widget.outline ? Colors.transparent : look.accent);
-    final fg = off ? pal.muted : (widget.outline ? pal.ink : pal.onAccent);
-    final pressed = _down && !off && !look.calm;
-    final shadow = (!off && !widget.outline)
-        ? [
-            BoxShadow(
-              color: pal.dark ? const Color(0x55000000) : const Color(0x2B1B1917),
-              offset: Offset(0, pressed ? 0.5 : 2.5),
-              blurRadius: pressed ? 2 : 6,
-            ),
-          ]
-        : null;
-    return Semantics(
-      button: true,
-      enabled: !off,
-      label: widget.text,
-      child: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        onTapDown: off ? null : (_) => setState(() => _down = true),
-        onTapCancel: off ? null : () => setState(() => _down = false),
-        onTapUp: off ? null : (_) => setState(() => _down = false),
-        onTap: off
-            ? null
-            : () {
-                if (widget.sound) App.I.sfx('tap', 0.7);
-                widget.onTap!();
-              },
-        child: AnimatedContainer(
-          duration: Dur.of(Dur.tap, look.calm),
-          curve: Ease.ink,
-          height: 56,
-          padding: const EdgeInsets.symmetric(horizontal: 14),
-          alignment: Alignment.center,
-          transform: pressed ? Matrix4.translationValues(0, 1, 0) : Matrix4.identity(),
+    final off = onTap == null;
+    final fill = off ? pal.deep : (outline ? Colors.transparent : look.accent);
+    final fg = off ? pal.muted : (outline ? pal.ink : pal.onAccent);
+    final gilded = !off && !outline;
+    return Press(
+      onTap: onTap,
+      sound: sound,
+      child: CustomPaint(
+        foregroundPainter: gilded ? const GiltTrim(Gilt.jade) : null,
+        child: Container(
+          constraints: const BoxConstraints(minHeight: 56),
+          padding: const EdgeInsets.all(3),
           decoration: BoxDecoration(
-            color: fill,
-            borderRadius: BorderRadius.circular(Rad.folio),
-            border: widget.outline || off
-                ? Border.all(color: off ? pal.line : pal.borderStrong, width: 1.5)
-                : Border.all(color: pal.gold.withValues(alpha: pal.dark ? 0.25 : 0.18), width: 1),
-            boxShadow: shadow,
+            color: gilded ? null : fill,
+            gradient: gilded
+                ? LinearGradient(
+                    begin: Alignment.topCenter,
+                    end: Alignment.bottomCenter,
+                    colors: [
+                      Color.lerp(fill, Gilt.light, pal.dark ? .18 : .09)!,
+                      fill,
+                      Color.lerp(fill, Gilt.pine, pal.dark ? .08 : .42)!,
+                    ],
+                  )
+                : null,
+            borderRadius: BorderRadius.circular(11),
+            border: Border.all(
+              color: off
+                  ? pal.line
+                  : outline
+                  ? pal.ink
+                  : Gilt.rule,
+              width: 1.5,
+            ),
+            boxShadow: gilded
+                ? const [
+                    BoxShadow(color: Color(0xff805828), offset: Offset(0, 2)),
+                    BoxShadow(color: Color(0x33000000), blurRadius: 10, offset: Offset(0, 4)),
+                  ]
+                : null,
           ),
-          child: AnimatedOpacity(
-            opacity: _down && !off ? 0.92 : 1,
-            duration: Dur.of(Dur.tap, look.calm),
-            child: FittedBox(
-              fit: BoxFit.scaleDown,
-              child: Text(widget.text, maxLines: 1, style: T.body(17.5, fg, w: FontWeight.w700).copyWith(letterSpacing: 0.4)),
+          child: Container(
+            padding: EdgeInsets.symmetric(horizontal: gilded ? 25 : 12, vertical: 8),
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(7),
+              border: Border.all(color: gilded ? (pal.dark ? Gilt.rule : Gilt.amber) : Colors.transparent),
+            ),
+            child: Text(
+              text,
+              style: T.body(18, fg, w: FontWeight.w700).copyWith(letterSpacing: .35),
+              textAlign: TextAlign.center,
             ),
           ),
         ),
@@ -237,6 +245,35 @@ class Label extends StatelessWidget {
   Widget build(BuildContext context) => Text(text.toUpperCase(), style: T.label(color ?? Look.of(context).pal.muted));
 }
 
+/// A rubric between sections of a chapter. Allow translated headings to wrap.
+class ChapterLabel extends StatelessWidget {
+  final String text;
+  const ChapterLabel(this.text, {super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final pal = Look.of(context).pal;
+    return LayoutBuilder(
+      builder: (context, box) => Row(
+        children: [
+          ConstrainedBox(
+            constraints: BoxConstraints(maxWidth: box.maxWidth * .82),
+            child: Text(text.toUpperCase(), style: T.label(pal.ink).copyWith(fontWeight: FontWeight.w700)),
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: ColoredBox(color: pal.line, child: const SizedBox(height: 1)),
+          ),
+          Transform.rotate(
+            angle: pi / 4,
+            child: SizedBox.square(dimension: 6, child: ColoredBox(color: pal.gold)),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
 class Rule extends StatelessWidget {
   final double thickness;
   final Color? color;
@@ -246,13 +283,13 @@ class Rule extends StatelessWidget {
   Widget build(BuildContext context) => Container(height: thickness, color: color ?? Look.of(context).pal.line);
 }
 
-/// A thin bar that flows smoothly like ink along a ruled line.
+/// A thin bar that fills smoothly.
 class Bar extends StatelessWidget {
   final double value;
   final double height;
-  final Color? color;
+  final Color? color, track;
   final bool animate;
-  const Bar(this.value, {super.key, this.height = 4, this.color, this.animate = true});
+  const Bar(this.value, {super.key, this.track, this.height = 4, this.color, this.animate = true});
 
   @override
   Widget build(BuildContext context) {
@@ -260,10 +297,10 @@ class Bar extends StatelessWidget {
     return TweenAnimationBuilder<double>(
       tween: Tween(end: value.clamp(0, 1)),
       duration: look.calm || !animate ? Duration.zero : Dur.slow,
-      curve: Ease.ink,
+      curve: Curves.easeOutCubic,
       builder: (context, v, _) => CustomPaint(
         size: Size(double.infinity, height),
-        painter: _BarPainter(v, look.pal.line, color ?? look.accent, look.pal.gold),
+        painter: _BarPainter(v, track ?? look.pal.line, color ?? look.accent),
       ),
     );
   }
@@ -271,28 +308,28 @@ class Bar extends StatelessWidget {
 
 class _BarPainter extends CustomPainter {
   final double v;
-  final Color track, fill, glint;
-  _BarPainter(this.v, this.track, this.fill, this.glint);
+  final Color track, fill;
+  _BarPainter(this.v, this.track, this.fill);
 
   @override
   void paint(Canvas canvas, Size size) {
-    final r = Radius.circular(size.height / 2);
-    canvas.drawRRect(RRect.fromRectAndRadius(Offset.zero & size, r), Paint()..color = track);
-    final w = size.width * v;
-    if (w > 0) {
-      canvas.drawRRect(RRect.fromRectAndRadius(Rect.fromLTWH(0, 0, w, size.height), r), Paint()..color = fill);
-      if (v > 0.04 && v < 0.99 && size.height >= 4) {
-        canvas.drawCircle(
-          Offset(w - size.height * 0.45, size.height / 2),
-          size.height * 0.35,
-          Paint()..color = glint.withValues(alpha: 0.65),
-        );
-      }
+    final radius = Radius.circular(size.height / 2);
+    canvas.drawRRect(RRect.fromRectAndRadius(Offset.zero & size, radius), Paint()..color = track);
+    if (v <= 0) return;
+    final progress = Rect.fromLTWH(0, 0, size.width * v, size.height);
+    final brush = Paint()..color = fill;
+    if (size.height >= 6) {
+      brush.shader = LinearGradient(
+        begin: Alignment.topCenter,
+        end: Alignment.bottomCenter,
+        colors: [Color.lerp(fill, Gilt.light, .38)!, fill, Color.lerp(fill, Gilt.bronze, .28)!],
+      ).createShader(progress);
     }
+    canvas.drawRRect(RRect.fromRectAndRadius(progress, radius), brush);
   }
 
   @override
-  bool shouldRepaint(_BarPainter old) => old.v != v || old.fill != fill || old.track != track || old.glint != glint;
+  bool shouldRepaint(_BarPainter old) => old.v != v || old.fill != fill || old.track != track;
 }
 
 /// Comes in from a little below, after [delay]. With calm motion it is simply there.
@@ -504,34 +541,14 @@ class SealPainter extends CustomPainter {
       }
     }
     edge.close();
-    // soft drop shadow beneath the wax impression
-    canvas.drawPath(
-      edge.shift(Offset(0, max(1.2, r * 0.06))),
-      Paint()
-        ..color = const Color(0x381B1917)
-        ..maskFilter = MaskFilter.blur(BlurStyle.normal, max(1.5, r * 0.08)),
-    );
-    // dimensional wax sheen (warm top-left highlight, richer rim bottom-right)
-    final waxLight = Color.lerp(wax, const Color(0xFFFFF4E0), 0.22)!;
-    final waxDeep = Color.lerp(wax, const Color(0xFF1A0907), 0.28)!;
-    canvas.drawPath(
-      edge,
-      Paint()
-        ..shader = RadialGradient(
-          center: const Alignment(-0.32, -0.36),
-          radius: 1.05,
-          colors: [waxLight, wax, waxDeep],
-          stops: const [0.0, 0.52, 1.0],
-        ).createShader(Offset.zero & size),
-    );
-    // debossed inner ring
+    canvas.drawPath(edge, Paint()..color = wax);
     canvas.drawCircle(
       c,
       r * 0.66,
       Paint()
         ..style = PaintingStyle.stroke
         ..strokeWidth = r * 0.06
-        ..color = mark.withValues(alpha: 0.62),
+        ..color = mark.withValues(alpha: 0.55),
     );
     final tp = TextPainter(
       text: TextSpan(
@@ -610,9 +627,9 @@ Future<bool> confirm(
       rank: look.rank,
       calm: look.calm,
       child: Dialog(
-        backgroundColor: pal.elevated,
+        backgroundColor: pal.field,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(Rad.folio),
+          borderRadius: BorderRadius.circular(3),
           side: BorderSide(color: pal.ink, width: 1.5),
         ),
         child: Padding(
@@ -651,9 +668,9 @@ Future<void> notice(BuildContext context, {required String title, required Strin
       rank: look.rank,
       calm: look.calm,
       child: Dialog(
-        backgroundColor: pal.elevated,
+        backgroundColor: pal.field,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(Rad.folio),
+          borderRadius: BorderRadius.circular(3),
           side: BorderSide(color: pal.ink, width: 1.5),
         ),
         child: Padding(
@@ -740,9 +757,9 @@ class LetterKey extends StatelessWidget {
         height: 48,
         alignment: Alignment.center,
         decoration: BoxDecoration(
-          color: pal.field,
-          border: Border.all(color: pal.borderStrong),
-          borderRadius: BorderRadius.circular(Rad.frame),
+          color: pal.deep,
+          border: Border.all(color: pal.line),
+          borderRadius: BorderRadius.circular(6),
         ),
         child: Text(letter, style: T.body(19, pal.ink)),
       ),

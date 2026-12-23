@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:verbarium/engine/game.dart';
+import 'package:verbarium/engine/lore.dart';
 import 'package:verbarium/app/app.dart';
 import 'package:verbarium/app/native.dart';
 import 'package:verbarium/data/store.dart';
@@ -20,17 +21,16 @@ import 'package:verbarium/ui/widget_style.dart';
 import 'package:verbarium/engine/law_engine.dart';
 import 'package:verbarium/ui/law.dart';
 import 'package:verbarium/ui/crest.dart';
+import 'package:verbarium/ui/fx.dart';
 import 'package:verbarium/ui/lore.dart';
 import 'package:verbarium/ui/pixel.dart';
+import 'package:verbarium/ui/art.dart';
 import 'package:verbarium/ui/root.dart';
 import 'package:verbarium/ui/run.dart';
 import 'package:verbarium/ui/settings.dart';
 import 'package:verbarium/ui/theme.dart';
 import 'package:verbarium/ui/banner.dart';
-import 'package:verbarium/ui/icons.dart';
 import 'package:verbarium/ui/world.dart';
-
-Finder settingsBtn() => find.byWidgetPredicate((w) => w is CodexIcon && w.glyph == Glyph.astrolabe);
 
 final now = DateTime(2026, 11, 10, 9).millisecondsSinceEpoch;
 
@@ -44,7 +44,6 @@ Future<void> fonts() async {
   }
 
   await load('Fell', ['assets/fonts/fell-400.ttf', 'assets/fonts/fell-400i.ttf']);
-  await load('FellSC', ['assets/fonts/fellsc-400.ttf']);
   await load('Alegreya', ['assets/fonts/sans-400.ttf', 'assets/fonts/sans-500.ttf', 'assets/fonts/sans-700.ttf']);
   final root = Platform.environment['FLUTTER_ROOT'];
   final icons = File('$root/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf');
@@ -136,6 +135,15 @@ Future<App> learner(
 }
 
 Future<void> shot(WidgetTester tester, String name) async {
+  // Test time is virtual. Allow the engine to finish decoding the visible
+  // portraits, scenery and inventory before capturing this frame.
+  final visible = find.byType(Image);
+  final images = tester.widgetList<Image>(visible).toList();
+  if (images.isNotEmpty) {
+    final context = tester.element(visible.first);
+    await tester.runAsync(() => Future.wait([for (final image in images) precacheImage(image.image, context)]));
+    await tester.pump();
+  }
   await expectLater(find.byType(MaterialApp), matchesGoldenFile('goldens/$name.png'));
 }
 
@@ -269,10 +277,18 @@ void main() {
     await until(tester, find.text('Dari mana kamu mulai?'));
     expect(find.textContaining('Aldmere · English · IELTS'), findsOneWidget);
     await shot(tester, '01d-mulai');
+    expect(App.I.avatar, Avatar.male);
+    await tester.tap(find.text('Perempuan'));
+    await beat(tester);
+    expect(App.I.avatar, Avatar.female);
+    await shot(tester, 'Verbarium-Pilih-Karakter');
     await tester.tap(find.text('Mulai'));
     await beat(tester, 900);
     expect(find.text('Mulai belajar'), findsOneWidget);
-    expect(find.textContaining('Peasant · '), findsOneWidget);
+    expect(find.text('Peasant'), findsOneWidget);
+    final portrait = find.byWidgetPredicate((w) => w is Art && w.name == 'face-f-peasant');
+    expect(find.descendant(of: find.byType(Today), matching: portrait), findsOneWidget);
+    expect(find.descendant(of: find.byType(PortraitCoin), matching: portrait), findsOneWidget);
     await shot(tester, '03-hari-ini-petani');
     await tester.pump(const Duration(seconds: 1));
   });
@@ -328,22 +344,18 @@ void main() {
   });
 
   for (final theme in ['light', 'dark']) {
-    testWidgets('the five tabs ($theme)', (tester) async {
+    testWidgets('the four tabs ($theme)', (tester) async {
       phone(tester);
       await learner(tester, theme: theme);
       await tester.pumpWidget(const VerbariumApp());
       await beat(tester, 900);
-      expect(find.textContaining('Squire · '), findsOneWidget);
+      expect(find.text('Squire'), findsOneWidget);
+      expect(find.text(App.I.game.job.name), findsOneWidget);
       expect(find.textContaining('tingkat I ·'), findsOneWidget);
       await shot(tester, '10-hari-ini-$theme');
       await tester.drag(find.byType(ListView), const Offset(0, -520));
       await beat(tester);
       await shot(tester, '10b-hari-ini-bawah-$theme');
-      await tester.tap(find.text('Guild').last);
-      await beat(tester, 900);
-      expect(find.text('Panggung Tutur'), findsOneWidget);
-      expect(find.textContaining('Aldmere · English'), findsWidgets);
-      await shot(tester, '10c-guild-$theme');
       await tester.tap(find.text('Negeri'));
       await beat(tester, 2000);
       await shot(tester, '11-negeri-$theme');
@@ -360,31 +372,108 @@ void main() {
     });
   }
 
-  testWidgets('GuildHub auto-syncs with banner and kingdom changes without a manual switcher', (tester) async {
+  testWidgets('Arena opens the fight for the current enemy', (tester) async {
     phone(tester);
-    final app = await learner(tester, banner: 'ielts');
+    await learner(tester, rank: 1, stage: 0, share: 0.3);
     await tester.pumpWidget(const VerbariumApp());
     await beat(tester, 900);
-    await tester.tap(find.text('Guild').last);
-    await beat(tester, 900);
-    expect(find.textContaining('Aldmere · English'), findsOneWidget);
-    expect(find.textContaining('IELTS Academic'), findsOneWidget);
-    expect(find.text('Grauwacht · Deutsch'), findsNothing);
-    expect(find.text('Beaumarais · Français'), findsNothing);
-
-    await tester.tap(find.text('Ujian'));
+    await tester.tap(find.text('Arena'));
+    await beat(tester, 600);
+    expect(find.text('Lawan Bandit Jalanan'), findsOneWidget);
+    final gateHero = tester.widget<HeroSprite>(find.byType(HeroSprite));
+    expect(find.textContaining(LoreBook.job(gateHero.jobId!).quote), findsOneWidget);
+    await shot(tester, '11b-arena');
+    await tester.tap(find.text('Lawan Bandit Jalanan'));
     await beat(tester, 500);
-    expect(find.textContaining('Balai Ujian (IELTS Academic)'), findsOneWidget);
+    expect(find.byType(RunScreen), findsOneWidget);
+    final hero = find.byType(HeroSprite);
+    final state = tester.state(hero);
+    final start = tester.getCenter(hero);
+    expect(find.bySemanticsLabel('Tantang lawan'), findsOneWidget);
+    await tester.tap(hero);
+    await tester.pump();
+    await tester.pump(Dur.taunt ~/ 3);
+    await answer(tester);
+    await tester.pump();
+    expect(tester.widget<HeroSprite>(hero).pose, HeroPose.windup);
+    expect(find.bySemanticsLabel("Tantang lawan"), findsNothing);
+    await tester.pump(Dur.windup);
+    expect(tester.widget<HeroSprite>(hero).pose, HeroPose.strike);
+    await tester.pump(Dur.out);
+    expect(tester.getCenter(hero).dx, greaterThan(start.dx));
+    await tester.pump(Dur.hold + Dur.returnStep);
+    expect(tester.getCenter(hero), start);
+    expect(tester.state(hero), same(state), reason: 'the swing keeps the loaded art and breathing cycle');
+    await tester.pump(Dur.read);
+    await answer(tester, right: false);
+    await tester.pump();
+    await tester.pump(Dur.blink);
+    expect(tester.widget<HeroSprite>(hero).pose, HeroPose.hurt);
+    expect(tester.getCenter(hero).dx, lessThan(start.dx));
+    await tester.pumpWidget(const SizedBox.shrink());
+    await beat(tester);
+  });
 
-    await tester.runAsync(() => app.chooseBanner('toefl'));
-    await beat(tester, 700);
-    expect(find.textContaining('Balai Ujian (TOEFL iBT)'), findsOneWidget);
-
-    await tester.runAsync(() => app.chooseRealm('fr'));
+  testWidgets('Arena names the spell and keeps the impact after the caster recovers', (tester) async {
+    phone(tester);
+    await learner(tester, share: .3, jobs: ['peasant', 'scribe']);
+    await tester.pumpWidget(const VerbariumApp());
     await beat(tester, 900);
-    expect(find.text('Beaumarais · Français'), findsOneWidget);
-    expect(find.textContaining('Balai Ujian (DELF & DALF)'), findsOneWidget);
-    await tester.pump(const Duration(seconds: 1));
+    await tester.tap(find.text('Arena'));
+    await beat(tester);
+    expect(find.text('Air'), findsOneWidget);
+    await shot(tester, '11c-magic-gate');
+    await tester.tap(find.text('Lawan Bandit Jalanan'));
+    await beat(tester, 500);
+    final effect = find.byWidgetPredicate((w) => w is CustomPaint && w.painter is SpellImpact);
+    await answer(tester);
+    await tester.pump();
+    await tester.pump(Dur.windup);
+    await tester.pump(Dur.out);
+    expect(effect, findsNothing);
+    await tester.pump(Dur.hold);
+    expect(effect, findsOneWidget);
+    await tester.pump(Dur.returnStep + Dur.blink);
+    expect(effect, findsOneWidget);
+    final impact = tester.widget<CustomPaint>(effect).painter! as SpellImpact;
+    expect(impact.art, CombatArt.scribe);
+    expect(impact.t, inExclusiveRange(.5, 1));
+    await shot(tester, '11d-magic-hit');
+    await tester.pump(Dur.slow);
+    expect(effect, findsNothing);
+    await tester.pumpWidget(const SizedBox.shrink());
+    await beat(tester);
+  });
+
+  testWidgets('Every job, enemy and equipment slot has packaged art', (tester) async {
+    final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
+    final assets = manifest.listAssets().toSet();
+    for (final asset in [
+      for (final avatar in Avatar.values) ...[
+        for (final j in Jobs.all) ...[avatar.sprite(j.id), avatar.portrait(j.id)],
+        avatar.sprite('blade-read'),
+        avatar.sprite('duelist-cheer'),
+      ],
+      for (final enemy in Game.enemies.expand((tier) => tier)) 'foe-${enemy.sprite}-${enemy.tone}',
+      for (final gear in Game.gear) gear.id,
+      'dawn',
+      'dusk',
+      'court',
+      'hall',
+      'study',
+      'chart',
+      'coffer',
+      'reward',
+      'aegis',
+      'journal',
+      'letter',
+      'books',
+      'compass',
+      'swords',
+      'crown',
+    ]) {
+      expect(assets, contains('assets/illustrated/$asset.webp'));
+    }
   });
 
   testWidgets('the phone buzzes unless Getar is turned off', (tester) async {
@@ -718,12 +807,14 @@ void main() {
   testWidgets('the boss: twenty-six blows, then the coronation with its loot', (tester) async {
     phone(tester);
     final app = await learner(tester, rank: 1, stage: 2, share: 0.85);
+    app.chooseAvatar(Avatar.female);
     await tester.pumpWidget(const VerbariumApp());
     await beat(tester, 900);
     await tester.drag(find.byType(ListView), const Offset(0, -380));
     await beat(tester);
     await tester.tap(find.text('Lawan Ksatria Hitam'));
     await beat(tester, 500);
+    expect(find.byWidgetPredicate((w) => w is Art && w.name == 'f-blade'), findsWidgets);
     await shot(tester, '36-boss');
     for (var i = 0; i < 30 && !has(find.byType(Coronation)); i++) {
       await answer(tester);
@@ -737,6 +828,7 @@ void main() {
     expect(app.game.equipped('weapon'), 'w2');
     await tester.pump(const Duration(milliseconds: 6000));
     await beat(tester, 400);
+    expect(find.byWidgetPredicate((w) => w is Art && w.name == 'f-duelist-cheer'), findsOneWidget);
     await shot(tester, '37-penobatan');
     await tester.tap(find.text('Terima gelar'));
     await beat(tester, 900);
@@ -753,7 +845,7 @@ void main() {
     await beat(tester, 900);
     await tester.drag(find.byType(ListView), const Offset(0, 2000));
     await beat(tester);
-    expect(find.textContaining('Knight · '), findsOneWidget);
+    expect(find.text('Knight'), findsOneWidget);
     await shot(tester, '38-hari-ini-knight');
     await tester.pump(const Duration(seconds: 1));
   });
@@ -791,20 +883,46 @@ void main() {
       ),
     );
     await beat(tester, 900);
+    expect(find.text('Lanjut belajar').hitTestable(), findsOneWidget);
     await shot(tester, '50-kecil-hari-ini');
     await tester.tap(find.text('Karakter'));
     await beat(tester, 900);
     await shot(tester, '50b-kecil-karakter');
     await tester.tap(find.text('Hari ini'));
     await beat(tester, 900);
-    await tester.tap(settingsBtn());
+    await tester.tap(find.byIcon(Icons.tune));
     await beat(tester);
     expect(find.byType(SettingsPage), findsOneWidget);
-    await tester.scrollUntilVisible(find.text('Lilin'), 200, scrollable: find.byType(Scrollable).last);
+    await tester.scrollUntilVisible(find.text('Lilin').hitTestable(), 200, scrollable: find.byType(Scrollable).last);
     await tester.tap(find.text('Lilin'));
     await beat(tester);
+    expect(App.I.theme, 'dark');
     await shot(tester, '52-pengaturan-lilin');
     await tester.pump(const Duration(seconds: 1));
+  });
+
+  testWidgets('On a narrow phone the hero stays clear of gear and the story control', (tester) async {
+    phone(tester, w: 320, h: 568);
+    final app = await learner(tester, theme: 'dark', jobs: ['peasant', 'blade']);
+    app.chooseAvatar(Avatar.female);
+    app.put('calm', 1);
+    await tester.pumpWidget(
+      MediaQuery(
+        data: const MediaQueryData(textScaler: TextScaler.linear(1.35)),
+        child: const VerbariumApp(),
+      ),
+    );
+    await beat(tester);
+    expect(find.text('Lanjut belajar').hitTestable(), findsOneWidget);
+    await tester.tap(find.text('Karakter'));
+    await beat(tester);
+    final figure = tester.getRect(find.byType(HeroSprite).first);
+    final weapon = tester.getRect(find.byWidgetPredicate((w) => w is Art && w.name == 'w1').first);
+    expect(weapon.right, lessThan(figure.left));
+    expect(tester.getRect(find.text('Kisah')).left, greaterThan(figure.right));
+    await tester.tap(find.text('Kisah'));
+    await beat(tester);
+    expect(find.byType(LorePage), findsOneWidget);
   });
 
   testWidgets('the keyboard pushes the question up instead of covering it', (tester) async {
@@ -825,6 +943,62 @@ void main() {
     expect(button.bottom, lessThan(844 - 320), reason: 'the button stays above the keyboard');
     await shot(tester, '53-papan-ketik');
     await tester.pump(const Duration(seconds: 1));
+  });
+
+  testWidgets('Changing character keeps progress and survives a restart, realm switch and restore', (tester) async {
+    phone(tester);
+    final app = await learner(tester, jobs: ['peasant', 'blade']);
+    final xp = app.game.xp;
+    final equipment = app.game.equipped('weapon');
+    final learned = app.store.map('mem').length;
+    expect(app.avatar, Avatar.male);
+    await tester.pumpWidget(const VerbariumApp());
+    await beat(tester, 900);
+    await tester.tap(find.text('Karakter'));
+    await beat(tester);
+    await tester.tap(find.text('Ubah karakter'));
+    await beat(tester);
+    expect(find.text('Laki-laki'), findsOneWidget);
+    await tester.tap(find.text('Perempuan'));
+    await beat(tester, 900);
+    expect(find.text('Pilih karakter'), findsNothing);
+    expect(app.avatar, Avatar.female);
+    expect(find.byWidgetPredicate((w) => w is Art && w.name == 'f-blade'), findsWidgets);
+    await shot(tester, 'Verbarium-Blade');
+    await tester.tap(find.text('Hari ini'));
+    await beat(tester);
+    final portrait = find.byWidgetPredicate((w) => w is Art && w.name == 'face-f-blade');
+    expect(find.descendant(of: find.byType(Today), matching: portrait), findsOneWidget);
+    expect(find.descendant(of: find.byType(PortraitCoin), matching: portrait), findsOneWidget);
+    await shot(tester, 'Verbarium-Perempuan');
+    await tester.pumpWidget(const SizedBox.shrink());
+    await beat(tester);
+
+    rootBundle.clear();
+    final saved = app.root.backend.load()!;
+    final reopened = (await tester.runAsync(() => App.boot(backend: MemoryBackend(saved), clock: () => now)))!;
+    expect(reopened.avatar, Avatar.female);
+    await tester.runAsync(() => reopened.chooseRealm('de'));
+    expect(reopened.avatar, Avatar.female);
+    await tester.runAsync(() => reopened.chooseRealm('en'));
+    final backup = reopened.root.backupText(DateTime.fromMillisecondsSinceEpoch(now));
+    await tester.pumpWidget(const VerbariumApp());
+    await beat(tester, 900);
+    await tester.tap(find.byIcon(Icons.tune));
+    await beat(tester);
+    await tester.tap(find.bySemanticsLabel('Ubah karakter'));
+    await beat(tester);
+    await shot(tester, 'Verbarium-Ubah-Karakter');
+    await tester.tap(find.text('Laki-laki'));
+    await beat(tester);
+    expect(reopened.avatar, Avatar.male);
+    await tester.runAsync(() => reopened.restore(Store.fromBackup(backup)!));
+    await beat(tester);
+    expect(reopened.avatar, Avatar.female);
+    expect(reopened.game.job.id, 'blade');
+    expect(reopened.game.xp, xp);
+    expect(reopened.game.equipped('weapon'), equipment);
+    expect(reopened.store.map('mem').length, learned);
   });
 
   testWidgets('Karakter shows the job, where the build leans, and the map of jobs', (tester) async {
@@ -865,7 +1039,7 @@ void main() {
     await beat(tester, 900);
     expect(find.text('Continue learning'), findsOneWidget);
     expect(find.textContaining('Scribe'), findsOneWidget);
-    expect(find.textContaining('Squire · '), findsOneWidget, reason: 'titles are the same in both languages');
+    expect(find.text('Squire'), findsOneWidget, reason: 'titles are the same in both languages');
     await shot(tester, '70-en-today');
     await tester.tap(find.text('Character'));
     await beat(tester, 900);
@@ -920,7 +1094,7 @@ void main() {
       expect(find.text(cont), findsOneWidget);
       expect(find.textContaining('Scribe'), findsOneWidget, reason: 'jobs keep their English names');
       await shot(tester, '$prefix-today');
-      await tester.tap(settingsBtn());
+      await tester.tap(find.byIcon(Icons.tune));
       await beat(tester, 900);
       await shot(tester, '$prefix-settings');
       tester.state<NavigatorState>(find.byType(Navigator).first).pop();
@@ -952,7 +1126,7 @@ void main() {
     await learner(tester);
     await tester.pumpWidget(const VerbariumApp());
     await beat(tester, 900);
-    await tester.tap(settingsBtn());
+    await tester.tap(find.byIcon(Icons.tune));
     await beat(tester);
     await tester.scrollUntilVisible(find.text('Privasi'), 200, scrollable: find.byType(Scrollable).last);
     expect(find.text('Lisensi perangkat lunak'), findsOneWidget);
@@ -1026,7 +1200,7 @@ void main() {
     await tester.tap(find.text('Aldmere').last);
     await beat(tester, 2500);
     await expectLater(find.byType(MaterialApp), matchesGoldenFile('goldens/82-jalan-aldmere.png'));
-    await tester.drag(find.byType(ListView).first, const Offset(0, -500));
+    await tester.drag(find.byType(ListView).hitTestable().last, const Offset(0, -500));
     await beat(tester);
     await expectLater(find.byType(MaterialApp), matchesGoldenFile('goldens/83-tempat.png'));
     await tester.pump(const Duration(seconds: 2));
@@ -1170,6 +1344,80 @@ void main() {
     await shot(tester, '61-musuh');
   });
 
+  for (final avatar in Avatar.values) {
+    testWidgets('All ${avatar.name} job portraits decode and remain distinct at avatar size', (tester) async {
+      const columns = 6;
+      final rows = (Jobs.all.length / columns).ceil();
+      phone(tester, w: 828, h: rows * 151.0 + 123);
+      await tester.pumpWidget(
+        MaterialApp(
+          debugShowCheckedModeBanner: false,
+          home: Look(
+            pal: Pal.night,
+            rank: 1,
+            calm: true,
+            avatar: avatar,
+            child: Material(
+              color: const Color(0xff102c29),
+              child: Column(
+                children: [
+                  const SizedBox(height: 21),
+                  Text('Verbarium', style: T.display(40, Gilt.paper)),
+                  Text('${Jobs.all.length} POTRET KARAKTER', style: T.label(Gilt.amber)),
+                  const SizedBox(height: 18),
+                  const JewelRule(),
+                  const SizedBox(height: 8),
+                  Wrap(
+                    children: [
+                      for (final job in Jobs.all)
+                        SizedBox(
+                          width: 134,
+                          height: 151,
+                          child: Column(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: [
+                              Portrait(job.id, size: 117),
+                              const SizedBox(height: 4),
+                              Text(job.name, style: T.body(16, Gilt.paper, w: FontWeight.w700)),
+                            ],
+                          ),
+                        ),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      );
+      await shot(tester, avatar == Avatar.female ? 'Verbarium-54-Perempuan' : 'Verbarium-${Jobs.all.length}-Potret');
+      final faces = tester.widgetList<Image>(find.byType(Image));
+      expect(faces.map((image) => image.image).toSet(), hasLength(Jobs.all.length));
+      expect(find.byType(Art), findsNWidgets(Jobs.all.length));
+    });
+  }
+
+  testWidgets('Claiming a quest animates the visible XP meter once', (tester) async {
+    phone(tester);
+    final app = await learner(tester);
+    final quest = app.game.daily.first;
+    quest.prog = quest.goal;
+    final earned = app.game.questXp(quest);
+    final before = app.game.xp;
+    await tester.pumpWidget(const VerbariumApp());
+    await beat(tester, 900);
+    await tester.tap(find.textContaining('Ambil +').first);
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 350));
+    expect(quest.claimed, isTrue);
+    expect(app.game.xp, before + earned);
+    final flight = find.byWidgetPredicate((w) => w is CustomPaint && w.painter is RewardFlight);
+    expect(flight, findsOneWidget);
+    await beat(tester);
+    expect(flight, findsNothing);
+    expect(app.game.xp, before + earned);
+  });
+
   testWidgets('every sprite, for looking at', (tester) async {
     phone(tester, w: 420, h: 760);
     await learner(tester);
@@ -1190,9 +1438,11 @@ void main() {
                   spacing: 6,
                   runSpacing: 6,
                   children: [
-                    for (final pose in HeroPose.values) HeroSprite(garb: Jobs.byId('blade').garb, pose: pose, size: 72),
+                    for (final pose in HeroPose.values)
+                      HeroSprite(jobId: 'blade', garb: Jobs.byId('blade').garb, pose: pose, size: 72),
                     for (final j in Jobs.all)
                       HeroSprite(
+                        jobId: j.id,
                         garb: j.garb,
                         tier: j.tier,
                         weapon: j.tier,
@@ -1200,9 +1450,9 @@ void main() {
                         cloak: j.tier > 1 ? j.tier : -1,
                         size: 56,
                       ),
-                    for (final j in Jobs.all.take(6)) HeroSprite(garb: j.garb, shadow: true, size: 56),
+                    for (final j in Jobs.all.take(6)) HeroSprite(jobId: j.id, garb: j.garb, shadow: true, size: 56),
                     for (final j in Jobs.all.skip(1).take(8))
-                      HeroSprite(garb: j.garb, tier: j.tier, weapon: 2, pose: HeroPose.attack, size: 56),
+                      HeroSprite(jobId: j.id, garb: j.garb, tier: j.tier, weapon: 2, pose: HeroPose.attack, size: 56),
                   ],
                 ),
                 const SizedBox(height: 12),
@@ -1235,20 +1485,30 @@ void main() {
     await shot(tester, '60-sprite');
   });
 
-  testWidgets('Today shows passive realm subtitle; Negeri owns kingdom and banner switching', (tester) async {
+  testWidgets('Today names the kingdom; a long press offers all five; the coin asks where to give', (tester) async {
     phone(tester);
     await learner(tester, rank: 2);
     await tester.pumpWidget(const VerbariumApp());
     await beat(tester, 900);
-    expect(find.textContaining('Aldmere'), findsWidgets);
-    expect(find.bySemanticsLabel('Dukung Verbarium'), findsNothing, reason: 'donation lives in Settings only');
+    expect(find.text('Aldmere · English'), findsOneWidget);
     await shot(tester, '86-hari-ini-negeri');
-    await tester.tap(find.text('Negeri'));
-    await beat(tester, 700);
-    expect(find.text('GULUNGAN GELAR'), findsOneWidget, reason: 'Negeri hosts title roll and kingdom switching');
-    expect(find.text('TOEFL'), findsWidgets);
-    expect(find.text('IELTS'), findsWidgets);
+    await tester.longPress(find.text('Aldmere · English'));
+    await beat(tester, 500);
+    expect(find.text('Pindah negeri'), findsOneWidget);
     await shot(tester, '87-pindah-negeri');
+    await tester.tapAt(const Offset(10, 10));
+    await beat(tester, 500);
+    await tester.tap(find.text('Aldmere · English'));
+    await beat(tester, 700);
+    expect(find.text('GULUNGAN GELAR'), findsOneWidget, reason: 'a tap opens Negeri');
+    await tester.tap(find.text('Hari ini'));
+    await beat(tester, 700);
+    await tester.tap(find.bySemanticsLabel('Dukung Verbarium'));
+    await beat(tester, 500);
+    expect(find.textContaining('Play Store'), findsWidgets, reason: 'outside the Play Store the coin only explains');
+    await shot(tester, '88-koin');
+    await tester.tap(find.text('Mengerti'));
+    await beat(tester, 400);
   });
 
   testWidgets('the arms of each kingdom come alive and settle', (tester) async {
@@ -1298,12 +1558,16 @@ void main() {
     await learner(tester, rank: 2);
     await tester.pumpWidget(const VerbariumApp());
     await beat(tester, 900);
-    await tester.tap(settingsBtn());
+    await tester.tap(find.bySemanticsLabel('Pengaturan'));
     await beat(tester, 700);
-    await tester.drag(find.byType(ListView).first, const Offset(0, -900));
+    await tester.scrollUntilVisible(
+      find.text('Simpan cadangan').hitTestable(),
+      240,
+      scrollable: find.byType(Scrollable).last,
+    );
     await beat(tester);
-    expect(find.text('Simpan cadangan'), findsOneWidget);
-    expect(find.text('Pulihkan cadangan'), findsOneWidget);
+    expect(find.text('Simpan cadangan').hitTestable(), findsOneWidget);
+    expect(find.text('Pulihkan cadangan').hitTestable(), findsOneWidget);
     await shot(tester, '91-cadangan');
   });
 
@@ -1357,17 +1621,17 @@ void main() {
     await beat(tester, 900);
     expect(find.textContaining('Kabut menebal'), findsOneWidget);
     expect(find.textContaining('World Boss'), findsOneWidget);
-    await shot(tester, '94-kabut-raid');
-    await tester.tap(find.text('Guild').last);
-    await beat(tester, 900);
-    await tester.tap(find.text('Ujian'));
-    await beat(tester, 500);
     expect(find.textContaining('Lapangan Latihan'), findsOneWidget);
+    await shot(tester, '94-kabut-raid');
     await tester.tap(find.text('Negeri'));
     await beat(tester, 900);
     await tester.tap(find.text('Karakter'));
     await beat(tester, 900);
-    await tester.scrollUntilVisible(find.text('Kitab kata'), 300, scrollable: find.byType(Scrollable).first);
+    await tester.scrollUntilVisible(
+      find.text('Kitab kata').hitTestable(),
+      300,
+      scrollable: find.byType(Scrollable).first,
+    );
     await tester.tap(find.text('Kitab kata'));
     await beat(tester, 900);
     expect(find.text('Legendary'), findsOneWidget);

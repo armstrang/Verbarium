@@ -33,59 +33,73 @@ class Pal {
   /// writing paper by day
   static const day = Pal(
     dark: false,
-    bg: Color(0xFFF4EFE4),
-    deep: Color(0xFFEAE3D3),
-    field: Color(0xFFFBF9F2),
-    elevated: Color(0xFFFFFDF8),
-    line: Color(0xFFCFC6B4),
-    borderStrong: Color(0xFF8B816F),
-    ink: Color(0xFF1B1917),
-    muted: Color(0xFF575045),
-    onAccent: Color(0xFFFBF9F2),
-    gold: Color(0xFFA17F2B),
-    goldInk: Color(0xFF745812),
-    good: Color(0xFF2A5936),
+    bg: Color(0xFFF5F2EA),
+    deep: Color(0xFFEADFC6),
+    field: Color(0xFFFFFBF0),
+    elevated: Color(0xFFFFFDF6),
+    line: Color(0xFFCCB994),
+    borderStrong: Color(0xFF8A7650),
+    ink: Color(0xFF1C1B19),
+    muted: Color(0xFF625543),
+    onAccent: Color(0xFFFFFBF0),
+    gold: Color(0xFF98672E),
+    goldInk: Color(0xFF7A5222),
+    good: Color(0xFF2F5D3A),
     bad: Color(0xFF8E1B16),
     // tanah, vert, gules, azure, murrey, purpure, sable
     tinctures: [
-      Color(0xFF6B4D36),
-      Color(0xFF2B5B38),
+      Color(0xFF6B4F3A),
+      Color(0xFF2F5D3A),
       Color(0xFF8E1B16),
-      Color(0xFF1E3E72),
-      Color(0xFF6C223E),
-      Color(0xFF59296B),
-      Color(0xFF1B1917),
+      Color(0xFF1F3F73),
+      Color(0xFF6B2440),
+      Color(0xFF5A2A6B),
+      Color(0xFF1C1B19),
     ],
   );
 
   /// the same page by candlelight
   static const night = Pal(
     dark: true,
-    bg: Color(0xFF191714),
-    deep: Color(0xFF13110F),
-    field: Color(0xFF23201B),
-    elevated: Color(0xFF2C2822),
-    line: Color(0xFF453F35),
-    borderStrong: Color(0xFF7B7263),
-    ink: Color(0xFFEFE7D6),
-    muted: Color(0xFFB5AC9B),
-    onAccent: Color(0xFF191714),
-    gold: Color(0xFFD9B861),
-    goldInk: Color(0xFFDFC06C),
-    good: Color(0xFF8CC295),
-    bad: Color(0xFFE89B92),
+    bg: Color(0xFF0C201F),
+    deep: Color(0xFF112B29),
+    field: Color(0xFF17332F),
+    elevated: Color(0xFF1D3C37),
+    line: Color(0xFF486158),
+    borderStrong: Color(0xFF7D9488),
+    ink: Color(0xFFFFF3D8),
+    muted: Color(0xFFC4C3AE),
+    onAccent: Color(0xFF0C201F),
+    gold: Color(0xFFF0CA80),
+    goldInk: Color(0xFFF0CA80),
+    good: Color(0xFF8FBF96),
+    bad: Color(0xFFE39A91),
     tinctures: [
-      Color(0xFFCEA680),
-      Color(0xFF8CC295),
-      Color(0xFFE89B92),
-      Color(0xFF9BB8EC),
-      Color(0xFFE9A8C3),
-      Color(0xFFCFA7E0),
-      Color(0xFFDFC06C),
+      Color(0xFFC9A27E),
+      Color(0xFF8FBF96),
+      Color(0xFFE39A91),
+      Color(0xFF9DB9EA),
+      Color(0xFFE8AAC4),
+      Color(0xFFCDA6DE),
+      Color(0xFFF0CA80),
     ],
   );
 
   Color tincture(int rank) => tinctures[rank.clamp(0, tinctures.length - 1)];
+}
+
+/// Visual appearance only. The job, progress and equipment belong to the same save.
+enum Avatar {
+  male,
+  female;
+
+  String sprite(String costume) => this == female ? 'f-$costume' : costume;
+  String portrait(String job) => 'face-${sprite(job)}';
+
+  String get label => switch (this) {
+    male => tr('Laki-laki', 'Male', 'Masculino', 'Masculin', 'Männlich', 'Masculino'),
+    female => tr('Perempuan', 'Female', 'Femenino', 'Féminin', 'Weiblich', 'Feminino'),
+  };
 }
 
 /// what a widget needs to draw itself: the palette, the accent of the rank held, whether motion is calmed
@@ -93,12 +107,14 @@ class Look extends InheritedWidget {
   final Pal pal;
   final int rank;
   final bool calm;
+  final Avatar avatar;
   final int stamp;
   const Look({
     super.key,
     required this.pal,
     required this.rank,
     required this.calm,
+    this.avatar = Avatar.male,
     this.stamp = 0,
     required super.child,
   });
@@ -108,7 +124,8 @@ class Look extends InheritedWidget {
   static Look of(BuildContext context) => context.dependOnInheritedWidgetOfExactType<Look>()!;
 
   @override
-  bool updateShouldNotify(Look old) => old.pal != pal || old.rank != rank || old.calm != calm || old.stamp != stamp;
+  bool updateShouldNotify(Look old) =>
+      old.pal != pal || old.rank != rank || old.calm != calm || old.avatar != avatar || old.stamp != stamp;
 }
 
 /// reads the phone's theme and the app's settings, and hands a [Look] down
@@ -127,6 +144,7 @@ class LookHost extends StatelessWidget {
       pal: dark ? Pal.night : Pal.day,
       rank: rank ?? app.engine.rank,
       calm: calm,
+      avatar: app.avatar,
       stamp: app.stamp,
       child: child,
     );
@@ -146,11 +164,11 @@ class T {
     fontStyle: italic ? FontStyle.italic : FontStyle.normal,
   );
 
-  static TextStyle smallCaps(double size, Color c, {double tracking = 1.4, FontWeight w = FontWeight.w400}) =>
-      TextStyle(fontFamily: sc, fontSize: size, height: 1.2, letterSpacing: tracking, color: c, fontWeight: w);
-
   static TextStyle body(double size, Color c, {FontWeight w = FontWeight.w400, double height = 1.35}) =>
       TextStyle(fontFamily: sans, fontSize: size, height: height, color: c, fontWeight: w);
+
+  static TextStyle smallCaps(double size, Color c, {double tracking = 1.4, FontWeight w = FontWeight.w400}) =>
+      TextStyle(fontFamily: sc, fontSize: size, height: 1.2, letterSpacing: tracking, color: c, fontWeight: w);
 
   static TextStyle numeric(double size, Color c, {bool serif = false, FontWeight w = FontWeight.w600, double height = 1.15}) =>
       TextStyle(
@@ -163,12 +181,12 @@ class T {
       );
 
   static TextStyle label(Color c) => TextStyle(
-    fontFamily: sc,
+    fontFamily: sans,
     fontSize: 13.5,
     height: 1.2,
-    letterSpacing: 1.5,
+    letterSpacing: 1.6,
     color: c,
-    fontWeight: FontWeight.w400,
+    fontWeight: FontWeight.w500,
   );
 }
 
@@ -199,9 +217,11 @@ class Dur {
   static const hold = Duration(milliseconds: 60); // the stillness before a blow lands
   static const blink = Duration(milliseconds: 90); // a seal fading in
   static const tap = Duration(milliseconds: 110);
-  static const beat = Duration(milliseconds: 120); // the keyboard pushing the page, a short wait before something comes in
+  static const beat = Duration(
+    milliseconds: 120,
+  ); // the keyboard pushing the page, a short wait before something comes in
   static const out = Duration(milliseconds: 140);
-  static const windup = Duration(milliseconds: 110); // a weapon drawn back
+  static const windup = Duration(milliseconds: 175); // a weapon drawn back
   static const pop = Duration(milliseconds: 220); // a seal pressed, the arms' page opening, a heavy foe drawing back
   static const enter = Duration(milliseconds: 260);
   static const spark = Duration(milliseconds: 300);
@@ -210,6 +230,9 @@ class Dur {
   static const dust = Duration(milliseconds: 400);
   static const turn = Duration(milliseconds: 420); // a page of a book turned
   static const slow = Duration(milliseconds: 520);
+  static const returnStep = Duration(milliseconds: 260);
+  static const taunt = Duration(milliseconds: 1580);
+  static final swing = windup + out + hold + returnStep;
 
   // one after another in a list
   static const step = Duration(milliseconds: 45);
@@ -241,7 +264,9 @@ class Dur {
   static const readBuild = Duration(milliseconds: 2600);
 
   // loops that keep a picture alive
-  static const idle = Duration(milliseconds: 1000); // the hero breathing
+  static const idle = Duration(milliseconds: 1000);
+  static const breathing = Duration(milliseconds: 6800); // two breaths and one shift of weight
+  static const guard = Duration(milliseconds: 4300);
   static const bob = Duration(milliseconds: 1600); // a foe bobbing
   static const air = Duration(milliseconds: 3200); // the arena sky
   static const candle = Duration(milliseconds: 6000); // candlelight wavering on the night page

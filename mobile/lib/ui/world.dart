@@ -14,13 +14,13 @@ import '../data/deck.dart';
 import '../engine/engine.dart';
 import 'banner.dart';
 import 'crest.dart';
-import 'icons.dart';
 import 'pixel.dart';
 import 'realm.dart' show SourcesPage;
 import 'root.dart';
 import 'run.dart' show runRoute, stageName, RunScreen, RunKind;
 import 'motion.dart';
-import 'surfaces.dart';
+import 'law.dart' show LawCard;
+import 'art.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -59,11 +59,11 @@ const placeNames = <String, List<String>>{
 
 /// where each kingdom lies on the world map (390 × 282), and the part of the map a tap on it covers
 const _spot = <String, Offset>{
-  'en': Offset(197, 150),
+  'en': Offset(197, 142),
   'de': Offset(208, 66),
   'fr': Offset(80, 175),
-  'es': Offset(190, 235),
-  'pt': Offset(300, 200),
+  'es': Offset(190, 229),
+  'pt': Offset(300, 175),
 };
 const _hit = <String, Rect>{
   'de': Rect.fromLTWH(40, 18, 290, 80),
@@ -121,59 +121,79 @@ class _RealmWorldState extends State<RealmWorld> with TickerProviderStateMixin {
     final pal = look.pal;
     final app = App.I;
     return TabBody(
-      children: [
-        Label(tr('Negeri', 'The realm', 'El reino', 'Le royaume', 'Das Reich', 'O reino')),
-        const SizedBox(height: 6),
-        Row(
-          crossAxisAlignment: CrossAxisAlignment.baseline,
-          textBaseline: TextBaseline.alphabetic,
-          children: [
-            Expanded(
-              child: Text(
-                tr(
-                  'Pilih kerajaan',
-                  'Choose a kingdom',
-                  'Elige un reino',
-                  'Choisis un royaume',
-                  'Wähle ein Königreich',
-                  'Escolha um reino',
-                ),
-                style: T.display(31, pal.ink),
-              ),
+      cover: StoryCover(
+        day: 'dawn',
+        night: 'dusk',
+        jewel: garbTint(app.game.job.garb),
+        child: Container(
+          padding: const EdgeInsets.fromLTRB(18, 24, 18, 24),
+          decoration: const BoxDecoration(
+            gradient: LinearGradient(
+              colors: [Color(0xe80a2622), Color(0xba0a2622), Colors.transparent],
+              stops: [0, .5, 1],
             ),
-            if (app.engine.streak > 0)
-              Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  CodexIcon(Glyph.candle, size: 16, color: pal.goldInk),
-                  const SizedBox(width: 4),
-                  Text(
-                    tr(
-                      '${app.engine.streak} hari',
-                      '${app.engine.streak} days',
-                      '${app.engine.streak} días',
-                      '${app.engine.streak} jours',
-                      '${app.engine.streak} Tage',
-                      '${app.engine.streak} dias',
+          ),
+          child: Row(
+            children: [
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Label(
+                      tr('Negeri', 'The realm', 'El reino', 'Le royaume', 'Das Reich', 'O reino'),
+                      color: Gilt.light,
                     ),
-                    style: T.body(15, pal.goldInk, w: FontWeight.w700),
-                  ),
-                ],
+                    const SizedBox(height: 5),
+                    Text(
+                      tr(
+                        'Pilih kerajaan',
+                        'Choose a kingdom',
+                        'Elige un reino',
+                        'Choisis un royaume',
+                        'Wähle ein Königreich',
+                        'Escolha um reino',
+                      ),
+                      style: T.display(31, Gilt.paper),
+                    ),
+                    if (app.engine.streak > 0) ...[
+                      const SizedBox(height: 5),
+                      Row(
+                        children: [
+                          const Icon(Icons.local_fire_department_rounded, color: Gilt.amber, size: 17),
+                          const SizedBox(width: 4),
+                          Flexible(
+                            child: Text(
+                              tr(
+                                '${app.engine.streak} hari',
+                                '${app.engine.streak} days',
+                                '${app.engine.streak} días',
+                                '${app.engine.streak} jours',
+                                '${app.engine.streak} Tage',
+                                '${app.engine.streak} dias',
+                              ),
+                              style: T.body(15, Gilt.light, w: FontWeight.w700),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ],
+                  ],
+                ),
               ),
-          ],
+              const SizedBox(width: 8),
+              const Art('compass', size: 84),
+            ],
+          ),
         ),
-        const SizedBox(height: 14),
+      ),
+      children: [
+        const SizedBox(height: 24),
         Rise(
-          child: Container(
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(Rad.frame),
-              border: Border.all(color: pal.borderStrong, width: 1.5),
-            ),
+          child: AspectRatio(
+            aspectRatio: 390 / 282,
             child: ClipRRect(
-              borderRadius: BorderRadius.circular(Rad.frame - 1),
-              child: AspectRatio(
-                aspectRatio: 390 / 282,
-                child: LayoutBuilder(
+              borderRadius: BorderRadius.circular(6),
+              child: LayoutBuilder(
                 builder: (context, box) {
                   final k = box.maxWidth / 390;
                   final at = _spot[_target]!;
@@ -219,7 +239,6 @@ class _RealmWorldState extends State<RealmWorld> with TickerProviderStateMixin {
             ),
           ),
         ),
-        ),
         const SizedBox(height: 8),
         Text(
           tr(
@@ -235,37 +254,6 @@ class _RealmWorldState extends State<RealmWorld> with TickerProviderStateMixin {
         ),
         const SizedBox(height: 16),
         Rise(child: TitleRoll(onEnter: _go)),
-        if (app.realm == 'en') ...[
-          const SizedBox(height: Space.sm),
-          Rise(
-            delay: Dur.step,
-            child: FolioCard(
-              padding: const EdgeInsets.all(Space.sm),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Text(
-                    tr(
-                      'JALUR UJIAN RESMI · ALDMERE',
-                      'OFFICIAL EXAM TRACK · ALDMERE',
-                      'VÍA DE EXAMEN · ALDMERE',
-                      'VOIE D’EXAMEN · ALDMERE',
-                      'PRÜFUNGSWEG · ALDMERE',
-                      'TRILHA DE EXAME · ALDMERE',
-                    ),
-                    style: T.smallCaps(12, pal.goldInk),
-                  ),
-                  const SizedBox(height: Space.xs),
-                  CodexSegmentedBar<String>(
-                    items: const [('toefl', 'TOEFL'), ('ielts', 'IELTS')],
-                    value: app.banner,
-                    onChanged: (v) => app.chooseBanner(v),
-                  ),
-                ],
-              ),
-            ),
-          ),
-        ],
       ],
     );
   }
@@ -380,7 +368,7 @@ class TitleRoll extends StatelessWidget {
             decoration: BoxDecoration(
               color: here ? pal.gold.withValues(alpha: pal.dark ? .16 : .1) : null,
               border: Border.all(color: here ? pal.gold : Colors.transparent, width: 2),
-              borderRadius: BorderRadius.circular(Rad.folio),
+              borderRadius: BorderRadius.circular(10),
             ),
             child: Column(
               children: [
@@ -411,7 +399,7 @@ class TitleRoll extends StatelessWidget {
                   const SizedBox(height: 2),
                   Text(
                     tr('DI SINI', 'HERE', 'AQUÍ', 'ICI', 'HIER', 'AQUI'),
-                    style: T.body(9.5, pal.goldInk, w: FontWeight.w800).copyWith(letterSpacing: 1.2),
+                    style: T.body(9.5, pal.gold, w: FontWeight.w800).copyWith(letterSpacing: 1.2),
                   ),
                 ],
               ],
@@ -426,7 +414,7 @@ class TitleRoll extends StatelessWidget {
       decoration: BoxDecoration(
         color: pal.field,
         border: Border.all(color: emperor ? pal.gold : pal.line, width: emperor ? 2 : 1),
-        borderRadius: BorderRadius.circular(Rad.folio),
+        borderRadius: BorderRadius.circular(12),
       ),
       child: Column(
         children: [
@@ -451,7 +439,7 @@ class TitleRoll extends StatelessWidget {
               ),
               child: Row(
                 children: [
-                  CodexIcon(Glyph.exam, size: 22, color: pal.goldInk),
+                  Icon(Icons.workspace_premium_outlined, size: 22, color: pal.gold),
                   const SizedBox(width: 10),
                   Expanded(
                     child: Column(
@@ -459,7 +447,7 @@ class TitleRoll extends StatelessWidget {
                       children: [
                         Text(
                           'Emperor',
-                          style: emperor ? T.display(22, pal.goldInk) : T.body(14, pal.ink, w: FontWeight.w800),
+                          style: emperor ? T.display(22, pal.gold) : T.body(14, pal.ink, w: FontWeight.w800),
                         ),
                         Text(
                           tr(
@@ -478,7 +466,7 @@ class TitleRoll extends StatelessWidget {
                   SizedBox(
                     width: 84,
                     child: ClipRRect(
-                      borderRadius: BorderRadius.circular(Rad.folio),
+                      borderRadius: BorderRadius.circular(3),
                       child: LinearProgressIndicator(
                         value: min(n, forEmperor) / forEmperor,
                         minHeight: 6,
@@ -502,7 +490,8 @@ class TitleRoll extends StatelessWidget {
 class KingdomName extends StatelessWidget {
   /// false on the learning screen: there it only says where you are
   final bool active;
-  const KingdomName({super.key, this.active = true});
+  final bool overArt;
+  const KingdomName({super.key, this.active = true, this.overArt = false});
 
   @override
   Widget build(BuildContext context) {
@@ -517,14 +506,20 @@ class KingdomName extends StatelessWidget {
         Flexible(
           child: Text(
             '${k.name} · ${k.language}',
-            style: T.body(active ? 15 : 13.5, active ? pal.ink : pal.muted, w: FontWeight.w700),
+            style: T.body(
+              active ? 15 : 13.5,
+              overArt
+                  ? Gilt.paper
+                  : active
+                  ? pal.ink
+                  : pal.muted,
+              w: FontWeight.w700,
+            ),
+            maxLines: overArt ? 2 : 1,
             overflow: TextOverflow.ellipsis,
           ),
         ),
-        if (active) ...[
-          const SizedBox(width: 4),
-          CodexIcon(Glyph.unfold, size: 18, color: pal.muted),
-        ],
+        if (active) Icon(Icons.unfold_more, size: 18, color: overArt ? Gilt.amber : pal.muted),
       ],
     );
     if (!active) {
@@ -537,7 +532,10 @@ class KingdomName extends StatelessWidget {
       label: '${k.name}, ${k.language}',
       onTap: () => Shell.tab.value = 2,
       onLongPress: () => pickKingdom(context),
-      child: Padding(padding: const EdgeInsets.symmetric(vertical: 6), child: row),
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(minHeight: 48),
+        child: Align(alignment: Alignment.centerLeft, widthFactor: 1, child: row),
+      ),
     );
   }
 }
@@ -556,7 +554,7 @@ Future<void> pickKingdom(BuildContext context) async {
       child: Dialog(
         backgroundColor: look.pal.bg,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(Rad.folio),
+          borderRadius: BorderRadius.circular(3),
           side: BorderSide(color: look.pal.ink, width: 1.5),
         ),
         child: Padding(
@@ -617,7 +615,7 @@ class KingdomRow extends StatelessWidget {
         decoration: BoxDecoration(
           color: pal.field,
           border: Border.all(color: here ? Color(k.tint) : pal.line, width: here ? 2 : 1),
-          borderRadius: BorderRadius.circular(Rad.folio),
+          borderRadius: BorderRadius.circular(10),
         ),
         child: Row(
           children: [
@@ -654,459 +652,60 @@ class KingdomRow extends StatelessWidget {
 
 // ---------------------------------------------------------------------------- the world map
 
-/// The painted world, alive: drifting clouds, a flight of birds, waves, the mill, the sun, the lighthouse and its
-/// ship, smoke from Aldmere, snow on Grauwacht. [here] gets a pulsing ring.
-class WorldMap extends StatefulWidget {
+/// Zoom and hit testing both use the same atlas coordinates as the pins.
+/// The landscape and heraldry are cached independently of the light motes.
+class WorldMap extends StatelessWidget {
   final String here;
   const WorldMap({super.key, required this.here});
-
-  @override
-  State<WorldMap> createState() => _WorldMapState();
-}
-
-class _WorldMapState extends State<WorldMap> with SingleTickerProviderStateMixin {
-  late final AnimationController _c = AnimationController(vsync: this, duration: Dur.clouds);
-
-  @override
-  void didChangeDependencies() {
-    super.didChangeDependencies();
-    if (Look.of(context).calm) {
-      _c.stop();
-    } else if (!_c.isAnimating) {
-      _c.repeat();
-    }
-  }
-
-  @override
-  void dispose() {
-    _c.dispose();
-    super.dispose();
-  }
-
   @override
   Widget build(BuildContext context) {
-    final pal = Look.of(context).pal;
-    return RepaintBoundary(
-      child: AnimatedBuilder(
-        animation: _c,
-        builder: (context, _) =>
-            CustomPaint(size: Size.infinite, painter: _WorldPainter(_c.value * 40, widget.here, pal.dark)),
-      ),
-    );
-  }
-}
-
-class _WorldPainter extends CustomPainter {
-  /// seconds since the loop began
-  final double s;
-  final String here;
-  final bool night;
-  _WorldPainter(this.s, this.here, this.night);
-
-  static const ink = Color(0xFF1C1B19), paper = Color(0xFFFCFBF7);
-
-  Paint fill(int c) => Paint()..color = Color(c);
-  Paint stroke(int c, double w) => Paint()
-    ..color = Color(c)
-    ..style = PaintingStyle.stroke
-    ..strokeWidth = w
-    ..strokeCap = StrokeCap.round
-    ..strokeJoin = StrokeJoin.round;
-
-  double osc(double period, [double phase = 0]) => sin(2 * pi * (s / period + phase));
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final k = size.width / 390;
-    canvas.save();
-    canvas.scale(k);
-    canvas.drawRect(const Rect.fromLTWH(0, 0, 390, 282), fill(0xFFD9E0DC));
-    // waves at sea
-    for (final (x, y, p) in const [
-      (10.0, 30.0, 0.0),
-      (340.0, 60.0, .3),
-      (350.0, 250.0, .6),
-      (14.0, 250.0, .2),
-      (352.0, 150.0, .8),
-      (300.0, 275.0, .5),
-      (60.0, 276.0, .1),
-      (8.0, 120.0, .7),
-    ]) {
-      final dx = osc(5.5, p) * 6;
-      final w = Path()
-        ..moveTo(x + dx, y)
-        ..relativeQuadraticBezierTo(8, -5, 16, 0)
-        ..relativeQuadraticBezierTo(8, 5, 16, 0);
-      canvas.drawPath(w, stroke(0xFF9DB0AE, 1.4));
-    }
-    // the land
-    final land = Path()
-      ..moveTo(34, 42)
-      ..cubicTo(84, 12, 204, 8, 282, 30)
-      ..cubicTo(332, 44, 348, 88, 332, 128)
-      ..cubicTo(352, 168, 338, 226, 302, 252)
-      ..cubicTo(242, 276, 152, 278, 92, 260)
-      ..cubicTo(42, 244, 16, 200, 26, 150)
-      ..cubicTo(12, 112, 18, 72, 34, 42)
-      ..close();
-    canvas.drawPath(land, fill(0xFFEAE6DA));
-    canvas.drawPath(land, stroke(0xFF5C574D, 1.6));
-    // borders
-    final border = stroke(0xFF8A8477, 1.2);
-    for (final path in [
-      Path()
-        ..moveTo(30, 100)
-        ..cubicTo(80, 92, 120, 104, 140, 98)
-        ..cubicTo(200, 108, 262, 98, 336, 106),
-      Path()
-        ..moveTo(140, 98)
-        ..cubicTo(146, 150, 122, 206, 126, 266),
-      Path()
-        ..moveTo(126, 200)
-        ..cubicTo(170, 190, 222, 206, 256, 200),
-      Path()
-        ..moveTo(252, 102)
-        ..cubicTo(246, 150, 262, 186, 256, 200)
-        ..cubicTo(252, 230, 258, 250, 262, 262),
-    ]) {
-      _dash(canvas, path, border, 3, 4, 0);
-    }
-    // the river, flowing
-    final river = Path()
-      ..moveTo(112, 104)
-      ..cubicTo(96, 130, 104, 150, 82, 176)
-      ..cubicTo(66, 196, 46, 200, 22, 206);
-    _dash(canvas, river, stroke(0xFF7F9AA0, 2.5), 6, 8, -(s * 6) % 14);
-
-    _grauwacht(canvas);
-    _aldmere(canvas);
-    _beaumarais(canvas);
-    _valdoro(canvas);
-    _alvamar(canvas);
-
-    // the kingdom being played
-    final h = _spot[here]!;
-    final pulse = (s % 2.4) / 2.4;
-    canvas.drawCircle(
-      h,
-      10 + pulse * 18,
-      stroke(0xFF2F5D3A, 2.2)..color = const Color(0xFF2F5D3A).withValues(alpha: (1 - pulse) * 0.9),
-    );
-
-    // clouds and birds above it all
-    for (final (y, speed, phase, scale) in const [
-      (70.0, 46.0, 0.0, 1.0),
-      (120.0, 64.0, .55, .8),
-      (230.0, 80.0, .25, .7),
-    ]) {
-      final x = -120 + ((s / speed + phase) % 1) * 560;
-      _CloudPainter._cloud(
-        canvas,
-        Offset(x, y),
-        26 * scale,
-        fill(0xFFFCFBF7)..color = const Color(0xFFFCFBF7).withValues(alpha: .85),
-      );
-    }
-    final bx = -60 + ((s / 28) % 1) * 510, by = 40 - ((s / 28) % 1) * 50;
-    final flap = osc(.7) * 3;
-    for (final (dx, dy) in const [(0.0, 0.0), (14.0, -6.0), (8.0, 8.0)]) {
-      final p = Path()
-        ..moveTo(bx + dx, by + dy)
-        ..lineTo(bx + dx + 5, by + dy - 4 + flap)
-        ..lineTo(bx + dx + 10, by + dy);
-      canvas.drawPath(p, stroke(0xFF3F3B34, 1.3));
-    }
-
-    // names
-    for (final (name, x, y, size) in const [
-      ('Grauwacht', 208.0, 95.0, 14.0),
-      ('Aldmere', 197.0, 182.0, 15.0),
-      ('Beaumarais', 74.0, 208.0, 13.0),
-      ('Valdoro', 196.0, 270.0, 13.0),
-      ('Alvamar', 292.0, 226.0, 13.0),
-    ]) {
-      final tp = TextPainter(
-        text: TextSpan(
-          text: name,
-          style: TextStyle(
-            fontFamily: 'Fell',
-            fontSize: size,
-            letterSpacing: 0.6,
-            foreground: Paint()
-              ..style = PaintingStyle.stroke
-              ..strokeWidth = 3.5
-              ..color = const Color(0xFFEAE6DA),
+    final night = Look.of(context).pal.dark;
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        RepaintBoundary(
+          child: FittedBox(
+            fit: BoxFit.fill,
+            child: SizedBox(
+              width: 390,
+              height: 282,
+              child: Stack(
+                children: [
+                  const Positioned.fill(child: Art('chart', fit: BoxFit.fill)),
+                  if (night) const Positioned.fill(child: ColoredBox(color: Color(0x55081626))),
+                  for (final pin in _spot.entries)
+                    Positioned(
+                      left: pin.value.dx - 31,
+                      top: pin.value.dy - 31,
+                      width: 62,
+                      height: 62,
+                      child: Center(
+                        child: Container(
+                          width: here == pin.key ? 55 : 41,
+                          height: here == pin.key ? 55 : 41,
+                          decoration: BoxDecoration(
+                            shape: BoxShape.circle,
+                            color: Gilt.evergreen,
+                            border: Border.all(color: here == pin.key ? Gilt.paper : Gilt.amber, width: 2),
+                            boxShadow: [
+                              const BoxShadow(offset: Offset(0, 4), color: Color(0x780d1916), blurRadius: 5),
+                              if (here == pin.key) const BoxShadow(color: Gilt.amber, blurRadius: 10, spreadRadius: 4),
+                            ],
+                          ),
+                          alignment: Alignment.center,
+                          child: KingdomArms(pin.key, height: here == pin.key ? 41 : 30),
+                        ),
+                      ),
+                    ),
+                ],
+              ),
+            ),
           ),
         ),
-        textDirection: TextDirection.ltr,
-      )..layout();
-      final o = Offset(x - tp.width / 2, y - tp.height + 3);
-      tp.paint(canvas, o);
-      TextPainter(
-          text: TextSpan(
-            text: name,
-            style: TextStyle(fontFamily: 'Fell', fontSize: size, letterSpacing: 0.6, color: ink),
-          ),
-          textDirection: TextDirection.ltr,
-        )
-        ..layout()
-        ..paint(canvas, o);
-    }
-    // a compass rose
-    canvas.drawCircle(const Offset(356, 26), 14, fill(0xFFF5F2EA));
-    canvas.drawCircle(const Offset(356, 26), 14, stroke(0xFF5C574D, 1));
-    canvas.drawPath(
-      Path()
-        ..moveTo(356, 15)
-        ..lineTo(359, 26)
-        ..lineTo(356, 37)
-        ..lineTo(353, 26)
-        ..close(),
-      fill(0xFF1C1B19),
-    );
-    if (night) canvas.drawRect(const Rect.fromLTWH(0, 0, 390, 282), fill(0x33101820));
-    canvas.restore();
-  }
-
-  void _grauwacht(Canvas c) {
-    for (final (x, top, w, col) in const [
-      (150.0, 46.0, 44.0, 0xFF8A8477),
-      (186.0, 40.0, 52.0, 0xFF9A9488),
-      (226.0, 56.0, 36.0, 0xFF8A8477),
-    ]) {
-      final base = top + w * 0.88;
-      final m = Path()
-        ..moveTo(x, base)
-        ..lineTo(x + w / 2, top)
-        ..lineTo(x + w, base)
-        ..close();
-      c.drawPath(m, fill(col));
-      c.drawPath(m, stroke(0xFF3F3B34, 1.2));
-      final cap = Path()
-        ..moveTo(x + w / 2 - w * 0.18, top + w * 0.3)
-        ..lineTo(x + w / 2, top)
-        ..lineTo(x + w / 2 + w * 0.18, top + w * 0.3)
-        ..lineTo(x + w / 2 + w * 0.08, top + w * 0.36)
-        ..lineTo(x + w / 2, top + w * 0.3)
-        ..lineTo(x + w / 2 - w * 0.08, top + w * 0.36)
-        ..close();
-      c.drawPath(cap, fill(0xFFFCFBF7));
-    }
-    // falling snow
-    for (final (x, y0, p) in const [
-      (160.0, 30.0, 0.0),
-      (198.0, 24.0, .5),
-      (230.0, 34.0, .2),
-      (250.0, 28.0, .7),
-      (215.0, 16.0, .35),
-    ]) {
-      final f = ((s / 5) + p) % 1;
-      c.drawCircle(
-        Offset(x + osc(3, p) * 2, y0 + f * 34),
-        1.5,
-        fill(0xFFFCFBF7)..color = paper.withValues(alpha: sin(pi * f)),
-      );
-    }
-    // the road from Aldmere up to the pass
-    final road = Path()
-      ..moveTo(196, 132)
-      ..cubicTo(200, 112, 206, 98, 210, 86);
-    _dash(c, road, stroke(0xFF2F5D3A, 2), 4, 5, -(s * 15) % 9);
-  }
-
-  void _aldmere(Canvas c) {
-    // smoke from the chimney
-    for (final p in const [0.0, .5]) {
-      final f = ((s / 4) + p) % 1;
-      c.drawCircle(
-        Offset(176 + f * 6, 118 - f * 18),
-        2 + f * 2.5,
-        fill(0xFFCFC9BA)..color = const Color(0xFFCFC9BA).withValues(alpha: (1 - f) * .8),
-      );
-    }
-    c.drawRect(const Rect.fromLTWH(172, 112, 8, 10), fill(0xFF5C574D));
-    for (final r in const [
-      Rect.fromLTWH(180, 120, 34, 24),
-      Rect.fromLTWH(174, 114, 10, 30),
-      Rect.fromLTWH(210, 114, 10, 30),
-    ]) {
-      c.drawRect(r, fill(0xFFFCFBF7));
-      c.drawRect(r, stroke(0xFF1C1B19, 1.4)..strokeCap = StrokeCap.butt);
-    }
-    for (final x in const [174.0, 210.0]) {
-      for (var i = 0; i < 3; i++) {
-        c.drawRect(Rect.fromLTWH(x + i * 4, 112, 2, 2), fill(0xFF1C1B19));
-      }
-    }
-    c.drawPath(
-      Path()
-        ..moveTo(193, 144)
-        ..lineTo(193, 136)
-        ..arcToPoint(const Offset(201, 136), radius: const Radius.circular(4))
-        ..lineTo(201, 144)
-        ..close(),
-      fill(0xFF1C1B19),
-    );
-    c.drawLine(const Offset(197, 120), const Offset(197, 100), stroke(0xFF1C1B19, 1.4));
-    // the flag in the wind
-    final wave = osc(1.6) * 1.6;
-    c.drawPath(
-      Path()
-        ..moveTo(197.7, 100)
-        ..quadraticBezierTo(205, 100 + wave, 212, 100)
-        ..lineTo(208, 104.5)
-        ..lineTo(212, 109)
-        ..quadraticBezierTo(205, 109 + wave, 197.7, 109)
-        ..close(),
-      fill(0xFF1F3F73),
+        const Embers(),
+      ],
     );
   }
-
-  void _beaumarais(Canvas c) {
-    c.drawRect(const Rect.fromLTWH(85, 168, 10, 20), fill(0xFFFCFBF7));
-    c.drawRect(const Rect.fromLTWH(85, 168, 10, 20), stroke(0xFF1C1B19, 1.3)..strokeCap = StrokeCap.butt);
-    c.drawPath(
-      Path()
-        ..moveTo(83, 170)
-        ..lineTo(90, 162)
-        ..lineTo(97, 170)
-        ..close(),
-      fill(0xFF8E1B16),
-    );
-    // the mill turns
-    c.save();
-    c.translate(90, 165);
-    c.rotate(s / 6 * 2 * pi);
-    for (var i = 0; i < 4; i++) {
-      c.drawLine(Offset.zero, const Offset(0, -15), stroke(0xFF5C574D, 1.6));
-      c.drawRect(const Rect.fromLTWH(0, -15, 4, 9), fill(0xFFFCFBF7));
-      c.drawRect(const Rect.fromLTWH(0, -15, 4, 9), stroke(0xFF5C574D, 1)..strokeCap = StrokeCap.butt);
-      c.rotate(pi / 2);
-    }
-    c.restore();
-    for (final (x, y) in const [
-      (60.0, 150.0),
-      (66.0, 152.0),
-      (72.0, 150.0),
-      (58.0, 140.0),
-      (64.0, 142.0),
-      (70.0, 140.0),
-    ]) {
-      c.drawCircle(Offset(x, y), 2, fill(0xFF5A2A6B));
-    }
-  }
-
-  void _valdoro(Canvas c) {
-    c.save();
-    c.translate(168, 232);
-    c.rotate(s / 24 * 2 * pi);
-    c.drawCircle(Offset.zero, 8, fill(0xFFD9B861));
-    c.drawCircle(Offset.zero, 8, stroke(0xFF9A7B2C, 1.2));
-    for (var i = 0; i < 8; i++) {
-      c.drawLine(const Offset(0, -14), const Offset(0, -19), stroke(0xFF9A7B2C, 1.6));
-      c.rotate(pi / 4);
-    }
-    c.restore();
-    for (final (x, y) in const [(202.0, 236.0), (216.0, 246.0), (232.0, 236.0)]) {
-      c.drawLine(Offset(x, y + 5), Offset(x, y + 10), stroke(0xFF5C574D, 1.4));
-      c.drawCircle(Offset(x, y), 5, fill(0xFF6E7F4E));
-      c.drawCircle(Offset(x, y), 5, stroke(0xFF3F4A2C, .8));
-    }
-    // heat over the plain
-    final a = .25 + (osc(3) + 1) / 2 * .35;
-    for (final (x, y) in const [(140.0, 214.0), (196.0, 220.0)]) {
-      final p = Path()
-        ..moveTo(x, y)
-        ..relativeQuadraticBezierTo(6, -3, 12, 0)
-        ..relativeQuadraticBezierTo(6, 3, 12, 0);
-      c.drawPath(p, stroke(0xFFC9A27E, 1.2)..color = const Color(0xFFC9A27E).withValues(alpha: a));
-    }
-  }
-
-  void _alvamar(Canvas c) {
-    // the beam sweeps
-    final beam = ((osc(4) + 1) / 2);
-    c.save();
-    c.translate(306, 180);
-    c.scale(.4 + beam * .6, 1);
-    c.drawPath(
-      Path()
-        ..moveTo(0, 0)
-        ..lineTo(60, -16)
-        ..lineTo(60, 16)
-        ..close(),
-      fill(0xFFF4E3A6)..color = const Color(0xFFF4E3A6).withValues(alpha: .2 + beam * .7),
-    );
-    c.restore();
-    final tower = Path()
-      ..moveTo(298, 206)
-      ..lineTo(301, 180)
-      ..lineTo(309, 180)
-      ..lineTo(312, 206)
-      ..close();
-    c.drawPath(tower, fill(0xFFFCFBF7));
-    c.drawPath(tower, stroke(0xFF1C1B19, 1.3));
-    c.drawLine(const Offset(300, 196), const Offset(312, 196), stroke(0xFF8E1B16, 3)..strokeCap = StrokeCap.butt);
-    c.drawLine(const Offset(301, 188), const Offset(311, 188), stroke(0xFF8E1B16, 3)..strokeCap = StrokeCap.butt);
-    c.drawRect(
-      const Rect.fromLTWH(301, 174, 8, 6),
-      fill(0xFFD9B861)..color = Color.lerp(const Color(0xFFB89A3C), const Color(0xFFFFE68A), beam)!,
-    );
-    c.drawPath(
-      Path()
-        ..moveTo(300, 174)
-        ..lineTo(305, 169)
-        ..lineTo(310, 174)
-        ..close(),
-      fill(0xFF1C1B19),
-    );
-    // the ship rocks on the swell
-    c.save();
-    c.translate(360, 240 + osc(3.2) * 2);
-    c.rotate(osc(3.2, .25) * .07);
-    c.drawPath(
-      Path()
-        ..moveTo(-14, -4)
-        ..lineTo(14, -4)
-        ..lineTo(9, 3)
-        ..lineTo(-9, 3)
-        ..close(),
-      fill(0xFF6B4F3A),
-    );
-    c.drawLine(const Offset(0, -4), const Offset(0, -26), stroke(0xFF1C1B19, 1.3));
-    c.drawPath(
-      Path()
-        ..moveTo(1, -24)
-        ..lineTo(11, -8)
-        ..lineTo(1, -8)
-        ..close(),
-      fill(0xFFFCFBF7),
-    );
-    c.drawPath(
-      Path()
-        ..moveTo(-1, -22)
-        ..lineTo(-9, -8)
-        ..lineTo(-1, -8)
-        ..close(),
-      fill(0xFFFCFBF7),
-    );
-    c.restore();
-  }
-
-  void _dash(Canvas canvas, Path path, Paint paint, double on, double off, double phase) {
-    for (final m in path.computeMetrics()) {
-      var d = phase % (on + off);
-      if (d > 0) d -= on + off;
-      while (d < m.length) {
-        final a = max(0.0, d), b = min(m.length, d + on);
-        if (b > a) canvas.drawPath(m.extractPath(a, b), paint);
-        d += on + off;
-      }
-    }
-  }
-
-  @override
-  bool shouldRepaint(_WorldPainter old) => old.s != s || old.here != here || old.night != night;
 }
 
 // ---------------------------------------------------------------------------- a kingdom's road
@@ -1153,21 +752,21 @@ class KingdomScreen extends StatelessWidget {
                   ),
                   onTap: () => Navigator.of(context).pop(),
                   child: Container(
-                    height: 48,
-                    padding: const EdgeInsets.fromLTRB(12, 0, 16, 0),
+                    height: 44,
+                    padding: const EdgeInsets.fromLTRB(10, 0, 14, 0),
                     decoration: BoxDecoration(
-                      color: pal.elevated,
-                      border: Border.all(color: pal.borderStrong),
-                      borderRadius: BorderRadius.circular(Rad.pill),
+                      color: const Color(0xFFFCFBF7),
+                      border: Border.all(color: const Color(0xFFCFC9BA)),
+                      borderRadius: BorderRadius.circular(22),
                     ),
                     child: Row(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        CodexIcon(Glyph.arrowQuill, size: 18, color: pal.ink),
+                        const Icon(Icons.arrow_back, size: 18, color: Color(0xFF1C1B19)),
                         const SizedBox(width: 6),
                         Text(
                           tr('Peta', 'Map', 'Mapa', 'Carte', 'Karte', 'Mapa'),
-                          style: T.body(15, pal.ink),
+                          style: T.body(15, const Color(0xFF1C1B19)),
                         ),
                       ],
                     ),
@@ -1209,52 +808,12 @@ class KingdomScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 14),
                 for (var i = 0; i <= Engine.maxRank; i++)
-                  Rise(
-                    delay: Dur.step * i,
-                    child: _PlaceRow(i, rank, places[i]),
-                  ),
+                  Rise(delay: Dur.step * i, child: _PlaceRow(i, rank, places[i])),
                 const SizedBox(height: 16),
                 const FightCard(),
                 const SizedBox(height: 12),
-                // Guild (tab 1) holds Laws, Speaking, Listening, Reading, Writing, Exams & Training Ground for this kingdom
-                FolioCard(
-                  onTap: () {
-                    Navigator.of(context).pop();
-                    Shell.tab.value = 1;
-                  },
-                  label: '${tr('Guild', 'Guild', 'Gremio', 'Guilde', 'Gilde', 'Guilda')} · ${k.name}',
-                  padding: const EdgeInsets.fromLTRB(14, 12, 12, 12),
-                  child: Row(
-                    children: [
-                      CodexIcon(Glyph.guild, size: 22, color: look.accent),
-                      const SizedBox(width: 12),
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              '${tr('Guild', 'Guild', 'Gremio', 'Guilde', 'Gilde', 'Guilda')} · ${k.name}',
-                              style: T.display(20, pal.ink),
-                            ),
-                            Text(
-                              tr(
-                                'Hukum, Speaking, Listening, Reading, Writing & Ujian',
-                                'Laws, Speaking, Listening, Reading, Writing & Exam',
-                                'Leyes, Oral, Escucha, Lectura, Escritura y Examen',
-                                'Lois, Oral, Écoute, Lecture, Écriture et Examen',
-                                'Gesetze, Sprechen, Hören, Lesen, Schreiben & Prüfung',
-                                'Leis, Fala, Escuta, Leitura, Escrita e Exame',
-                              ),
-                              style: T.body(14, pal.muted),
-                            ),
-                          ],
-                        ),
-                      ),
-                      const SizedBox(width: 8),
-                      CodexIcon(Glyph.arrowQuill, flipX: true, size: 18, color: pal.muted),
-                    ],
-                  ),
-                ),
+                // the kingdom's laws: its grammar, Decree by Decree
+                const LawCard(),
                 const SizedBox(height: 16),
                 InkButton(
                   rank >= Engine.maxRank
@@ -1327,7 +886,7 @@ class _Tile extends StatelessWidget {
         decoration: BoxDecoration(
           color: pal.field,
           border: Border.all(color: pal.line),
-          borderRadius: BorderRadius.circular(Rad.folio),
+          borderRadius: BorderRadius.circular(10),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -1508,16 +1067,16 @@ class _KingdomRoadState extends State<KingdomRoad> with TickerProviderStateMixin
                 child: IgnorePointer(
                   // its own layer: the drifting fog repaints every frame, the road under it does not
                   child: RepaintBoundary(
-                  child: AnimatedBuilder(
-                    animation: _life,
-                    builder: (context, _) => CustomPaint(
-                      painter: FogPainter(
-                        (App.I.engine.dueCount / Engine.gateShut).clamp(0.0, 1.0),
-                        Look.of(context).calm ? 0 : _life.value,
-                        pal.bg,
+                    child: AnimatedBuilder(
+                      animation: _life,
+                      builder: (context, _) => CustomPaint(
+                        painter: FogPainter(
+                          (App.I.engine.dueCount / Engine.gateShut).clamp(0.0, 1.0),
+                          Look.of(context).calm ? 0 : _life.value,
+                          pal.bg,
+                        ),
                       ),
                     ),
-                  ),
                   ),
                 ),
               ),
@@ -1532,6 +1091,7 @@ class _KingdomRoadState extends State<KingdomRoad> with TickerProviderStateMixin
               left: (hero.dx - 18) * k,
               top: (hero.dy - 46) * k,
               child: HeroSprite(
+                jobId: g.job.id,
                 garb: g.job.garb,
                 tier: g.job.tier,
                 weapon: g.tone('weapon'),
@@ -1934,11 +1494,7 @@ class LadderPage extends StatelessWidget {
               Press(
                 onTap: () => Navigator.of(context).pop(),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(
-                  width: 48,
-                  height: 48,
-                  child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
-                ),
+                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
               ),
               Expanded(
                 child: Text(
@@ -1972,10 +1528,7 @@ class LadderPage extends StatelessWidget {
                 ),
                 const SizedBox(height: 12),
                 for (var r = Engine.maxRank; r >= 0; r--)
-                  Rise(
-                    delay: Dur.step * (Engine.maxRank - r),
-                    child: _LadderRung(r, rank, english ? app.banner : ''),
-                  ),
+                  Rise(delay: Dur.step * (Engine.maxRank - r), child: _LadderRung(r, rank, english ? app.banner : '')),
                 const SizedBox(height: 12),
                 if (english)
                   Text(
@@ -2037,7 +1590,7 @@ class _LadderRung extends StatelessWidget {
       decoration: BoxDecoration(
         color: pal.field,
         border: Border.all(color: here ? pal.tincture(r) : pal.line, width: here ? 2 : 1),
-        borderRadius: BorderRadius.circular(Rad.folio),
+        borderRadius: BorderRadius.circular(10),
       ),
       child: Row(
         children: [

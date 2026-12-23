@@ -14,7 +14,9 @@ import 'root.dart';
 import 'hero.dart' show familyName;
 import 'hikayat.dart';
 import 'motion.dart';
+import 'pixel.dart' show garbTint;
 import 'fx.dart';
+import 'art.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -49,10 +51,40 @@ class ChronicleTab extends StatelessWidget {
     final counts = [for (final d in days) d[0] + d[1]];
     final today = days.last;
     final events = e.events;
+    final job = App.I.game.job;
     return TabBody(
+      cover: StoryCover(
+        day: 'study',
+        night: 'study',
+        jewel: garbTint(job.garb),
+        child: Container(
+          padding: const EdgeInsets.only(left: 18, top: 10),
+          decoration: const BoxDecoration(
+            gradient: LinearGradient(colors: [Color(0xef0a2320), Color(0xae071913), Colors.transparent]),
+          ),
+          child: Row(
+            children: [
+              Expanded(
+                flex: 3,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Label(App.I.kingdom.name, color: Gilt.light),
+                    const SizedBox(height: 6),
+                    Text(
+                      tr('Kronik', 'Chronicle', 'Crónica', 'Chronique', 'Chronik', 'Crônica'),
+                      style: T.display(32, Gilt.paper),
+                    ),
+                  ],
+                ),
+              ),
+              Flexible(flex: 2, child: Portrait(job.id, size: 142)),
+            ],
+          ),
+        ),
+      ),
       children: [
-        Label(tr('Kronik', 'Chronicle', 'Crónica', 'Chronique', 'Chronik', 'Crônica')),
-        const SizedBox(height: 6),
+        const SizedBox(height: 23),
         // the day's line opens with an illuminated initial, like a page of a chronicle
         Illuminated(
           today[0] + today[1] == 0
@@ -127,7 +159,7 @@ class ChronicleTab extends StatelessWidget {
           ),
         ],
         const SizedBox(height: 18),
-        Label(
+        ChapterLabel(
           tr(
             'Empat minggu terakhir',
             'The last four weeks',
@@ -168,7 +200,7 @@ class ChronicleTab extends StatelessWidget {
           ],
         ),
         const SizedBox(height: 22),
-        Label(tr('Peristiwa', 'Events', 'Sucesos', 'Événements', 'Ereignisse', 'Acontecimentos')),
+        ChapterLabel(tr('Peristiwa', 'Events', 'Sucesos', 'Événements', 'Ereignisse', 'Acontecimentos')),
         const SizedBox(height: 4),
         if (events.isEmpty)
           Padding(

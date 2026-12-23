@@ -470,7 +470,7 @@ class MainActivity : FlutterActivity() {
                         startActivityForResult(i, REQ_OPEN)
                     } catch (_: ActivityNotFoundException) {
                         openResult = null
-                        result.success(null)
+                        result.success(mapOf("status" to "error"))
                     }
                 }
                 else -> result.notImplemented()
@@ -520,15 +520,10 @@ class MainActivity : FlutterActivity() {
                 val r = openResult ?: return
                 openResult = null
                 if (resultCode != Activity.RESULT_OK || uri == null) return r.success(null)
-                try {
-                    val text = contentResolver.openInputStream(uri)?.use { s ->
-                        val bytes = s.readBytes()
-                        if (bytes.size > MAX_BACKUP) null else String(bytes, Charsets.UTF_8)
-                    }
-                    r.success(text)
-                } catch (e: Exception) {
-                    r.success(null)
-                }
+                Thread {
+                    val result = readBackup { contentResolver.openInputStream(uri) }
+                    main.post { r.success(result) }
+                }.start()
             }
         }
     }
@@ -601,6 +596,5 @@ class MainActivity : FlutterActivity() {
         private const val REQ_OPEN = 4102
         private const val REQ_AUDIO_STT = 4103
         private const val REQ_AUDIO_REC = 4104
-        private const val MAX_BACKUP = 32 * 1024 * 1024
     }
 }

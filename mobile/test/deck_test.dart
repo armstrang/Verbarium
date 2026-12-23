@@ -124,8 +124,20 @@ void formsAndChips() {
         expect(c['${x.before}[${x.correct}]${x.after}'] ?? '', isNotEmpty, reason: '$l: ${x.id}');
       }
     }
-    glosses['tide'] = ['marea', 'marée'];
-    const w = Word('tide', ['tide'], 'n', 'pasang surut', 'The ___ came in.', 1, [], 'the rise and fall of the sea');
+    final extras = DeckText();
+    extras.glosses['tide'] = ['marea', 'marée'];
+    final w = Word(
+      'tide',
+      ['tide'],
+      'n',
+      'pasang surut',
+      'The ___ came in.',
+      1,
+      [],
+      'the rise and fall of the sea',
+      false,
+      extras,
+    );
     for (final (code, want) in const [
       ('id', 'pasang surut'),
       ('en', 'the rise and fall of the sea'),
@@ -136,7 +148,6 @@ void formsAndChips() {
       expect(w.gloss, want, reason: code);
     }
     lang.code = 'id';
-    glosses.remove('tide');
   });
 
   group('kingdoms of other languages', () {
@@ -161,18 +172,18 @@ void formsAndChips() {
           expect(w.accepts(w.forms.single.toUpperCase()), isTrue, reason: 'typing ignores case: ${w.id}');
         }
         expect(words.map((w) => w.id).toSet().length, d.byId.length);
-        expect(transOf(words.first.id), isNotEmpty);
+        expect(words.first.trans, isNotEmpty);
       });
     }
   });
 
   test('more sentences: a review goes round the word\'s sentences, each with one gap and its own form', () {
-    moreSentences.clear();
+    final extras = DeckText();
     for (final f in Directory('assets/deck/more').listSync().whereType<File>()) {
-      parseMore(f.readAsStringSync());
+      parseMore(f.readAsStringSync(), extras);
     }
-    expect(moreSentences.length, greaterThanOrEqualTo(360), reason: 'every King word has two more');
-    final words = core();
+    expect(extras.moreSentences.length, greaterThanOrEqualTo(360), reason: 'every King word has two more');
+    final words = coreWords(extras: extras);
     final abscond = words.firstWhere((w) => w.id == 'abscond');
     expect(abscond.variant(0), same(abscond));
     final v1 = abscond.variant(1), v2 = abscond.variant(2);
@@ -186,6 +197,5 @@ void formsAndChips() {
         expect(w.variant(n).parts.length, 2, reason: w.id);
       }
     }
-    moreSentences.clear();
   });
 }

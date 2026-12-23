@@ -15,6 +15,8 @@ import '../engine/jobs.dart';
 import 'lore.dart';
 import 'root.dart';
 import 'run.dart' show runRoute;
+import 'art.dart';
+import 'pixel.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -38,7 +40,14 @@ class Coronation extends StatelessWidget {
   Widget build(BuildContext context) {
     final look = Look.of(context);
     // a coronation is held by candlelight; its button is gold
-    return Look(pal: Pal.night, rank: Engine.maxRank, calm: look.calm, stamp: look.stamp, child: _Crowning(this));
+    return Look(
+      pal: Pal.night,
+      rank: Engine.maxRank,
+      calm: look.calm,
+      avatar: look.avatar,
+      stamp: look.stamp,
+      child: _Crowning(this),
+    );
   }
 }
 
@@ -53,8 +62,6 @@ class _Crowning extends StatefulWidget {
 class _CoronationState extends State<_Crowning> with TickerProviderStateMixin {
   late final AnimationController _c = AnimationController(vsync: this, duration: Dur.ceremony);
 
-  /// the candle breathing and the rays turning, for as long as the page is open
-  late final AnimationController _air = AnimationController(vsync: this, duration: Dur.sky);
   bool _horn = false, _crowned = false, _sealed = false, _started = false;
 
   @override
@@ -67,7 +74,7 @@ class _CoronationState extends State<_Crowning> with TickerProviderStateMixin {
       App.I.sfx('fanfare', 0.8);
       return;
     }
-    _air.repeat();
+
     _c.addListener(() {
       if (!_horn && _c.value > 0.2) {
         _horn = true;
@@ -90,7 +97,7 @@ class _CoronationState extends State<_Crowning> with TickerProviderStateMixin {
   @override
   void dispose() {
     _c.dispose();
-    _air.dispose();
+
     super.dispose();
   }
 
@@ -129,7 +136,7 @@ class _CoronationState extends State<_Crowning> with TickerProviderStateMixin {
       child: Leaf(
         padding: const EdgeInsets.fromLTRB(24, 8, 24, 12),
         child: AnimatedBuilder(
-          animation: Listenable.merge([_c, _air]),
+          animation: _c,
           builder: (context, _) {
             final turn = _span(0.2, 0.42, Curves.easeInOutCubic); // the shield turns over
             final grow = _span(0.06, 0.42, Curves.easeOutBack);
@@ -138,7 +145,7 @@ class _CoronationState extends State<_Crowning> with TickerProviderStateMixin {
             final drop = _span(0.5, 0.64, Curves.bounceOut); // the crown comes down onto the shield
             final seal = _span(0.84, 0.94, Curves.easeOutBack);
             final end = _span(0.92, 1.0);
-            final breath = look.calm ? 0.5 : 0.5 + 0.5 * sin(_air.value * 2 * pi * 4);
+            final breath = look.calm ? 0.5 : 0.5 + 0.5 * sin(_c.value * 2 * pi * 4);
             return LayoutBuilder(
               builder: (context, box) => SingleChildScrollView(
                 child: ConstrainedBox(
@@ -169,15 +176,23 @@ class _CoronationState extends State<_Crowning> with TickerProviderStateMixin {
                             alignment: Alignment.center,
                             clipBehavior: Clip.none,
                             children: [
+                              const Positioned.fill(
+                                child: ClipRRect(
+                                  borderRadius: BorderRadius.all(Radius.circular(16)),
+                                  child: Vista('hall', night: 'hall'),
+                                ),
+                              ),
+                              const SunDial(201),
+                              const Positioned.fill(child: Embers()),
                               Positioned.fill(
                                 child: RepaintBoundary(
                                   child: CustomPaint(
                                     painter: _RaysPainter(
                                       _span(0.36, 0.7),
-                                      _c.value + _air.value,
+                                      _c.value + _c.value,
                                       pal.gold,
                                       pal.gold,
-                                      spin: look.calm ? 0 : _air.value * 2 * pi,
+                                      spin: look.calm ? 0 : _c.value * 2 * pi,
                                       glow: 0.12 + 0.08 * breath,
                                     ),
                                   ),
@@ -192,7 +207,18 @@ class _CoronationState extends State<_Crowning> with TickerProviderStateMixin {
                                     transform: Matrix4.diagonal3Values(flip, 1, 1),
                                     child: Opacity(
                                       opacity: _span(0.04, 0.14),
-                                      child: Shield(showNew ? rank : rank - 1, width: 124),
+                                      child: showNew && job != null
+                                          ? HeroSprite(
+                                              jobId: job.id,
+                                              garb: job.garb,
+                                              tier: job.tier,
+                                              livery: App.I.livery,
+                                              pose: HeroPose.cheer,
+                                              size: 154,
+                                              weapon: App.I.game.tone('weapon'),
+                                              cloak: App.I.game.tone('cloak'),
+                                            )
+                                          : Shield(showNew ? rank : rank - 1, width: 124),
                                     ),
                                   ),
                                 ),
@@ -202,7 +228,7 @@ class _CoronationState extends State<_Crowning> with TickerProviderStateMixin {
                                 offset: Offset(0, -86 - 120 * (1 - drop)),
                                 child: Opacity(
                                   opacity: _span(0.5, 0.54, Curves.linear),
-                                  child: CustomPaint(size: const Size(84, 40), painter: _CrownPainter(pal.gold)),
+                                  child: const Art('crown', size: 61),
                                 ),
                               ),
                             ],
@@ -387,44 +413,6 @@ class _CoronationState extends State<_Crowning> with TickerProviderStateMixin {
 }
 
 /// a gold crown of three points, each tipped with a pearl
-class _CrownPainter extends CustomPainter {
-  final Color gold;
-  _CrownPainter(this.gold);
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final w = size.width, h = size.height;
-    final body = Path()
-      ..moveTo(0, h * 0.28)
-      ..lineTo(w * 0.22, h * 0.62)
-      ..lineTo(w * 0.5, h * 0.08)
-      ..lineTo(w * 0.78, h * 0.62)
-      ..lineTo(w, h * 0.28)
-      ..lineTo(w * 0.92, h)
-      ..lineTo(w * 0.08, h)
-      ..close();
-    canvas.drawPath(body, Paint()..color = gold);
-    canvas.drawPath(
-      body,
-      Paint()
-        ..color = const Color(0xFF9A7B2C)
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = 1.5
-        ..strokeJoin = StrokeJoin.round,
-    );
-    canvas.drawRect(Rect.fromLTWH(w * 0.08, h * 0.8, w * 0.84, h * 0.08), Paint()..color = const Color(0xFF9A7B2C));
-    final pearl = Paint()..color = const Color(0xFFF1EBDD);
-    for (final p in [Offset(0, h * 0.28), Offset(w * 0.5, h * 0.08), Offset(w, h * 0.28)]) {
-      canvas.drawCircle(p, 3.6, pearl);
-    }
-    canvas.drawCircle(Offset(w * 0.5, h * 0.66), 4, Paint()..color = const Color(0xFF8E1B16));
-  }
-
-  @override
-  bool shouldRepaint(_CrownPainter old) => old.gold != gold;
-}
-
-/// Rays that open behind the shield, and a little gold dust rising.
 class _RaysPainter extends CustomPainter {
   final double open, time, spin, glow;
   final Color ray, dust;

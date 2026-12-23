@@ -12,10 +12,9 @@ import '../app/native.dart';
 import '../data/deck.dart';
 import '../data/store.dart';
 import 'realm.dart';
-import 'icons.dart';
 import 'motion.dart';
-import 'surfaces.dart';
 import 'widget_style.dart';
+import 'avatar_picker.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -40,11 +39,7 @@ class SettingsPage extends StatelessWidget {
                   Press(
                     onTap: () => Navigator.of(context).pop(),
                     label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                    child: SizedBox(
-                      width: 48,
-                      height: 48,
-                      child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
-                    ),
+                    child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
                   ),
                   Expanded(
                     child: Text(
@@ -52,6 +47,7 @@ class SettingsPage extends StatelessWidget {
                       style: T.display(27, pal.ink),
                     ),
                   ),
+                  const ChangeAvatar(compact: true),
                 ],
               ),
               Expanded(
@@ -132,7 +128,7 @@ class SettingsPage extends StatelessWidget {
                         Row(
                           children: [
                             _Step(
-                              Glyph.minus,
+                              Icons.remove,
                               tr('Kurangi', 'Fewer', 'Menos', 'Moins', 'Weniger', 'Menos'),
                               app.perDay > 5 ? () => app.put('perDay', app.perDay - 5) : null,
                             ),
@@ -140,7 +136,7 @@ class SettingsPage extends StatelessWidget {
                               child: Center(child: Text('${app.perDay}', style: T.display(34, pal.ink))),
                             ),
                             _Step(
-                              Glyph.plus,
+                              Icons.add,
                               tr('Tambah', 'More', 'Más', 'Plus', 'Mehr', 'Mais'),
                               app.perDay < 40 ? () => app.put('perDay', app.perDay + 5) : null,
                             ),
@@ -394,6 +390,44 @@ class SettingsPage extends StatelessWidget {
                       [
                         InkButton(
                           tr(
+                            'Ulangi ${app.kingdom.name}',
+                            'Restart ${app.kingdom.name}',
+                            'Reiniciar ${app.kingdom.name}',
+                            'Recommencer ${app.kingdom.name}',
+                            '${app.kingdom.name} neu starten',
+                            'Recomeçar ${app.kingdom.name}',
+                          ),
+                          outline: true,
+                          onTap: () async {
+                            final name = app.kingdom.name;
+                            final yes = await confirm(
+                              context,
+                              title: tr(
+                                'Ulangi $name?',
+                                'Restart $name?',
+                                '¿Reiniciar $name?',
+                                'Recommencer $name ?',
+                                '$name neu starten?',
+                                'Recomeçar $name?',
+                              ),
+                              text: tr(
+                                'Hanya kemajuan di $name yang dihapus permanen. Kerajaan lain dan catatan widget tetap tersimpan.',
+                                'Only progress in $name will be erased permanently. Other kingdoms and widget history stay.',
+                                'Solo se borrará para siempre el progreso en $name. Se conservan los demás reinos y el historial del widget.',
+                                'Seule ta progression en $name sera effacée définitivement. Les autres royaumes et l’historique du widget restent.',
+                                'Nur der Fortschritt in $name wird endgültig gelöscht. Andere Königreiche und der Widget-Verlauf bleiben erhalten.',
+                                'Só o progresso em $name será apagado para sempre. Os outros reinos e o histórico do widget ficam.',
+                              ),
+                              yes: tr('Hapus', 'Erase', 'Borrar', 'Effacer', 'Löschen', 'Apagar'),
+                            );
+                            if (yes && app.kingdom.name == name && !await app.resetRealm() && context.mounted) {
+                              await _unchanged(context);
+                            }
+                          },
+                        ),
+                        const SizedBox(height: 12),
+                        InkButton(
+                          tr(
                             'Hapus semua kemajuan',
                             'Erase all progress',
                             'Borrar todo el progreso',
@@ -414,16 +448,16 @@ class SettingsPage extends StatelessWidget {
                                 'Apagar todo o progresso?',
                               ),
                               text: tr(
-                                'Gelar, kata yang sudah kukuh dan seluruh kronikmu hilang. Ini tidak bisa dibatalkan.',
-                                'Your title, your solid words and your whole chronicle will be gone. This cannot be undone.',
-                                'Tu título, tus palabras firmes y toda tu crónica desaparecerán. No se puede deshacer.',
-                                'Ton titre, tes mots ancrés et toute ta chronique disparaîtront. C’est irréversible.',
-                                'Dein Titel, deine gefestigten Wörter und deine ganze Chronik sind dann weg. Das lässt sich nicht rückgängig machen.',
-                                'Seu título, suas palavras firmes e toda a sua crônica vão sumir. Não dá para desfazer.',
+                                'Semua kerajaan akan dimulai ulang. Gelar, kata, kronik, streak dan jawaban widget akan dihapus. Pengaturan tetap tersimpan. Ini tidak bisa dibatalkan.',
+                                'All kingdoms will start over. Titles, words, chronicles, streaks and widget answers will be erased. Settings stay. This cannot be undone.',
+                                'Se reiniciarán todos los reinos. Se borrarán títulos, palabras, crónicas, rachas y respuestas del widget. Se conservarán los ajustes. Es irreversible.',
+                                'Tous les royaumes repartiront à zéro. Titres, mots, chroniques, séries et réponses du widget seront effacés. Tes réglages seront conservés. C’est irréversible.',
+                                'Alle Königreiche beginnen neu. Titel, Wörter, Chroniken, Serien und Widget-Antworten werden unwiderruflich gelöscht. Die Einstellungen bleiben erhalten.',
+                                'Todos os reinos recomeçarão. Títulos, palavras, crônicas, sequências e respostas do widget serão apagados. As configurações ficam. Não dá para desfazer.',
                               ),
                               yes: tr('Hapus', 'Erase', 'Borrar', 'Effacer', 'Löschen', 'Apagar'),
                             );
-                            if (yes) await app.resetProgress();
+                            if (yes && !await app.resetProgress() && context.mounted) await _unchanged(context);
                           },
                         ),
                       ],
@@ -502,11 +536,53 @@ String backupSummary(Map<String, dynamic> d) {
   ].join('\n');
 }
 
+Future<void> _unchanged(BuildContext context) => notice(
+  context,
+  title: tr(
+    'Kemajuan tidak diubah',
+    'Progress unchanged',
+    'Progreso sin cambios',
+    'Progression inchangée',
+    'Fortschritt unverändert',
+    'Progresso inalterado',
+  ),
+  text: tr(
+    'Perubahan gagal disimpan. Periksa ruang penyimpanan dan coba lagi.',
+    'Could not save changes. Check storage space and try again.',
+    'No se guardaron los cambios. Comprueba el espacio y vuelve a intentarlo.',
+    'Échec de l’enregistrement. Vérifie l’espace libre et réessaie.',
+    'Speichern fehlgeschlagen. Prüfe den Speicherplatz und versuche es erneut.',
+    'Não foi possível salvar. Verifique o espaço e tente novamente.',
+  ),
+);
+
 /// Cadangan: a backup file read back, checked, and put in place of this phone's progress after a yes
 Future<void> restoreBackup(BuildContext context) async {
-  final text = await Native.backupOpen();
-  if (!context.mounted || text == null) return;
-  final d = Store.fromBackup(text);
+  final file = await Native.backupOpen();
+  if (!context.mounted || file.status == 'cancel') return;
+  if (file.status == 'large') {
+    await notice(
+      context,
+      title: tr(
+        'Berkas terlalu besar',
+        'File too large',
+        'Archivo demasiado grande',
+        'Fichier trop volumineux',
+        'Datei zu groß',
+        'Arquivo muito grande',
+      ),
+      text: tr(
+        'Pilih cadangan berukuran maksimal 32 MiB.',
+        'Choose a backup of at most 32 MiB.',
+        'Elige una copia de hasta 32 MiB.',
+        'Choisis une sauvegarde de 32 MiB maximum.',
+        'Wähle eine Sicherung mit höchstens 32 MiB.',
+        'Escolha um backup de até 32 MiB.',
+      ),
+    );
+    return;
+  }
+  final d = Store.fromBackup(file.text ?? '');
   if (d == null) {
     await notice(
       context,
@@ -545,7 +621,7 @@ Future<void> restoreBackup(BuildContext context) async {
     yes: tr('Pulihkan', 'Restore', 'Restaurar', 'Restaurer', 'Wiederherstellen', 'Restaurar'),
   );
   if (!yes) return;
-  await App.I.restore(d);
+  if (!await App.I.restore(d) && context.mounted) await _unchanged(context);
 }
 
 /// a group of settings on its own card, with its name above it
@@ -556,6 +632,7 @@ class _Group extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final pal = Look.of(context).pal;
     return Rise(
       child: Padding(
         padding: const EdgeInsets.only(top: 18),
@@ -563,8 +640,13 @@ class _Group extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Padding(padding: const EdgeInsets.only(left: 4, bottom: 8), child: Label(title)),
-            FolioCard(
+            Container(
               padding: const EdgeInsets.fromLTRB(14, 10, 14, 12),
+              decoration: BoxDecoration(
+                color: pal.field,
+                border: Border.all(color: pal.line),
+                borderRadius: BorderRadius.circular(12),
+              ),
               child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: children),
             ),
           ],
@@ -607,7 +689,7 @@ class _Choice extends StatelessWidget {
     return Container(
       decoration: BoxDecoration(
         border: Border.all(color: pal.ink, width: 1.5),
-        borderRadius: BorderRadius.circular(Rad.folio),
+        borderRadius: BorderRadius.circular(3),
       ),
       child: Column(
         children: [
@@ -658,10 +740,10 @@ class _Choice extends StatelessWidget {
 }
 
 class _Step extends StatelessWidget {
-  final Glyph glyph;
+  final IconData icon;
   final String label;
   final VoidCallback? onTap;
-  const _Step(this.glyph, this.label, this.onTap);
+  const _Step(this.icon, this.label, this.onTap);
 
   @override
   Widget build(BuildContext context) {
@@ -674,9 +756,9 @@ class _Step extends StatelessWidget {
         height: 48,
         decoration: BoxDecoration(
           border: Border.all(color: onTap == null ? pal.line : pal.ink, width: 1.5),
-          borderRadius: BorderRadius.circular(Rad.folio),
+          borderRadius: BorderRadius.circular(3),
         ),
-        child: Center(child: CodexIcon(glyph, size: 20, color: onTap == null ? pal.muted : pal.ink)),
+        child: Icon(icon, color: onTap == null ? pal.muted : pal.ink),
       ),
     );
   }
@@ -710,7 +792,7 @@ class _Toggle extends StatelessWidget {
                 decoration: BoxDecoration(
                   color: value ? pal.ink : Colors.transparent,
                   border: Border.all(color: pal.ink, width: 1.5),
-                  borderRadius: BorderRadius.circular(Rad.folio),
+                  borderRadius: BorderRadius.circular(3),
                 ),
                 child: Container(width: 20, height: 20, color: value ? pal.bg : pal.ink),
               ),
@@ -752,7 +834,7 @@ class _Link extends StatelessWidget {
         child: Row(
           children: [
             Expanded(child: Text(text, style: T.body(17.5, pal.ink))),
-            CodexIcon(Glyph.arrowQuill, flipX: true, size: 18, color: pal.muted),
+            Icon(Icons.chevron_right, color: pal.muted),
           ],
         ),
       ),
@@ -776,11 +858,7 @@ class LicencesPage extends StatelessWidget {
               Press(
                 onTap: () => Navigator.of(context).pop(),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(
-                  width: 48,
-                  height: 48,
-                  child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
-                ),
+                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
               ),
               Expanded(
                 child: Text(
@@ -923,11 +1001,7 @@ class PrivacyPage extends StatelessWidget {
               Press(
                 onTap: () => Navigator.of(context).pop(),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(
-                  width: 48,
-                  height: 48,
-                  child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
-                ),
+                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
               ),
               Expanded(
                 child: Text(
@@ -1078,11 +1152,7 @@ class _SupportPageState extends State<SupportPage> {
               Press(
                 onTap: () => Navigator.of(context).pop(),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(
-                  width: 48,
-                  height: 48,
-                  child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink)),
-                ),
+                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
               ),
               Expanded(
                 child: Text(
@@ -1194,7 +1264,8 @@ class _SupportPageState extends State<SupportPage> {
 /// The coin on Today, left of the settings: opens Dukung Verbarium when the app came from the Play Store; anywhere
 /// else it only says where donations can be made (no connection is opened)
 class DonateButton extends StatelessWidget {
-  const DonateButton({super.key});
+  final Color? color;
+  const DonateButton({super.key, this.color});
 
   static String get label => tr(
     'Dukung Verbarium',
@@ -1235,7 +1306,7 @@ class DonateButton extends StatelessWidget {
       child: SizedBox(
         width: 48,
         height: 48,
-        child: Center(child: CodexIcon(Glyph.coin, color: pal.goldInk, size: 22)),
+        child: Icon(Icons.monetization_on_outlined, color: color ?? pal.gold, size: 24),
       ),
     );
   }
@@ -1299,7 +1370,7 @@ class ExamGroup extends StatelessWidget {
               'Datum wählen',
               'Escolher data',
             ),
-            child: SizedBox(width: 48, height: 48, child: Center(child: CodexIcon(Glyph.calendar, size: 22, color: pal.ink))),
+            child: SizedBox(width: 48, height: 48, child: Icon(Icons.event, color: pal.ink)),
           ),
           if (days != null)
             Press(
@@ -1312,7 +1383,7 @@ class ExamGroup extends StatelessWidget {
                 'Datum löschen',
                 'Apagar data',
               ),
-              child: SizedBox(width: 48, height: 48, child: Center(child: CodexIcon(Glyph.crossMark, size: 20, color: pal.ink))),
+              child: SizedBox(width: 48, height: 48, child: Icon(Icons.close, color: pal.ink)),
             ),
         ],
       ),

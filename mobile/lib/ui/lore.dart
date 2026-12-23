@@ -8,9 +8,10 @@ import '../app/app.dart';
 import '../app/lang.dart';
 import '../engine/jobs.dart';
 import '../engine/lore.dart';
-import 'icons.dart';
 import 'pixel.dart';
+import 'fx.dart' show SpellAffinities;
 import 'run.dart' show runRoute;
+import 'art.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -18,24 +19,36 @@ Widget _figure(BuildContext context, Job job, {double size = 132, HeroPose pose 
   final pal = Look.of(context).pal;
   final g = App.I.game;
   return Container(
-    width: size * 1.3,
+    width: size * 1.85,
     height: size * 1.4,
-    alignment: Alignment.bottomCenter,
-    padding: const EdgeInsets.only(bottom: 10),
+    clipBehavior: Clip.antiAlias,
     decoration: BoxDecoration(
       color: pal.field,
-      border: Border.all(color: pal.ink, width: 1.5),
-      borderRadius: BorderRadius.circular(Rad.folio),
+      border: Border.all(color: pal.gold, width: 1.5),
+      borderRadius: BorderRadius.circular(16),
     ),
-    child: HeroSprite(
-      garb: job.garb,
-      tier: job.tier,
-      weapon: g.tone('weapon'),
-      shield: g.tone('shield'),
-      cloak: g.tone('cloak'),
-      livery: App.I.livery,
-      pose: pose,
-      size: size,
+    child: Stack(
+      fit: StackFit.loose,
+      alignment: Alignment.bottomCenter,
+      children: [
+        const Positioned.fill(child: Vista('dawn', night: 'dusk')),
+        Positioned(bottom: 6, child: SunDial(size * 1.25)),
+        if (pose == HeroPose.idle)
+          Portrait(job.id, size: size * 1.36)
+        else
+          HeroSprite(
+            jobId: job.id,
+            garb: job.garb,
+            tier: job.tier,
+            weapon: g.tone('weapon'),
+            shield: g.tone('shield'),
+            cloak: g.tone('cloak'),
+            livery: App.I.livery,
+            pose: pose,
+            size: size,
+          ),
+        const Positioned.fill(child: Embers()),
+      ],
     ),
   );
 }
@@ -76,6 +89,7 @@ class JobIntro extends StatelessWidget {
                   Center(child: _figure(context, job, pose: HeroPose.cheer)),
                   const SizedBox(height: 18),
                   Text(job.name, textAlign: TextAlign.center, style: T.display(34, pal.ink)),
+                  SpellAffinities(CombatArt.of(job.id), color: pal.ink),
                   Text(
                     rankNames[rank],
                     textAlign: TextAlign.center,
@@ -159,7 +173,7 @@ class LorePage extends StatelessWidget {
               Press(
                 onTap: () => Navigator.of(context).pop(),
                 label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-                child: SizedBox(width: 48, height: 48, child: Center(child: CodexIcon(Glyph.arrowQuill, size: 22, color: pal.ink))),
+                child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
               ),
               Expanded(
                 child: Text(
@@ -173,9 +187,10 @@ class LorePage extends StatelessWidget {
             child: ListView(
               padding: const EdgeInsets.fromLTRB(8, 8, 8, 28),
               children: [
-                Center(child: _figure(context, job, size: 108)),
+                Center(child: _figure(context, job, size: 136)),
                 const SizedBox(height: 14),
                 Text(job.name, textAlign: TextAlign.center, style: T.display(30, pal.ink)),
+                SpellAffinities(CombatArt.of(job.id), color: pal.ink),
                 Text(
                   rankNames[rank],
                   textAlign: TextAlign.center,

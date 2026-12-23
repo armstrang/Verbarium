@@ -4,7 +4,107 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import '../app/lang.dart';
+import 'pixel.dart';
 import 'theme.dart';
+
+part 'elemental_magic.dart';
+
+/// Trails are drawn in hero-height units. Only this transparent layer updates
+/// during a swing; the backdrop and the question stay out of the repaint.
+class WeaponTrail extends CustomPainter {
+  final Animation<double> clock;
+  final FightingStyle style;
+  final CombatArt art;
+  final String sprite;
+  final Offset origin, target;
+  final double scale;
+  final bool hurt;
+
+  WeaponTrail(
+    this.clock,
+    this.style, {
+    required this.art,
+    required this.sprite,
+    required this.origin,
+    required this.target,
+    required this.scale,
+    required this.hurt,
+  }) : super(repaint: clock);
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final t = clock.value;
+    if (scale <= 0 || t <= 0 || t >= 1) return;
+    final frame = BattleFrame(style, t, hurt: hurt, art: art);
+    final color = hurt ? const Color(0xffff8060) : art.tint;
+    canvas.save();
+    canvas.clipRect(Offset.zero & size);
+    canvas.translate(origin.dx, origin.dy);
+    canvas.scale(scale);
+    final end = (target - origin) / scale;
+    if (hurt) {
+      canvas.translate(-.06, .1);
+      canvas.scale(-1, 1);
+      _slash(canvas, color, min(1, t * 5), frame.recoil);
+    } else if (style.ranged) {
+      if (style == FightingStyle.bow) {
+        if (art == CombatArt.truthsayer && frame.recovery > 0) {
+          canvas.translate(end.dx, end.dy);
+          _ring(canvas, color, .39 * frame.recovery, max(0, 1 - frame.recovery * 2.7));
+        }
+      } else {
+        final cast = SpellCast(sprite, frame);
+        final start = cast.origin * 1.125;
+        canvas.translate(start.dx, start.dy);
+        _SpellPaint(canvas, art).launch(end - start, frame, cast);
+      }
+    } else if (frame.recovery > 0 && (style == FightingStyle.spear || style == FightingStyle.mace)) {
+      canvas.translate(end.dx, end.dy);
+      _ring(canvas, color, .39 * frame.recovery, max(0, 1 - frame.recovery * 2.7));
+    }
+    canvas.restore();
+  }
+
+  void _slash(Canvas canvas, Color color, double progress, double opacity) {
+    if (progress <= 0 || opacity <= 0) return;
+    canvas.save();
+    canvas.translate(-.23, 0);
+    canvas.rotate(-1.25 + progress * 1.98);
+    final paint = Paint();
+    // Concentric, tapering edges around a narrow hot core.
+    for (final width in [.09, .045, .017]) {
+      final blade = Path()
+        ..moveTo(.39, .08)
+        ..quadraticBezierTo(.44, -.38, -.23, -.46)
+        ..quadraticBezierTo(.44 - width * 2, -.32, .39, .08);
+      paint.color = width < .02
+          ? Colors.white.withValues(alpha: opacity)
+          : color.withValues(alpha: opacity * (width > .05 ? .44 : .94));
+      canvas.drawPath(blade, paint);
+    }
+    canvas.restore();
+  }
+
+  void _ring(Canvas canvas, Color color, double radius, double opacity) {
+    final paint = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = .012
+      ..color = color.withValues(alpha: opacity);
+    canvas.drawCircle(Offset.zero, radius, paint);
+  }
+
+  @override
+  bool shouldRepaint(WeaponTrail old) =>
+      clock != old.clock ||
+      sprite != old.sprite ||
+      style != old.style ||
+      art != old.art ||
+      origin != old.origin ||
+      target != old.target ||
+      scale != old.scale ||
+      hurt != old.hurt;
+}
 
 /// Dust kicked up under a landing: a few square motes thrown sideways and up, fading as they settle.
 /// [t] runs 0 → 1; [px] is the size of one pixel of the sprite, so the motes match its grain.
