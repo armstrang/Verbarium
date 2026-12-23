@@ -25,7 +25,7 @@ import 'settings.dart';
 import 'motion.dart';
 import 'fx.dart';
 import 'art.dart';
-import 'guild.dart' show ArenaGuildSection, GuildCard, GuildDue;
+import 'guild.dart' show ArenaGuildSection, GuildDue;
 import 'avatar_picker.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -1110,24 +1110,44 @@ class Shell extends StatefulWidget {
 
 class _ShellState extends State<Shell> {
   int get _tab => Shell.tab.value;
+  String _guildKey = '';
 
-  void _moved() => setState(() {});
+  void _moved() {
+    if (mounted) setState(() {});
+  }
+
+  void _syncGuildDue() {
+    final app = App.I;
+    final nextKey = '${app.realm}:${app.banner}:${app.engine.rank}';
+    if (nextKey == _guildKey) return;
+    _guildKey = nextKey;
+    GuildDue.refresh();
+  }
 
   @override
   void initState() {
     super.initState();
     Shell.tab.value = 0; // a new shell (a new start) opens on Today
     Shell.tab.addListener(_moved);
+    GuildDue.count.addListener(_moved);
+    WidgetsBinding.instance.addPostFrameCallback((_) => _syncGuildDue());
   }
 
   @override
   void dispose() {
     Shell.tab.removeListener(_moved);
+    GuildDue.count.removeListener(_moved);
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
+    final app = App.I;
+    final nextKey = '${app.realm}:${app.banner}:${app.engine.rank}';
+    if (nextKey != _guildKey) {
+      _guildKey = nextKey;
+      WidgetsBinding.instance.addPostFrameCallback((_) => GuildDue.refresh());
+    }
     final look = Look.of(context);
     final names = [
       tr('Hari ini', 'Today', 'Hoy', 'Aujourd’hui', 'Heute', 'Hoje'),
@@ -1136,10 +1156,11 @@ class _ShellState extends State<Shell> {
       tr('Kronik', 'Chronicle', 'Crónica', 'Chronique', 'Chronik', 'Crônica'),
     ];
     final arena = tr('Arena', 'Arena', 'Arena', 'Arène', 'Arena', 'Arena');
+    final arenaDot = GuildDue.count.value > 0 || app.game.fightOpen;
     final icons = [
-      KingdomArms(App.I.realm, height: 30),
+      KingdomArms(app.realm, height: 30),
       const Art('compass', size: 34),
-      PortraitCoin(App.I.game.job.id, size: 31),
+      PortraitCoin(app.game.job.id, size: 31),
       const Art('journal', size: 36),
     ];
     const pages = [Today(), RealmWorld(), HeroTab(), ChronicleTab()];
@@ -1184,7 +1205,10 @@ class _ShellState extends State<Shell> {
                           title: arena,
                           icon: const Art('swords', size: 48),
                           raised: true,
-                          onTap: () => Navigator.of(context).push(paperRoute<void>(context, const _ArenaGate())),
+                          dot: arenaDot,
+                          onTap: () => Navigator.of(context)
+                              .push(paperRoute<void>(context, const _ArenaGate()))
+                              .then((_) => GuildDue.refresh()),
                         ),
                       _DockItem(
                         title: names[i],
@@ -1211,7 +1235,7 @@ class _ShellState extends State<Shell> {
 class _DockItem extends StatelessWidget {
   final String title;
   final Widget icon;
-  final bool selected, raised;
+  final bool selected, raised, dot;
   final VoidCallback onTap;
   const _DockItem({
     required this.title,
@@ -1219,11 +1243,24 @@ class _DockItem extends StatelessWidget {
     required this.onTap,
     this.selected = false,
     this.raised = false,
+    this.dot = false,
   });
 
   @override
   Widget build(BuildContext context) {
     final duration = Dur.of(Dur.enter, Look.of(context).calm);
+    final medallion = Container(
+      width: 57,
+      height: 57,
+      padding: const EdgeInsets.all(3),
+      decoration: BoxDecoration(
+        shape: BoxShape.circle,
+        color: Gilt.evergreen,
+        border: Border.all(color: Gilt.amber, width: 2),
+        boxShadow: const [BoxShadow(color: Gilt.rule, spreadRadius: 1)],
+      ),
+      child: icon,
+    );
     return Expanded(
       child: Press(
         label: title,
@@ -1256,17 +1293,26 @@ class _DockItem extends StatelessWidget {
                       curve: Ease.seal,
                       scale: selected ? 1.1 : 1,
                       child: raised
-                          ? Container(
-                              width: 57,
-                              height: 57,
-                              padding: const EdgeInsets.all(3),
-                              decoration: BoxDecoration(
-                                shape: BoxShape.circle,
-                                color: Gilt.evergreen,
-                                border: Border.all(color: Gilt.amber, width: 2),
-                                boxShadow: const [BoxShadow(color: Gilt.rule, spreadRadius: 1)],
-                              ),
-                              child: icon,
+                          ? Stack(
+                              clipBehavior: Clip.none,
+                              children: [
+                                medallion,
+                                if (dot)
+                                  Positioned(
+                                    top: 1,
+                                    right: 1,
+                                    child: Container(
+                                      key: const Key('arena-dock-dot'),
+                                      width: 11,
+                                      height: 11,
+                                      decoration: BoxDecoration(
+                                        shape: BoxShape.circle,
+                                        color: Gilt.amber,
+                                        border: Border.all(color: const Color(0xff0b2825), width: 2),
+                                      ),
+                                    ),
+                                  ),
+                              ],
                             )
                           : icon,
                     ),
@@ -2188,7 +2234,6 @@ class _TodayState extends State<Today> {
           ),
         ],
         if (g.ledger != null) LedgerCard(g.ledger!),
-        const Padding(padding: EdgeInsets.only(top: 12), child: GuildCard()),
         const Padding(padding: EdgeInsets.only(top: 12), child: LawCard()),
         if (advice.isNotEmpty) ...[
           const SizedBox(height: 16),

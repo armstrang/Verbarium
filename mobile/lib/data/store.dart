@@ -233,6 +233,27 @@ class Store {
     ];
   }
 
+  /// guild daily completion counts (`guild.doneDay`) across every kingdom, Aldmere's first
+  List<Map> allGuildDays() {
+    if (_parent != null) return _parent.allGuildDays();
+    final realms = data['realms'];
+    Map? doneOf(Object? node) {
+      if (node is! Map) return null;
+      final g = node['guild'];
+      if (g is! Map) return null;
+      final d = g['doneDay'];
+      return d is Map ? d : null;
+    }
+
+    final en = doneOf(data);
+    return [
+      if (en != null) en,
+      if (realms is Map)
+        for (final r in realms.values)
+          if (doneOf(r) case final d?) d,
+    ];
+  }
+
   Map<String, dynamic> map(String key) {
     // every kingdom shares the settings
     if (key == 'set' && _parent != null) return _parent.map('set');

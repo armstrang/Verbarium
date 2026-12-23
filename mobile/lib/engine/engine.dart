@@ -442,10 +442,15 @@ class Engine {
   (int, Set<String>) _streak() {
     final logs = store.allLogs();
     final widget = store.widgetDays();
+    final guildDays = store.allGuildDays();
     bool active(DateTime x) {
       final key = dayKey(x.millisecondsSinceEpoch);
       // ten answers in the home-screen widget keep a day too
       if (((widget[key] as num?) ?? 0) >= widgetStreak) return true;
+      // one completed Guild unit or exam keeps a day across all kingdoms
+      for (final m in guildDays) {
+        if (((m[key] as num?) ?? 0) >= 1) return true;
+      }
       for (final m in logs) {
         final v = m[key];
         if (v is List && v.length >= 2 && (v[0] as num) + (v[1] as num) > 0) return true;

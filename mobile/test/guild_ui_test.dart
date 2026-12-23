@@ -5,8 +5,11 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:verbarium/app/app.dart';
 import 'package:verbarium/app/native.dart';
 import 'package:verbarium/data/store.dart';
+import 'package:verbarium/ui/art.dart';
 import 'package:verbarium/ui/guild.dart';
+import 'package:verbarium/ui/guild_exam.dart';
 import 'package:verbarium/ui/guild_speak.dart';
+import 'package:verbarium/ui/law.dart';
 import 'package:verbarium/ui/root.dart';
 
 import 'screens_test.dart' as s;
@@ -19,9 +22,9 @@ void main() {
     await s.fonts();
   });
 
-  testWidgets('Today keeps the 5-slot dock and GuildCard opens GuildHub with 3 sub-tabs', (tester) async {
+  testWidgets('Today keeps clean 5-slot dock with LawCard, no GuildCard, and Arena dock gold dot', (tester) async {
     s.phone(tester);
-    final app = await s.learner(tester, rank: 1, stage: 0, share: 0.2, banner: 'ielts');
+    await s.learner(tester, rank: 1, stage: 0, share: 0.2, banner: 'ielts');
     await tester.pumpWidget(const VerbariumApp());
     await s.beat(tester, 900);
 
@@ -33,54 +36,30 @@ void main() {
     expect(find.text('Kronik'), findsOneWidget);
     expect(find.text('Guild'), findsNothing);
 
-    // Scroll to GuildCard on Today and open GuildHub
-    final guildCard = find.byType(GuildCard);
-    await tester.scrollUntilVisible(guildCard, 250, scrollable: find.byType(Scrollable).first);
-    await tester.ensureVisible(guildCard);
-    await s.beat(tester, 300);
-    expect(find.text('Balai Serikat'), findsOneWidget);
-    await tester.tap(guildCard);
-    await s.beat(tester, 700);
+    // Gold dot appears on the raised Arena medallion when Guild has due items / fight open
+    GuildDue.count.value = 3;
+    await s.beat(tester, 200);
+    expect(find.byKey(const Key('arena-dock-dot')), findsOneWidget);
 
-    expect(find.byType(GuildHub), findsOneWidget);
-    expect(find.textContaining('Aldmere · English'), findsOneWidget);
-    expect(find.textContaining('IELTS Academic'), findsOneWidget);
-    expect(find.text('Latihan'), findsOneWidget);
-    expect(find.text('Hukum'), findsOneWidget);
-    expect(find.text('Ujian'), findsOneWidget);
-
-    await tester.tap(find.text('Ujian'));
-    await s.beat(tester, 400);
-    expect(find.textContaining('Buka Balai Ujian (IELTS Academic)'), findsOneWidget);
-
-    await tester.runAsync(() => app.chooseBanner('toefl'));
-    await s.beat(tester, 600);
-    expect(find.textContaining('Buka Balai Ujian (TOEFL iBT)'), findsOneWidget);
-
-    await tester.runAsync(() => app.chooseRealm('fr'));
-    await s.beat(tester, 700);
-    expect(find.textContaining('Beaumarais · Français'), findsOneWidget);
-    expect(find.textContaining('Buka Balai Ujian (DELF & DALF)'), findsOneWidget);
-
-    // Return to Shell and verify Chronicle shows Hikayat for the active kingdom (Beaumarais)
-    await tester.tap(find.byIcon(Icons.arrow_back));
-    await s.beat(tester, 600);
-    await tester.tap(find.text('Kronik'));
-    await s.beat(tester, 700);
+    // Today stays clean: LawCard present, GuildCard removed
     await tester.scrollUntilVisible(
-      find.text('Hikayat Beaumarais'),
+      find.byType(LawCard),
       250,
       scrollable: find.byType(Scrollable).first,
     );
-    expect(find.text('Hikayat Beaumarais'), findsOneWidget);
+    expect(find.byType(LawCard), findsOneWidget);
+    expect(find.text('Balai Serikat'), findsNothing);
 
+    GuildDue.count.value = 0;
     await tester.pumpWidget(const SizedBox.shrink());
     await s.beat(tester);
   });
 
-  testWidgets('Arena mounts ArenaGuildSection below FightCard and opens Panggung Tutur', (tester) async {
+  testWidgets('Arena is sole Guild home with painted icons, banner/realm sync, StoryCover wings, and Hikayat', (
+    tester,
+  ) async {
     s.phone(tester);
-    await s.learner(tester, rank: 1, stage: 0, share: 0.3, banner: 'ielts');
+    final app = await s.learner(tester, rank: 1, stage: 0, share: 0.3, banner: 'ielts');
     await tester.pumpWidget(const VerbariumApp());
     await s.beat(tester, 900);
 
@@ -90,10 +69,24 @@ void main() {
     expect(find.text('Lawan Bandit Jalanan'), findsOneWidget);
     expect(find.byType(ArenaGuildSection), findsOneWidget);
     expect(find.text('BALAI SERIKAT'), findsOneWidget);
+    expect(find.textContaining('Aldmere · IELTS Academic'), findsWidgets);
     expect(find.text('Panggung Tutur'), findsOneWidget);
     expect(find.text('Balai Dengar'), findsOneWidget);
     expect(find.text('Balai Baca'), findsOneWidget);
     expect(find.text('Balai Tulis'), findsOneWidget);
+
+    // Verify all 4 painted Guild wing icons are rendered in Arena
+    final artNames = tester.widgetList<Art>(find.byType(Art)).map((a) => a.name).toSet();
+    expect(artNames, containsAll(['guild-speak', 'guild-listen', 'guild-read', 'guild-write']));
+
+    // Verify banner & realm sync inside ArenaGuildSection
+    await tester.runAsync(() => app.chooseBanner('toefl'));
+    await s.beat(tester, 600);
+    expect(find.textContaining('Aldmere · TOEFL iBT'), findsWidgets);
+
+    await tester.runAsync(() => app.chooseRealm('fr'));
+    await s.beat(tester, 700);
+    expect(find.textContaining('Beaumarais · DELF & DALF'), findsWidgets);
 
     await tester.scrollUntilVisible(
       find.text('Lapangan Latihan & Buronan'),
@@ -104,6 +97,17 @@ void main() {
     expect(find.text('Balai Hukum'), findsOneWidget);
     expect(find.text('Lapangan Latihan & Buronan'), findsOneWidget);
 
+    // Open Balai Ujian -> verify StoryCover lobby
+    await tester.ensureVisible(find.text('Balai Ujian'));
+    await s.beat(tester, 200);
+    await tester.tap(find.text('Balai Ujian'));
+    await s.beat(tester, 700);
+    expect(find.byType(GuildExamPage), findsOneWidget);
+    expect(find.byType(StoryCover), findsOneWidget);
+    await tester.tap(find.byIcon(Icons.arrow_back));
+    await s.beat(tester, 600);
+
+    // Open Panggung Tutur -> verify StoryCover list view
     await tester.scrollUntilVisible(
       find.text('Panggung Tutur'),
       -250,
@@ -114,6 +118,28 @@ void main() {
     await tester.tap(find.text('Panggung Tutur'));
     await s.beat(tester, 700);
     expect(find.byType(GuildSpeakPage), findsOneWidget);
+    expect(find.byType(StoryCover), findsOneWidget);
+    await tester.tap(find.byIcon(Icons.arrow_back));
+    await s.beat(tester, 600);
+
+    // Scroll Arena back to top and return to Shell to verify Chronicle shows Hikayat Beaumarais
+    await tester.scrollUntilVisible(
+      find.byIcon(Icons.arrow_back),
+      -300,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await tester.ensureVisible(find.byIcon(Icons.arrow_back));
+    await s.beat(tester, 200);
+    await tester.tap(find.byIcon(Icons.arrow_back));
+    await s.beat(tester, 600);
+    await tester.tap(find.text('Kronik'));
+    await s.beat(tester, 700);
+    await tester.scrollUntilVisible(
+      find.text('Hikayat Beaumarais'),
+      250,
+      scrollable: find.byType(Scrollable).first,
+    );
+    expect(find.text('Hikayat Beaumarais'), findsOneWidget);
 
     await tester.pumpWidget(const SizedBox.shrink());
     await s.beat(tester);

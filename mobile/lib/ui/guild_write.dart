@@ -12,6 +12,7 @@ import '../data/guild.dart';
 import '../engine/fsrs.dart';
 import '../engine/guild_engine.dart';
 import '../engine/writing_check.dart';
+import 'guild.dart' show GuildCoverStat, GuildWingCover;
 import 'icons.dart';
 import 'surfaces.dart';
 import 'theme.dart';
@@ -123,6 +124,9 @@ class _GuildWritePageState extends State<GuildWritePage> {
             if (!didPop && _active != null) setState(() => _active = null);
           },
           child: Leaf(
+            padding: (book != null && _active == null)
+                ? EdgeInsets.zero
+                : const EdgeInsets.fromLTRB(24, 16, 24, 16),
             child: book == null
                 ? Center(
                     child: Text(
@@ -145,6 +149,8 @@ class _GuildWritePageState extends State<GuildWritePage> {
     final maxOpen = app.engine.rank.clamp(0, GuildEngine.maxRank);
     if (_tier > maxOpen) _tier = maxOpen;
     final units = book.writeFor(_tier, banner: app.banner);
+    final tierDue = units.where((u) => eng.isDue(u.id)).length;
+    final tierSolid = units.where((u) => eng.solid(u.id)).length;
     final nextUnit = units.isEmpty
         ? null
         : units.firstWhere(
@@ -152,81 +158,96 @@ class _GuildWritePageState extends State<GuildWritePage> {
             orElse: () => units.firstWhere((u) => !eng.solid(u.id), orElse: () => units.first),
           );
 
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
+    return ListView(
+      padding: EdgeInsets.zero,
       children: [
-        Row(
-          children: [
-            Press(
-              onTap: () => Navigator.of(context).pop(),
-              label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-              child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
+        GuildWingCover(
+          scene: 'study',
+          art: 'guild-write',
+          title: tr('Balai Tulis', 'Writing Hall', 'Sala de escritura', 'Salle d’écriture', 'Schreibhalle', 'Sala de Escrita'),
+          subtitle: '${app.kingdom.name} · ${app.kingdom.language}',
+          stats: [
+            GuildCoverStat(
+              'books',
+              '$tierDue',
+              tr('menunggu', 'due', 'pendientes', 'à revoir', 'fällig', 'pendentes'),
             ),
-            const SizedBox(width: Space.xxs),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(tr('Balai Tulis', 'Writing Hall', 'Sala de escritura', 'Salle d’écriture', 'Schreibhalle', 'Sala de Escrita'), style: T.display(22, pal.ink)),
-                  Text('${app.kingdom.name} · ${app.kingdom.language}', style: T.body(13.5, pal.muted)),
-                ],
-              ),
+            GuildCoverStat(
+              'aegis',
+              '$tierSolid/${units.length}',
+              tr('kukuh', 'solid', 'firmes', 'ancrés', 'gefestigt', 'firmes'),
             ),
-            const SizedBox(width: Space.xs),
-            TierPickerPill(
-              tier: _tier,
-              maxUnlocked: maxOpen,
-              prefix: tr('Tingkat', 'Tier', 'Nivel', 'Rang', 'Stufe', 'Nível'),
-              onChanged: (t) => setState(() => _tier = t),
+            GuildCoverStat(
+              'crown',
+              rankNames[_tier],
+              tr('tingkat', 'tier', 'nivel', 'rang', 'Stufe', 'nível'),
             ),
           ],
+          onBack: () => Navigator.of(context).pop(),
         ),
-        const SizedBox(height: Space.sm),
-        if (nextUnit != null) ...[
-          InkButton(
-            tr(
-              'Mulai / Lanjut Unit →',
-              'Start / Continue Unit →',
-              'Iniciar / Seguir unidad →',
-              'Commencer / Continuer →',
-              'Einheit starten / fortsetzen →',
-              'Iniciar / Continuar unidade →',
-            ),
-            onTap: () => setState(() => _openUnit(nextUnit)),
-          ),
-          const SizedBox(height: Space.sm),
-        ],
-        Expanded(
-          child: ListView.separated(
-            itemCount: units.length,
-            separatorBuilder: (_, _) => const SizedBox(height: Space.sm),
-            itemBuilder: (_, i) {
-              final u = units[i];
-              final due = eng.isDue(u.id);
-              final solid = eng.solid(u.id);
-              return FolioCard(
-                strong: due,
-                accentEdge: solid ? pal.good : (due ? look.accent : null),
-                onTap: () => setState(() => _openUnit(u)),
-                child: Row(
-                  children: [
-                    CodexIcon(Glyph.quill, size: 22, color: look.accent),
-                    const SizedBox(width: Space.sm),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text('${u.rule.minWords}–${u.rule.maxWords} ${tr('kata', 'words', 'palabras', 'mots', 'Wörter', 'palavras')}', style: T.smallCaps(12, pal.muted)),
-                          const SizedBox(height: 2),
-                          Text(u.title, style: T.body(16, pal.ink, w: FontWeight.w700)),
-                        ],
-                      ),
-                    ),
-                    if (solid) CodexIcon(Glyph.waxCheck, size: 18, color: pal.good),
-                  ],
+        Padding(
+          padding: const EdgeInsets.fromLTRB(18, 18, 18, 28),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              if (nextUnit != null) ...[
+                InkButton(
+                  tr(
+                    'Mulai / Lanjut Unit →',
+                    'Start / Continue Unit →',
+                    'Iniciar / Seguir unidad →',
+                    'Commencer / Continuer →',
+                    'Einheit starten / fortsetzen →',
+                    'Iniciar / Continuar unidade →',
+                  ),
+                  onTap: () => setState(() => _openUnit(nextUnit)),
                 ),
-              );
-            },
+                const SizedBox(height: 16),
+              ],
+              Row(
+                children: [
+                  Expanded(
+                    child: ChapterLabel(
+                      tr('Daftar unit', 'Unit list', 'Lista de unidades', 'Liste des unités', 'Einheiten', 'Lista de unidades'),
+                    ),
+                  ),
+                  const SizedBox(width: 10),
+                  TierPickerPill(
+                    tier: _tier,
+                    maxUnlocked: maxOpen,
+                    prefix: tr('Tingkat', 'Tier', 'Nivel', 'Rang', 'Stufe', 'Nível'),
+                    onChanged: (t) => setState(() => _tier = t),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 10),
+              for (final u in units)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: FolioCard(
+                    strong: eng.isDue(u.id),
+                    accentEdge: eng.solid(u.id) ? pal.good : (eng.isDue(u.id) ? look.accent : null),
+                    onTap: () => setState(() => _openUnit(u)),
+                    child: Row(
+                      children: [
+                        CodexIcon(Glyph.quill, size: 22, color: look.accent),
+                        const SizedBox(width: Space.sm),
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text('${u.rule.minWords}–${u.rule.maxWords} ${tr('kata', 'words', 'palabras', 'mots', 'Wörter', 'palavras')}', style: T.smallCaps(12, pal.muted)),
+                              const SizedBox(height: 2),
+                              Text(u.title, style: T.body(16, pal.ink, w: FontWeight.w700)),
+                            ],
+                          ),
+                        ),
+                        if (eng.solid(u.id)) CodexIcon(Glyph.waxCheck, size: 18, color: pal.good),
+                      ],
+                    ),
+                  ),
+                ),
+            ],
           ),
         ),
       ],

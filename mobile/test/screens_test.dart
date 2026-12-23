@@ -471,6 +471,10 @@ void main() {
       'compass',
       'swords',
       'crown',
+      'guild-speak',
+      'guild-listen',
+      'guild-read',
+      'guild-write',
     ]) {
       expect(assets, contains('assets/illustrated/$asset.webp'));
     }

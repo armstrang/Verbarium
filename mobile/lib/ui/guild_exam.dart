@@ -15,6 +15,7 @@ import '../data/law.dart';
 import '../engine/guild_engine.dart';
 import '../engine/writing_check.dart';
 import 'chronicle.dart' show dateText;
+import 'guild.dart' show GuildCoverStat, GuildWingCover, guildExamLabel;
 import 'icons.dart';
 import 'surfaces.dart';
 import 'theme.dart';
@@ -396,6 +397,9 @@ class _GuildExamPageState extends State<GuildExamPage> {
             }
           },
           child: Leaf(
+            padding: (book != null && _active == null)
+                ? EdgeInsets.zero
+                : const EdgeInsets.fromLTRB(24, 16, 24, 16),
             child: book == null
                 ? Center(
                     child: Text(
@@ -417,33 +421,44 @@ class _GuildExamPageState extends State<GuildExamPage> {
     final eng = GuildEngine(app.store, book, clock: app.engine.now);
     final exams = book.examsFor(banner: app.banner);
     final hist = eng.examHistory;
+    final latestScore = hist.isEmpty ? '—' : '${hist.last['score']}%';
 
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
+    return ListView(
+      padding: EdgeInsets.zero,
       children: [
-        Row(
-          children: [
-            Press(
-              onTap: () => Navigator.of(context).pop(),
-              label: tr('Kembali', 'Back', 'Volver', 'Retour', 'Zurück', 'Voltar'),
-              child: SizedBox(width: 48, height: 48, child: Icon(Icons.arrow_back, color: pal.ink)),
+        GuildWingCover(
+          scene: 'court',
+          art: 'journal',
+          title: tr('Balai Ujian', 'Exam Hall', 'Sala de examen', 'Salle d’examen', 'Prüfungssaal', 'Sala de Exame'),
+          subtitle: '${app.kingdom.name} · ${guildExamLabel(app)}',
+          stats: [
+            GuildCoverStat(
+              'aegis',
+              latestScore,
+              tr('kesiapan', 'latest', 'último', 'dernier', 'zuletzt', 'último'),
             ),
-            const SizedBox(width: Space.xxs),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(tr('Balai Ujian', 'Exam Hall', 'Sala de examen', 'Salle d’examen', 'Prüfungssaal', 'Sala de Exame'), style: T.display(24, pal.ink)),
-                  Text('${app.kingdom.name} · ${app.realm == 'en' ? app.banner.toUpperCase() : app.kingdom.language}', style: T.body(13.5, pal.muted)),
-                ],
-              ),
+            GuildCoverStat(
+              'crown',
+              '${hist.length}',
+              tr('selesai', 'done', 'hechos', 'faits', 'fertig', 'feitos'),
+            ),
+            GuildCoverStat(
+              'books',
+              '${exams.length}',
+              tr('blueprint', 'packs', 'formatos', 'formats', 'Pakete', 'formatos'),
             ),
           ],
+          onBack: () => Navigator.of(context).pop(),
         ),
-        const SizedBox(height: Space.sm),
-        Expanded(
-          child: ListView(
+        Padding(
+          padding: const EdgeInsets.fromLTRB(18, 18, 18, 28),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
+              ChapterLabel(
+                tr('Format ujian', 'Exam formats', 'Formatos de examen', 'Formats d’examen', 'Prüfungsformate', 'Formatos de exame'),
+              ),
+              const SizedBox(height: 12),
               for (final bp in exams)
                 Padding(
                   padding: const EdgeInsets.only(bottom: Space.md),
@@ -476,8 +491,11 @@ class _GuildExamPageState extends State<GuildExamPage> {
                   ),
                 ),
               if (hist.isNotEmpty) ...[
-                Text(tr('RIWAYAT UJIAN', 'RECENT EXAMS', 'HISTORIAL', 'HISTORIQUE', 'LETZTE PRÜFUNGEN', 'HISTÓRICO'), style: T.smallCaps(12.5, pal.muted)),
-                const SizedBox(height: Space.xs),
+                const SizedBox(height: 6),
+                ChapterLabel(
+                  tr('Riwayat ujian', 'Recent exams', 'Historial', 'Historique', 'Letzte Prüfungen', 'Histórico'),
+                ),
+                const SizedBox(height: 10),
                 for (final h in hist.reversed.take(5))
                   Builder(
                     builder: (_) {

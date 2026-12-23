@@ -104,4 +104,61 @@ void main() {
     HomeWidget.applyTo(root: store, realm: 'en', deck: deck, engine: eng, game: game, answers: answers);
     expect(eng.streak, 1, reason: '10 widget answers at 01:30 AM must align with Engine._streak studyDay');
   });
+
+  test('Guild unit and exam completions keep the shared streak across kingdoms without touching vocab or rank', () {
+    final root = Store(MemoryBackend());
+    final frStore = root.realm('fr');
+    final deck = Deck(coreWords(), Deck.parseCollocs(File('assets/deck/collocations.txt').readAsStringSync()));
+    var clock = DateTime(2026, 11, 10, 21, 0).millisecondsSinceEpoch;
+    final enEng = Engine(root, deck, clock: () => clock);
+    final frEng = Engine(frStore, deck, clock: () => clock);
+    final book = GuildBook(
+      kingdom: 'fr',
+      speak: [
+        SpeakUnit(
+          id: 'fr-spk-streak-0',
+          tier: 0,
+          banner: 'both',
+          mode: 'read_aloud',
+          titles: const {'en': 'Test'},
+          prompts: const {'en': 'Read'},
+          say: 'Bonjour',
+          accept: const ['bonjour'],
+          tips: const {'en': 'Clear'},
+        ),
+      ],
+      listen: const [],
+      read: const [],
+      write: const [],
+      exams: const [],
+    );
+    final frGuild = GuildEngine(frStore, book, clock: () => clock);
+
+    expect(enEng.streak, 0);
+    expect(frEng.streak, 0);
+    final initialFresh = enEng.freshToday;
+
+    // Complete 1 Guild unit in Beaumarais (fr) -> streak lights up across all kingdoms
+    frGuild.rate('fr-spk-streak-0', GuildWing.speak, 0, Fsrs.good);
+    expect(frEng.streak, 1);
+    expect(enEng.streak, 1);
+
+    // Move to 01:30 AM next calendar day (still same studyDay before 04:00) -> still 1 day
+    clock = DateTime(2026, 11, 11, 1, 30).millisecondsSinceEpoch;
+    frGuild.rate('fr-spk-streak-0', GuildWing.speak, 0, Fsrs.good);
+    expect(enEng.streak, 1);
+
+    // Move to next studyDay after 04:00 and finish a Guild exam -> streak becomes 2
+    clock = DateTime(2026, 11, 11, 9, 0).millisecondsSinceEpoch;
+    frGuild.recordExam(mode: 'quick', tier: 0, score: 80, skills: const {'s': 80});
+    expect(enEng.streak, 2);
+    expect(frEng.streak, 2);
+
+    // Vocabulary FSRS, freshToday gate, and rank remain untouched
+    expect(enEng.freshToday, initialFresh);
+    expect(enEng.seenTotal, 0);
+    expect(enEng.rank, 0);
+    expect(frEng.seenTotal, 0);
+    expect(frEng.rank, 0);
+  });
 }
