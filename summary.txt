@@ -1,0 +1,7 @@
+run 60 97b04310a8ee4020792b39ec8db456dcd2064c21
+deck: success
+pub: success
+analyze: success
+test: success
+apk: success
+aab: success built
