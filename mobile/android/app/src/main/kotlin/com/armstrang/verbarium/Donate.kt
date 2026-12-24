@@ -144,6 +144,9 @@ class Donate(private val activity: Activity) : PurchasesUpdatedListener {
     }
 
     fun end() {
+        val pending = buying
+        buying = null
+        pending?.invoke("cancel")
         try {
             client.endConnection()
         } catch (_: Exception) {

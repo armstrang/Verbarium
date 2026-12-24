@@ -75,6 +75,7 @@ class _GuildListenPageState extends State<GuildListenPage> {
   }
 
   void _openUnit(ListenUnit u) {
+    if (_replays > 0) Native.speakStop();
     _tier = u.tier;
     _active = u;
     _idx = 0;
@@ -475,18 +476,23 @@ class _GuildListenPageState extends State<GuildListenPage> {
                     Press(
                       onTap: () => setState(() => _slow = !_slow),
                       label: '$rate×',
-                      child: Container(
-                        height: 36,
-                        padding: const EdgeInsets.symmetric(horizontal: 10),
-                        alignment: Alignment.center,
-                        decoration: BoxDecoration(
-                          color: _slow ? look.accent : pal.bg,
-                          borderRadius: BorderRadius.circular(Rad.folio),
-                          border: Border.all(color: _slow ? look.accent : pal.borderStrong),
-                        ),
-                        child: Text(
-                          '$rate×',
-                          style: T.numeric(13, _slow ? pal.onAccent : pal.ink, w: FontWeight.w700),
+                      child: ConstrainedBox(
+                        constraints: const BoxConstraints(minHeight: 48, minWidth: 48),
+                        child: Center(
+                          child: Container(
+                            height: 36,
+                            padding: const EdgeInsets.symmetric(horizontal: 10),
+                            alignment: Alignment.center,
+                            decoration: BoxDecoration(
+                              color: _slow ? look.accent : pal.bg,
+                              borderRadius: BorderRadius.circular(Rad.folio),
+                              border: Border.all(color: _slow ? look.accent : pal.borderStrong),
+                            ),
+                            child: Text(
+                              '$rate×',
+                              style: T.numeric(13, _slow ? pal.onAccent : pal.ink, w: FontWeight.w700),
+                            ),
+                          ),
                         ),
                       ),
                     ),

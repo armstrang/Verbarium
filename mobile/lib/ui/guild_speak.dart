@@ -40,6 +40,7 @@ class _GuildSpeakPageState extends State<GuildSpeakPage> with WidgetsBindingObse
   double _rms = 0;
   String _partial = '';
   SpeakMatchResult? _result;
+  int _lastXp = 0;
   String _statusNote = '';
   String _sttNotice = '';
   bool _drillDone = false;
@@ -176,12 +177,14 @@ class _GuildSpeakPageState extends State<GuildSpeakPage> with WidgetsBindingObse
     final app = App.I;
     if (u.id.startsWith('_drill_')) {
       _drillDone = true;
+      _lastXp = 0;
       app.sfx(res.fsrsGrade == Fsrs.again ? 'wrong' : 'seal');
       app.haptic(res.fsrsGrade == Fsrs.again ? Buzz.light : Buzz.medium);
       return;
     }
     final eng = GuildEngine(app.store, book, clock: app.engine.now);
     final rating = eng.rate(u.id, wing, u.tier, res.fsrsGrade, xpOverride: res.xp);
+    _lastXp = rating.xp;
     app.game.recordGuild('speak', score: res.ratio * 100, xp: rating.xp, speed: res.ratio >= 0.85 ? 90 : 65);
     app.sfx(res.fsrsGrade == Fsrs.again ? 'wrong' : 'seal');
     app.haptic(res.fsrsGrade == Fsrs.again ? Buzz.light : Buzz.medium);
@@ -231,6 +234,7 @@ class _GuildSpeakPageState extends State<GuildSpeakPage> with WidgetsBindingObse
     setState(() {
       _active = unit;
       _result = null;
+      _lastXp = 0;
       _drillDone = false;
       _partial = '';
       _statusNote = '';
@@ -404,6 +408,7 @@ class _GuildSpeakPageState extends State<GuildSpeakPage> with WidgetsBindingObse
       setState(() {
         _active = u;
         _result = null;
+        _lastXp = 0;
         _drillDone = false;
         _partial = '';
         _statusNote = '';
@@ -612,7 +617,15 @@ class _GuildSpeakPageState extends State<GuildSpeakPage> with WidgetsBindingObse
             const SizedBox(height: Space.xs),
             GhostButton(
               tr('Gunakan mode Shadowing manual', 'Use manual Shadowing instead', 'Usar Shadowing manual', 'Utiliser le mode Shadowing', 'Shadowing nutzen', 'Usar modo Shadowing'),
-              onTap: () => setState(() => _capability = 'shadow_only'),
+              onTap: () {
+                Native.sttStop();
+                setState(() {
+                  _listening = false;
+                  _rms = 0;
+                  _partial = '';
+                  _capability = 'shadow_only';
+                });
+              },
             ),
           ] else ...[
             FolioCard(
@@ -736,7 +749,7 @@ class _GuildSpeakPageState extends State<GuildSpeakPage> with WidgetsBindingObse
                       Text(
                         isDrill
                             ? '${(_result!.ratio * 100).round()}% · ${tr('Latihan bebas', 'Free drill', 'Práctica libre', 'Exercice libre', 'Freie Übung', 'Treino livre')}'
-                            : '${(_result!.ratio * 100).round()}% · +${_result!.xp} XP',
+                            : '${(_result!.ratio * 100).round()}% · +$_lastXp XP',
                         style: T.numeric(16, _result!.fsrsGrade == Fsrs.again ? pal.bad : pal.good, w: FontWeight.w700),
                       ),
                     ],
@@ -798,6 +811,7 @@ class _GuildSpeakPageState extends State<GuildSpeakPage> with WidgetsBindingObse
                       onTap: () => setState(() {
                         _active = nextUnit;
                         _result = null;
+                        _lastXp = 0;
                         _drillDone = false;
                         _partial = '';
                         _statusNote = '';
@@ -815,6 +829,7 @@ class _GuildSpeakPageState extends State<GuildSpeakPage> with WidgetsBindingObse
                           outline: true,
                           onTap: () => setState(() {
                             _result = null;
+                            _lastXp = 0;
                             _drillDone = false;
                             _partial = '';
                             _sttNotice = '';

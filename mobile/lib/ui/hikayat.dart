@@ -96,8 +96,13 @@ class _HikayatPageState extends State<HikayatPage> {
     final langName = _langLabel(realm);
     final rank = App.I.engine.rank;
     final tale = _open == null ? null : _tales[_open!];
-    return Leaf(
-      padding: const EdgeInsets.fromLTRB(16, 6, 16, 0),
+    return PopScope(
+      canPop: tale == null,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop && _open != null) setState(() => _open = null);
+      },
+      child: Leaf(
+        padding: const EdgeInsets.fromLTRB(16, 6, 16, 0),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -161,6 +166,7 @@ class _HikayatPageState extends State<HikayatPage> {
           ),
         ],
       ),
+    ),
     );
   }
 }
