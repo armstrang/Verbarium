@@ -1,0 +1,9 @@
+Running Gradle task 'bundleRelease'...                          
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 5616 bytes (99.7% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Caught exception: Already watching path: /home/runner/work/Verbarium/Verbarium/mobile/android
+Running Gradle task 'bundleRelease'...                             13.3s
+✓ Built build/app/outputs/bundle/release/app-release.aab (88.0MB)
+total 85916
+drwxr-xr-x 2 runner runner     4096 Dec 26 08:49 .
+drwxr-xr-x 3 runner runner     4096 Dec 26 08:49 ..
+-rw-r--r-- 1 runner runner 87966714 Dec 26 08:49 app-release.aab

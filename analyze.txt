@@ -1,0 +1,6 @@
+Analyzing mobile...                                             
+
+   info • Use the null-aware marker '?' rather than a null check via an 'if'. Try using '?' • lib/data/store.dart:250:7 • use_null_aware_elements
+   info • Use the null-aware marker '?' rather than a null check via an 'if'. Try using '?' • lib/data/store.dart:253:11 • use_null_aware_elements
+
+2 issues found. (ran in 9.0s)

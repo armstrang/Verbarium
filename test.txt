@@ -1,0 +1,247 @@
+00:00 +0: loading /home/runner/work/Verbarium/Verbarium/mobile/test/hikayat_test.dart
+00:00 +0: /home/runner/work/Verbarium/Verbarium/mobile/test/hikayat_test.dart: all 5 kingdoms have 7 Hikayat tales covering ranks 0..6
+00:00 +1: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: a new learner is a Petani with a day of new words and nothing to review
+00:00 +2: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: a word becomes solid once its stability passes a week; it comes back at the start of its day
+00:00 +3: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: only the first answer of a day moves memory; a miss brings the word back the next day
+00:00 +4: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: a quick unaided gap is easy and grows the word more than a slow one
+00:00 +5: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: intervals spread a little, and never pass the exam day
+00:00 +6: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: new words wait when the reviews pile up, and stop two weeks before the exam
+00:00 +7: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: a memory saved before FSRS is read with a difficulty from its lapses
+00:00 +8: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: help keeps a word from counting as solid
+00:00 +9: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: the daily limit holds, and the log and streak follow the days
+00:00 +10: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: a spare candle forgives one missed day a week, after four days of study; a second in the week does not
+00:00 +11: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: a spare candle is earned: one missed day after only three days of study breaks the streak
+00:00 +12: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: one streak is kept across the kingdoms: a day in Grauwacht carries Aldmere’s streak on
+00:00 +13: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: the coronation trial opens at 80 % solid, crowns at 26 of 30 and cools down after a failure
+00:00 +14: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: placement sets the rank and spreads the skipped words over the coming weeks
+00:00 +15: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: a title wavers when its reviews go badly and is lost if not defended in seven days
+00:00 +16: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: progress survives a restart
+00:00 +17: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: the gap counts most, building and choosing less; only the gap makes a word solid
+00:00 +18: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: three stages to a title: two sub-bosses, then the boss
+00:00 +19: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: memory growth tunes itself to the learner
+00:00 +20: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: banner words come early among the new words of a rank, one in every two
+00:00 +21: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: under the TOEFL banner the build question comes more often
+00:00 +22: /home/runner/work/Verbarium/Verbarium/mobile/test/engine_test.dart: a sitting opens and closes with likely wins, keeps six in ten gaps, and fits the length asked
+00:00 +23: /home/runner/work/Verbarium/Verbarium/mobile/test/speak_match_test.dart: exact and near-exact spoken matches award Fsrs.good
+00:00 +24: /home/runner/work/Verbarium/Verbarium/mobile/test/speak_match_test.dart: partial matches grade Fsrs.hard and poor or empty matches grade Fsrs.again
+00:00 +25: /home/runner/work/Verbarium/Verbarium/mobile/test/speak_match_test.dart: normalizes English contractions, accept variants, and French/DE/ES/PT diacritics
+00:00 +26: /home/runner/work/Verbarium/Verbarium/mobile/test/speak_match_test.dart: Shadowing fallback self-grade maps cleanly without fabricating STT ratios
+00:00 +27: /home/runner/work/Verbarium/Verbarium/mobile/test/speak_match_test.dart: 3-state word diff detects phonetic near-misses and extracts weakWords
+00:01 +28: /home/runner/work/Verbarium/Verbarium/mobile/test/privacy_test.dart: no Dart code talks to the network
+00:01 +29: /home/runner/work/Verbarium/Verbarium/mobile/test/privacy_test.dart: no Kotlin code talks to the network, and only Donate.kt uses Google Play Billing
+00:01 +30: /home/runner/work/Verbarium/Verbarium/mobile/test/privacy_test.dart: our own manifest asks for no network permission (Billing brings its own, only for donations)
+00:01 +31: /home/runner/work/Verbarium/Verbarium/mobile/test/privacy_test.dart: no plugin with network or tracking code is added
+00:01 +32: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: no timing is written outside Dur
+00:01 +33: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: leaving is quicker than arriving
+00:01 +34: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: calm motion makes a movement instant
+00:01 +35: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: paper does not bounce
+00:01 +36: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: a number counts up to its new value, and with calm motion is simply there
+00:01 +37: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: a number counts up to its new value, and with calm motion is simply there
+00:01 +38: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: a number counts up to its new value, and with calm motion is simply there
+00:01 +39: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: a number counts up to its new value, and with calm motion is simply there
+00:01 +40: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: a number counts up to its new value, and with calm motion is simply there
+00:01 +41: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: a number counts up to its new value, and with calm motion is simply there
+00:02 +42: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: candlelight is drawn only at night, and never with calm motion
+00:02 +43: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: joints retain their lengths at a fold, at full extension and beyond reach
+00:02 +44: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: a grounded lunge keeps a toe or the front sole fixed in stage space
+00:02 +45: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: a grounded lunge keeps a toe or the front sole fixed in stage space
+00:02 +46: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: the pelvis stays within both leg spans on takeoff, landing and recovery
+00:02 +47: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: a hit drives the upper body back without sliding either boot
+00:02 +48: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: a planted foot and the torso lead the hand before a heavy blow
+00:02 +49: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: each weapon lands on the hit cue and recovers before the next card
+00:02 +50: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: every job has a distinct challenge and a strike that returns to rest
+00:02 +51: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: lunges pivot on the rear toe and land the front foot before contact
+00:02 +52: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: swords, spears and daggers clear the floor and extend without locking the elbow
+00:02 +53: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: melee grips keep the bones and the weapon rigid through the entire stroke
+00:02 +54: /home/runner/work/Verbarium/Verbarium/mobile/test/guild_engine_test.dart: all 5 kingdoms parse curated guild units across all 7 tiers and exam blueprints
+00:02 +55: /home/runner/work/Verbarium/Verbarium/mobile/test/guild_engine_test.dart: all 5 kingdoms parse curated guild units across all 7 tiers and exam blueprints
+00:02 +56: /home/runner/work/Verbarium/Verbarium/mobile/test/guild_engine_test.dart: all 5 kingdoms parse curated guild units across all 7 tiers and exam blueprints
+00:02 +57: /home/runner/work/Verbarium/Verbarium/mobile/test/guild_engine_test.dart: all 5 kingdoms parse curated guild units across all 7 tiers and exam blueprints
+00:02 +58: /home/runner/work/Verbarium/Verbarium/mobile/test/guild_engine_test.dart: all 5 kingdoms parse curated guild units across all 7 tiers and exam blueprints
+00:03 +59: /home/runner/work/Verbarium/Verbarium/mobile/test/guild_engine_test.dart: all 5 kingdoms parse curated guild units across all 7 tiers and exam blueprints
+00:03 +60: /home/runner/work/Verbarium/Verbarium/mobile/test/guild_engine_test.dart: all 5 kingdoms parse curated guild units across all 7 tiers and exam blueprints
+00:03 +61: /home/runner/work/Verbarium/Verbarium/mobile/test/guild_engine_test.dart: all 5 kingdoms parse curated guild units across all 7 tiers and exam blueprints
+00:03 +62: /home/runner/work/Verbarium/Verbarium/mobile/test/guild_engine_test.dart: all 5 kingdoms parse curated guild units across all 7 tiers and exam blueprints
+00:03 +63: /home/runner/work/Verbarium/Verbarium/mobile/test/guild_engine_test.dart: all 5 kingdoms parse curated guild units across all 7 tiers and exam blueprints
+00:03 +64: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: a heavy wind-up trails a quick cut and the release has no gap
+00:03 +65: /home/runner/work/Verbarium/Verbarium/mobile/test/guild_engine_test.dart: FSRS-6 progression, 04:00 day boundary, and same-day repeat guard
+00:03 +66: /home/runner/work/Verbarium/Verbarium/mobile/test/guild_engine_test.dart: FSRS-6 progression, 04:00 day boundary, and same-day repeat guard
+00:03 +67: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: each elemental impact leaves a distinct afterimage and then clears
+00:03 +68: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: each elemental impact leaves a distinct afterimage and then clears
+00:03 +69: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: each elemental impact leaves a distinct afterimage and then clears
+00:03 +70: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: each elemental impact leaves a distinct afterimage and then clears
+00:03 +71: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: drawing a bow never drags the archer’s boots along with the string
+00:03 +72: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: breathing moves the illustration above planted boots and stops with calm motion
+00:03 +73: /home/runner/work/Verbarium/Verbarium/mobile/test/audit_regression_test.dart: A1 invalid state and a valid backup
+00:03 +74: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: a blow is drawn back and swung through: two poses of their own
+00:03 +75: /home/runner/work/Verbarium/Verbarium/mobile/test/motion_test.dart: a blow is drawn back and swung through: two poses of their own
+00:03 +76: /home/runner/work/Verbarium/Verbarium/mobile/test/audit_regression_test.dart: A2 restore of invalid memory
+00:04 +77: /home/runner/work/Verbarium/Verbarium/mobile/test/audit_regression_test.dart: A2 failed import cannot switch engines, decks, settings or overwrite pending edits
+00:04 +78: /home/runner/work/Verbarium/Verbarium/mobile/test/audit_regression_test.dart: A3 erase all from two kingdoms
+00:04 +79: /home/runner/work/Verbarium/Verbarium/mobile/test/audit_regression_test.dart: A3 resetting one kingdom preserves other progress and shared widget days
+00:05 +80: /home/runner/work/Verbarium/Verbarium/mobile/test/status_bar_test.dart: every tab’s cover and the arena’s reach the top edge, their buttons stay below the bar
+00:05 +81: /home/runner/work/Verbarium/Verbarium/mobile/test/status_bar_test.dart: every tab’s cover and the arena’s reach the top edge, their buttons stay below the bar
+00:06 +82: /home/runner/work/Verbarium/Verbarium/mobile/test/status_bar_test.dart: every tab’s cover and the arena’s reach the top edge, their buttons stay below the bar
+00:06 +83: /home/runner/work/Verbarium/Verbarium/mobile/test/status_bar_test.dart: every tab’s cover and the arena’s reach the top edge, their buttons stay below the bar
+00:06 +84: /home/runner/work/Verbarium/Verbarium/mobile/test/status_bar_test.dart: every tab’s cover and the arena’s reach the top edge, their buttons stay below the bar
+00:07 +85: /home/runner/work/Verbarium/Verbarium/mobile/test/status_bar_test.dart: every tab’s cover and the arena’s reach the top edge, their buttons stay below the bar
+00:07 +86: /home/runner/work/Verbarium/Verbarium/mobile/test/status_bar_test.dart: every tab’s cover and the arena’s reach the top edge, their buttons stay below the bar
+00:08 +87: /home/runner/work/Verbarium/Verbarium/mobile/test/status_bar_test.dart: scrolled past the cover, the bar is the page’s own again (light)
+00:09 +87: loading /home/runner/work/Verbarium/Verbarium/mobile/test/sim_test.dart
+steady: maxDue 52, retention 0.899, met 1054, days 89, reviews 3276
+forgetful: maxDue 139, retention 0.845, met 785, days 80, reviews 3888
+irregular: maxDue 174, retention 0.867, met 577, days 50, reviews 1765
+strong: maxDue 52, retention 0.911, met 1054, days 83, reviews 2475
+00:09 +88: /home/runner/work/Verbarium/Verbarium/mobile/test/status_bar_test.dart: scrolled past the cover, the bar is the page’s own again (light)
+00:09 +89: /home/runner/work/Verbarium/Verbarium/mobile/test/status_bar_test.dart: scrolled past the cover, the bar is the page’s own again (light)
+00:09 +90: /home/runner/work/Verbarium/Verbarium/mobile/test/status_bar_test.dart: scrolled past the cover, the bar is the page’s own again (light)
+00:09 +91: /home/runner/work/Verbarium/Verbarium/mobile/test/status_bar_test.dart: scrolled past the cover, the bar is the page’s own again (light)
+00:09 +92: /home/runner/work/Verbarium/Verbarium/mobile/test/status_bar_test.dart: scrolled past the cover, the bar is the page’s own again (dark)
+00:10 +93: /home/runner/work/Verbarium/Verbarium/mobile/test/screen_regression_test.dart: A1b failed autosave shows retry and keeps the active screen
+00:10 +94: /home/runner/work/Verbarium/Verbarium/mobile/test/screen_regression_test.dart: A1b failed autosave shows retry and keeps the active screen
+00:11 +95: /home/runner/work/Verbarium/Verbarium/mobile/test/guild_ui_test.dart: (setUpAll)
+00:11 +95: /home/runner/work/Verbarium/Verbarium/mobile/test/screen_regression_test.dart: A7 Guardian can still win after three misses
+00:12 +96: /home/runner/work/Verbarium/Verbarium/mobile/test/screen_regression_test.dart: A7 Guardian can still win after three misses
+00:13 +97: /home/runner/work/Verbarium/Verbarium/mobile/test/guild_ui_test.dart: Arena is sole Guild home with painted icons, banner/realm sync, StoryCover wings, and Hikayat
+00:14 +98: /home/runner/work/Verbarium/Verbarium/mobile/test/screen_regression_test.dart: A8 cannot flee after the tenth hit
+00:14 +99: /home/runner/work/Verbarium/Verbarium/mobile/test/screen_regression_test.dart: A8 cannot flee after the tenth hit
+00:14 +100: /home/runner/work/Verbarium/Verbarium/mobile/test/screen_regression_test.dart: (tearDownAll)
+00:15 +100: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: a gap can ask for another form of the word; the headword then counts as the right word in the wrong form
+00:15 +101: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: every word and collocation has a Spanish and a French meaning, and the gloss follows the language
+00:15 +102: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: every word and collocation has a Spanish and a French meaning, and the gloss follows the language
+00:15 +103: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: every word and collocation has a Spanish and a French meaning, and the gloss follows the language
+00:15 +104: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: every word and collocation has a Spanish and a French meaning, and the gloss follows the language
+00:15 +105: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: every word and collocation has a Spanish and a French meaning, and the gloss follows the language
+00:15 +106: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: every word and collocation has a Spanish and a French meaning, and the gloss follows the language
+00:15 +107: /home/runner/work/Verbarium/Verbarium/mobile/test/contrast_test.dart: widget glass: over a known wallpaper the glass is as clear as its colours allow, and still reads
+00:15 +108: /home/runner/work/Verbarium/Verbarium/mobile/test/contrast_test.dart: widget glass: over a known wallpaper the glass is as clear as its colours allow, and still reads
+00:15 +109: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: kingdoms of other languages es: every title has its words, each with one gap and a form to type
+00:15 +110: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: kingdoms of other languages es: every title has its words, each with one gap and a form to type
+00:15 +111: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: kingdoms of other languages fr: every title has its words, each with one gap and a form to type
+00:15 +112: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: kingdoms of other languages pt: every title has its words, each with one gap and a form to type
+00:16 +113: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: more sentences: a review goes round the word's sentences, each with one gap and its own form
+00:16 +114: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: every core word parses, is unique and fits its own gap
+00:16 +115: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: banner files carry their rank and add to the core without clashing
+00:16 +116: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: the deck holds more than 6,000 words and every one has a plain English definition
+00:16 +117: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: two spellings: both accepted, the banner decides which is shown
+00:16 +118: /home/runner/work/Verbarium/Verbarium/mobile/test/deck_test.dart: a slip is one letter off; short words get no second chance
+00:16 +119: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: (setUpAll)
+00:16 +119: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: a new learner starts in the phone language (es -> es)
+00:16 +120: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: a new learner starts in the phone language (es -> es)
+00:16 +121: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: a new learner starts in the phone language (es -> es)
+00:16 +122: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: a new learner starts in the phone language (fr -> fr)
+00:17 +123: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: a new learner starts in the phone language (de -> de)
+00:17 +124: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: a new learner starts in the phone language (pt -> pt)
+00:17 +125: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: a new learner starts in the phone language (ja -> en)
+00:17 +126: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: a new learner starts in the phone language (id -> id)
+00:17 +127: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: a learner who already chose keeps the language
+00:17 +128: /home/runner/work/Verbarium/Verbarium/mobile/test/writing_check_test.dart: Layer 1 validates word counts, inflected keyword groups, and anti-copy overlap
+00:17 +129: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:17 +130: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:17 +131: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:17 +132: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:18 +133: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:18 +134: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:18 +135: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:18 +136: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:18 +137: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:18 +138: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:18 +139: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:18 +140: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:18 +141: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +142: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +143: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +144: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +145: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +146: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +147: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +148: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +149: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +150: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +151: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +152: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +153: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +154: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +155: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +156: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +157: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:19 +158: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:20 +159: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:20 +160: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:20 +161: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:20 +162: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: the language spoken, the kingdom, the banner, then where to start
+00:20 +163: /home/runner/work/Verbarium/Verbarium/mobile/test/jobs_test.dart: a side is measured by how well, not how much: more answers of the same kind change nothing
+00:20 +164: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:20 +165: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:20 +166: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:20 +167: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:20 +168: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:20 +169: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:20 +170: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:20 +171: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:20 +172: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:21 +173: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:21 +174: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:21 +175: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:21 +176: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:21 +177: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:22 +178: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:22 +179: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:22 +180: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:22 +181: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:22 +182: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:22 +183: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:22 +184: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:22 +185: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:22 +186: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:22 +187: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:22 +188: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run into another kingdom: its exam, then the placement test in its language
+00:23 +189: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: first run: Spanish learned through Spanish asks which language explains it
+00:25 +190: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: the four tabs (light)
+00:26 +191: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: the four tabs (dark)
+00:28 +192: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: Arena opens the fight for the current enemy
+00:29 +193: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: Arena names the spell and keeps the impact after the caster recovers
+00:30 +194: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: Every job, enemy and equipment slot has packaged art
+00:30 +195: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: the phone buzzes unless Getar is turned off
+00:30 +196: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: a wrong word stays a moment, struck through, then fades
+00:30 +197: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: a sitting mixes the three kinds; typing happens in the gap itself
+00:33 +198: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: new words are met by choosing, then return as gaps
+00:34 +199: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: a sub-boss falls after ten blows and drops gear
+00:36 +200: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: the Hall of Laws: a Decree opens with its tale, then its rule, then exercises
+00:37 +201: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: Valdoro’s Hall of Laws: Spanish Decrees, and the letters to type them with
+00:37 +202: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: the laws speak the learner’s language: Aldmere’s Hall in Spanish
+00:37 +203: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: a newcomer starts the widget on adaptive glass
+00:37 +204: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: the widget’s look: glass that stays readable, chosen in Settings
+00:39 +205: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: three misses lose a sub-boss fight
+00:39 +206: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: the boss: twenty-six blows, then the coronation with its loot
+00:42 +207: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: placement: eight words a rank, three misses end it
+00:42 +208: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: settings, and a small phone with large text does not overflow
+00:43 +209: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: On a narrow phone the hero stays clear of gear and the story control
+00:43 +210: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: the keyboard pushes the question up instead of covering it
+00:44 +211: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: Changing character keeps progress and survives a restart, realm switch and restore
+00:45 +212: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: Karakter shows the job, where the build leans, and the map of jobs
+00:47 +213: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: learning through English: the app speaks English and a meaning is a definition
+00:48 +214: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: learning through es: the app speaks it and a meaning is in it
+00:49 +215: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: learning through fr: the app speaks it and a meaning is in it
+00:51 +216: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: learning through de: the app speaks it and a meaning is in it
+00:52 +217: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: learning through pt: the app speaks it and a meaning is in it
+00:53 +218: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: privacy, software licences, and the support page that only Google Play can open
+00:54 +219: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: changing the banner keeps the title, the job and what is remembered
+00:54 +220: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: Negeri: the living world map, the flight through the clouds, a kingdom's road
+00:56 +221: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: the kingdom’s arms travel from its page to the desk
+00:56 +222: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: another kingdom: Grauwacht has its own road, the sentence in Indonesian and the letters to type
+00:57 +223: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: a kingdom's banner names an exam; a kingdom learned in its own language asks how to explain it
+00:58 +224: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: every foe on its own ground, for looking at
+00:58 +225: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: All male job portraits decode and remain distinct at avatar size
+00:59 +226: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: All female job portraits decode and remain distinct at avatar size
+01:00 +227: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: Claiming a quest animates the visible XP meter once
+01:00 +228: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: every sprite, for looking at
+01:00 +229: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: Today names the kingdom; a long press offers all five; the coin asks where to give
+01:01 +230: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: the arms of each kingdom come alive and settle
+01:06 +231: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: the roll of titles names an Emperor once three kingdoms are held as King
+01:06 +232: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: settings offer to save and restore a backup
+01:07 +233: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: from Knight on, a word under review shows its first letter in the gap and only its kind below
+01:07 +234: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: the fog, the exam ahead, the training ground, and the book of words with its bounty board
+01:08 +235: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: Hikayat: a tale for each title, open up to the title held, words met underlined
+01:09 +236: /home/runner/work/Verbarium/Verbarium/mobile/test/screens_test.dart: (tearDownAll)
+01:09 +236: All tests passed!
