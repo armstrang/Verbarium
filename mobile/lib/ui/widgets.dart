@@ -584,10 +584,27 @@ class Seal extends StatelessWidget {
 class Leaf extends StatelessWidget {
   final Widget child;
   final EdgeInsets padding;
-  const Leaf({super.key, required this.child, this.padding = const EdgeInsets.fromLTRB(24, 16, 24, 16)});
+
+  /// the page opens with a StoryCover, which then runs up behind the status bar
+  final bool cover;
+  const Leaf({
+    super.key,
+    required this.child,
+    this.padding = const EdgeInsets.fromLTRB(24, 16, 24, 16),
+    this.cover = false,
+  });
 
   @override
   Widget build(BuildContext context) {
+    final body = SafeArea(
+      top: !cover,
+      child: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 560),
+          child: Padding(padding: padding, child: child),
+        ),
+      ),
+    );
     return Material(
       type: MaterialType.transparency,
       child: Paper(
@@ -595,14 +612,7 @@ class Leaf extends StatelessWidget {
         child: AnimatedPadding(
           duration: Dur.beat,
           padding: EdgeInsets.only(bottom: MediaQuery.viewInsetsOf(context).bottom),
-          child: SafeArea(
-            child: Center(
-              child: ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 560),
-                child: Padding(padding: padding, child: child),
-              ),
-            ),
-          ),
+          child: cover ? CoverPage(child: body) : body,
         ),
       ),
     );

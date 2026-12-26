@@ -88,16 +88,14 @@ class GuildWingCover extends StatelessWidget {
       day: scene,
       night: scene,
       jewel: garbTint(app.game.job.garb),
+      shade: const LinearGradient(
+        colors: [Color(0xef0a2320), Color(0xd0071913), Color(0x550a2320)],
+        stops: [0, .62, 1],
+      ),
       child: Column(
         children: [
-          Container(
+          Padding(
             padding: const EdgeInsets.fromLTRB(8, 8, 16, 14),
-            decoration: const BoxDecoration(
-              gradient: LinearGradient(
-                colors: [Color(0xef0a2320), Color(0xd0071913), Color(0x550a2320)],
-                stops: [0, .62, 1],
-              ),
-            ),
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [

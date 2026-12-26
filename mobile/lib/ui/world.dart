@@ -125,14 +125,12 @@ class _RealmWorldState extends State<RealmWorld> with TickerProviderStateMixin {
         day: 'dawn',
         night: 'dusk',
         jewel: garbTint(app.game.job.garb),
-        child: Container(
+        shade: const LinearGradient(
+          colors: [Color(0xe80a2622), Color(0xba0a2622), Colors.transparent],
+          stops: [0, .5, 1],
+        ),
+        child: Padding(
           padding: const EdgeInsets.fromLTRB(18, 24, 18, 24),
-          decoration: const BoxDecoration(
-            gradient: LinearGradient(
-              colors: [Color(0xe80a2622), Color(0xba0a2622), Colors.transparent],
-              stops: [0, .5, 1],
-            ),
-          ),
           child: Row(
             children: [
               Expanded(

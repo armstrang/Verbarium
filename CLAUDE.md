@@ -103,5 +103,8 @@ output to the branch `ci-out/main` and publishes `v0.9-alpha-N` when everything 
   written elsewhere in `lib/ui/` (a game clock says `// a clock, not motion`). Pages go through `paperRoute` or
   `pageTurnRoute` (`motion.dart`); effects drawn by code (dust, sparks, `Odometer`, `CandleLight`) live in `fx.dart`.
   The phone buzzes through `App.haptic(Buzz…)`, off with `set.hp = 0`.
+- A page that opens with a `StoryCover` runs it up behind the status bar (`TabBody` with a cover, `Leaf(cover: true)`):
+  white icons over the cover, the page's own once it has scrolled away, and `CoverPage` cuts the page below the bar.
+  A gradient over the scene goes in `StoryCover.shade`, not in its child, or it stops at the bar. `status_bar_test`.
 - Screens draw from `Look.of(context)`; `Look.stamp` changes on every `App.notifyListeners()`, which is what
   redraws them.

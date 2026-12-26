@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 import 'theme.dart';
 
@@ -201,6 +202,9 @@ class StoryCover extends StatelessWidget {
   final Color jewel;
   final Widget child;
   final Alignment alignment;
+
+  /// a shade between the scene and the words, over the whole cover (behind the status bar too)
+  final Gradient? shade;
   const StoryCover({
     super.key,
     required this.day,
@@ -208,11 +212,14 @@ class StoryCover extends StatelessWidget {
     required this.child,
     this.jewel = Gilt.jade,
     this.alignment = Alignment.center,
+    this.shade,
   });
 
   @override
   Widget build(BuildContext context) {
-    return Column(
+    // The scene runs up behind the status bar, whose icons are white for as long as the cover is under them; the
+    // words and buttons begin below it. Where a safe area above has already kept the bar free, the inset is 0.
+    final cover = Column(
       children: [
         ColoredBox(
           color: Gilt.pine,
@@ -233,7 +240,14 @@ class StoryCover extends StatelessWidget {
                   ),
                 ),
               ),
-              child,
+              if (shade != null)
+                Positioned.fill(
+                  child: DecoratedBox(decoration: BoxDecoration(gradient: shade)),
+                ),
+              Padding(
+                padding: EdgeInsets.only(top: MediaQuery.paddingOf(context).top),
+                child: child,
+              ),
               const Positioned.fill(child: Embers()),
             ],
           ),
@@ -241,7 +255,124 @@ class StoryCover extends StatelessWidget {
         JewelRule(jewel: jewel),
       ],
     );
+    return _CoverMark(
+      child: AnnotatedRegion<SystemUiOverlayStyle>(
+        value: const SystemUiOverlayStyle(
+          statusBarColor: Colors.transparent,
+          statusBarIconBrightness: Brightness.light,
+          statusBarBrightness: Brightness.dark,
+        ),
+        child: cover,
+      ),
+    );
   }
+}
+
+/// A page that opens with a [StoryCover] reaching the top edge of the screen. The cover scrolls behind the status
+/// bar; whatever follows it stops below the bar, so no line of the page is ever read through the clock.
+class CoverPage extends StatefulWidget {
+  final Widget child;
+  const CoverPage({super.key, required this.child});
+
+  @override
+  State<CoverPage> createState() => _CoverPageState();
+}
+
+class _CoverPageState extends State<CoverPage> {
+  final _moved = ValueNotifier(0);
+  BuildContext? _cover;
+
+  @override
+  void dispose() {
+    _moved.dispose();
+    super.dispose();
+  }
+
+  /// where the cover ends, from the top of the page (0 or less once it has scrolled away)
+  double _coverEnd() {
+    final box = _cover?.findRenderObject(), page = context.findRenderObject();
+    if (box is! RenderBox || !box.attached || !box.hasSize || page == null) return 0;
+    return box.localToGlobal(Offset(0, box.size.height), ancestor: page).dy;
+  }
+
+  bool _scrolled(Notification n) {
+    if (n is ScrollUpdateNotification || n is ScrollMetricsNotification) _moved.value++;
+    return false;
+  }
+
+  @override
+  Widget build(BuildContext context) => _CoverScope(
+    page: this,
+    child: NotificationListener<Notification>(
+      onNotification: _scrolled,
+      child: ClipPath(
+        clipBehavior: Clip.hardEdge,
+        clipper: _BelowBar(MediaQuery.paddingOf(context).top, _coverEnd, _moved),
+        child: widget.child,
+      ),
+    ),
+  );
+}
+
+class _BelowBar extends CustomClipper<Path> {
+  final double bar;
+  final double Function() coverEnd;
+  _BelowBar(this.bar, this.coverEnd, Listenable moved) : super(reclip: moved);
+
+  @override
+  Path getClip(Size size) {
+    final end = coverEnd();
+    if (end >= bar) return Path()..addRect(Offset.zero & size);
+    final path = Path()..addRect(Rect.fromLTRB(0, bar, size.width, size.height));
+    if (end > 0) path.addRect(Rect.fromLTRB(0, 0, size.width, end));
+    return path;
+  }
+
+  @override
+  bool shouldReclip(_BelowBar old) => old.bar != bar;
+}
+
+class _CoverScope extends InheritedWidget {
+  final _CoverPageState page;
+  const _CoverScope({required this.page, required super.child});
+
+  @override
+  bool updateShouldNotify(_CoverScope old) => old.page != page;
+}
+
+/// tells the [CoverPage] around it where the cover is
+class _CoverMark extends StatefulWidget {
+  final Widget child;
+  const _CoverMark({required this.child});
+
+  @override
+  State<_CoverMark> createState() => _CoverMarkState();
+}
+
+class _CoverMarkState extends State<_CoverMark> {
+  _CoverPageState? _page;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _page = context.dependOnInheritedWidgetOfExactType<_CoverScope>()?.page;
+    _page?._cover = context;
+  }
+
+  @override
+  void deactivate() {
+    if (_page?._cover == context) _page?._cover = null;
+    super.deactivate();
+  }
+
+  @override
+  void activate() {
+    super.activate();
+    _page?._cover = context;
+  }
+
+  @override
+  Widget build(BuildContext context) => widget.child;
 }
 
 /// The same cut stone seals the landscape, action buttons and section headings.

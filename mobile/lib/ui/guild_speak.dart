@@ -372,6 +372,7 @@ class _GuildSpeakPageState extends State<GuildSpeakPage> with WidgetsBindingObse
             if (!didPop && _active != null) _exitDesk();
           },
           child: Leaf(
+            cover: book != null && _active == null,
             padding: (book != null && _active == null)
                 ? EdgeInsets.zero
                 : const EdgeInsets.fromLTRB(24, 16, 24, 16),

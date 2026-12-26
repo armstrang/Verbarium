@@ -124,6 +124,7 @@ class _GuildWritePageState extends State<GuildWritePage> {
             if (!didPop && _active != null) setState(() => _active = null);
           },
           child: Leaf(
+            cover: book != null && _active == null,
             padding: (book != null && _active == null)
                 ? EdgeInsets.zero
                 : const EdgeInsets.fromLTRB(24, 16, 24, 16),

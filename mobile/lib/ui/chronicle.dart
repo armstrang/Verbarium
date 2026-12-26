@@ -62,11 +62,9 @@ class ChronicleTab extends StatelessWidget {
         day: 'study',
         night: 'study',
         jewel: garbTint(job.garb),
-        child: Container(
+        shade: const LinearGradient(colors: [Color(0xef0a2320), Color(0xae071913), Colors.transparent]),
+        child: Padding(
           padding: const EdgeInsets.only(left: 18, top: 10),
-          decoration: const BoxDecoration(
-            gradient: LinearGradient(colors: [Color(0xef0a2320), Color(0xae071913), Colors.transparent]),
-          ),
           child: Row(
             children: [
               Expanded(

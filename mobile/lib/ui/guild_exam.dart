@@ -405,6 +405,7 @@ class _GuildExamPageState extends State<GuildExamPage> {
             }
           },
           child: Leaf(
+            cover: book != null && _active == null,
             padding: (book != null && _active == null)
                 ? EdgeInsets.zero
                 : const EdgeInsets.fromLTRB(24, 16, 24, 16),

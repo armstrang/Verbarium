@@ -399,6 +399,7 @@ class _OnboardingState extends State<Onboarding> {
     final calm = Look.of(context).calm;
     final compact = MediaQuery.sizeOf(context).height < 710;
     return Leaf(
+      cover: true,
       padding: EdgeInsets.zero,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -406,13 +407,11 @@ class _OnboardingState extends State<Onboarding> {
           StoryCover(
             day: 'dawn',
             night: 'dusk',
-            child: Container(
-              decoration: const BoxDecoration(
-                gradient: LinearGradient(
-                  colors: [Color(0xcd06251f), Color(0x240b2118), Color(0xb30a221e)],
-                  stops: [0, .63, 1],
-                ),
-              ),
+            shade: const LinearGradient(
+              colors: [Color(0xcd06251f), Color(0x240b2118), Color(0xb30a221e)],
+              stops: [0, .63, 1],
+            ),
+            child: Padding(
               padding: EdgeInsets.fromLTRB(12, 4, 18, compact ? 6 : 34),
               child: SizedBox(
                 height: 48,
@@ -1353,8 +1352,10 @@ class _ArenaGate extends StatelessWidget {
     final foe = g.enemy;
     final arena = tr('Arena', 'Arena', 'Arena', 'Arène', 'Arena', 'Arena');
     return Leaf(
+      cover: true,
       padding: EdgeInsets.zero,
       child: ListView(
+        padding: EdgeInsets.zero,
         children: [
           StoryCover(
             day: 'court',
@@ -1456,7 +1457,7 @@ class _ArenaGate extends StatelessWidget {
   }
 }
 
-/// A tab's content: safe area on top, centred column, scrolls when the screen is short.
+/// A tab's content: a cover up to the top edge or else a safe area, centred column, scrolls when the screen is short.
 class TabBody extends StatelessWidget {
   final List<Widget> children;
 
@@ -1467,7 +1468,8 @@ class TabBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final body = SafeArea(
+    final page = SafeArea(
+      top: cover == null,
       bottom: false,
       child: Center(
         child: ConstrainedBox(
@@ -1482,6 +1484,7 @@ class TabBody extends StatelessWidget {
         ),
       ),
     );
+    final body = cover == null ? page : CoverPage(child: page);
     if (!candle) return body;
     return Stack(
       children: [
@@ -1960,20 +1963,14 @@ class _TodayState extends State<Today> {
         night: 'dusk',
         alignment: const Alignment(.54, 0),
         jewel: dye,
+        shade: const LinearGradient(
+          colors: [Color(0xef061f1b), Color(0xc1082720), Color(0x000d2422)],
+          stops: [0, .38, .78],
+        ),
         child: Column(
           children: [
             Stack(
               children: [
-                const Positioned.fill(
-                  child: DecoratedBox(
-                    decoration: BoxDecoration(
-                      gradient: LinearGradient(
-                        colors: [Color(0xef061f1b), Color(0xc1082720), Color(0x000d2422)],
-                        stops: [0, .38, .78],
-                      ),
-                    ),
-                  ),
-                ),
                 Positioned.fill(
                   top: 63,
                   child: Align(

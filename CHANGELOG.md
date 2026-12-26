@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- **The cover runs up behind the status bar** on every tab, in the arena, the guild's lists and the first run. The
+  clock and battery are white over the painting and dark again on the paper once it has scrolled away; the page
+  itself never runs under them.
+
 ## v0.9 (released as v0.9-alpha-1)
 
 ### Glass for the widget
